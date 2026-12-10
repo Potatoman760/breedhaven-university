@@ -1,0 +1,3 @@
+# wrangler's local state, and the secrets `wrangler dev` reads (DISCORD_CLIENT_SECRET, a local PUBLIC_URL).
+.wrangler/
+.dev.vars

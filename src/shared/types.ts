@@ -8,6 +8,7 @@ import { NewsPlanSchema, type LoveInterest, type Major, type NewsSource } from '
 import type { MajorIdea } from './game/draftMajor'
 import type { Card } from './game/sillyCard'
 import type { PackPreview, PackSelection } from './packs'
+import type { Listing, ListingPage, ListingQuery, ListingText, Me, Rated, ReportedPage, ShareCard } from './community'
 import type { AchievementId } from './game/achievements'
 import type { ComfyBundle, ComfyBundleCheck, ComfyDownloadList, ComfySettings, ModelDownloadProgress, ModelDownloadResult, ComfyTestResult, GenerateArtRequest, GenerateArtResult, GenerateVideoRequest, WorkflowListResult } from './comfy'
 import {
@@ -258,6 +259,25 @@ export interface LanguageView {
   languages: Language[]
 }
 
+/** What a pack's card's cover is cut from: her neutral sprite, when there is one to read, and where her face is on it. */
+export interface CardFace {
+  name: string
+  faceY: number
+  picture?: Uint8Array
+  /** The picture's type, for the window to read it by. */
+  type?: string
+}
+
+/** What came of downloading a listed pack: what importing it would do, or why there is nothing to import. */
+export interface CommunityDownload {
+  preview?: PackPreview
+  /** The zip is the one its card was made from. Not so when its maker has changed the pack since. */
+  hashMatches?: boolean
+  error?: string
+  /** The link was a page and not the zip: it was opened in the browser. */
+  notDirect?: boolean
+}
+
 export interface RendererApi {
   getContent(): Promise<ContentPack>
   getLanguage(): Promise<LanguageView>
@@ -374,8 +394,15 @@ export interface RendererApi {
      */
     /** Has the user pick a file, copies it into the add-on folder, and returns its content path. Null if they cancelled. */
     importAsset(request: ImportAssetRequest): Promise<string | null>
-    /** Asks where to save a pack of what was chosen, and writes it. Null if the player cancels. */
-    exportPack(selection: PackSelection): Promise<{ path: string; files: number; missing: number } | null>
+    /**
+     * Asks where to save a pack of what was chosen, and writes it. Null if the player cancels. A pack with a whole
+     * character in it comes back with what its card's cover is cut from, for `writeCard`.
+     */
+    exportPack(selection: PackSelection): Promise<{ path: string; files: number; missing: number; card?: CardFace } | null>
+    /** Asks for a pack made before, for a card to be made of it. Null if the player cancels. */
+    openPackForCard(): Promise<{ card?: CardFace; error?: string } | null>
+    /** Writes the card of the pack last made or opened for one, with the cover cut in the window, beside the pack. */
+    writeCard(cover: Uint8Array): Promise<{ path: string }>
     /** Asks for a pack and says what importing it would do. Null if the player cancels. */
     openPack(): Promise<{ preview?: PackPreview; error?: string } | null>
     /** Imports the pack last opened. */
@@ -420,5 +447,38 @@ export interface RendererApi {
     generateVideo(request: GenerateVideoRequest): Promise<GenerateArtResult>
     /** Gives up on the picture or clip being made, if one is. */
     cancel(): Promise<void>
+  }
+  /** The community listing of players' characters. Calls reject with what went wrong, in words. */
+  community: {
+    /** Who is signed in, if anyone. Never rejects; a listing out of reach comes back as `error`. */
+    status(): Promise<{ me?: Me; error?: string }>
+    /** Opens the browser at Discord and waits for the player to come through it. */
+    signIn(): Promise<Me>
+    cancelSignIn(): Promise<void>
+    signOut(): Promise<void>
+    list(query: ListingQuery): Promise<ListingPage>
+    get(id: string): Promise<Listing>
+    /** The signed-in player's own listings, those taken down for reports among them. */
+    mine(): Promise<ListingPage>
+    /**
+     * Has the player pick a pack's card, in the folder packs are kept in, and reads it: the card and its cover, as a
+     * picture to show. With `last`, the card just made in Edit > Packs, with no dialog. Null if they cancelled.
+     */
+    pickCard(last?: boolean): Promise<{ card?: ShareCard; cover?: string; error?: string } | null>
+    /** Lists the card last picked. */
+    publish(text: ListingText): Promise<Listing>
+    /** Changes a listing of one's own; with the card last picked, when `withCard`. */
+    update(request: { id: string; text: ListingText; withCard: boolean }): Promise<Listing>
+    remove(request: { id: string; asAdmin: boolean }): Promise<void>
+    rate(request: { id: string; stars: number }): Promise<Rated>
+    report(request: { id: string; reason: string }): Promise<void>
+    /** Admins only: what was reported, and why. */
+    reported(): Promise<ReportedPage>
+    restore(id: string): Promise<void>
+    ban(userId: string): Promise<void>
+    /** Downloads a listed pack, and opens it to be imported as Edit > Packs does (`editor.installPack`). Never rejects for the download. */
+    download(id: string): Promise<CommunityDownload>
+    cancelDownload(): Promise<void>
+    onDownloadProgress(listener: (progress: { received: number; total: number }) => void): () => void
   }
 }

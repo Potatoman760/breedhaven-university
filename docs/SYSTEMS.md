@@ -182,7 +182,7 @@ Read the section for a system before changing it. For what the game is and how t
 
 Kept for the install, not for a game: `achievements.json` in the app's user data folder
 (`src/main/achievements/store.ts`), each by id with when it was earned. They are listed under
-Achievements in the Esc menu and on the title screen (`ui/AchievementsPanel.tsx`), and earning one
+Achievements in the Esc menu (`ui/AchievementsPanel.tsx`), and earning one
 puts a gilt card with its icon in the lower right for a few seconds (`ui/AchievementToasts.tsx`). Which there are, and what earns each, is `src/shared/game/achievements.ts`;
 their names and descriptions are `game.achievements.<id>` in the strings. An id never changes, since
 it is how one is known on disk, and will be how it is known to Steam: the store's `onUnlock` is where
@@ -269,6 +269,19 @@ courses, the player's start, locations, jobs, societies and ComfyUI.
   friends and enemies are kept only where the game has them.
   Nothing in a zip is trusted: only files `pack.json` names are read, they have to be
   pictures or clips, and the game names where they go.
+  A pack with a whole character in it gets a **share card** beside it, `<pack>.card.zip`, for
+  listing it in Community: `card.json` (`ShareCardSchema` in `src/shared/community.ts`, made by
+  `cardFromManifest` in `src/shared/shareCard.ts` from the pack's own manifest) and `cover.jpg`. The card
+  holds the pack's name, its zip's size and sha256, the game version, its counts of pictures, clips
+  and recordings, and each whole character's name, age, role, subject, bio (cut to 600 characters)
+  and traits. The cover is cut from the first whole character's neutral sprite as her portraits
+  are (`coverCrop`), 384 by 448, by a canvas in the window (`ui/community/cover.ts`), since a pack's
+  sprites are often WebP; the main process reads the sprite out of the zip and writes the card
+  (`src/main/community/card.ts`). **Card for a pack** makes one for a pack made before.
+  Every dialog about packs (making one, importing one, making a card, picking a card in Community)
+  opens in the folder the last pack or card was saved to or opened from, remembered in
+  `pack-folder.json` in the user-data folder, and the player's documents until then
+  (`src/main/content/packFolder.ts`).
 - **Groups** (`GroupsEditor.tsx`, in both builds): two or three love interests together
   (`groups.json`, `src/shared/model/groups.ts`, laid over by the add-on folder's as `looks.json` is),
   each with a slot for every sex-act, standard and added, and a picture and a clip for it made as
@@ -284,7 +297,8 @@ courses, the player's start, locations, jobs, societies and ComfyUI.
   is shown from the group when it has one (`groupPose` in `src/shared/game/groups.ts`, the scene's
   `animationGroup`), in place of the one woman's; otherwise it is hers, as before. Not while any of
   them is showing a pregnancy (the group is drawn without one) or any will not have sex in the
-  scene. It comes down when anyone leaves. Groups have no pregnant row, and do not go in packs.
+  scene. It comes down when anyone leaves. Groups have no pregnant row. A group goes in a pack only
+  with a whole character in it, and only when its other members are the game's own (see Packs).
 - **Expressions & acts** (`LooksEditor.tsx`, in both builds): faces and sex-acts added to the
   standard ones, kept in `looks.json` (`content.looks`, `src/shared/model/looks.ts`): in
   `content/default` from source, in the add-on folder otherwise, laid over the game's by id.
@@ -297,6 +311,48 @@ courses, the player's start, locations, jobs, societies and ComfyUI.
   per girl for the outfit she has on), and an added act only where she has its picture, as
   any act. The standard ones are listed but locked, and an added one can't take a standard
   id or start with `pregnant-`. One a character has a picture for can't be deleted.
+
+## Community
+
+Players' characters, listed on a central server for others to find, rate and download, from
+**Community** in the editor, the side after Packs (`ui/community/CommunityEditor.tsx`). Packs offers
+**List in Community** once a card is made, which goes there with that card chosen. The server keeps only what a pack is (its share
+card and cover) and where its maker put it; the zip is hosted by the maker, anywhere with an `https`
+link, and never passes through the server.
+
+- **The server** is a Cloudflare Worker in `server/` (its own `package.json`, for `wrangler` alone):
+  D1 for users, sessions, listings, ratings and reports (`server/migrations/`), R2 for covers.
+  A plain router (`server/src/http.ts`), no framework. Its code is type-checked and tested with the
+  game's (`npm run typecheck`, `npm test`): `server/src/env.ts` writes out the bindings it uses, and
+  the tests run it against SQLite in memory (`server/src/testing.ts`). The schemas both sides read are
+  in `src/shared/community.ts`, which imports nothing but zod.
+- **Signing in** is with Discord (scope `identify`), needed to list, rate and report; browsing and
+  downloading need no account. The game makes a verifier, opens the browser at `/auth/start` with its
+  sha256, and asks `/auth/poll` every 2 s for up to 5 minutes; the Worker hands the session token over
+  once, only for the verifier. The token is kept in `community.json` in the user-data folder,
+  encrypted as the Civitai key is, and never reaches the window. Sessions last 90 days; only their
+  hash is stored.
+- **Listing** takes a card zip (picked in the window, read and checked by the main process), the
+  link, a description, up to 8 tags and a language. The server checks the card again
+  (`ShareCardSchema`: every character 18 or over), the cover (a JPEG, at most 300 KB) and the link
+  (`https`), and never fetches the link. Ten listings a player a day. A maker can change the text, or
+  give a new card (ratings stay), and remove a listing.
+- **Rating** is 1 to 5 stars, one a player, changeable, never of one's own. "Best rated" sorts by
+  the average pulled toward 3 by five imagined votes (`rankScore`), so one 5-star does not top it.
+- **Reports**: one a player a listing, with a reason. At 5 a listing is hidden until an admin
+  restores or removes it. Admins are the Discord ids in the Worker's `ADMIN_IDS`; they see a
+  Reported tab, and can ban a maker (signed out, kept out, everything they listed removed).
+- **Downloading** is the main process's (`src/main/community/download.ts`): `https` only, every
+  redirect checked, nothing that resolves to a loopback or private address, no bigger than the card
+  says plus 10% and 16 MB. A link that gives a web page (an HTML type, or bytes that do not start
+  `PK`) is opened in the browser instead, for the player to download and import by hand. A zip
+  goes through Edit > Packs' import exactly (`openPack` then `editor.installPack`), with every rule
+  about untrusted zips; a hash that differs from the card's is said, not refused.
+- **Covers** are shown through `content://community/<key>`, fetched by the main process and kept in
+  `community-covers/` in the user-data folder; a cover's key changes with it. The window's CSP is
+  unchanged: it never reaches the network.
+- **Where**: `COMMUNITY_URL` in `src/shared/community.ts`; a run from source can be pointed at
+  `wrangler dev` with `BREEDHAVEN_COMMUNITY_URL`.
 
 ## Languages
 

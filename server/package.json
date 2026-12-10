@@ -1,0 +1,15 @@
+{
+  "name": "breedhaven-community",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "description": "The community listing's Worker. Its code is type-checked and tested with the game's (npm run typecheck, npm test); this package is only for running and deploying it.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "migrate:local": "wrangler d1 migrations apply breedhaven-community --local",
+    "migrate": "wrangler d1 migrations apply breedhaven-community --remote",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.0"
+  }
+}

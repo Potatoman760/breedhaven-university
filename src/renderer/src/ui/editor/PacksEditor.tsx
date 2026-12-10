@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import type { EditorInfo } from '../../../../shared/editor'
 import type { ContentPack } from '../../../../shared/model'
-import { packChoices, packManifest, type PackChoice, type PackChoices, type PackPicks, type PackPreview } from '../../../../shared/packs'
+import { packChoices, packManifest, type PackChoices, type PackPicks, type PackPreview } from '../../../../shared/packs'
 import { errorMessage } from '../../errors'
 import { Button } from '../Button'
 import { Dialog } from '../Dialog'
+import { PackPreviewList, filesOf, importable } from '../PackPreview'
 import { Group } from './fields'
+import { cutCover } from '../community/cover'
 import { t, type MessageKey } from '../../../../shared/i18n'
 
 interface Props {
@@ -14,6 +16,8 @@ interface Props {
   onContent: (content: ContentPack) => void
   /** The switch between the sides of the editor, given a check to make before leaving this one. */
   switcher: (mayLeave: () => boolean) => ReactNode
+  /** Goes to Community to list the card just made. */
+  onShare: () => void
 }
 
 const KINDS: { kind: keyof PackPicks; title: MessageKey }[] = [
@@ -26,16 +30,13 @@ const NOTHING: PackPicks = { outfits: [], expressions: [], acts: [] }
 // What the list opens in place of a character: the majors.
 const MAJORS = 'majors'
 
-const filesOf = ({ pictures, clips, sounds }: Pick<PackChoice, 'pictures' | 'clips' | 'sounds'>) =>
-  [t('editor.packs.files', { pictures, clips, both: pictures > 0 && clips > 0 }), sounds > 0 ? t('editor.packs.sounds', { n: sounds }) : ''].filter((part) => part !== '').join(' · ')
-
 const countOf = (picks: PackPicks | undefined) => (picks ? picks.outfits.length + picks.expressions.length + picks.acts.length : 0)
 
 /**
  * Packs: a player's own outfits, expressions, sex-acts, characters and majors put in a zip to pass on, and a zip from
  * someone else brought in. Things are chosen character by character. From source all of it can go in; a player has only their own.
  */
-export function PacksEditor({ content, onContent, switcher }: Props) {
+export function PacksEditor({ content, onContent, switcher, onShare }: Props) {
   const [info, setInfo] = useState<EditorInfo>()
   useEffect(() => {
     window.api.editor.info().then(setInfo, () => undefined)
@@ -51,6 +52,8 @@ export function PacksEditor({ content, onContent, switcher }: Props) {
   const [status, setStatus] = useState('')
   const [issues, setIssues] = useState<string[]>([])
   const [preview, setPreview] = useState<PackPreview>()
+  // A card was just made: it can be listed in Community straight away.
+  const [carded, setCarded] = useState(false)
 
   const listed = choices.characters.filter((who) => who.name.toLowerCase().includes(search.trim().toLowerCase()))
   const showingMajors = openId === MAJORS
@@ -87,6 +90,7 @@ export function PacksEditor({ content, onContent, switcher }: Props) {
     setBusy(true)
     setIssues([])
     setStatus('')
+    setCarded(false)
     try {
       await work()
     } catch (error) {
@@ -100,7 +104,21 @@ export function PacksEditor({ content, onContent, switcher }: Props) {
     run(async () => {
       const made = await window.api.editor.exportPack({ name: name.trim(), characters: picked, people, majors })
       if (!made) return
-      setStatus(t(made.missing > 0 ? 'editor.packs.createdMissing' : 'editor.packs.created', made))
+      const saved = t(made.missing > 0 ? 'editor.packs.createdMissing' : 'editor.packs.created', { path: made.path, files: made.files, missing: made.missing })
+      // A pack with a whole character in it gets its card beside it, for listing it in Community.
+      const card = made.card && (await window.api.editor.writeCard(await cutCover(made.card)))
+      setStatus(card ? `${saved} ${t('editor.packs.cardMade', card)}` : saved)
+      setCarded(card !== undefined)
+    })
+
+  const cardFor = () =>
+    run(async () => {
+      const opened = await window.api.editor.openPackForCard()
+      if (opened?.error) setIssues([opened.error])
+      else if (opened?.card) {
+        setStatus(t('editor.packs.cardMade', await window.api.editor.writeCard(await cutCover(opened.card))))
+        setCarded(true)
+      }
     })
 
   const look = () =>
@@ -127,41 +145,12 @@ export function PacksEditor({ content, onContent, switcher }: Props) {
       {switcher(() => true)}
       {preview && (
         <Dialog title={preview.name} onClose={() => setPreview(undefined)} noClose>
-          <div className="pack-preview">
-            {preview.looks.length > 0 && <p className="hint">{t('editor.packs.previewNew', { names: preview.looks.join(', ') })}</p>}
-            {preview.majors.map((major) => (
-              <section key={major.name}>
-                <strong>{major.present ? t('editor.packs.keepsOwn', { name: major.name }) : major.name}</strong>
-              </section>
-            ))}
-            {preview.people.map((who) => (
-              <section key={who.id}>
-                <strong>{who.name}</strong>
-                <span className="hint">{filesOf(who)}</span>
-                {who.replaces && <span className="notice">{t('editor.packs.previewReplacesWhole')}</span>}
-              </section>
-            ))}
-            {preview.groups.length > 0 && <p className="hint">{t('editor.packs.previewGroups', { names: preview.groups.map((group) => group.name).join(', ') })}</p>}
-            {preview.characters.map((who) => (
-              <section key={who.id}>
-                <strong>{who.name}</strong>
-                {who.present ? (
-                  <>
-                    {[...who.outfits, ...who.expressions, ...who.acts].length > 0 && <span>{[...who.outfits, ...who.expressions, ...who.acts].join(', ')}</span>}
-                    <span className="hint">{t('editor.packs.files', { pictures: who.pictures, clips: who.clips, both: who.pictures > 0 && who.clips > 0 })}</span>
-                    {who.replaces.length > 0 && <span className="notice">{t('editor.packs.previewReplaces', { names: [...new Set(who.replaces)].join(', ') })}</span>}
-                  </>
-                ) : (
-                  <span className="hint">{t('editor.packs.previewAbsent')}</span>
-                )}
-              </section>
-            ))}
-          </div>
+          <PackPreviewList preview={preview} />
           <div className="actions end">
             <Button variant="quiet" onClick={() => setPreview(undefined)}>
               {t('editor.packs.cancel')}
             </Button>
-            <Button variant="primary" disabled={!preview.characters.some((who) => who.present) && preview.people.length === 0 && !preview.majors.some((major) => !major.present)} onClick={() => void install()}>
+            <Button variant="primary" disabled={!importable(preview)} onClick={() => void install()}>
               {t('editor.packs.import')}
             </Button>
           </div>
@@ -203,6 +192,9 @@ export function PacksEditor({ content, onContent, switcher }: Props) {
                 {t('editor.packs.complete')}
               </Button>
             )}
+            <Button disabled={busy} title={t('editor.packs.cardForTitle')} onClick={() => void cardFor()}>
+              {t('editor.packs.cardFor')}
+            </Button>
             <Button disabled={busy} onClick={() => void look()}>
               {busy ? t('editor.packs.importing') : t('editor.packs.import')}
             </Button>
@@ -282,6 +274,7 @@ export function PacksEditor({ content, onContent, switcher }: Props) {
             {status && <p className="hint">{status}</p>}
             {!status && issues.length === 0 && items > 0 && <p className="hint">{t('editor.packs.summary', { items })}</p>}
           </div>
+          {carded && <Button onClick={onShare}>{t('editor.packs.share')}</Button>}
           <input aria-label={t('editor.packs.name')} placeholder={t('editor.packs.name')} maxLength={64} value={name} onChange={(e) => setName(e.target.value)} />
           <Button variant="primary" disabled={busy || items === 0 || name.trim() === ''} onClick={() => void create()}>
             {busy ? t('editor.packs.creating') : t('editor.packs.create')}

@@ -70,6 +70,24 @@ editor.
 To sign and notarize the macOS build, copy `electron-builder.env.example` to `electron-builder.env` and fill in the
 Apple credentials. Without that file the build is left unsigned.
 
+### The Community server
+
+`server/` is the Cloudflare Worker that lists players' characters. Its code is type-checked and tested with the game's;
+its own `package.json` is only for `wrangler`. Run these in `server/` after `npm install` there.
+
+| Command | What it does |
+|---|---|
+| `npm run dev` | Run the Worker locally (`wrangler dev`). Point the game at it with `BREEDHAVEN_COMMUNITY_URL=http://localhost:8787 npm run dev` in the root. |
+| `npm run migrate:local` | Apply `migrations/` to the local database |
+| `npm run migrate` | Apply `migrations/` to the live database |
+| `npm run deploy` | Deploy the Worker |
+
+Setting it up once: make a Discord application with the redirect `<PUBLIC_URL>/auth/callback`; run
+`npx wrangler d1 create breedhaven-community` and `npx wrangler r2 bucket create breedhaven-community-covers`; fill in
+`database_id`, `PUBLIC_URL`, `DISCORD_CLIENT_ID` and `ADMIN_IDS` in `wrangler.jsonc`; `npx wrangler secret put
+DISCORD_CLIENT_SECRET`; then `npm run migrate` and `npm run deploy`. The game reaches it at `COMMUNITY_URL` in
+`src/shared/community.ts`.
+
 ### Previews
 
 Each opens the app in dev on one screen alone, for checking it without playing up to it.
@@ -94,6 +112,7 @@ Run with `npx jiti scripts/<name>.ts`, or the `npm run` shortcut where there is 
 | `generate-below.ts` (`npm run below`) | Draws the Undercroft on ComfyUI: depths, enemies and relics. `--depths`, `--enemies`, `--relics`, `--overwrite`, `--dry`. |
 | `generate-walks.ts` (`npm run walks`) | Draws each love interest's walking profile for the loading screen. `-- <ids>`, `--overwrite`, `--dry`. |
 | `generate-clips.ts` (`npm run clips`) | Animates sex-act pictures into clips on ComfyUI, in a batch. Long-running. |
+| `reencode-clips.ts` | Re-encodes the clips to AV1 in place (CRF 42), sound copied, those already AV1 passed over. `<path parts>`, `--crf <n>`, `--dry`. Run it after `npm run clips`. Needs ffmpeg with SVT-AV1. |
 | `generate-births.ts` (`npm run births`) | Draws each woman's birth pictures, one per tone her child can have. `--tone` for only some. Long-running. |
 | `generate-voice.ts` | Designs a love interest's voice on ElevenLabs and records her reactions and catch phrases in it: `<id> --design` for three previews, `<id> --pick <n>` to keep one, then `<id>` to record (`--overwrite` to redo). |
 | `voice-lines.ts` | Records the lines written ahead (tours, orientation, the Societies Fair, first lines, the house, every story beat) in their speakers' voices. `--dry` to see what is missing, `--list <speaker>`, `--redo <keys>`. Run it after changing a line. |
@@ -109,6 +128,7 @@ src/shared/game/   The game's rules, as pure functions, with their tests
 src/shared/i18n/   Every string the code writes, and the message format
 src/main/          Electron main: loading content, saves, LLM calls, ComfyUI
 src/renderer/src/  The React interface
+server/            The Community listing: a Cloudflare Worker (D1, R2)
 scripts/           The scripts above
 docs/              How the game works, system by system
 ```

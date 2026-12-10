@@ -125,7 +125,7 @@ describe('the Simplified Chinese translation', () => {
 
   it('covers every interface catalog key and every game message', () => {
     const { messages } = readStrings(dir)
-    for (const ns of ['core', 'shell', 'screens', 'panels', 'editor', 'comfy', 'game'] satisfies Namespace[]) {
+    for (const ns of ['core', 'shell', 'screens', 'panels', 'editor', 'comfy', 'game', 'community'] satisfies Namespace[]) {
       for (const key of Object.keys(ENGLISH[ns])) {
         expect(messages[`${ns}.${key}` as keyof typeof messages], `${ns}.${key}`).toBeTypeOf('string')
       }

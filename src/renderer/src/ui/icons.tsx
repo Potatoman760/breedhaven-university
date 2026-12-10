@@ -134,6 +134,13 @@ export const HideIcon = (p: IconProps) => (
   </Icon>
 )
 
+/** A five-pointed star, filled when `filled`: one of a rating. */
+export const StarIcon = ({ filled, ...p }: IconProps & { filled?: boolean }) => (
+  <Icon viewBox="0 0 20 20" strokeWidth={1.5} fill={filled ? 'currentColor' : 'none'} {...p}>
+    <path d="M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.6L10 14.7l-5.1 2.7 1-5.6-4.1-4 5.7-.8z" />
+  </Icon>
+)
+
 export const CharacterIcon = (p: IconProps) => (
   <Icon viewBox="0 0 18 16" strokeWidth={1.8} {...p}>
     <circle cx="7" cy="4.5" r="3" />

@@ -15,5 +15,5 @@
     "noEmit": true,
     "types": ["node"]
   },
-  "include": ["src", "scripts", "electron.vite.config.ts"]
+  "include": ["src", "scripts", "server/src", "electron.vite.config.ts"]
 }

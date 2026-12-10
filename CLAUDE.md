@@ -34,6 +34,7 @@ Run `npm run typecheck` and `npm test` after every change and say what they repo
 | `preview-loading.ts` | Open the app in dev on the loading screen alone (`npm run preview:loading`, `-- <id or first name>`; random, and a click shows another, when none is named). |
 | `preview-lantern.ts` | Open the app in dev on the Lantern Festival's lantern release alone (`npm run preview:lantern`, `-- <id>` or `-- <id>,<id>` for two; one and then two at random when none is named). |
 | `preview-trip.ts` | Open the app in dev on the Saltmere trip's moments alone (`npm run preview:trip`, all in turn; `-- <moment>` or `-- <moment>:<id>,<id>`). |
+| `reencode-clips.ts` | Shrink the clips: H.264 to AV1 (CRF 42) in place, same names (`<path parts>`, `--crf <n>`, `--dry`). Run it after `npm run clips`. |
 | `generate-clips.ts`, `generate-births.ts` | Batch media generation through the user's ComfyUI (`npm run clips`, `npm run births`). Long-running. |
 
 ## Layout
@@ -51,6 +52,7 @@ src/main/               Electron main: content loading, saves, LLM calls, ComfyU
 src/preload/            The IPC bridge
 src/renderer/src/       React UI. App.tsx owns game state; ui/ holds the screens.
 scripts/                One-off and maintenance scripts
+server/                 The Community listing: a Cloudflare Worker. Type-checked and tested with the game; `server/package.json` is only for wrangler
 ```
 
 - Game rules go in `src/shared/game` as pure functions of `(content, state)` returning a new state. The renderer and main only call them.

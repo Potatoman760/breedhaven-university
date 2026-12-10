@@ -20,6 +20,11 @@ import { deleteLoveInterest,
 import { installPack, readPackManifest, unpackFiles, writePack, type PackInstall } from './content/packs'
 import { LOOK_KINDS, isSafeId, slugify, type EditorInfo, type EditorResult } from '../shared/editor'
 import { PackSelectionSchema, packManifest, packPreview, type PackManifest, type PackPreview } from '../shared/packs'
+import { cardFromManifest, listable } from '../shared/shareCard'
+import { cardFace, cardPath, fileFacts, writeCard } from './community/card'
+import { registerCommunityIpc } from './community/ipc'
+import { PackFolder } from './content/packFolder'
+import { COMMUNITY_URL } from '../shared/community'
 import { SaveStore } from './saves/store'
 import { AchievementStore } from './achievements/store'
 import { SettingsStore, type KeyCipher } from './settings/store'
@@ -104,6 +109,7 @@ import {
   type PlanOutingResponse,
   GenerateEventsRequestSchema,
   SceneRequestSchema,
+  type CardFace,
   type ChatResponse,
   type SummarizeResponse,
   type TestConnectionResponse
@@ -154,8 +160,9 @@ protocol.registerSchemesAsPrivileged([
   { scheme: CONTENT_SCHEME, privileges: { standard: true, secure: true } }
 ])
 
-function serveContentAssets(packDir: string, addonDir: string): void {
-  protocol.handle(CONTENT_SCHEME, (request) => serveContent(packDir, request, addonDir))
+function serveContentAssets(packDir: string, addonDir: string, serveCover: (request: Request) => Promise<Response>): void {
+  // `content://community/<key>` is a listing's cover, fetched for the window, which never reaches the network itself.
+  protocol.handle(CONTENT_SCHEME, (request) => (new URL(request.url).host === 'community' ? serveCover(request) : serveContent(packDir, request, addonDir)))
 }
 
 function keyCipher(): KeyCipher | undefined {
@@ -251,7 +258,7 @@ function registerIpc(
   /** The language the content was loaded in. */
   inLanguage: InLanguage,
   achievements: AchievementStore
-): void {
+): { openPack(file: string): Promise<PackPreview>; packFolder: PackFolder } {
   ipcMain.handle(IPC.achievementsList, () => achievements.list())
   ipcMain.handle(IPC.achievementsUnlock, (_event, raw: unknown) => achievements.unlock(z.array(z.string()).parse(raw)))
   // Replaced whenever the editor changes an add-on; every handler below reads the current one.
@@ -444,12 +451,15 @@ function registerIpc(
     if (picked.canceled || !picked.filePaths[0]) return null
     return importAsset(info.addonDir, loveInterestId, picked.filePaths[0], info.assetPrefix)
   })
+  // Where packs are kept: every dialog about packs, here and in Community, opens there.
+  const packFolder = new PackFolder(join(app.getPath('userData'), 'pack-folder.json'), app.getPath('documents'))
   ipcMain.handle(IPC.editorExportPack, async (event, raw: unknown): Promise<{ path: string; files: number; missing: number } | null> => {
     const selection = PackSelectionSchema.parse(raw)
     const window = BrowserWindow.fromWebContents(event.sender)
-    const options = { defaultPath: `${slugify(selection.name) || 'pack'}.zip`, filters: [{ name: t('editor.packs.zipFiles'), extensions: ['zip'] }] }
+    const options = { defaultPath: join(packFolder.get(), `${slugify(selection.name) || 'pack'}.zip`), filters: [{ name: t('editor.packs.zipFiles'), extensions: ['zip'] }] }
     const picked = await (window ? dialog.showSaveDialog(window, options) : dialog.showSaveDialog(options))
     if (picked.canceled || !picked.filePath) return null
+    packFolder.remember(picked.filePath)
     const onDisk = (path: string): string | undefined => {
       try {
         return pictureFile(path)
@@ -457,21 +467,61 @@ function registerIpc(
         return undefined
       }
     }
-    const written = await writePack(picked.filePath, packManifest(content, selection, info), onDisk)
-    return { path: picked.filePath, files: written.files, missing: written.missing.length }
+    const manifest = packManifest(content, selection, info)
+    const written = await writePack(picked.filePath, manifest, onDisk)
+    // A pack with a whole character in it can be listed: its card is made once the window has cut the cover.
+    const card = listable(manifest) ? await cardFace(picked.filePath, await readPackManifest(picked.filePath)) : undefined
+    cardPack = card ? picked.filePath : null
+    return { path: picked.filePath, files: written.files, missing: written.missing.length, ...(card && { card }) }
   })
-  // The pack last opened: it is looked over before it is imported, and the renderer never names a file itself.
-  let pickedPack: { file: string; manifest: PackManifest } | null = null
-  ipcMain.handle(IPC.editorOpenPack, async (event): Promise<{ preview?: PackPreview; error?: string } | null> => {
+  // The pack whose card is being made, waiting on its cover.
+  let cardPack: string | null = null
+  ipcMain.handle(IPC.editorOpenPackForCard, async (event): Promise<{ card?: CardFace; error?: string } | null> => {
     const window = BrowserWindow.fromWebContents(event.sender)
-    const options = { properties: ['openFile' as const], filters: [{ name: t('editor.packs.zipFiles'), extensions: ['zip'] }] }
+    const options = { defaultPath: packFolder.get(), properties: ['openFile' as const], filters: [{ name: t('editor.packs.zipFiles'), extensions: ['zip'] }] }
     const picked = await (window ? dialog.showOpenDialog(window, options) : dialog.showOpenDialog(options))
     const file = picked.filePaths[0]
     if (picked.canceled || !file) return null
+    packFolder.remember(file)
     try {
       const manifest = await readPackManifest(file)
-      pickedPack = { file, manifest }
-      return { preview: packPreview(content, manifest) }
+      const card = listable(manifest) ? await cardFace(file, manifest) : undefined
+      if (!card) return { error: t('editor.packs.noWholeCharacter') }
+      cardPack = file
+      return { card }
+    } catch (error) {
+      return { error: (error as Error).message }
+    }
+  })
+  ipcMain.handle(IPC.editorWriteCard, async (_event, raw: unknown): Promise<{ path: string }> => {
+    const cover = z.instanceof(Uint8Array).parse(raw)
+    if (!cardPack) throw new Error(t('editor.packs.notAPack'))
+    const file = cardPack
+    cardPack = null
+    const manifest = await readPackManifest(file)
+    const card = cardFromManifest(manifest, { ...(await fileFacts(file)), gameVersion: app.getVersion() })
+    const target = cardPath(file)
+    await writeCard(target, card, cover)
+    packFolder.lastCard = target
+    return { path: target }
+  })
+  // The pack last opened: it is looked over before it is imported, and the renderer never names a file itself.
+  let pickedPack: { file: string; manifest: PackManifest } | null = null
+  /** Reads a pack to be imported next, and says what importing it would do. A downloaded pack comes in this way too. */
+  const openPack = async (file: string): Promise<PackPreview> => {
+    const manifest = await readPackManifest(file)
+    pickedPack = { file, manifest }
+    return packPreview(content, manifest)
+  }
+  ipcMain.handle(IPC.editorOpenPack, async (event): Promise<{ preview?: PackPreview; error?: string } | null> => {
+    const window = BrowserWindow.fromWebContents(event.sender)
+    const options = { defaultPath: packFolder.get(), properties: ['openFile' as const], filters: [{ name: t('editor.packs.zipFiles'), extensions: ['zip'] }] }
+    const picked = await (window ? dialog.showOpenDialog(window, options) : dialog.showOpenDialog(options))
+    const file = picked.filePaths[0]
+    if (picked.canceled || !file) return null
+    packFolder.remember(file)
+    try {
+      return { preview: await openPack(file) }
     } catch (error) {
       return { error: (error as Error).message }
     }
@@ -1229,6 +1279,7 @@ function registerIpc(
       plainIds
     }
   })
+  return { openPack, packFolder }
 }
 
 app.whenReady().then(() => {
@@ -1253,13 +1304,16 @@ app.whenReady().then(() => {
     return
   }
 
-  serveContentAssets(contentDir(), addonDir)
   const saves = new SaveStore(join(app.getPath('userData'), 'saves'))
   // Steam's achievements are set here too, once the game is on it.
   const achievements = new AchievementStore(join(app.getPath('userData'), 'achievements.json'))
   const comfy = new ComfyStore(join(app.getPath('userData'), 'comfy.json'), contentDir())
   const civitaiKey = new CivitaiKeyStore(join(app.getPath('userData'), 'civitai.json'), keyCipher())
-  registerIpc(loaded, contentDir(), settings, saves, comfy, civitaiKey, addonDir, inLanguage, achievements)
+  const { openPack, packFolder } = registerIpc(loaded, contentDir(), settings, saves, comfy, civitaiKey, addonDir, inLanguage, achievements)
+  // A run from source can be pointed at a listing of its own (`wrangler dev`).
+  const communityUrl = (!app.isPackaged && process.env['BREEDHAVEN_COMMUNITY_URL']) || COMMUNITY_URL
+  const community = registerCommunityIpc({ userData: app.getPath('userData'), cipher: keyCipher(), base: communityUrl.replace(/\/$/, ''), openPack, packFolder })
+  serveContentAssets(contentDir(), addonDir, community.serveCover)
   createWindow()
 
   app.on('activate', () => {

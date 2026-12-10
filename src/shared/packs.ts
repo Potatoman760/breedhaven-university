@@ -100,7 +100,7 @@ const isClip = (path: string): boolean => /\.(mp4|webm)$/i.test(path)
 const isSound = (path: string): boolean => /\.(ogg|mp3|wav)$/i.test(path)
 
 /** How many of some files are pictures, clips and recordings of her voice. */
-function sizeOf(files: string[]): { pictures: number; clips: number; sounds: number } {
+export function sizeOf(files: string[]): { pictures: number; clips: number; sounds: number } {
   return { clips: files.filter(isClip).length, sounds: files.filter(isSound).length, pictures: files.filter((file) => !isClip(file) && !isSound(file)).length }
 }
 

@@ -575,12 +575,10 @@ pre {
 }
 
 /* The game's version, small, at the foot of the menu: set on the frame itself, so that it takes no room among what is in it and cannot make it scroll. */
+/* Under the menu, in its flow: pinned to the panel's foot, it would sit on the menu whenever the panel scrolls. */
 .title-version {
-  position: absolute;
-  right: 0;
-  bottom: 2px;
-  left: 0;
-  margin: 0;
+  /* Closer to the menu than the panel's gap would put it. */
+  margin: -18px 0 0;
   color: var(--ink-soft);
   font-size: 0.75rem;
   letter-spacing: 0.04em;
@@ -12010,4 +12008,215 @@ fieldset.plain {
   border-color: var(--gold);
   background: var(--paper-raised);
   opacity: 1;
+}
+
+/* Community: players' characters, found and rated. */
+/* Who is signed in, at the head of the list down the left. */
+.community-account {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.community-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.community-search input {
+  flex: 1;
+}
+
+/* Covers in rows, each as wide as a portrait is for its height. */
+.listing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 14px;
+  padding: 2px;
+}
+
+/* A listing in the grid: the cover edge to edge at its head, and its name, maker and rating under it. Drawn as a
+   quiet button, so everything a quiet button is (a link's colour and underline, its own padding) is undone here, as
+   specifically as that rule sets it. */
+button.btn.listing-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 0;
+  min-height: 0;
+  height: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--paper-raised);
+  color: var(--ink);
+  font-weight: 400;
+  text-align: left;
+  text-decoration: none;
+  white-space: normal;
+}
+
+button.btn.listing-card:not(:disabled):hover {
+  border-color: var(--moss);
+  box-shadow: 0 4px 14px rgba(42, 40, 31, 0.12);
+}
+
+button.btn.listing-card img {
+  border-radius: 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.listing-card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  padding: 10px 12px 12px;
+}
+
+/* The pack's name: one line, cut short with an ellipsis rather than wrapped. */
+.listing-card-text strong {
+  overflow: hidden;
+  font: 700 1.125rem/1.2 var(--display);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.listing-card-by {
+  overflow: hidden;
+  color: var(--ink-soft);
+  font-size: 0.8125rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.listing-card-text .listing-score {
+  margin-top: 2px;
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+}
+
+.listing-card-text .notice {
+  margin: 4px 0 0;
+  font-size: 0.75rem;
+}
+
+.listing-card img,
+.listing-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 6 / 7;
+  border-radius: 4px;
+  background: var(--wood);
+  object-fit: cover;
+}
+
+.listing-score {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.stars {
+  display: inline-flex;
+  gap: 1px;
+  color: var(--ochre);
+}
+
+.stars.picker .btn.star {
+  padding: 2px;
+  min-width: 0;
+  color: var(--ochre);
+}
+
+.listing-detail {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 18px;
+  max-height: 58vh;
+  overflow-y: auto;
+}
+
+.listing-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.listing-description {
+  margin: 0;
+  white-space: pre-line;
+}
+
+.listing-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.listing-character,
+.listing-reasons {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-top: 8px;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.listing-character p,
+.listing-reasons p {
+  margin: 0;
+}
+
+.listing-import,
+.listing-report {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+}
+
+.listing-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 10px;
+}
+
+.listing-rate {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.publish {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.publish-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.publish-card > div {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.listing-cover.small {
+  width: 72px;
 }

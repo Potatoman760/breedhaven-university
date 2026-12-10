@@ -35,6 +35,7 @@ import { SocietiesEditor } from "./SocietiesEditor";
 import { LocationEditor } from "./LocationEditor";
 import { GroupsEditor } from "./GroupsEditor";
 import { PacksEditor } from "./PacksEditor";
+import { CommunityEditor } from "../community/CommunityEditor";
 import { PlayerEditor } from "./PlayerEditor";
 import { ScheduleTab } from "./ScheduleTab";
 import { FamilyTab } from "./FamilyTab";
@@ -94,7 +95,7 @@ function firstSubject(content: ContentPack, teaching: boolean): Studies {
 const same = (a: unknown, b: unknown) =>
   JSON.stringify(a) === JSON.stringify(b);
 
-const SIDES = ["Instructions", "Characters", "Looks", "Groups", "Majors", "Player", "Locations", "Courses", "Societies", "Jobs", "Packs", "ComfyUI"] as const;
+const SIDES = ["Instructions", "Characters", "Looks", "Groups", "Majors", "Player", "Locations", "Courses", "Societies", "Jobs", "Packs", "Community", "ComfyUI"] as const;
 type Side = (typeof SIDES)[number];
 const SIDE_LABELS: Record<Side, MessageKey> = {
   Instructions: "editor.instructions.title",
@@ -108,6 +109,7 @@ const SIDE_LABELS: Record<Side, MessageKey> = {
   Societies: "editor.sides.societies",
   Jobs: "editor.sides.jobs",
   Packs: "editor.sides.packs",
+  Community: "community.panel.title",
   ComfyUI: "editor.sides.comfy",
 };
 // The sides that change the game itself and not what a player adds to it: there only when the game's own files are being edited.
@@ -138,6 +140,8 @@ const METER_LABELS: Record<"affection" | "trust" | "desire", MessageKey> = {
 export function ContentEditor(props: Props) {
   // A player lands on the instructions; whoever is editing the game's own files goes straight to the characters.
   const [side, setSide] = useState<Side>("Instructions");
+  // Gone from Packs to Community to list the card just made.
+  const [sharing, setSharing] = useState(false);
   // Whether the game's own files are what is being edited: so it is run from source, and not in a game as a player has it.
   const [authoring, setAuthoring] = useState(false);
   useEffect(() => {
@@ -194,7 +198,16 @@ export function ContentEditor(props: Props) {
   ) : side === "Groups" ? (
     <GroupsEditor {...props} switcher={switcher} />
   ) : side === "Packs" ? (
-    <PacksEditor {...props} switcher={switcher} />
+    <PacksEditor
+      {...props}
+      switcher={switcher}
+      onShare={() => {
+        setSharing(true);
+        setSide("Community");
+      }}
+    />
+  ) : side === "Community" ? (
+    <CommunityEditor onContent={props.onContent} switcher={switcher} share={sharing} onShared={() => setSharing(false)} />
   ) : (
     <LoveInterestEditor {...props} switcher={switcher} />
   );

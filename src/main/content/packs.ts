@@ -119,6 +119,23 @@ export async function readPackManifest(path: string): Promise<PackManifest> {
   })
 }
 
+/** One file out of a zip, whole, so long as it is no bigger than `limit`. Nothing when it is not there or is too big. */
+export async function readZipEntry(path: string, name: string, limit: number): Promise<Buffer | undefined> {
+  return withZip(path, async (zip, entries) => {
+    const entry = entries.get(name)
+    if (!entry || entry.uncompressedSize > limit) return undefined
+    const chunks: Buffer[] = []
+    let size = 0
+    for await (const chunk of await entryStream(zip, entry)) {
+      size += (chunk as Buffer).length
+      // What the zip says of a file's size is the zip's word: the bytes themselves are counted too.
+      if (size > limit) return undefined
+      chunks.push(chunk as Buffer)
+    }
+    return Buffer.concat(chunks)
+  })
+}
+
 /** Unpacks what the manifest names into a folder of its own. Each comes out under a number: nothing in the zip says where a file goes. */
 export async function unpackFiles(path: string, manifest: PackManifest): Promise<{ dir: string; files: Map<string, string> }> {
   const dir = mkdtempSync(join(tmpdir(), 'breedhaven-pack-'))

@@ -1,0 +1,30 @@
+// The community listing's Worker. Fill in the ids `wrangler d1 create` and the dashboard give, then
+// `npx wrangler d1 migrations apply breedhaven-community --remote` and `npx wrangler deploy`.
+// Secrets: `npx wrangler secret put DISCORD_CLIENT_SECRET`.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "breedhaven-community",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  // Needs breedhaven.com to be a zone on the same Cloudflare account.
+  "routes": [{ "pattern": "community.breedhaven.com", "custom_domain": true }],
+  "vars": {
+    "PUBLIC_URL": "https://community.breedhaven.com",
+    "DISCORD_CLIENT_ID": "1580621063941791796",
+    "ADMIN_IDS": "1506356627584974958"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "breedhaven-community",
+      "database_id": "e7d46c60-93ea-4a76-85c8-b569f4cae752",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [{ "binding": "COVERS", "bucket_name": "breedhaven-community-covers" }],
+  "ratelimits": [
+    { "name": "WRITES", "namespace_id": "1001", "simple": { "limit": 30, "period": 60 } },
+    { "name": "DOWNLOADS", "namespace_id": "1002", "simple": { "limit": 1, "period": 60 } }
+  ]
+}

@@ -8,6 +8,7 @@ import editor from './en/editor.json'
 import shell from './en/shell.json'
 import screens from './en/screens.json'
 import panels from './en/panels.json'
+import community from './en/community.json'
 
 export { format, placeholders, type Params } from './format'
 
@@ -16,7 +17,7 @@ export { format, placeholders, type Params } from './format'
  * its namespace and its name within it, `scene.place.student`. Other languages are translations of these, read from
  * `content/<language>/strings/<namespace>.json` and falling back to the English for anything they leave out.
  */
-export const ENGLISH = { core, scene, llm, game, comfy, editor, shell, screens, panels }
+export const ENGLISH = { core, scene, llm, game, comfy, editor, shell, screens, panels, community }
 
 type English = typeof ENGLISH
 export type Namespace = keyof English

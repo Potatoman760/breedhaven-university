@@ -74,6 +74,8 @@ const api: RendererApi = {
     exportPack: (selection) => ipcRenderer.invoke(IPC.editorExportPack, selection),
     openPack: () => ipcRenderer.invoke(IPC.editorOpenPack),
     installPack: () => ipcRenderer.invoke(IPC.editorInstallPack),
+    openPackForCard: () => ipcRenderer.invoke(IPC.editorOpenPackForCard),
+    writeCard: (cover) => ipcRenderer.invoke(IPC.editorWriteCard, cover),
     readPicture: (path) => ipcRenderer.invoke(IPC.editorReadPicture, path),
     saveOptimized: (picture) => ipcRenderer.invoke(IPC.editorSaveOptimized, picture),
     openFolder: () => ipcRenderer.invoke(IPC.editorOpenFolder)
@@ -98,6 +100,31 @@ const api: RendererApi = {
     generate: (request) => ipcRenderer.invoke(IPC.comfyGenerate, request),
     generateVideo: (request) => ipcRenderer.invoke(IPC.comfyGenerateVideo, request),
     cancel: () => ipcRenderer.invoke(IPC.comfyCancel)
+  },
+  community: {
+    status: () => ipcRenderer.invoke(IPC.communityStatus),
+    signIn: () => ipcRenderer.invoke(IPC.communitySignIn),
+    cancelSignIn: () => ipcRenderer.invoke(IPC.communityCancelSignIn),
+    signOut: () => ipcRenderer.invoke(IPC.communitySignOut),
+    list: (query) => ipcRenderer.invoke(IPC.communityList, query),
+    get: (id) => ipcRenderer.invoke(IPC.communityGet, id),
+    mine: () => ipcRenderer.invoke(IPC.communityMine),
+    pickCard: (last) => ipcRenderer.invoke(IPC.communityPickCard, last),
+    publish: (text) => ipcRenderer.invoke(IPC.communityPublish, text),
+    update: (request) => ipcRenderer.invoke(IPC.communityUpdate, request),
+    remove: (request) => ipcRenderer.invoke(IPC.communityRemove, request),
+    rate: (request) => ipcRenderer.invoke(IPC.communityRate, request),
+    report: (request) => ipcRenderer.invoke(IPC.communityReport, request),
+    reported: () => ipcRenderer.invoke(IPC.communityReported),
+    restore: (id) => ipcRenderer.invoke(IPC.communityRestore, id),
+    ban: (userId) => ipcRenderer.invoke(IPC.communityBan, userId),
+    download: (id) => ipcRenderer.invoke(IPC.communityDownload, id),
+    cancelDownload: () => ipcRenderer.invoke(IPC.communityCancelDownload),
+    onDownloadProgress: (listener) => {
+      const heard = (_event: unknown, progress: Parameters<typeof listener>[0]) => listener(progress)
+      ipcRenderer.on(IPC.communityDownloadProgress, heard)
+      return () => ipcRenderer.removeListener(IPC.communityDownloadProgress, heard)
+    }
   }
 }
 
