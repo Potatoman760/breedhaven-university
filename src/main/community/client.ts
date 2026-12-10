@@ -120,8 +120,9 @@ export class CommunityClient {
     await this.send(`/v1/listings/${encodeURIComponent(id)}/report`, 'POST', { reason }, OK)
   }
 
-  /** Counts a download. What becomes of it does not matter to the player. */
+  /** Counts a download, once per signed-in player. What becomes of it does not matter to the player. */
   async downloaded(id: string): Promise<void> {
+    if (!this.token()) return
     await this.call(`/v1/listings/${encodeURIComponent(id)}/downloaded`, OK, { method: 'POST' }).catch(() => undefined)
   }
 
@@ -138,13 +139,12 @@ export class CommunityClient {
   }
 
   /** Where the browser is sent to sign in. */
-  signInPage(challenge: string): string {
-    return `${this.base}/auth/start?challenge=${challenge}`
+  signInPage(challenge: string, port: number): string {
+    return `${this.base}/auth/start?challenge=${challenge}&port=${port}`
   }
 
-  /** Asks whether the sign-in for this verifier is done: its token if so. */
-  async poll(verifier: string): Promise<string | undefined> {
-    return (await this.send('/auth/poll', 'POST', { verifier }, SignInReplySchema)).token
+  async exchange(verifier: string, code: string): Promise<string> {
+    return (await this.send('/auth/exchange', 'POST', { verifier, code }, SignInReplySchema)).token
   }
 
   async signOut(): Promise<void> {

@@ -2,11 +2,13 @@ import { describe, expect, it } from 'vitest'
 import type { Listing, ListingPage, ReportedPage } from '../../src/shared/community'
 import { sha256Hex } from './http'
 import { makeRouter } from './index'
-import { REPORTS_TO_HIDE } from './listings'
+import { ACTIVE_LISTINGS, ALLOWANCES, REPORTS_TO_HIDE } from './listings'
 import { testEnv } from './testing'
+import { localSignIn } from '../../src/main/community/signIn'
+import { CommunityClient } from '../../src/main/community/client'
 
 const BASE = 'https://community.test'
-const JPEG = new Uint8Array([0xff, 0xd8, 0xff, 0xe0, 1, 2, 3, 4])
+const JPEG = new Uint8Array([0xff, 0xd8, 0xff, 0xe0, 1, 2, 0xff, 0xd9])
 
 const card = (over: Record<string, unknown> = {}) => ({
   format: 1,
@@ -38,19 +40,29 @@ function server() {
   }
   const send = (path: string, method: string, body: unknown, token?: string) => call(path, { method, body: JSON.stringify(body), headers: { 'content-type': 'application/json' }, token })
 
-  /** Signs someone in as the game does: a challenge to the browser, Discord, and the token asked for with the verifier. */
-  async function signIn(id: string, name = id): Promise<string> {
+  async function authorize(id: string, name = id) {
     next = { id, name }
     const verifier = `verifier-${id}-${'x'.repeat(40)}`
-    const started = await call(`/auth/start?challenge=${await sha256Hex(verifier)}`)
+    const challenge = await sha256Hex(verifier)
+    const started = await call(`/auth/start?port=45821&challenge=${challenge}`)
     expect(started.status).toBe(302)
-    const state = new URL(started.headers.get('location')!).searchParams.get('state')!
-    expect((await (await send('/auth/poll', 'POST', { verifier })).json()) as unknown).toEqual({ pending: true })
-    const back = await call(`/auth/callback?code=abc&state=${state}`)
-    expect(back.status).toBe(200)
-    const polled = (await (await send('/auth/poll', 'POST', { verifier })).json()) as { token: string }
-    expect(polled.token).toBeTruthy()
-    return polled.token
+    const discord = new URL(started.headers.get('location')!)
+    expect(discord.searchParams.get('prompt')).toBe('consent')
+    const path = `/auth/callback?code=abc&state=${discord.searchParams.get('state')}`
+    const headers = { cookie: started.headers.get('set-cookie')!.split(';')[0] }
+    expect((await call(path)).status).toBe(400)
+    const back = await call(path, { headers })
+    expect(back.status).toBe(302)
+    expect((await call(path, { headers })).status).toBe(400)
+    const local = new URL(back.headers.get('location')!)
+    expect(local.origin + local.pathname).toBe(`http://127.0.0.1:45821/${challenge}`)
+    return { verifier, code: local.searchParams.get('code')! }
+  }
+
+  async function signIn(id: string, name = id): Promise<string> {
+    const reply = await send('/auth/exchange', 'POST', await authorize(id, name))
+    expect(reply.status).toBe(200)
+    return ((await reply.json()) as { token: string }).token
   }
 
   const form = (parts: { card?: unknown; cover?: Uint8Array; text: unknown }) => {
@@ -65,15 +77,35 @@ function server() {
     return call('/v1/listings', { method: 'POST', token, body: form({ card: card(), cover: JPEG, text, ...over }) })
   }
   const list = async (query = '') => (await (await call(`/v1/listings${query}`)).json()) as ListingPage
-  return { env, call, send, signIn, publish, form, list, text }
+  return { env, call, send, authorize, signIn, publish, form, list, text }
 }
 
 describe('signing in', () => {
+  it('delivers the one-time code to a live game listener on loopback', async () => {
+    const { call } = server()
+    const client = new CommunityClient(BASE, () => '', async (url, init) => call(String(url).slice(BASE.length), init))
+    const token = await localSignIn(client, async (url) => {
+      const start = await call(url.slice(BASE.length))
+      const state = new URL(start.headers.get('location')!).searchParams.get('state')
+      const headers = { cookie: start.headers.get('set-cookie')!.split(';')[0] }
+      const back = await call(`/auth/callback?code=mock&state=${state}`, { headers })
+      const destination = new URL(back.headers.get('location')!)
+      expect(destination.hostname).toBe('127.0.0.1')
+      expect((await fetch(destination.origin + '/wrong')).status).toBe(404)
+      expect((await fetch(destination)).status).toBe(200)
+    }, AbortSignal.timeout(4000))
+    expect((await call('/v1/me', { token })).status).toBe(200)
+  })
+
   it('hands the token over once, and only for the verifier', async () => {
-    const { signIn, send, call } = server()
-    const token = await signIn('ada', 'Ada')
-    expect((await send('/auth/poll', 'POST', { verifier: `verifier-ada-${'x'.repeat(40)}` })).status).toBe(404)
-    expect((await send('/auth/poll', 'POST', { verifier: `someone-else-${'x'.repeat(40)}` })).status).toBe(404)
+    const { authorize, send, call } = server()
+    const grant = await authorize('ada', 'Ada')
+    expect((await send('/auth/poll', 'POST', { verifier: grant.verifier })).status).toBe(404)
+    expect((await send('/auth/exchange', 'POST', { verifier: grant.verifier })).status).toBe(400)
+    expect((await send('/auth/exchange', 'POST', { ...grant, verifier: 'x'.repeat(40) })).status).toBe(404)
+    const responses = await Promise.all([1, 2].map(() => send('/auth/exchange', 'POST', grant)))
+    expect(responses.map(r => r.status).sort()).toEqual([200, 404])
+    const { token } = await responses.find(r => r.ok)!.json() as { token: string }
     expect(await (await call('/v1/me', { token })).json()).toEqual({ id: 'ada', name: 'Ada', admin: false })
   })
 
@@ -89,6 +121,59 @@ describe('signing in', () => {
     const { call } = server()
     expect((await call('/auth/start?challenge=nope')).status).toBe(400)
     expect((await call('/auth/callback?code=abc&state=made-up')).status).toBe(400)
+  })
+})
+
+describe('abuse limits', () => {
+  it('stops anonymous requests before any database access', async () => {
+    const { env, call } = server()
+    env.DB.prepare = () => { throw new Error('unexpected database access') }
+    env.AUTH = env.SEARCH = { limit: async () => ({ success: false }) }
+    expect((await call(`/auth/start?port=45678&challenge=${'a'.repeat(64)}`)).status).toBe(429)
+    expect((await call('/v1/listings?q=test')).status).toBe(429)
+    env.REQUESTS = env.AUTH
+    expect((await call('/v1/listings/abc')).status).toBe(429)
+  })
+
+  it('reserves ten simultaneous listings at most', async () => {
+    const { env, publish, signIn } = server()
+    const token = await signIn('ada')
+    const replies = await Promise.all(Array.from({ length: 15 }, () => publish(token)))
+    expect(replies.filter(r => r.status === 201)).toHaveLength(10)
+    expect(replies.filter(r => r.status === 429)).toHaveLength(5)
+    expect(env.COVERS.keys()).toHaveLength(10)
+  })
+
+  it('shares the daily cover allowance with replacements but allows text edits', async () => {
+    const { publish, signIn, call, form, text } = server()
+    const token = await signIn('ada')
+    const { id } = await (await publish(token)).json() as Listing
+    const edit = (parts: { cover?: Uint8Array; card?: unknown }) =>
+      call(`/v1/listings/${id}`, { method: 'PATCH', token, body: form({ text, ...parts }) })
+    for (let n = 1; n < 10; n++) expect((await edit({ cover: JPEG, card: card() })).status).toBe(200)
+    expect((await edit({ cover: JPEG, card: card() })).status).toBe(429)
+    expect((await edit({})).status).toBe(200)
+  })
+
+  it('rejects invalid images and stores only processed bytes within a shared budget', async () => {
+    const { env, publish, signIn, call } = server()
+    const ada = await signIn('ada')
+    const bo = await signIn('bo')
+    env.COVER_LIMIT = '1'
+    expect((await publish(ada, { cover: JPEG.slice(0, 4) })).status).toBe(400)
+    const info = env.IMAGES.info
+    env.IMAGES.info = async () => ({ format: 'image/jpeg', width: 3000, height: 448 })
+    expect((await publish(ada)).status).toBe(400)
+    env.IMAGES.info = info
+    let transformations = 0
+    env.IMAGES.input = () => ({ output: async () => {
+      transformations++
+      return { response: () => new Response('processed', { headers: { 'content-type': 'image/jpeg' } }) }
+    } })
+    const replies = await Promise.all([publish(ada), publish(bo)])
+    expect(replies.map(r => r.status).sort()).toEqual([201, 429])
+    expect(transformations).toBe(1)
+    expect(await (await call('/v1/covers/' + env.COVERS.keys()[0])).text()).toBe('processed')
   })
 })
 
@@ -135,7 +220,7 @@ describe('listing a pack', () => {
     const changed = await call(`/v1/listings/${id}`, { method: 'PATCH', token: ada, body: form({ text: { ...text, description: 'New words.' } }) })
     expect(((await changed.json()) as Listing).description).toBe('New words.')
     // A new card brings a new cover, and the old one goes.
-    const recarded = (await (await call(`/v1/listings/${id}`, { method: 'PATCH', token: ada, body: form({ text, card: card({ packName: 'Mira 2' }), cover: new Uint8Array([...JPEG, 9]) }) })).json()) as Listing
+    const recarded = (await (await call(`/v1/listings/${id}`, { method: 'PATCH', token: ada, body: form({ text, card: card({ packName: 'Mira 2' }), cover: new Uint8Array([...JPEG]) }) })).json()) as Listing
     expect(recarded.card.packName).toBe('Mira 2')
     expect(env.COVERS.keys()).toEqual([recarded.cover])
     expect(recarded.cover).not.toBe(cover)
@@ -174,15 +259,26 @@ describe('rating', () => {
   })
 })
 
+/** A Discord id made in 2020, as an established account's is. */
+const veteran = (n: number) => String((BigInt(Date.UTC(2020, 0, 1) - 1420070400000) << BigInt(22)) + BigInt(n))
+
+/** Players who joined the community long ago, with Discord accounts as old. */
+async function established(env: ReturnType<typeof server>['env'], signIn: (id: string) => Promise<string>, count: number, from = 0): Promise<string[]> {
+  const tokens: string[] = []
+  for (let n = from; n < from + count; n++) tokens.push(await signIn(veteran(n)))
+  await env.DB.prepare("UPDATE users SET created_at = '2020-01-01T00:00:00.000Z'").run()
+  return tokens
+}
+
 describe('reporting', () => {
   it(`takes a listing down after ${REPORTS_TO_HIDE} reports, until an admin puts it back`, async () => {
-    const { signIn, publish, send, list, call } = server()
+    const { env, signIn, publish, send, list, call } = server()
     const ada = await signIn('ada')
     const { id } = (await (await publish(ada)).json()) as Listing
-    const first = await signIn('r0')
-    await send(`/v1/listings/${id}/report`, 'POST', { reason: 'Not of age' }, first)
-    expect((await send(`/v1/listings/${id}/report`, 'POST', { reason: 'Again' }, first)).status).toBe(409)
-    for (let i = 1; i < REPORTS_TO_HIDE; i++) await send(`/v1/listings/${id}/report`, 'POST', { reason: `Reason ${i}` }, await signIn(`r${i}`))
+    const reporters = await established(env, signIn, REPORTS_TO_HIDE)
+    await send(`/v1/listings/${id}/report`, 'POST', { reason: 'Not of age' }, reporters[0])
+    expect((await send(`/v1/listings/${id}/report`, 'POST', { reason: 'Again' }, reporters[0])).status).toBe(409)
+    for (let i = 1; i < REPORTS_TO_HIDE; i++) await send(`/v1/listings/${id}/report`, 'POST', { reason: `Reason ${i}` }, reporters[i])
     expect((await list()).listings).toEqual([])
     expect((await call(`/v1/listings/${id}`)).status).toBe(404)
     // Its maker still sees it.
@@ -195,6 +291,67 @@ describe('reporting', () => {
     expect(reported.reasons[id]).toHaveLength(REPORTS_TO_HIDE)
     await call(`/v1/admin/listings/${id}/restore`, { method: 'POST', token: admin })
     expect((await list()).listings.map((one) => one.id)).toEqual([id])
+    expect(await env.DB.prepare("SELECT action, target FROM moderation_log").all()).toMatchObject({ results: [{ action: 'restore', target: id }] })
+  })
+
+  it('lets no handful of new accounts take a listing down, nor anyone report their own', async () => {
+    const { env, signIn, publish, send, list } = server()
+    const ada = await signIn('ada')
+    const { id } = (await (await publish(ada)).json()) as Listing
+    expect(((await (await send(`/v1/listings/${id}/report`, 'POST', { reason: 'Mine' }, ada)).json()) as { error: string }).error).toBe('ownListing')
+    for (let i = 0; i < REPORTS_TO_HIDE + 2; i++) expect((await send(`/v1/listings/${id}/report`, 'POST', { reason: 'Fresh' }, await signIn(`fresh${i}`))).status).toBe(200)
+    expect((await list()).listings.map((one) => one.id)).toEqual([id])
+    // Old Discord accounts that only just joined count for nothing yet either.
+    for (let i = 0; i < REPORTS_TO_HIDE; i++) await send(`/v1/listings/${id}/report`, 'POST', { reason: 'New here' }, await signIn(veteran(100 + i)))
+    expect((await list()).listings.map((one) => one.id)).toEqual([id])
+    expect(await env.DB.prepare('SELECT reports, credible_reports FROM listings WHERE id = ?').bind(id).first()).toEqual({ reports: 2 * REPORTS_TO_HIDE + 2, credible_reports: 0 })
+  })
+
+  it('stops counting reporters whose reports keep being dismissed', async () => {
+    const { env, signIn, publish, send, call, list } = server()
+    const ada = await signIn('ada')
+    const admin = await signIn('admin')
+    const reporters = await established(env, signIn, REPORTS_TO_HIDE)
+    for (let round = 0; round < 3; round++) {
+      const { id } = (await (await publish(ada, { card: card({ packName: `Round ${round}` }) })).json()) as Listing
+      for (const token of reporters) await send(`/v1/listings/${id}/report`, 'POST', { reason: 'Bad' }, token)
+      expect((await list()).listings.map((one) => one.id)).not.toContain(id)
+      await call(`/v1/admin/listings/${id}/restore`, { method: 'POST', token: admin })
+    }
+    const { id } = (await (await publish(ada, { card: card({ packName: 'Last' }) })).json()) as Listing
+    for (const token of reporters) await send(`/v1/listings/${id}/report`, 'POST', { reason: 'Bad' }, token)
+    expect((await list()).listings.map((one) => one.id)).toContain(id)
+  })
+
+  it(`takes ${ALLOWANCES.report} reports a day from one account`, async () => {
+    const { signIn, publish, send } = server()
+    const ada = await signIn('ada')
+    const bo = await signIn('bo')
+    const replies = []
+    for (let n = 0; n <= ALLOWANCES.report; n++) {
+      const { id } = (await (await publish(ada, { card: card({ packName: `P${n}` }) })).json()) as Listing
+      replies.push((await send(`/v1/listings/${id}/report`, 'POST', { reason: 'Bad' }, bo)).status)
+    }
+    expect(replies.filter((status) => status === 200)).toHaveLength(ALLOWANCES.report)
+    expect(replies.at(-1)).toBe(429)
+  })
+
+  it('lists every reported listing with its reasons in one query', async () => {
+    const { env, signIn, publish, send, call } = server()
+    const ada = await signIn('ada')
+    const bo = await signIn('bo')
+    const admin = await signIn('admin')
+    for (let n = 0; n < 3; n++) {
+      const { id } = (await (await publish(ada, { card: card({ packName: `P${n}` }) })).json()) as Listing
+      await send(`/v1/listings/${id}/report`, 'POST', { reason: `Reason ${n}` }, bo)
+    }
+    const prepare = env.DB.prepare
+    let queries = 0
+    env.DB.prepare = (sql) => (queries++, prepare(sql))
+    const reported = (await (await call('/v1/admin/reported', { token: admin })).json()) as ReportedPage
+    expect(Object.values(reported.reasons).flat().sort()).toEqual(['Reason 0', 'Reason 1', 'Reason 2'])
+    // The session, the listings, and their reasons.
+    expect(queries).toBe(3)
   })
 
   it('lets an admin ban a player: signed out, kept out, and what they listed taken down', async () => {
@@ -209,10 +366,50 @@ describe('reporting', () => {
 })
 
 describe('downloads', () => {
-  it('are counted', async () => {
-    const { signIn, publish, call } = server()
-    const { id } = (await (await publish(await signIn('ada'))).json()) as Listing
-    await call(`/v1/listings/${id}/downloaded`, { method: 'POST' })
+  it('are counted once per signed-in player, never for its maker or a listing that is not there', async () => {
+    const { env, signIn, publish, call } = server()
+    const ada = await signIn('ada')
+    const bo = await signIn('bo')
+    const { id } = (await (await publish(ada)).json()) as Listing
+    const downloaded = (token?: string, listing = id) => call(`/v1/listings/${listing}/downloaded`, { method: 'POST', token })
+    expect((await downloaded()).status).toBe(401)
+    await downloaded(ada)
+    await downloaded(bo)
+    await downloaded(bo)
+    await downloaded(bo, 'nothing-here')
     expect(((await (await call(`/v1/listings/${id}`)).json()) as Listing).downloads).toBe(1)
+    expect(await env.DB.prepare('SELECT COUNT(*) AS n FROM downloads').first()).toEqual({ n: 1 })
+  })
+})
+
+describe('daily allowances', () => {
+  it(`take ${ALLOWANCES.rate} ratings a day from one account, changes included`, async () => {
+    const { signIn, publish, send } = server()
+    const { id } = (await (await publish(await signIn('ada'))).json()) as Listing
+    const bo = await signIn('bo')
+    const replies = []
+    for (let n = 0; n <= ALLOWANCES.rate; n++) replies.push((await send(`/v1/listings/${id}/rating`, 'PUT', { stars: (n % 5) + 1 }, bo)).status)
+    expect(replies.filter((status) => status === 200)).toHaveLength(ALLOWANCES.rate)
+    expect(replies.at(-1)).toBe(429)
+  })
+
+  it(`keep ${ACTIVE_LISTINGS} listings up at most`, async () => {
+    const { env, signIn, publish } = server()
+    const ada = await signIn('ada')
+    const day = new Date(Date.now() - 2 * 24 * 60 * 60 * 1000).toISOString()
+    for (let n = 0; n < ACTIVE_LISTINGS; n++) {
+      expect((await publish(ada, { card: card({ packName: `P${n}` }) })).status).toBe(201)
+      // Each made two days ago, so that only the cap on listings up at once applies.
+      await env.DB.prepare('UPDATE listings SET created_at = ?').bind(day).run()
+      await env.DB.prepare('DELETE FROM cover_usage').run()
+    }
+    expect((await publish(ada)).status).toBe(429)
+  })
+
+  it('stop a flood of writes before the session is looked up', async () => {
+    const { env, call } = server()
+    env.WRITES = { limit: async () => ({ success: false }) }
+    env.DB.prepare = () => { throw new Error('unexpected database access') }
+    expect((await call('/v1/listings/abc/rating', { method: 'PUT', token: 'anything' })).status).toBe(429)
   })
 })

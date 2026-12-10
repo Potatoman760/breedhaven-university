@@ -9,7 +9,10 @@
   "observability": { "enabled": true },
   // Needs breedhaven.com to be a zone on the same Cloudflare account.
   "routes": [{ "pattern": "community.breedhaven.com", "custom_domain": true }],
+  "images": { "binding": "IMAGES" },
+  "triggers": { "crons": ["*/10 * * * *"] },
   "vars": {
+    "COVER_LIMIT": "1000",
     "PUBLIC_URL": "https://community.breedhaven.com",
     "DISCORD_CLIENT_ID": "1580621063941791796",
     "ADMIN_IDS": "1506356627584974958"
@@ -24,7 +27,9 @@
   ],
   "r2_buckets": [{ "binding": "COVERS", "bucket_name": "breedhaven-community-covers" }],
   "ratelimits": [
-    { "name": "WRITES", "namespace_id": "1001", "simple": { "limit": 30, "period": 60 } },
-    { "name": "DOWNLOADS", "namespace_id": "1002", "simple": { "limit": 1, "period": 60 } }
+    { "name": "REQUESTS", "namespace_id": "1003", "simple": { "limit": 180, "period": 60 } },
+    { "name": "AUTH", "namespace_id": "1004", "simple": { "limit": 5, "period": 60 } },
+    { "name": "SEARCH", "namespace_id": "1005", "simple": { "limit": 15, "period": 60 } },
+    { "name": "WRITES", "namespace_id": "1001", "simple": { "limit": 30, "period": 60 } }
   ]
 }

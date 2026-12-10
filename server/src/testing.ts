@@ -56,6 +56,14 @@ export function memoryR2(): R2Bucket & { keys(): string[] } {
 
 export function testEnv(): Env & { COVERS: ReturnType<typeof memoryR2> } {
   return {
+    REQUESTS: { limit: async () => ({ success: true }) },
+    SEARCH: { limit: async () => ({ success: true }) },
+    AUTH: { limit: async () => ({ success: true }) },
+    COVER_LIMIT: '1000',
+    IMAGES: {
+      info: async () => ({ format: 'image/jpeg', width: 384, height: 448 }),
+      input: (stream) => ({ output: async () => ({ response: () => new Response(stream, { headers: { 'content-type': 'image/jpeg' } }) }) })
+    },
     DB: memoryD1(),
     COVERS: memoryR2(),
     PUBLIC_URL: 'https://community.test',

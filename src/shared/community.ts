@@ -9,6 +9,7 @@ import { z } from "zod";
 /** Where the listing is. A run from source can point elsewhere with `BREEDHAVEN_COMMUNITY_URL`. */
 export const COMMUNITY_URL = "https://community.breedhaven.com";
 
+export const MAX_DOWNLOAD_BYTES = 5 * 1024 ** 3;
 export const CARD_FORMAT = 1;
 /** What a card's zip holds: the card itself, and the cover the listing shows. */
 export const CARD_JSON = "card.json";
@@ -43,7 +44,7 @@ export type CardCharacter = z.infer<typeof CardCharacterSchema>;
 export const ShareCardSchema = z.object({
   format: z.literal(CARD_FORMAT),
   packName: z.string().trim().min(1).max(64),
-  packBytes: z.number().int().positive(),
+  packBytes: z.number().int().positive().max(MAX_DOWNLOAD_BYTES),
   packSha256: z.string().regex(/^[0-9a-f]{64}$/),
   gameVersion: z.string().max(32),
   pictures: count,
@@ -160,14 +161,11 @@ export const COMMUNITY_ERRORS = [
 export type CommunityError = (typeof COMMUNITY_ERRORS)[number];
 export const ErrorReplySchema = z.object({ error: z.enum(COMMUNITY_ERRORS) });
 
-/** A sign-in: the challenge goes to the browser, and the token comes back to the game for the verifier, once. */
-export const SignInPollSchema = z.object({
+export const SignInExchangeSchema = z.object({
   verifier: z.string().min(32).max(128),
+  code: z.string().regex(/^[\w-]{43}$/),
 });
-export const SignInReplySchema = z.object({
-  token: z.string().optional(),
-  pending: z.boolean().optional(),
-});
+export const SignInReplySchema = z.object({ token: z.string().min(1) });
 
 /**
  * Where a cover is cut from a full-body sprite: as the game's portraits are, the sprite at 260% of the frame's width,

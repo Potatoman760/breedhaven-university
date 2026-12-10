@@ -1,4 +1,4 @@
-import { createHash, randomBytes } from 'node:crypto'
+import { localSignIn } from './signIn'
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
@@ -15,8 +15,6 @@ import { readCard } from './card'
 import { CommunityClient, CommunityRefusal } from './client'
 import { downloadPack } from './download'
 
-const POLL_MS = 2000
-const SIGN_IN_MS = 5 * 60 * 1000
 const COVER_KEY = /^[A-Za-z0-9_-]+\.jpg$/
 
 interface Deps {
@@ -59,48 +57,22 @@ export function registerCommunityIpc({ userData, cipher, base, openPack, packFol
     }
   })
 
-  // The sign-in under way. Asked again while it is, the same one is waited on and its page opened again: starting
-  // another would leave the browser tab already open signing in for a game that no longer asks.
-  let signingIn: { stop: AbortController; page: string; done: Promise<Me> } | null = null
+  let signingIn: { stop: AbortController; done: Promise<Me> } | undefined
   ipcMain.handle(IPC.communitySignIn, async (): Promise<Me> => {
-    if (signingIn) {
-      await shell.openExternal(signingIn.page)
-      return signingIn.done
-    }
+    if (signingIn) return signingIn.done
     const stop = new AbortController()
-    const verifier = randomBytes(32).toString('base64url')
-    const page = client.signInPage(createHash('sha256').update(verifier).digest('hex'))
-    const done = waitForSignIn(verifier, stop)
-    const mine = { stop, page, done }
-    signingIn = mine
-    void done.finally(() => {
-      if (signingIn === mine) signingIn = null
-    }).catch(() => undefined)
-    await shell.openExternal(page)
-    return done
-  })
-
-  /** Asks every little while until the player has been through Discord, gives up, or it has taken too long. */
-  async function waitForSignIn(verifier: string, stop: AbortController): Promise<Me> {
-    const until = Date.now() + SIGN_IN_MS
-    while (Date.now() < until) {
-      await new Promise((resolve) => setTimeout(resolve, POLL_MS))
-      if (stop.signal.aborted) throw new Error(t('community.signIn.stopped'))
-      let token: string | undefined
-      try {
-        token = await client.poll(verifier)
-      } catch (error) {
-        // Not there yet: the browser has not reached the listing.
-        if (error instanceof CommunityRefusal && error.code === 'notFound') continue
-        throw error
-      }
-      if (token) {
-        session.set(token)
-        return await client.me()
-      }
+    const done = localSignIn(client, (url) => shell.openExternal(url), stop.signal).then((token) => {
+      stop.signal.throwIfAborted()
+      session.set(token)
+      return client.me()
+    })
+    signingIn = { stop, done }
+    try {
+      return await done
+    } finally {
+      signingIn = undefined
     }
-    throw new Error(t('community.signIn.timedOut'))
-  }
+  })
   ipcMain.handle(IPC.communityCancelSignIn, () => signingIn?.stop.abort())
   ipcMain.handle(IPC.communitySignOut, async () => {
     await client.signOut()
@@ -191,9 +163,11 @@ export function registerCommunityIpc({ userData, cipher, base, openPack, packFol
         if (got.notDirect) await shell.openExternal(listing.url)
         return { error: got.message, ...(got.notDirect && { notDirect: true }) }
       }
-      void client.downloaded(listing.id)
       try {
-        return { preview: await openPack(file), hashMatches: got.sha256 === listing.card.packSha256 }
+        const preview = await openPack(file)
+        // Counted only once it has opened as a pack, so that a broken link or a page counts for nothing.
+        void client.downloaded(listing.id)
+        return { preview, hashMatches: got.sha256 === listing.card.packSha256 }
       } catch (error) {
         return { error: (error as Error).message }
       }

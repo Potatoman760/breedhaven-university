@@ -1,14 +1,8 @@
-import { SignInPollSchema } from '../../src/shared/community'
+import { SignInExchangeSchema } from '../../src/shared/community'
 import type { Env } from './env'
 import { Refusal, bodyJson, json, page, randomToken, sha256Hex } from './http'
 
-/**
- * Signing in with Discord, for a game with no address of its own to be sent back to. The game makes a secret (the
- * verifier) and opens the browser at `/auth/start` with its hash (the challenge). Discord sends the player back here,
- * where a session is made and parked against the challenge; the game, asking with the verifier, takes the token once.
- * Only someone holding the verifier can, so a token is never handed to the browser or to whoever saw the link.
- */
-
+// The browser brings a short-lived code back to the local game. Only that game has the verifier.
 const LOGIN_MS = 10 * 60 * 1000
 const SESSION_MS = 90 * 24 * 60 * 60 * 1000
 
@@ -26,21 +20,28 @@ export async function startSignIn(env: Env, url: URL): Promise<Response> {
   const challenge = url.searchParams.get('challenge') ?? ''
   if (!/^[0-9a-f]{64}$/.test(challenge)) return page('Sign-in failed', 'Start signing in from the game.', 400)
   const state = randomToken(24)
-  const now = Date.now()
-  await env.DB.batch([
-    env.DB.prepare('DELETE FROM logins WHERE expires_at < ?').bind(now),
-    env.DB.prepare('INSERT OR REPLACE INTO logins (challenge, state, token, expires_at) VALUES (?, ?, NULL, ?)').bind(challenge, state, now + LOGIN_MS)
-  ])
+  const port = Number(url.searchParams.get('port'))
+  if (!Number.isInteger(port) || port < 1024 || port > 65535) return page('Sign-in failed', 'Invalid port.', 400)
+  const browser = randomToken(32)
+  await env.DB.prepare('INSERT INTO logins (state, challenge, port, expires_at) VALUES (?, ?, ?, ?)')
+    .bind(await sha256Hex(state + browser), challenge, port, Date.now() + LOGIN_MS).run()
   const discord = new URL('https://discord.com/oauth2/authorize')
-  discord.search = new URLSearchParams({ client_id: env.DISCORD_CLIENT_ID, redirect_uri: callback(env), response_type: 'code', scope: 'identify', state, prompt: 'none' }).toString()
-  return Response.redirect(discord.toString(), 302)
+  discord.search = new URLSearchParams({ client_id: env.DISCORD_CLIENT_ID, redirect_uri: callback(env), response_type: 'code', scope: 'identify', state, prompt: 'consent' }).toString()
+  return new Response(null, { status: 302, headers: {
+    location: discord.toString(), 'cache-control': 'no-store',
+    'set-cookie': `__Host-community=${browser}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=600`
+  } })
 }
 
-export async function finishSignIn(env: Env, url: URL, fetcher: Fetch): Promise<Response> {
+export async function finishSignIn(env: Env, request: Request, fetcher: Fetch): Promise<Response> {
+  const url = new URL(request.url)
   const state = url.searchParams.get('state') ?? ''
   const code = url.searchParams.get('code') ?? ''
-  const login = await env.DB.prepare('SELECT challenge FROM logins WHERE state = ? AND expires_at >= ?').bind(state, Date.now()).first<{ challenge: string }>()
-  if (!login || !code) return page('Sign-in failed', 'That sign-in has run out. Start again from the game.', 400)
+  const browser = request.headers.get('cookie')?.match(/(?:^|;\s*)__Host-community=([\w-]{43})(?:;|$)/)?.[1]
+  if (!browser || !/^[\w-]{32}$/.test(state) || !code) return page('Sign-in failed', 'Start again from the game.', 400)
+  const login = await env.DB.prepare('DELETE FROM logins WHERE state = ? AND expires_at >= ? RETURNING challenge, port')
+    .bind(await sha256Hex(state + browser), Date.now()).first<{ challenge: string; port: number }>()
+  if (!login) return page('Sign-in failed', 'That sign-in has run out. Start again from the game.', 400)
 
   const exchanged = await fetcher('https://discord.com/api/oauth2/token', {
     method: 'POST',
@@ -57,26 +58,32 @@ export async function finishSignIn(env: Env, url: URL, fetcher: Fetch): Promise<
   const existing = await env.DB.prepare('SELECT banned FROM users WHERE id = ?').bind(profile.id).first<{ banned: number }>()
   if (existing?.banned) return page('Sign-in refused', 'This account may no longer use the community listing.', 403)
 
-  const token = randomToken(32)
+  const ticket = randomToken(32)
   const now = Date.now()
   await env.DB.batch([
     env.DB.prepare('INSERT INTO users (id, name, created_at) VALUES (?, ?, ?) ON CONFLICT(id) DO UPDATE SET name = excluded.name').bind(profile.id, name, new Date(now).toISOString()),
-    env.DB.prepare('INSERT INTO sessions (token_hash, user_id, expires_at) VALUES (?, ?, ?)').bind(await sha256Hex(token), profile.id, now + SESSION_MS),
-    env.DB.prepare('UPDATE logins SET token = ? WHERE challenge = ?').bind(token, login.challenge)
+    env.DB.prepare('INSERT INTO grants (code_hash, challenge, user_id, expires_at) VALUES (?, ?, ?, ?)')
+      .bind(await sha256Hex(ticket), login.challenge, profile.id, now + 60_000)
   ])
-  return page('Signed in', `Signed in as ${escapeHtml(name)}. You can close this page and go back to the game.`)
+  return new Response(null, { status: 302, headers: {
+    location: `http://127.0.0.1:${login.port}/${login.challenge}?code=${ticket}`,
+    'referrer-policy': 'no-referrer', 'cache-control': 'no-store',
+    'set-cookie': '__Host-community=; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=0'
+  } })
 }
 
-/** The game asking whether its sign-in is done: the token, once, to whoever has the verifier. */
-export async function pollSignIn(env: Env, request: Request): Promise<Response> {
-  const parsed = SignInPollSchema.safeParse(await bodyJson(request))
+export async function exchangeSignIn(env: Env, request: Request): Promise<Response> {
+  const parsed = SignInExchangeSchema.safeParse(await bodyJson(request))
   if (!parsed.success) throw new Refusal('badRequest')
-  const challenge = await sha256Hex(parsed.data.verifier)
-  const login = await env.DB.prepare('SELECT token FROM logins WHERE challenge = ? AND expires_at >= ?').bind(challenge, Date.now()).first<{ token: string | null }>()
-  if (!login) throw new Refusal('notFound')
-  if (!login.token) return json({ pending: true })
-  await env.DB.prepare('DELETE FROM logins WHERE challenge = ?').bind(challenge).run()
-  return json({ token: login.token })
+  const { verifier, code } = parsed.data
+  const grant = await env.DB.prepare('DELETE FROM grants WHERE code_hash = ? AND challenge = ? AND expires_at >= ? RETURNING user_id')
+    .bind(await sha256Hex(code), await sha256Hex(verifier), Date.now()).first<{ user_id: string }>()
+  if (!grant) throw new Refusal('notFound')
+  const token = randomToken(32)
+  const result = await env.DB.prepare('INSERT INTO sessions (token_hash, user_id, expires_at) SELECT ?, id, ? FROM users WHERE id = ? AND banned = 0')
+    .bind(await sha256Hex(token), Date.now() + SESSION_MS, grant.user_id).run()
+  if (!result.meta.changes) throw new Refusal('banned')
+  return json({ token })
 }
 
 export async function signOut(env: Env, request: Request): Promise<Response> {
@@ -110,7 +117,3 @@ const admins = (env: Env): string[] =>
     .split(',')
     .map((id) => id.trim())
     .filter(Boolean)
-
-function escapeHtml(text: string): string {
-  return text.replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]!)
-}

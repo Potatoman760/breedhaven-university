@@ -37,6 +37,16 @@ export interface RateLimit {
 }
 
 export interface Env {
+  REQUESTS: RateLimit
+  AUTH: RateLimit
+  SEARCH: RateLimit
+  COVER_LIMIT: string
+  IMAGES: {
+    info(stream: ReadableStream): Promise<{ format: string; width?: number; height?: number }>
+    input(stream: ReadableStream): {
+      output(options: { format: 'image/jpeg'; quality: number }): Promise<{ response(): Response }>
+    }
+  }
   DB: D1Database
   COVERS: R2Bucket
   /** Where the Worker is reached, for Discord to send the player back to: `https://community.example.com`. */
@@ -45,8 +55,6 @@ export interface Env {
   DISCORD_CLIENT_SECRET: string
   /** Discord ids of the admins, between commas. */
   ADMIN_IDS?: string
-  /** Writes: listing, rating, reporting. Left out, nothing is limited. */
+  /** Every write, by address, before anything is looked up. Left out, only the general limit applies. */
   WRITES?: RateLimit
-  /** Counting downloads, by address. */
-  DOWNLOADS?: RateLimit
 }

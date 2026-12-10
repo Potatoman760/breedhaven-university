@@ -327,21 +327,31 @@ link, and never passes through the server.
   the tests run it against SQLite in memory (`server/src/testing.ts`). The schemas both sides read are
   in `src/shared/community.ts`, which imports nothing but zod.
 - **Signing in** is with Discord (scope `identify`), needed to list, rate and report; browsing and
-  downloading need no account. The game makes a verifier, opens the browser at `/auth/start` with its
-  sha256, and asks `/auth/poll` every 2 s for up to 5 minutes; the Worker hands the session token over
-  once, only for the verifier. The token is kept in `community.json` in the user-data folder,
+  downloading need no account. The game makes a verifier, listens on a one-off port on `127.0.0.1`
+  (`src/main/community/signIn.ts`) and opens the browser at `/auth/start` with the verifier's sha256
+  and the port; after Discord the browser brings a one-time code to that port, and the game trades it
+  with the verifier at `/auth/exchange` for the session token. The token is kept in `community.json` in the user-data folder,
   encrypted as the Civitai key is, and never reaches the window. Sessions last 90 days; only their
   hash is stored.
 - **Listing** takes a card zip (picked in the window, read and checked by the main process), the
   link, a description, up to 8 tags and a language. The server checks the card again
   (`ShareCardSchema`: every character 18 or over), the cover (a JPEG, at most 300 KB) and the link
-  (`https`), and never fetches the link. Ten listings a player a day. A maker can change the text, or
-  give a new card (ratings stay), and remove a listing.
-- **Rating** is 1 to 5 stars, one a player, changeable, never of one's own. "Best rated" sorts by
-  the average pulled toward 3 by five imagined votes (`rankScore`), so one 5-star does not top it.
-- **Reports**: one a player a listing, with a reason. At 5 a listing is hidden until an admin
-  restores or removes it. Admins are the Discord ids in the Worker's `ADMIN_IDS`; they see a
-  Reported tab, and can ban a maker (signed out, kept out, everything they listed removed).
+  (`https`), and never fetches the link. Ten listings a player a day and 30 up at once. A maker can
+  change the text (30 edits a day), or give a new card (ratings stay), and remove a listing.
+- **Limits**: per address at the edge (rate-limit bindings in `wrangler.jsonc`, checked in
+  `makeRouter` before anything else), and per account exactly in D1 (`ALLOWANCES` in
+  `server/src/listings.ts`, counted in the `actions` table, which the Worker's cron clears).
+- **Rating** is 1 to 5 stars, one a player, changeable (60 ratings a day), never of one's own. "Best
+  rated" sorts by the average pulled toward 3 by five imagined votes (`rankScore`), so one 5-star does
+  not top it.
+- **Reports**: one a player a listing, five a day, with a reason, never of one's own. At 5 credible
+  reports a listing is hidden until an admin restores or removes it. A report is credible from a
+  Discord account 30 days old (read from its id), in the community 7 days, with fewer than three
+  reports dismissed; restoring a listing dismisses its reports. Admins are the Discord ids in the
+  Worker's `ADMIN_IDS`; they see a Reported tab, and can ban a maker (signed out, kept out, everything
+  they listed removed). What admins do is kept in `moderation_log`.
+- **Download counts** are of signed-in players, once each a listing (the `downloads` table), never the
+  maker's own; the game sends one only after the zip opened as a pack.
 - **Downloading** is the main process's (`src/main/community/download.ts`): `https` only, every
   redirect checked, nothing that resolves to a loopback or private address, no bigger than the card
   says plus 10% and 16 MB. A link that gives a web page (an HTML type, or bytes that do not start

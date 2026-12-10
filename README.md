@@ -88,6 +88,24 @@ Setting it up once: make a Discord application with the redirect `<PUBLIC_URL>/a
 DISCORD_CLIENT_SECRET`; then `npm run migrate` and `npm run deploy`. The game reaches it at `COMMUNITY_URL` in
 `src/shared/community.ts`.
 
+For the security update, apply `0002_security.sql` and deploy the Worker together with the updated game.
+The migration invalidates all community sessions. Discord still redirects to the Worker. The browser then
+returns a one-time code to an ephemeral port on `127.0.0.1` on the game computer. Only the game holds
+the matching verifier. A scheduled job clears expired login records every ten minutes.
+
+The Worker requires the Images binding and rate limit bindings in `server/wrangler.jsonc`. Per IP
+(IPv6 /64), each Cloudflare location allows 180 requests per minute, including at most 15 listing
+queries, five requests per authentication route and 30 writes, the writes counted before the session is
+looked up. These limits do not cap total spending. D1 enforces exact per-account allowances over 24 hours:
+ten new listings, ten cover processing attempts (replacements included), 30 edits, 60 ratings and five
+reports, with at most 30 listings up at once. A download counts once per signed-in player and listing,
+sent by the game only after the zip opened as a pack. Reports hide a listing at five only from credible
+reporters: a Discord account at least 30 days old, a community account at least seven days old, and
+fewer than three reports dismissed by an admin (restoring a listing dismisses its reports). Owners
+cannot report their own listings. Admin removals, restores and bans go to `moderation_log`. `COVER_LIMIT` caps processing attempts across accounts at 1,000
+per UTC calendar month. Text edits remain available when the budget runs out. Community ZIPs are
+limited to 5 GiB, with a one-hour download timeout and a 256 MiB free-space reserve.
+
 ### Previews
 
 Each opens the app in dev on one screen alone, for checking it without playing up to it.

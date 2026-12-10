@@ -1,8 +1,10 @@
 import { createHash } from 'node:crypto'
-import { createWriteStream, rmSync } from 'node:fs'
+import { rmSync } from 'node:fs'
+import { open, statfs } from 'node:fs/promises'
+import { dirname } from 'node:path'
+import { MAX_DOWNLOAD_BYTES } from '../../shared/community'
 import { lookup } from 'node:dns/promises'
 import { isIP } from 'node:net'
-import { once } from 'node:events'
 import { t } from '../../shared/i18n'
 
 /** How far a download has got. */
@@ -66,13 +68,19 @@ export async function downloadPack(
   resolve: Resolve = resolveHost
 ): Promise<PackDownload> {
   const fail = (message: string): PackDownload => ({ ok: false, message })
-  const limit = Math.ceil(expectedBytes * SLACK) + SLACK_BYTES
+  if (!Number.isSafeInteger(expectedBytes) || expectedBytes <= 0 || expectedBytes > MAX_DOWNLOAD_BYTES) return fail(t('community.download.tooBig'))
+  const limit = Math.min(MAX_DOWNLOAD_BYTES, Math.ceil(expectedBytes * SLACK) + SLACK_BYTES)
+  const enoughSpace = async (bytes: number) => {
+    const disk = await statfs(dirname(target))
+    return disk.bavail * disk.bsize >= bytes + 256 * 1024 ** 2
+  }
+  const deadline = AbortSignal.any([signal, AbortSignal.timeout(60 * 60_000)])
   try {
     let url = link
     let response: Response | undefined
     for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
       if (!(await fetchable(url, resolve))) return fail(t('community.download.badLink'))
-      response = await fetchImpl(url, { signal, redirect: 'manual' })
+      response = await fetchImpl(url, { signal: deadline, redirect: 'manual' })
       const next = response.status >= 300 && response.status < 400 ? response.headers.get('location') : null
       if (!next) break
       url = new URL(next, url).toString()
@@ -85,14 +93,15 @@ export async function downloadPack(
       return { ok: false, notDirect: true, message: t('community.download.notDirect') }
     }
     const length = Number(response.headers.get('content-length')) || 0
-    if (length > limit) {
+    if (length > limit || !(await enoughSpace(length || expectedBytes))) {
       await response.body.cancel().catch(() => undefined)
       return fail(t('community.download.tooBig'))
     }
 
     const total = length || expectedBytes
     const hash = createHash('sha256')
-    const out = createWriteStream(target)
+    const out = await open(target, 'w')
+    let checkedUntil = 0
     let received = 0
     let told = 0
     let head = Buffer.alloc(0)
@@ -113,15 +122,22 @@ export async function downloadPack(
           break
         }
         hash.update(chunk)
-        if (!out.write(chunk)) await once(out, 'drain')
+        if (received > checkedUntil) {
+          const block = Math.min(limit - received + chunk.length, Math.max(chunk.length, 32 * 1024 ** 2))
+          if (!(await enoughSpace(block))) {
+            outcome = fail(t('community.download.tooBig'))
+            break
+          }
+          checkedUntil = received - chunk.length + block
+        }
+        await out.writeFile(chunk)
         if (Date.now() - told > 250) {
           told = Date.now()
           onProgress({ received, total })
         }
       }
     } finally {
-      out.end()
-      await once(out, 'close')
+      await out.close()
     }
     if (outcome) {
       rmSync(target, { force: true })

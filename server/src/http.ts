@@ -35,10 +35,28 @@ export function page(title: string, text: string, status = 200): Response {
   return new Response(body, { status, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'content-security-policy': "default-src 'none'; style-src 'unsafe-inline'" } })
 }
 
+// Chunked uploads have no length header. Stop before handing a body to a buffering parser.
+export async function boundedBody(request: Request, limit: number): Promise<Response> {
+  if (Number(request.headers.get('content-length')) > limit || !request.body) throw new Refusal('badRequest')
+  const reader = request.body.getReader()
+  const chunks: Uint8Array<ArrayBuffer>[] = []
+  let size = 0
+  while (true) {
+    const { value, done } = await reader.read()
+    if (done) break
+    size += value.byteLength
+    if (size > limit) {
+      void reader.cancel().catch(() => undefined)
+      throw new Refusal('badRequest')
+    }
+    chunks.push(new Uint8Array(value))
+  }
+  return new Response(new Blob(chunks), { headers: { 'content-type': request.headers.get('content-type') ?? '' } })
+}
+
 /** A request's body as JSON, or a refusal: no bigger than `limit`. */
 export async function bodyJson(request: Request, limit = 16 * 1024): Promise<unknown> {
-  const text = await request.text()
-  if (text.length > limit) throw new Refusal('badRequest')
+  const text = await (await boundedBody(request, limit)).text()
   try {
     return JSON.parse(text)
   } catch {
@@ -62,6 +80,8 @@ type Handler = (request: Request, params: Record<string, string>) => Promise<Res
 
 /** A list of routes, each a method and a path with `:name` for a part that is given to the handler. */
 export class Router {
+  constructor(private readonly guard: (route: string, request: Request) => Promise<Response | undefined>) {}
+
   private readonly routes: { method: string; parts: string[]; handler: Handler }[] = []
 
   on(method: string, path: string, handler: Handler): this {
@@ -77,7 +97,7 @@ export class Router {
       const params: Record<string, string> = {}
       const matches = route.parts.every((part, i) => {
         if (part.startsWith(':')) {
-          params[part.slice(1)] = decodeURIComponent(parts[i])
+          params[part.slice(1)] = parts[i]
           return true
         }
         return part === parts[i]
@@ -86,6 +106,11 @@ export class Router {
       pathMatched = true
       if (route.method !== request.method) continue
       try {
+        const denied = await this.guard('/' + route.parts.join('/'), request)
+        if (denied) return denied
+        for (const key of Object.keys(params)) {
+          try { params[key] = decodeURIComponent(params[key]) } catch { return refused('badRequest') }
+        }
         return await route.handler(request, params)
       } catch (error) {
         if (error instanceof Refusal) return refused(error.code)

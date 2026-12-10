@@ -21,6 +21,17 @@ function web(pages: Record<string, () => Response>): typeof fetch {
 const zip = (body: Buffer = ZIP, type = 'application/zip') => () => new Response(new Uint8Array(body), { headers: { 'content-type': type, 'content-length': String(body.length) } })
 
 describe('downloading a listed pack', () => {
+  it('caps the claim and the response including slack at 5 GiB', async () => {
+    const max = 5 * 1024 ** 3
+    const url = 'https://files.example/pack'
+    for (const claim of [max, max + 1]) {
+      const got = await downloadPack(url, target(), claim, () => undefined, never, web({
+        [url]: () => new Response('PK', { headers: { 'content-length': String(max + 1) } })
+      }), resolve)
+      expect(got.ok).toBe(false)
+    }
+  })
+
   it('saves the zip and gives its hash', async () => {
     const file = target()
     const got = await downloadPack('https://files.example/mira.zip', file, ZIP.length, () => undefined, never, web({ 'https://files.example/mira.zip': zip() }), resolve)
