@@ -272,9 +272,27 @@ export function writtenCatalogue(catalogue: Catalogue): { seed: number; basis: s
 /** The courses a new game starts with: the saved catalogue's, with anyone no longer in the game left off the rolls. */
 export function startingCourses(content: ContentPack): Course[] {
   const known = new Set(content.loveInterests.map((li) => li.id))
-  return (content.catalogue?.courses ?? []).map((course) => ({
+  return withMaleStudents(content, content.catalogue?.courses ?? []).map((course) => ({
     ...course,
-    teacherId: course.teacherId !== undefined && known.has(course.teacherId) ? course.teacherId : undefined,
-    studentIds: course.studentIds.filter((id) => known.has(id))
+    teacherId: course.teacherId !== undefined && known.has(course.teacherId) ? course.teacherId : undefined
   }))
+}
+
+// Seat optional students after the timetable is fixed so toggling them never moves another class.
+export function withMaleStudents(content: ContentPack, courses: Course[]): Course[] {
+  const regular = new Set(content.loveInterests.map((li) => li.id))
+  const rolls = courses.map((course) => ({ ...course, studentIds: course.studentIds.filter((id) => regular.has(id)) }))
+  for (const student of content.npcs) {
+    if (!student.male || !student.studies) continue
+    const chosen: Course[] = []
+    for (const course of rolls) {
+      if (course.code !== student.studies.code || chosen.some((other) =>
+        (other.courseId ?? other.id) === (course.courseId ?? course.id) ||
+        other.meetings.some((a) => course.meetings.some((b) => overlap(a, b))))) continue
+      course.studentIds.push(student.id)
+      chosen.push(course)
+      if (chosen.length === MAJOR_COURSES) break
+    }
+  }
+  return rolls
 }

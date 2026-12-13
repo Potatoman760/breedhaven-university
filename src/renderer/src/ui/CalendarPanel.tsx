@@ -297,7 +297,7 @@ export function CalendarPanel({ content, state, onChange, onClose, onChangeClass
               {(() => {
                 const course = picked.item.kind === 'class' ? state.courses.find((one) => picked.item.id === `class-${one.id}`) : undefined
                 if (!course) return null
-                const people = [course.teacherId, ...course.studentIds].flatMap((id) => content.loveInterests.find((li) => li.id === id) ?? [])
+                const people = [course.teacherId, ...course.studentIds].flatMap((id) => [...content.loveInterests, ...content.npcs].find((li) => li.id === id) ?? [])
                 return (
                   <>
                     <span className="caps">{t('screens.calendar.inThisClass')}</span>

@@ -101,7 +101,7 @@ function promisedAgainst(content: ContentPack, state: GameState, id: string, oth
 
 /** How many things two of them share: a class, a society, a friend in common. */
 function circles(content: ContentPack, state: GameState, a: string, b: string): number {
-  const classes = (content.catalogue?.courses ?? []).filter((course) => {
+  const classes = state.courses.filter((course) => {
     const members = course.teacherId ? [course.teacherId, ...course.studentIds] : course.studentIds
     return members.includes(a) && members.includes(b)
   }).length
@@ -109,7 +109,8 @@ function circles(content: ContentPack, state: GameState, a: string, b: string): 
     const members = society.sponsorId ? [...society.memberIds, society.sponsorId] : society.memberIds
     return members.includes(a) && members.includes(b)
   }).length
-  const mutual = (state.rapport[a]?.friends ?? []).filter((id) => state.rapport[b]?.friends.includes(id)).length
+  const mutual = (state.rapport[a]?.friends ?? []).filter((id) => state.rapport[b]?.friends.includes(id) &&
+    (state.relationships[id] || content.npcs.some((npc) => npc.male && npc.id === id))).length
   return classes + societies + mutual
 }
 
@@ -184,7 +185,7 @@ export function candidates(content: ContentPack, state: GameState): Candidate[] 
   const push = (candidate: Candidate, base: number) => {
     if (base > 0 && candidate.weight > 0) found.push(candidate)
   }
-  const cast = content.loveInterests.filter((li) => state.relationships[li.id] !== undefined)
+  const cast = [...content.loveInterests.filter((li) => state.relationships[li.id] !== undefined), ...content.npcs.filter((npc) => npc.male)]
   for (const [i, a] of cast.entries()) {
     for (const b of cast.slice(i + 1)) {
       const relation = relationBetween(state, a.id, b.id)
@@ -205,13 +206,14 @@ export function candidates(content: ContentPack, state: GameState): Candidate[] 
       if (relation === 'friends') {
         push({ kind: 'falling-out', ids, overPlayer: overHim, weight: config.weights.fallingOut + Math.max(0, traits.jealousy) + over + Math.max(0, friendly * 2 - tie) / 3 }, config.weights.fallingOut)
         const promised = promisedAgainst(content, state, a.id, b.id) || promisedAgainst(content, state, b.id, a.id)
-        if (tie >= config.sparkMinTie && !traits.prude && !promised) {
+        if (!a.male && !b.male && tie >= config.sparkMinTie && !traits.prude && !promised) {
           push({ kind: 'spark', ids, overPlayer: false, weight: config.weights.spark + traits.spark * 4 + config.warm * Math.floor((tie - config.sparkMinTie) / 10) }, config.weights.spark)
         }
       }
       if (relation === 'enemies') {
         push({ kind: 'peace', ids, overPlayer: false, weight: config.weights.peace + circles(content, state, a.id, b.id) * config.perCircle + Math.max(0, -traits.jealousy) / 2 + tie / 5 }, config.weights.peace)
       }
+      if (a.male || b.male) continue
       if (relation === 'lovers') {
         push({ kind: 'parting', ids, overPlayer: overHim, weight: config.weights.parting + Math.max(0, traits.jealousy) + over }, config.weights.parting)
         const relA = state.relationships[a.id] ?? NO_RELATIONSHIP
@@ -397,7 +399,7 @@ export function socialRound(content: ContentPack, state: GameState): GameState {
   let next: GameState = { ...state, socialDay: day }
   if (!config) return next
   // Enemies drift apart when nothing brings them together; friends and lovers grow closer for the time they spend together.
-  const ids = content.loveInterests.map((li) => li.id)
+  const ids = [...content.loveInterests, ...content.npcs.filter((npc) => npc.male)].map((li) => li.id)
   for (const [i, a] of ids.entries()) {
     for (const b of ids.slice(i + 1)) {
       const relation = relationBetween(next, a, b)
@@ -472,13 +474,14 @@ function standing(content: ContentPack, state: GameState, id: string): string {
 
 /** The prompt asking the LLM to write what happened between the two of them, and what each remembers of it. */
 export function buildHappeningPrompt(content: ContentPack, state: GameState, happening: Happening): { system: string; user: string } {
-  const people = happening.ids.map((id) => content.loveInterests.find((li) => li.id === id))
+  const people = happening.ids.map((id) => [...content.loveInterests, ...content.npcs].find((li) => li.id === id))
   if (people.some((li) => li === undefined)) throw new Error(`Unknown love interests in happening "${happening.id}"`)
   const cast = people as LoveInterest[]
   const [a, b] = cast
   const player = state.player.name
   const who = (li: LoveInterest) =>
     [
+      ...(li.male ? [`${li.name} is male, ${li.male.sire ? 'a True Sire' : 'a non-sire'}. Keep his friendships platonic.`] : []),
       t('llm.social.who', { name: li.name, age: li.age, bio: li.bio, personality: li.personality }),
       ...content.traits.filter((trait) => li.traitIds.includes(trait.id)).map((trait) => `- ${trait.name}: ${trait.definition}`),
       // What she has lately been through, so the account follows from it.

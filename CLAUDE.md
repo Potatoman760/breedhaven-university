@@ -52,7 +52,7 @@ src/main/               Electron main: content loading, saves, LLM calls, ComfyU
 src/preload/            The IPC bridge
 src/renderer/src/       React UI. App.tsx owns game state; ui/ holds the screens.
 scripts/                One-off and maintenance scripts
-server/                 The Community listing: a Cloudflare Worker. Type-checked and tested with the game; `server/package.json` is only for wrangler
+server/                 The Community listing: a Cloudflare Worker. Type-checked and tested with the game; `server/package.json` is only for wrangler. See server/ROLLOUT.md before deploying community changes
 ```
 
 - Game rules go in `src/shared/game` as pure functions of `(content, state)` returning a new state. The renderer and main only call them.

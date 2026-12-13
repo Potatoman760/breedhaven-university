@@ -44,3 +44,15 @@ export function personalise(content: ContentPack, playerName: string): ContentPa
   if (!pack) byName.set(playerName, (pack = filled(content, playerName)))
   return pack
 }
+
+const withoutMen = new WeakMap<ContentPack, ContentPack>()
+
+export function playableCast(content: ContentPack, enabled: boolean): ContentPack {
+  if (enabled) return content
+  let filtered = withoutMen.get(content)
+  if (!filtered) {
+    filtered = { ...content, npcs: content.npcs.filter((npc) => !npc.male) }
+    withoutMen.set(content, filtered)
+  }
+  return filtered
+}

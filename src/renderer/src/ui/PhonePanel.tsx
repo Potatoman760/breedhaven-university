@@ -851,7 +851,7 @@ interface FriendsProps {
 function Friends({ content, state, selectedId, onSelect, onMessage, canMessage, onChange }: FriendsProps) {
   const affection = (li: LoveInterest) => state.relationships[li.id]?.affection ?? 0
   // Closest first; among equals, as the content lists them.
-  const listed = content.loveInterests.filter((li) => hasMet(state, li.id)).sort((a, b) => affection(b) - affection(a))
+  const listed = [...content.loveInterests, ...content.npcs.filter((npc) => npc.male)].filter((li) => hasMet(state, li.id)).sort((a, b) => affection(b) - affection(a))
   const selected = listed.find((li) => li.id === selectedId)
   const earned = selected && state.expedition.echoed.includes(selected.id) ? selected.outfits.find((o) => o.locked === 'echoes') : undefined
 
@@ -902,7 +902,7 @@ function Friends({ content, state, selectedId, onSelect, onMessage, canMessage, 
           const stage = stageFor(content.relationships, affection(li))
           const bond = bondOf(state, li.id)
           // Anything agreed between them is said in place of the stage, and stands out.
-          const standing = bond ? (statusOf(content, bond)?.name ?? stage.name) : stage.name
+          const standing = li.male ? t('panels.phone.friends') : bond ? (statusOf(content, bond)?.name ?? stage.name) : stage.name
           const close = bond !== undefined || stage.id === content.relationships.stages.at(-1)?.id
           return (
             <div key={li.id} className="friend-card">
@@ -916,7 +916,7 @@ function Friends({ content, state, selectedId, onSelect, onMessage, canMessage, 
                 </span>
                 <span className={close ? 'chip madder' : 'chip'}>{standing}</span>
               </button>
-              {/* Lit when she is with child, and faint when she is not. */}
+              {!li.male && (
               <span
                 className={pregnancyOf(state, li.id) ? 'friend-pregnant on' : 'friend-pregnant'}
                 role="img"
@@ -924,7 +924,7 @@ function Friends({ content, state, selectedId, onSelect, onMessage, canMessage, 
                 title={pregnancyOf(state, li.id) ? t('panels.phone.isPregnant', { name: li.name.split(' ')[0] }) : t('panels.phone.notPregnant')}
               >
                 <PregnantIcon size={22} />
-              </span>
+              </span>)}
             </div>
           )
         })}
@@ -1433,13 +1433,17 @@ function About({ content, state, li }: { content: ContentPack; state: GameState;
   const can = (grant: SkillGrant) => skillGranting(content, grant) === undefined || hasSkill(content, state, grant)
   const unknown = (label: string) => <span className="chip unknown">{t('panels.phone.unknown', { label })}</span>
   // Everyone she is close to, and everyone he has seen her with: what they are to each other shows once he has.
-  const ties = content.loveInterests
+  const ties = [...content.loveInterests, ...content.npcs.filter((npc) => npc.male)]
     .filter((other) => other.id !== li.id && (tieOf(content, state, li.id, other.id) > 0 || knownRelation(state, li.id, other.id) !== undefined))
     .map((other) => ({ other, value: tieOf(content, state, li.id, other.id), relation: knownRelation(state, li.id, other.id) }))
     .sort((a, b) => b.value - a.value)
 
   return (
     <div className="people-about">
+      {li.male ? <>
+        <span className="chip">{li.male.sire ? 'True Sire' : 'Non-sire'}</span>
+        <p>{li.bio}</p>
+      </> : <>
       <div className="chips">
         <span className="chip madder">{stage.name}</span>
         {/* What he can only tell of her once he has learnt how: without the skill, the chip says where it is learnt. */}
@@ -1512,6 +1516,7 @@ function About({ content, state, li }: { content: ContentPack; state: GameState;
         )
       })}
       <p className="hint">{t('panels.phone.factsHint')}</p>
+      </>}
 
       {ties.length > 0 && <h2>{t('panels.phone.withOthers')}</h2>}
       {ties.map(({ other, value, relation }) => (

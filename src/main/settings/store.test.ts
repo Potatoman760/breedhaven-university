@@ -13,6 +13,14 @@ const cipher: KeyCipher = {
 const profile = LlmProfileSchema.omit({ apiKey: true }).parse({ baseUrl: 'http://x/v1', model: 'm', temperature: 1, maxTokens: 100, timeoutSeconds: 300, instructions: '' })
 
 describe('SettingsStore', () => {
+  it('keeps optional male characters disabled across restarts and subsequent profile updates', () => {
+    const path = tempFile()
+    const store = new SettingsStore(path)
+    expect(store.get().maleCharacters).toBe(true)
+    store.update({ main: profile, nsfw: profile, maleCharacters: false })
+    expect(new SettingsStore(path).update({ main: profile, nsfw: profile }).maleCharacters).toBe(false)
+  })
+
   it('starts from defaults when there is no file', () => {
     expect(new SettingsStore(tempFile()).get().main.baseUrl).toBe('')
     expect(new SettingsStore(tempFile()).get().main.timeoutSeconds).toBe(120)

@@ -25,6 +25,7 @@ function cardCharacter(who: LoveInterest, manifest: PackManifest): CardCharacter
     name: who.name.slice(0, 80),
     age: who.age,
     role: trimmed(who.role, 200),
+    ...(who.male && { male: { sire: who.male.sire } }),
     ...(who.kind && { kind: who.kind }),
     ...(subject && { subject: subject.slice(0, 120) }),
     bio: trimmed(who.bio, BIO_LENGTH),

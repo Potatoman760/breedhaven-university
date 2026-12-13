@@ -45,13 +45,14 @@ interface ProfileForm extends LlmProfileView {
   clearKey: boolean
 }
 
-type Form = Record<LlmProfileId, ProfileForm> & { memoryRecall: number; newsWebSearch: boolean }
+type Form = Record<LlmProfileId, ProfileForm> & { memoryRecall: number; maleCharacters: boolean; newsWebSearch: boolean }
 
 function toForm(view: SettingsView): Form {
   return {
     main: { ...view.main, apiKeyInput: '', clearKey: false },
     nsfw: { ...view.nsfw, apiKeyInput: '', clearKey: false },
     memoryRecall: view.memoryRecall,
+    maleCharacters: view.maleCharacters,
     newsWebSearch: view.newsWebSearch
   }
 }
@@ -196,7 +197,8 @@ export function SettingsPanel({ onClose }: { onClose: () => void }) {
       // Leaving the field blank keeps the saved key.
       return { ...rest, apiKey: clearKey ? '' : apiKeyInput || undefined }
     }
-    const view = await window.api.saveSettings({ main: update(form.main), nsfw: update(form.nsfw), memoryRecall: form.memoryRecall, newsWebSearch: form.newsWebSearch })
+    const view = await window.api.saveSettings({ main: update(form.main), nsfw: update(form.nsfw), memoryRecall: form.memoryRecall, maleCharacters: form.maleCharacters, newsWebSearch: form.newsWebSearch })
+    window.dispatchEvent(new CustomEvent('maleCharacters', { detail: view.maleCharacters }))
     setForm(toForm(view))
   }
 
@@ -406,6 +408,10 @@ export function SettingsPanel({ onClose }: { onClose: () => void }) {
             value={form.memoryRecall}
             onChange={(e) => setForm({ ...form, memoryRecall: Math.max(1, Math.round(e.target.valueAsNumber || 1)) })}
           />
+        </label>
+        <label className="inline">
+          <input type="checkbox" checked={form.maleCharacters} onChange={(e) => setForm({ ...form, maleCharacters: e.target.checked })} />
+          Male characters
         </label>
         <label className="inline" title={t('shell.settings.newsWebSearchTitle')}>
           <input type="checkbox" checked={form.newsWebSearch} onChange={(e) => setForm({ ...form, newsWebSearch: e.target.checked })} />

@@ -32,7 +32,7 @@ export class SettingsStore {
   }
 
   update(update: SettingsUpdate): Settings {
-    const next = { language: this.settings.language, memoryRecall: update.memoryRecall ?? this.settings.memoryRecall, newsWebSearch: update.newsWebSearch ?? this.settings.newsWebSearch } as Settings
+    const next = { language: this.settings.language, memoryRecall: update.memoryRecall ?? this.settings.memoryRecall, maleCharacters: update.maleCharacters ?? this.settings.maleCharacters, newsWebSearch: update.newsWebSearch ?? this.settings.newsWebSearch } as Settings
     for (const id of LLM_PROFILE_IDS) {
       const { apiKey, ...rest } = update[id]
       next[id] = { ...rest, apiKey: apiKey ?? this.settings[id].apiKey }
@@ -49,14 +49,14 @@ export class SettingsStore {
   }
 
   private read(): Settings {
-    let raw: Record<string, Partial<StoredProfile> | undefined> & { language?: unknown; memoryRecall?: unknown; newsWebSearch?: unknown }
+    let raw: Record<string, Partial<StoredProfile> | undefined> & { language?: unknown; memoryRecall?: unknown; maleCharacters?: unknown; newsWebSearch?: unknown }
     try {
       raw = JSON.parse(readFileSync(this.path, 'utf8'))
     } catch {
       // Missing or unreadable file: start from defaults.
       return SettingsSchema.parse({})
     }
-    const profiles: Record<string, unknown> = { language: raw.language, memoryRecall: raw.memoryRecall, newsWebSearch: raw.newsWebSearch }
+    const profiles: Record<string, unknown> = { language: raw.language, memoryRecall: raw.memoryRecall, maleCharacters: raw.maleCharacters, newsWebSearch: raw.newsWebSearch }
     for (const id of LLM_PROFILE_IDS) {
       const { apiKeyEncrypted, ...profile } = raw[id] ?? {}
       if (apiKeyEncrypted) profile.apiKey = this.decrypt(profile.apiKey ?? '')
@@ -76,7 +76,7 @@ export class SettingsStore {
   }
 
   private write(): void {
-    const stored: Record<string, StoredProfile | string | number | boolean> = { language: this.settings.language, memoryRecall: this.settings.memoryRecall, newsWebSearch: this.settings.newsWebSearch }
+    const stored: Record<string, StoredProfile | string | number | boolean> = { language: this.settings.language, memoryRecall: this.settings.memoryRecall, maleCharacters: this.settings.maleCharacters, newsWebSearch: this.settings.newsWebSearch }
     for (const id of LLM_PROFILE_IDS) {
       const profile = this.settings[id]
       const encrypt = this.cipher !== undefined && profile.apiKey.length > 0

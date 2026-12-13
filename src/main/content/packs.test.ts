@@ -5,6 +5,8 @@ import { finished } from 'node:stream/promises'
 import { ZipFile } from 'yazl'
 import { describe, expect, it } from 'vitest'
 import { packChoices, packManifest, packPreview, type PackManifest } from '../../shared/packs'
+import { cardFromManifest } from '../../shared/shareCard'
+import { ShareCardSchema } from '../../shared/community'
 import { ADDON_PREFIX } from '../../shared/editor'
 import { loadWithAddons, removeUnusedAssets, saveGroup, saveLook, saveLoveInterest, saveMajor, saveTrait } from './addons'
 import { installPack, readPackManifest, unpackFiles, writePack } from './packs'
@@ -54,6 +56,27 @@ async function install(path: string, addonDir: string, content: Parameters<typeo
 }
 
 describe('what can go in a pack', () => {
+  it('round-trips male students, story beats and ties in a community pack', async () => {
+    const dir = folder()
+    const { content } = loadWithAddons(packDir, dir)
+    const trevor = content.npcs.find((npc) => npc.id === 'trevor')!
+    const friend = { ...trevor, id: 'otto', name: 'Otto', male: { sire: true, beats: ['Start a paper.'] }, friends: ['trevor'] }
+    expect(saveLoveInterest(dir, content, friend)).toEqual([])
+    const loaded = loadWithAddons(packDir, dir)
+    expect(packChoices(loaded.content, loaded.info).characters.find((who) => who.id === 'otto')?.whole).toBeDefined()
+    const pack = packManifest(loaded.content, { ...selecting({}), people: ['otto'] }, loaded.info)
+    const path = join(folder(), 'students.zip')
+    await writePack(path, pack, onDisk(dir))
+    const manifest = await readPackManifest(path)
+    const card = ShareCardSchema.parse(cardFromManifest(manifest, { bytes: 1000, sha256: 'a'.repeat(64), gameVersion: 'test' }))
+    expect(card.characters[0]).toMatchObject({ kind: 'npc', male: { sire: true }, subject: trevor.studies!.subject })
+    const target = folder()
+    const { done } = await install(path, target, content, manifest)
+    expect(done.installed).toEqual(['otto'])
+    const saved = loadWithAddons(packDir, target).content.npcs.find((who) => who.id === 'otto')
+    expect(saved).toMatchObject({ male: friend.male, friends: ['trevor'], studies: friend.studies, schedule: friend.schedule })
+  })
+
   it('offers a player only what is their own', () => {
     const { content } = madeByPlayer()
     const faye = packChoices(content, asPlayer).characters.find((who) => who.id === 'faye')

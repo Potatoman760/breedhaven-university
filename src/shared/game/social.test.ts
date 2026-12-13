@@ -21,8 +21,10 @@ import {
   writeHappening
 } from './social'
 import { toDate } from './calendar'
+import { playableCast } from './personalise'
 
-const content = loadContentPack(join(process.cwd(), 'content', 'default'))
+// The two-person scenarios below select their cast through romance meters.
+const content = playableCast(loadContentPack(join(process.cwd(), 'content', 'default')), false)
 
 /** A game at the hour the web is looked at on its second day, in which nobody is anybody's friend or enemy yet, so that each test sets up only what it is about. */
 function fresh(seed = 1): GameState {

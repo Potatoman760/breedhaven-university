@@ -178,6 +178,15 @@ describe('abuse limits', () => {
 })
 
 describe('listing a pack', () => {
+  it('preserves both sire choices in the public card and keeps male characters in the NPC role', async () => {
+    const { signIn, publish, list } = server()
+    const token = await signIn('author')
+    const characters = [false, true].map((sire, i) => ({ id: 'man-' + i, name: 'Friend', age: 23, kind: 'npc', male: { sire } }))
+    expect((await publish(token, { card: card({ characters }) })).status).toBe(201)
+    expect((await list()).listings[0].card.characters).toMatchObject(characters)
+    expect((await publish(token, { card: card({ characters: [{ ...characters[0], kind: 'student' }] }) })).status).toBe(400)
+  })
+
   it('puts it up with its card, cover and what its maker says, for anyone to find', async () => {
     const { signIn, publish, list, call, env } = server()
     const token = await signIn('ada', 'Ada')

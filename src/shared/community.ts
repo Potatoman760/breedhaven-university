@@ -33,11 +33,12 @@ export const CardCharacterSchema = z.object({
   age: z.number().int().min(18).max(10_000),
   role: z.string().max(200).default(""),
   kind: z.enum(["student", "teacher", "outsider", "npc"]).optional(),
+  male: z.object({ sire: z.boolean() }).optional(),
   /** What she studies, or the department she teaches in. */
   subject: z.string().max(120).optional(),
   bio: z.string().max(BIO_LENGTH).default(""),
   traits: z.array(z.string().max(60)).max(30).default([]),
-});
+}).refine((who) => !who.male || who.kind === "npc");
 export type CardCharacter = z.infer<typeof CardCharacterSchema>;
 
 /** What a pack is, told without opening it. Made from the pack's own manifest, so it can't claim what the pack lacks. */

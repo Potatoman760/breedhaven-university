@@ -23,6 +23,7 @@ export type ChatMessage = z.infer<typeof ChatMessageSchema>
 
 /** A class the scene is set in. */
 export const LessonSchema = z.object({
+  courseId: z.string().optional(),
   /** The name the teacher's lines are written under: a love interest's first name when she is in the scene, the professor's name otherwise. */
   speaker: z.string(),
   /** The course, as it is spoken of: "Riddles (RID 101)". */

@@ -338,7 +338,7 @@ export function sceneCast(scene: Pick<Scene, 'loveInterestId' | 'companionIds'>)
 
 /** "Ana", "Ana and Bea", "Ana, Bea and Cy": first names, for headings and prompts. */
 export function firstNames(content: ContentPack, ids: string[]): string {
-  const names = ids.map((id) => content.loveInterests.find((li) => li.id === id)?.name.split(' ')[0] ?? id)
+  const names = ids.map((id) => (content.loveInterests.find((li) => li.id === id) ?? content.npcs.find((npc) => npc.id === id))?.name.split(' ')[0] ?? id)
   return names.length < 2 ? names.join('') : t('scene.list.last', { rest: names.slice(0, -1).join(', '), last: names.at(-1) })
 }
 

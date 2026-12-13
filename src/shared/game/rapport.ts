@@ -68,9 +68,10 @@ export function setRelation<S extends Pick<GameState, 'rapport'>>(state: S, a: s
  * up to a number of each of her own, so that no two games have the same circles.
  */
 export function assignRapport(content: ContentPack, seed: number): GameState['rapport'] {
-  const ids = content.loveInterests.map((li) => li.id)
+  const people = [...content.loveInterests, ...content.npcs.filter((npc) => npc.male)]
+  const ids = people.map((li) => li.id)
   let state: Pick<GameState, 'rapport'> = { rapport: Object.fromEntries(ids.map((id) => [id, none()])) }
-  for (const li of content.loveInterests) {
+  for (const li of people) {
     for (const other of li.friends) if (ids.includes(other)) state = setRelation(state, li.id, other, 'friends')
     for (const other of li.enemies) if (ids.includes(other)) state = setRelation(state, li.id, other, 'enemies')
   }
@@ -102,7 +103,7 @@ export function assignRapport(content: ContentPack, seed: number): GameState['ra
  * present are friends and which are enemies, so that they treat each other accordingly.
  */
 export function describeRapport(content: ContentPack, state: GameState, presentIds: string[]): string[] {
-  const first = (id: string) => content.loveInterests.find((li) => li.id === id)?.name.split(' ')[0] ?? id
+  const first = (id: string) => [...content.loveInterests, ...content.npcs].find((li) => li.id === id)?.name.split(' ')[0] ?? id
   const lines: string[] = []
   for (const [i, a] of presentIds.entries()) {
     for (const b of presentIds.slice(i + 1)) {

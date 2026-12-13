@@ -200,6 +200,9 @@ export function buildCharacterPrompt(input: PromptInput): string {
             }) + clubs
           : t('scene.prompt.outsider')
   const extras = input.extras ?? []
+  const maleRole = (who: LoveInterest) => who.male
+    ? `${who.name} is male (${who.pronouns}), ${who.male.sire ? 'a True Sire' : 'a non-sire'}${who.studies ? ', studying ' + who.studies.subject : ''}. Keep his role platonic.`
+    : ''
   // With anyone else to write for, every spoken line says whose it is.
   const byCourier = input.mode === 'courier' || input.mode === 'invite' || input.mode === 'news' || input.mode === 'note'
   const notes = courierExcerpt(content, state, li.id)
@@ -264,8 +267,7 @@ export function buildCharacterPrompt(input: PromptInput): string {
   const ctx = { state, content, loveInterestId: li.id }
   const shareable = li.ai.secrets.filter((s) => evaluateAll(s.revealWhen, ctx))
   const guarded = li.ai.secrets.filter((s) => !shareable.includes(s))
-  // An NPC keeps no memory of him: each time is the first, as far as she is told.
-  const memories = input.npc ? [] : selectMemories(state.memories[li.id] ?? [], input.memoryRecall)
+  const memories = input.npc && !li.male ? [] : selectMemories(state.memories[li.id] ?? [], input.memoryRecall)
   // What everyone knows, she included, and so an NPC too.
   const known = selectMemories(state.globalMemories, input.memoryRecall)
   const memoryLine = (m: Memory) => {
@@ -301,13 +303,19 @@ export function buildCharacterPrompt(input: PromptInput): string {
         input.mode === 'invite' && t('scene.prompt.courier.invite', { player: player.name, tool: PROPOSE })
       ]),
 
+    maleRole(li),
     isNpc && t('scene.prompt.npc', { role: input.npc?.role, player: player.name }),
 
     !byCourier &&
       extras.length > 0 &&
       section(t('scene.prompt.extras.title'), [
         t('scene.prompt.extras.intro', { player: player.name }),
+        ...extras.filter((extra) => extra.male).flatMap((extra) =>
+          cast.flatMap((who) => describeRapport(content, state, [who.id, extra.id]))),
         ...extras.flatMap((extra) => [
+          maleRole(extra),
+          extra.male && extra.bio,
+          extra.male && input.lesson && `${extra.name} is a classmate. He may ask questions or offer an example during discussion.`,
           t('scene.prompt.extras.who', { name: extra.name, role: extra.role, personality: extra.personality }).trim(),
           extra.ai.speechPattern && t('scene.prompt.extras.speaks', { first: extra.name.split(' ')[0], speech: extra.ai.speechPattern }),
           extra.ai.knowledge.length > 0 && t('scene.prompt.extras.knows', { knowledge: extra.ai.knowledge.slice(0, 3).join(' ') })
@@ -572,7 +580,7 @@ export function buildCharacterPrompt(input: PromptInput): string {
         group
           ? t('scene.prompt.appear.beginGroup', { tags: voices.map((c) => `[EXPRESSION: ${c.name.split(' ')[0]}=happy]`).join(' ') })
           : t('scene.prompt.appear.begin', { tag: '[EXPRESSION: happy]' }),
-        t('scene.prompt.appear.faces', { faces: EXPRESSIONS.join(', '), group }),
+        t('scene.prompt.appear.faces', { faces: EXPRESSIONS.filter((face) => !li.male || face !== 'aroused').join(', '), group }),
         ...(group
           ? [
               t('scene.prompt.appear.outfitGroup', { tag: '[OUTFIT: Name=id]' }),

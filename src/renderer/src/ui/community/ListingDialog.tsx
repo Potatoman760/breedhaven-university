@@ -136,7 +136,7 @@ export function ListingDialog({ listing, me, reasons, onTag, onChanged, onEdit, 
           {card.characters.map((who) => (
             <section key={who.id} className="listing-character">
               <strong>
-                {who.name}, {who.age}
+                {who.name}, {who.age}{who.male && (who.male.sire ? ' - Male (True Sire)' : ' - Male (non-sire)')}
               </strong>
               {[who.role, who.subject].filter(Boolean).length > 0 && <span className="hint">{[who.role, who.subject].filter(Boolean).join(' · ')}</span>}
               {who.bio && <p>{who.bio}</p>}

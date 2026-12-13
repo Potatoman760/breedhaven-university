@@ -45,7 +45,7 @@ export function CoursesView({ content, state, onEnrol, toured, onToured, onCance
   const date = toDate(content.calendar, state.time)
   const focus = state.courses.find((c) => c.id === focusId)
   const focusCheck = focus && canEnrol(content, state, selected, focus.id)
-  const classmates = content.loveInterests.filter((li) => focus?.studentIds.includes(li.id))
+  const classmates = [...content.loveInterests, ...content.npcs].filter((li) => focus?.studentIds.includes(li.id))
   const teacher = content.loveInterests.find((li) => li.id === focus?.teacherId)
 
   // Asking for his courses to be chosen for him: what he typed, whether it is being worked out, and what came back.

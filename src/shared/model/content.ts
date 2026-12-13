@@ -303,7 +303,7 @@ function checkReferences(pack: ContentPack): string[] {
     need(outfits, li.defaultOutfitId, where, 'outfit')
     idSet(li.animations, `${where}.animations`)
     for (const id of [...li.friends, ...li.enemies]) {
-      if (id === li.id || !pack.loveInterests.some((other) => other.id === id)) issues.push(t('game.content.notAnother', { where, id }))
+      if (id === li.id || !pack.loveInterests.some((other) => other.id === id) && !pack.npcs.some((other) => other.male && other.id === id)) issues.push(t('game.content.notAnother', { where, id }))
     }
     if (li.kind === 'student' && !li.studies) issues.push(t('game.content.studentNeeds', { where, field: 'studies' }))
     if (li.kind === 'teacher' && !li.teaching) issues.push(t('game.content.teacherNeeds', { where, field: 'teaching' }))
@@ -322,6 +322,10 @@ function checkReferences(pack: ContentPack): string[] {
   for (const npc of pack.npcs) {
     const where = `npcs.${npc.id}`
     if (loveInterests.has(npc.id)) issues.push(t('game.content.npcClash', { where }))
+    if (npc.male) for (const id of [...npc.friends, ...npc.enemies]) {
+      if (id === npc.id || ![...pack.loveInterests, ...pack.npcs.filter((other) => other.male)].some((other) => other.id === id))
+        issues.push(t('game.content.notAnother', { where, id }))
+    }
     const outfits = idSet(npc.outfits, `${where}.outfits`)
     need(outfits, npc.defaultOutfitId, where, 'outfit')
     for (const s of npc.schedule) {

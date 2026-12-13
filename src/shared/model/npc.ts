@@ -14,5 +14,5 @@ export function pronounWords(pronouns: string | undefined): { subject: string; o
  * She is a character like any other, of the kind `npc`: there are no meters, gifts or
  * arrangements with her, and she is found only where her work has her.
  */
-export const NpcSchema = LoveInterestSchema.extend({ kind: z.literal('npc').default('npc') })
+export const NpcSchema = LoveInterestSchema.safeExtend({ kind: z.literal('npc').default('npc') })
 export type Npc = z.infer<typeof NpcSchema>

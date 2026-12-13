@@ -1,3 +1,5 @@
+import { playableCast } from '../../shared/game/personalise'
+import { withRecurringCast } from '../../shared/game/state'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   acceptBond,
@@ -185,6 +187,7 @@ import {
   sceneCast,
   firstNames,
   sceneOutcome,
+  sceneExtras,
   talkToNpc,
   withNpc,
   inMasks,
@@ -279,7 +282,15 @@ function wasConfirmedOfAge(): boolean {
 }
 
 export function App() {
-  const [content, setContent] = useState<ContentPack | null>(null)
+  const [written, setContent] = useState<ContentPack | null>(null)
+  const [men, setMen] = useState<boolean>()
+  useEffect(() => {
+    void window.api.getSettings().then((view) => setMen(view.maleCharacters), (error) => setError(String(error)))
+    const change = (event: Event) => setMen((event as CustomEvent<boolean>).detail)
+    window.addEventListener('maleCharacters', change)
+    return () => window.removeEventListener('maleCharacters', change)
+  }, [])
+  const content = written && men !== undefined ? playableCast(written, men) : null
   const [error, setError] = useState<string | null>(null)
 
   useEffect(() => {
@@ -324,7 +335,7 @@ export function App() {
   if (editing)
     return (
       <Suspense fallback={null}>
-        <ContentEditor content={content} onContent={setContent} onClose={() => setEditing(false)} />
+        <ContentEditor content={written!} onContent={setContent} onClose={() => setEditing(false)} />
       </Suspense>
     )
   if (!session) return <TitleScreen content={content} onStart={start} onEdit={() => setEditing(true)} />
@@ -372,6 +383,10 @@ function Game({ content: written, initial, onLoad, onExit }: GameProps) {
   // The content as this game reads it: the player's name wherever the content wrote the token, and the house he has been let in it or out of it.
   const content = useMemo(() => withHousing(withCanon(withSkinTone(personalise(written, state.player.name), state.player.skinTone), state), state), [written, state.player.name, state.player.skinTone, state.canonChanges, state.housing])
   const [scene, setScene] = useState<Scene | null>(initial.scene)
+  useEffect(() => {
+    setState((current) => withRecurringCast(current, written))
+    setScene((current) => current?.npc && !written.npcs.some((npc) => npc.id === current.loveInterestId) ? null : current)
+  }, [written])
   // The catch phrase of the latest reply, waiting for its line to be on screen.
   const [phrase, setPhrase] = useState<{ file: string; line: string } | undefined>(undefined)
   const phraseHeard = useCallback(() => setPhrase(undefined), [])
@@ -668,7 +683,7 @@ function Game({ content: written, initial, onLoad, onExit }: GameProps) {
   useEffect(() => {
     if (tellingHappening.current || over) return
     const { weatherSeed } = state
-    const next = pendingHappenings(state).find((one) => !triedHappenings.current.has(`${weatherSeed}:${one.id}`))
+    const next = pendingHappenings(state).find((one) => one.ids.every((id) => [...content.loveInterests, ...content.npcs].some((who) => who.id === id)) && !triedHappenings.current.has(`${weatherSeed}:${one.id}`))
     if (!next) return
     triedHappenings.current.add(`${weatherSeed}:${next.id}`)
     tellingHappening.current = true
@@ -696,7 +711,7 @@ function Game({ content: written, initial, onLoad, onExit }: GameProps) {
         tellingHappening.current = false
         setHappeningsDone((count) => count + 1)
       })
-  }, [state.happenings, state.weatherSeed, over, happeningsDone])
+  }, [state.happenings, state.weatherSeed, over, happeningsDone, written])
   // The day's story is written and drawn in the background, once each time the game is run: one that fails waits for
   // the next run, or gives way to the next day's. It runs with no picture where ComfyUI is not set up.
   const writingNews = useRef(false)
@@ -845,7 +860,8 @@ function Game({ content: written, initial, onLoad, onExit }: GameProps) {
   // knows what they are to each other.
   useEffect(() => {
     if (!scene || scene.npc) return
-    const ids = sceneCast(scene)
+    const visitors = sceneExtras(content, state, scene).filter((npc) => npc.male)
+    const ids = [...sceneCast(scene), ...visitors.map((npc) => npc.id)]
     if (ids.length > 1) setState((current) => noteTogether(current, ids))
   }, [scene?.loveInterestId, scene?.companionIds.join(',')])
 
@@ -1346,6 +1362,7 @@ function Game({ content: written, initial, onLoad, onExit }: GameProps) {
       messages: [],
       // The lecture is given by whoever teaches the course: under her own name if she is sitting in the scene, the professor's otherwise.
       lesson: {
+        courseId: course.id,
         speaker: (teacher && [leadId, ...companionIds].includes(teacher.id) ? teacher.name.split(' ')[0] : undefined) ?? course.professor,
         course: `${course.title} (${course.number})`,
         about: course.description,

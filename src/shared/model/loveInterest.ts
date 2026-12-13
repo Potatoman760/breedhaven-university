@@ -517,6 +517,12 @@ export const LoveInterestSchema = z.object({
    * not a love interest at all. Left out, it is read off `studies` and `teaching`.
    */
   kind: z.enum(LOVE_INTEREST_KINDS).optional(),
+  /** A recurring male NPC. Each conversation can advance one authored story beat. */
+  male: z.object({
+    sire: z.boolean(),
+    known: z.boolean().optional(),
+    beats: z.array(z.string().trim().min(1).max(1500)).max(50).default([]),
+  }).optional(),
   /** What she does in a party that goes below. Without one she does not come. */
   partyRole: RoleSchema.optional(),
   /** What only she can do below, once a run, once she is his lover: an action as her role's are. */
@@ -567,7 +573,12 @@ export const LoveInterestSchema = z.object({
   /** She takes something against the Bloom when the game begins, as most women do. She may stop, in a scene, when she chooses to. */
   birthControl: z.boolean().default(true),
   ai: LoveInterestAiSchema.prefault({}),
-});
+}).refine((who) => !who.male || (
+  who.kind === "npc" && !who.startsAt && !who.teaching &&
+  !who.animations.length && !Object.values(who.tonedAnimations).some((poses) => poses.length) &&
+  !who.babyPicture && !Object.keys(who.birthPictures).length &&
+  who.outfits.every((o) => !o.pregnant && !o.babyTone && !o.id.startsWith("nude") && !o.sprites.aroused)
+), "Male characters use the NPC role and ordinary outfits only.");
 export type LoveInterest = z.infer<typeof LoveInterestSchema>;
 
 /** A student's year as an American university says it: "sophomore", or "graduate student" from the fifth on. */

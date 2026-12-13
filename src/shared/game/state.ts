@@ -1,6 +1,6 @@
 import { ExpeditionStateSchema, HousingStateSchema, type ContentPack, type GameState, type SkinTone } from '../model'
-import { startingCourses } from './catalogue'
-import { assignRapport } from './rapport'
+import { startingCourses, withMaleStudents } from './catalogue'
+import { assignRapport, setRelation } from './rapport'
 
 export function createInitialState(
   content: ContentPack,
@@ -15,7 +15,7 @@ export function createInitialState(
 ): GameState {
   const { player, locationId } = content.newGame
   // Those he knows already: met, and able to be messaged, from the first day.
-  const known = content.loveInterests.filter((li) => li.startsAt).map((li) => li.id)
+  const known = [...content.loveInterests.filter((li) => li.startsAt), ...content.npcs.filter((npc) => npc.male?.known)].map((li) => li.id)
   return {
     time: 0,
     weatherSeed,
@@ -91,5 +91,22 @@ export function createInitialState(
  * added in the character editor since the game was started.
  */
 export function reconcileState(state: GameState, content: ContentPack): GameState {
-  return { ...state, relationships: { ...createInitialState(content).relationships, ...state.relationships } }
+  const active = withRecurringCast(state, content)
+  return { ...active, relationships: { ...createInitialState(content).relationships, ...state.relationships } }
+}
+
+export function withRecurringCast(state: GameState, content: ContentPack): GameState {
+  let next = { ...state, courses: withMaleStudents(content, state.courses) }
+  const people = [...content.loveInterests, ...content.npcs.filter((npc) => npc.male)]
+  for (const npc of content.npcs) {
+    if (!npc.male) continue
+    if (npc.male.known && !next.met.includes(npc.id)) next = { ...next, met: [...next.met, npc.id], contacts: [...new Set([...next.contacts, npc.id])] }
+    if (state.rapport[npc.id]) continue
+    if (!next.rapport[npc.id]) next = { ...next, rapport: { ...next.rapport, [npc.id]: { friends: [], enemies: [], lovers: [] } } }
+    for (const other of people) {
+      if (npc.friends.includes(other.id) || other.friends.includes(npc.id)) next = setRelation(next, npc.id, other.id, 'friends')
+      if (npc.enemies.includes(other.id) || other.enemies.includes(npc.id)) next = setRelation(next, npc.id, other.id, 'enemies')
+    }
+  }
+  return next
 }

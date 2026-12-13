@@ -18,7 +18,7 @@ import { GAME_OUTFITS, gameOutfit } from '../../../../shared/game/gameOutfits'
 import { babyTonesOf } from '../../../../shared/game/skin'
 
 /** What the sprite editor needs of a character: a love interest and an NPC both have it. */
-type SpriteOwner = Pick<LoveInterest, 'id' | 'name' | 'pronouns' | 'appearance' | 'outfits' | 'defaultOutfitId' | 'faceY' | 'stageHeight' | 'animations' | 'tonedAnimations' | 'imageSeed' | 'birthPictures' | 'walkSprite' | 'room' | 'skinTone' | 'ownBabyTone' | 'babyTint'>
+type SpriteOwner = Pick<LoveInterest, 'male' | 'id' | 'name' | 'pronouns' | 'appearance' | 'outfits' | 'defaultOutfitId' | 'faceY' | 'stageHeight' | 'animations' | 'tonedAnimations' | 'imageSeed' | 'birthPictures' | 'walkSprite' | 'room' | 'skinTone' | 'ownBabyTone' | 'babyTint'>
 
 interface Props {
   draft: SpriteOwner
@@ -86,7 +86,7 @@ function PercentBox({ value, min, max, onChange }: { value: number; min: number;
 export function SpritesTab({ draft, set, plain, eventOutfits = [], looks = NO_LOOKS }: Props) {
   const [notice, setNotice] = useState('')
   // Every face an outfit has a slot for, and every sex-act the NSFW section has: the standard ones and those added.
-  const faces = facesOf(looks)
+  const faces = facesOf(looks).filter((face) => !draft.male || face !== 'aroused')
   const slots = posesOf(looks)
   const drawsFace = (face: string) => looks.expressions.find((one) => one.id === face)?.draws
   // The art tool open on her walking profile, and that picture shown large.
@@ -259,7 +259,7 @@ export function SpritesTab({ draft, set, plain, eventOutfits = [], looks = NO_LO
   const eventIds = new Set(eventOutfits.map((one) => one.id))
   const isEventOutfit = (outfit: Outfit): boolean => {
     const own = outfit.pregnant && outfit.inherits ? draft.outfits.find((o) => o.id === outfit.inherits) : outfit
-    return !plain && own !== undefined && eventIds.has(own.id) && !isStandardOutfit(own.id) && own.id !== draft.defaultOutfitId && own.day !== true
+    return !draft.male && !plain && own !== undefined && eventIds.has(own.id) && !isStandardOutfit(own.id) && own.id !== draft.defaultOutfitId && own.day !== true
   }
   const eventOwn = draft.outfits.flatMap((outfit, index) => (!outfit.babyTone && isEventOutfit(outfit) ? [{ outfit, index }] : []))
   // Those the game has, made ready to draw, that she has not yet.
@@ -405,8 +405,8 @@ export function SpritesTab({ draft, set, plain, eventOutfits = [], looks = NO_LO
       ...sprites.filter((job) => !(job.kind === 'sprite' && job.face === 'neutral' && job.outfitId === who.defaultOutfitId)),
       ...(plain || who.walkSprite ? [] : [{ kind: 'walk' as const }]),
       ...(who.room && who.room.description.trim() !== '' && !who.room.images?.day ? [{ kind: 'room' as const }] : []),
-      ...(plain ? [] : babyTonesOf(who).filter((tone) => !who.birthPictures[tone]).map((tone): AllJob => ({ kind: 'birth', tone }))),
-      ...(plain
+      ...(plain || who.male ? [] : babyTonesOf(who).filter((tone) => !who.birthPictures[tone]).map((tone): AllJob => ({ kind: 'birth', tone }))),
+      ...(plain || who.male
         ? []
         : SKIN_TONES.flatMap((tone) =>
             // The man is drawn in each tone; a pose he is not in is the same for every tone, and is drawn once.
@@ -620,7 +620,7 @@ export function SpritesTab({ draft, set, plain, eventOutfits = [], looks = NO_LO
             )}
           </label>
           {/* A pregnant outfit is the pregnant form of its parent. The two standard ones are fixed; any other can be made one. */}
-          {!plain && (
+          {!plain && !draft.male && (
             <label className="inline">
               <input
                 type="checkbox"
@@ -848,7 +848,7 @@ export function SpritesTab({ draft, set, plain, eventOutfits = [], looks = NO_LO
         <Button
           variant="primary"
           disabled={!ready || batch !== null || draft.appearance.trim() === ''}
-          title={t('editor.sprites.generateAllTitle')}
+          title={draft.male ? t('editor.sprites.generateAll') : t('editor.sprites.generateAllTitle')}
           onClick={() => void generateAll()}
         >
           {t('editor.sprites.generateAll')}
@@ -941,7 +941,7 @@ export function SpritesTab({ draft, set, plain, eventOutfits = [], looks = NO_LO
       </Group>
 
       {/* What the game's events, trips and story beats put her in: kept out of the way, folded, under her own. */}
-      {!plain && (eventOwn.length > 0 || addable.length > 0) && (
+      {!plain && !draft.male && (eventOwn.length > 0 || addable.length > 0) && (
         <details className="editor-group event-outfits">
           <summary>
             <h2>{t('editor.sprites.eventOutfits', { count: eventOwn.length })}</h2>
@@ -959,6 +959,7 @@ export function SpritesTab({ draft, set, plain, eventOutfits = [], looks = NO_LO
         </details>
       )}
 
+      {!draft.male && <>
       {/* The sex-acts are drawn once for each tone of the man in them: the player's is shown, or the light one where his has none. */}
       <div className="tabs" role="tablist" aria-label={t('editor.sprites.manTone')}>
         {SKIN_TONES.map((one) => (
@@ -1025,6 +1026,7 @@ export function SpritesTab({ draft, set, plain, eventOutfits = [], looks = NO_LO
         </Group>
       )}
 
+      </>}
       {!plain && (
         <Group title={t('editor.sprites.walking')} hint={t('editor.sprites.walkingHint')}>
           {walking && <ArtTool target={{ kind: 'walk', who: draft, onUse: (walkSprite) => set({ walkSprite }) }} onClose={() => setWalking(false)} />}

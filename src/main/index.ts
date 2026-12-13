@@ -1,3 +1,4 @@
+import { playableCast } from '../shared/game/personalise'
 import { app, BrowserWindow, dialog, ipcMain, Menu, protocol, safeStorage, session, shell, type MenuItemConstructorOptions } from 'electron'
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, extname, join, resolve, sep } from 'node:path'
@@ -276,7 +277,7 @@ function registerIpc(
   })
   /** The content as the game with this state reads it: the player's name filled in wherever the content wrote the token. */
   // And with the house he has been let in it or out of it, as his game has it.
-  const readBy = (state: Pick<GameState, 'player' | 'housing' | 'canonChanges'>): ContentPack => withHousing(withCanon(withSkinTone(personalise(content, state.player.name), state.player.skinTone), state), state)
+  const readBy = (state: Pick<GameState, 'player' | 'housing' | 'canonChanges'>): ContentPack => withHousing(withCanon(withSkinTone(personalise(playableCast(content, settings.get().maleCharacters), state.player.name), state.player.skinTone), state), state)
   const baseTraitIds = () => Object.keys(info.traits).filter((id) => info.traits[id] !== 'addon')
 
   ipcMain.handle(IPC.getContent, () => content)
@@ -1241,9 +1242,9 @@ function registerIpc(
         return undefined
       }
     })()
-    // Every love interest in the scene keeps her own memory of it, written from her side. An NPC keeps none: nothing is asked of the LLM for one.
+    // Recurring NPCs remember conversations without earning romance meters.
     const written = await Promise.all(
-      (request.scene.npc ? [] : sceneWitnesses(request.scene)).map(async (forId): Promise<[string, Summary]> => {
+      (request.scene.npc && !npcOf(content, request.scene.loveInterestId)?.male ? [] : sceneWitnesses(request.scene)).map(async (forId): Promise<[string, Summary]> => {
         const input = { content: request.scene.npc ? withNpc(content, request.scene.loveInterestId) : inMasks(content, request.scene, false), ...request, forId }
         try {
           const { system, user } = buildSummaryPrompt(input)

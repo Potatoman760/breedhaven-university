@@ -244,12 +244,21 @@ export function installPack(addonDir: string, content: ContentPack, manifest: Pa
   }
 
   const everyone: LoveInterest[] = [...content.loveInterests, ...content.npcs]
-  const here = (id: string) => content.loveInterests.some((one) => one.id === id)
+  const here = (id: string) => now.loveInterests.some((one) => one.id === id) || now.npcs.some((one) => one.male && one.id === id)
   for (const person of manifest.people) {
     save(person.id, person.name, (copy) => {
       const { friends, enemies, ...rest } = withPersonPaths(person, copy)
       return { ...rest, friends: friends.filter(here), enemies: enemies.filter(here) }
     })
+  }
+  // Both ends of a friendship may be new. Restore forward references only after both characters installed.
+  for (const person of manifest.people) {
+    if (!installed.includes(person.id)) continue
+    const saved = [...now.loveInterests, ...now.npcs].find((one) => one.id === person.id)!
+    const friends = person.friends.filter(here)
+    const enemies = person.enemies.filter(here)
+    if (friends.length === saved.friends.length && enemies.length === saved.enemies.length) continue
+    notes.push(...saveLoveInterest(addonDir, now, { ...saved, friends, enemies }))
   }
   for (const packed of manifest.characters) {
     const who = everyone.find((one) => one.id === packed.id)

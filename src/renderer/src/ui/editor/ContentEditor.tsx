@@ -221,7 +221,7 @@ function LoveInterestEditor({
   const [info, setInfo] = useState<EditorInfo | null>(null);
   const [search, setSearch] = useState("");
   // Which kind of character the list is narrowed to: all of them, to begin with.
-  const [kindShown, setKindShown] = useState<LoveInterestKind | "all">("all");
+  const [kindShown, setKindShown] = useState<LoveInterestKind | "male" | "all">("all");
   const [tab, setTab] = useState<Tab>("Profile");
   // The character being edited, and how it stood when it was opened. `original` is null for a new one.
   // Love interests first, then the NPCs: one list, told apart by their kind.
@@ -345,7 +345,7 @@ function LoveInterestEditor({
   const shown = everyone.filter(
     (li) =>
       li.name.toLowerCase().includes(search.trim().toLowerCase()) &&
-      (kindShown === "all" || kindOf(li) === kindShown),
+      (kindShown === "all" || (li.male ? "male" : kindOf(li)) === kindShown),
   );
   const stages = content.relationships.stages;
   const roomPlace = content.locations.find(
@@ -368,13 +368,14 @@ function LoveInterestEditor({
         {/* Narrows the list to one kind of character. Each is counted, so it is plain how many there are of it. */}
         <select
           value={kindShown}
-          onChange={(e) => setKindShown(e.target.value as LoveInterestKind | "all")}
+          onChange={(e) => setKindShown(e.target.value as LoveInterestKind | "male" | "all")}
           aria-label={t("editor.characters.filter")}
         >
           <option value="all">{t("editor.characters.allTypes", { count: everyone.length })}</option>
+          <option value="male">Male characters ({everyone.filter((li) => li.male).length})</option>
           {KIND_FILTERS.map(({ kind, label }) => (
             <option key={kind} value={kind}>
-              {t("editor.characters.kindOption", { label: t(label), count: everyone.filter((li) => kindOf(li) === kind).length })}
+              {t("editor.characters.kindOption", { label: t(label), count: everyone.filter((li) => !li.male && kindOf(li) === kind).length })}
             </option>
           ))}
         </select>
@@ -501,13 +502,23 @@ function LoveInterestEditor({
               <label>
                 {t("editor.characters.kind")}
                 <select
-                  value={kind}
+                  value={draft.male ? "male" : kind}
                   onChange={(e) => {
+                    if (e.target.value === "male") {
+                      const outfits = draft.outfits.filter((o) => !o.pregnant && !o.babyTone && !o.id.startsWith("nude"))
+                        .map((o) => ({ ...o, sprites: Object.fromEntries(Object.entries(o.sprites).filter(([face]) => face !== "aroused")) }));
+                      if (!outfits.length) outfits.push({ ...STANDARD_OUTFITS[0], sprites: {} });
+                      set({ kind: "npc", male: { sire: false, beats: [] }, pronouns: "he/him", outfits,
+                        defaultOutfitId: outfits.find((o) => o.id === draft.defaultOutfitId)?.id ?? outfits[0].id,
+                        teaching: undefined, startsAt: undefined, animations: [], tonedAnimations: {}, birthPictures: {},
+                        babyPicture: undefined, birthControl: false, room: undefined });
+                      return;
+                    }
                     const next = e.target
                       .value as (typeof LOVE_INTEREST_KINDS)[number];
                     // Each kind keeps only what belongs to it.
                     set({
-                      kind: next,
+                      kind: next, male: undefined,
                       studies:
                         next === "student"
                           ? (draft.studies ?? firstSubject(content, false))
@@ -532,12 +543,25 @@ function LoveInterestEditor({
                   <option value="outsider">
                     {t("editor.characters.kindOutsider")}
                   </option>
+                  <option value="male">Male character</option>
                   <option value="npc">
                     {t("editor.characters.kindNpc")}
                   </option>
                 </select>
               </label>
 
+              {draft.male && (
+                <label className="inline">
+                  <input type="checkbox" checked={!!draft.male.known} onChange={(e) => set({ male: { ...draft.male!, known: e.target.checked } })} />
+                  Already knows the player
+                </label>
+              )}
+              {draft.male && (
+                <label className="inline">
+                  <input type="checkbox" checked={draft.male.sire} onChange={(e) => set({ male: { ...draft.male!, sire: e.target.checked } })} />
+                  True Sire
+                </label>
+              )}
               {isNpc && (
                 <Text
                   label={t("editor.characters.role")}
@@ -686,7 +710,7 @@ function LoveInterestEditor({
                 onChange={(appearance) => set({ appearance })}
                 rows={3}
               />
-{!isNpc && (
+{(!isNpc || draft.male) && (
                 <>
                                 <div className="row">
                 <List
@@ -715,8 +739,8 @@ function LoveInterestEditor({
                 addLabel={t("editor.characters.addFriends")}
                 label={t("editor.characters.friends")}
                 llm
-                options={content.loveInterests
-                  .filter((other) => other.id !== draft.id)
+                options={everyone
+                  .filter((other) => other.id !== draft.id && (other.kind !== "npc" || other.male))
                   .map((other) => ({ id: other.id, name: other.name.split(" ")[0] }))}
                 value={draft.friends}
                 onChange={(friends) =>
@@ -727,8 +751,8 @@ function LoveInterestEditor({
                 addLabel={t("editor.characters.addEnemies")}
                 label={t("editor.characters.enemies")}
                 llm
-                options={content.loveInterests
-                  .filter((other) => other.id !== draft.id)
+                options={everyone
+                  .filter((other) => other.id !== draft.id && (other.kind !== "npc" || other.male))
                   .map((other) => ({ id: other.id, name: other.name.split(" ")[0] }))}
                 value={draft.enemies}
                 onChange={(enemies) =>
@@ -736,6 +760,12 @@ function LoveInterestEditor({
                 }
               />
                 </>
+              )}
+              {draft.male && (
+                <label>Story beats (one per conversation, one per line)
+                  <textarea rows={5} value={draft.male.beats.join("\n")}
+                    onChange={(e) => set({ male: { ...draft.male!, beats: e.target.value ? e.target.value.split("\n") : [] } })} />
+                </label>
               )}
               {/* How she sounds and what she knows: all of it goes to the LLM. */}
               <Text
@@ -915,7 +945,7 @@ function LoveInterestEditor({
 
           {tab === "Media" && (
             <>
-              <SpritesTab draft={draft} set={set} eventOutfits={eventOutfits(content)} looks={content.looks} />
+              <SpritesTab key={draft.id + Boolean(draft.male)} draft={draft} set={set} eventOutfits={eventOutfits(content)} looks={content.looks} />
 {!isNpc && (
                 <>
                                 <Group
@@ -1077,7 +1107,13 @@ function LoveInterestEditor({
                   </Button>
                 </Group>
               )}
-              {kind === "student" && (
+              {draft.male && (
+                <label className="inline">
+                  <input type="checkbox" checked={!!draft.studies} onChange={(e) => set({ studies: e.target.checked ? firstSubject(content, false) : undefined })} />
+                  Enrolled student
+                </label>
+              )}
+              {(kind === "student" || (draft.male && draft.studies)) && (
                 <Group title={t("editor.characters.studies")} hint={t("editor.characters.studiesHint")}>
                   <div className="row">
                     <label>
