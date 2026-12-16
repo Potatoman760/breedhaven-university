@@ -533,6 +533,7 @@
   "packs.created": "已保存 {path}（{files, plural, other {# 个文件}}）。",
   "packs.createdMissing": "已保存 {path}（{files, plural, other {# 个文件}}）。另有{missing, plural, other {# 个文件}}缺失，已忽略。",
   "packs.nothingToImport": "未导入任何内容。",
+  "packs.installedAsAddon": "已作为附加内容安装，未写入游戏本体内容：使用 BREEDHAVEN_ADDONS=1 运行即可看到。",
   "packs.imported": "已导入{n, plural, other {# 项}}。",
   "packs.whole": "完整角色",
   "packs.wholeTitle": "她的全部内容，含所需的自定义特质与专业",

@@ -27,8 +27,10 @@ export function workplaceNow(content: ContentPack, state: GameState, id: string)
 export function locationOf(
   content: ContentPack,
   state: GameState,
-  li: LoveInterest
+  li: LoveInterest,
+  withHim: readonly string[] = []
 ): string | undefined {
+  if (withHim.includes(li.id)) return state.locationId
   // A plan with the player comes before everything: they are there waiting.
   const waiting = appointmentsNow(state).find((a) => attendees(a).includes(li.id))
   if (waiting) return waiting.locationId

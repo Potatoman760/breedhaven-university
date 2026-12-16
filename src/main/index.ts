@@ -19,7 +19,7 @@ import { deleteLoveInterest,
   savePlayer
 } from './content/addons'
 import { installPack, readPackManifest, unpackFiles, writePack, type PackInstall } from './content/packs'
-import { LOOK_KINDS, isSafeId, slugify, type EditorInfo, type EditorResult } from '../shared/editor'
+import { ADDON_PREFIX, LOOK_KINDS, isSafeId, slugify, type EditorInfo, type EditorResult } from '../shared/editor'
 import { PackSelectionSchema, packManifest, packPreview, type PackManifest, type PackPreview } from '../shared/packs'
 import { cardFromManifest, listable } from '../shared/shareCard'
 import { cardFace, cardPath, fileFacts, writeCard } from './community/card'
@@ -512,7 +512,8 @@ function registerIpc(
   const openPack = async (file: string): Promise<PackPreview> => {
     const manifest = await readPackManifest(file)
     pickedPack = { file, manifest }
-    return packPreview(content, manifest)
+    // Said against what it will be laid over: the user's add-ons, while the game itself is being written.
+    return packPreview(info.base ? loadWithAddons(packDir, userDir, lang.languageDir).content : content, manifest)
   }
   ipcMain.handle(IPC.editorOpenPack, async (event): Promise<{ preview?: PackPreview; error?: string } | null> => {
     const window = BrowserWindow.fromWebContents(event.sender)
@@ -534,12 +535,19 @@ function registerIpc(
     const { dir, files } = await unpackFiles(file, manifest)
     try {
       let done: PackInstall = { installed: [], majors: [], groups: [], notes: [] }
+      // Someone else's pack is never written into the game's own content, even while the game is being written: it goes
+      // to the user's add-ons, checked against the game as it is played with them, and shows under BREEDHAVEN_ADDONS=1.
+      const target = info.base
+        ? { dir: userDir, prefix: ADDON_PREFIX, over: () => loadWithAddons(packDir, userDir, lang.languageDir).content }
+        : { dir: info.addonDir, prefix: info.assetPrefix, over: () => content }
       const result = change(() => {
-        done = installPack(info.addonDir, content, manifest, files, info.assetPrefix)
+        done = installPack(target.dir, target.over(), manifest, files, target.prefix)
+        if (info.base) done.notes.push(t('editor.packs.installedAsAddon'))
         return []
       })
       // What a pack's pictures took the place of is not hers any more.
-      for (const who of [...content.loveInterests, ...content.npcs]) if (done.installed.includes(who.id)) removeUnusedAssets(info.addonDir, who, info.assetPrefix)
+      const after = target.over()
+      for (const who of [...after.loveInterests, ...after.npcs]) if (done.installed.includes(who.id)) removeUnusedAssets(target.dir, who, target.prefix)
       return { ...result, ...done }
     } finally {
       rmSync(dir, { recursive: true, force: true })

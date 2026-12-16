@@ -533,6 +533,7 @@
   "packs.created": "Saved {path} ({files, plural, one {# file} other {# files}}).",
   "packs.createdMissing": "Saved {path} ({files, plural, one {# file} other {# files}}). {missing, plural, one {# file was} other {# files were}} missing and left out.",
   "packs.nothingToImport": "Nothing was imported.",
+  "packs.installedAsAddon": "Installed as an add-on, not into the game's content: run with BREEDHAVEN_ADDONS=1 to see it.",
   "packs.imported": "Imported {n, plural, one {# item} other {# items}}.",
   "packs.whole": "Whole character",
   "packs.wholeTitle": "Everything of hers, with the custom traits and majors she needs",

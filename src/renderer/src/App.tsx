@@ -2059,7 +2059,7 @@ function Game({ content: written, initial, onLoad, onExit }: GameProps) {
       )}
 
       {panel?.kind === 'courier' && (
-        <PhonePanel content={withStrangers(content, scene)} state={state} feedError={feedError && feedError.seed === state.weatherSeed && feedError.day === toDate(content.calendar, state.time).dayIndex ? feedError.message : undefined} onRetryFeed={retryFeed} onChange={applyUpdate} onClose={close} initialId={panel.id} initialChat={panel.chat} app={panel.app} onGoToInvite={scene || summary ? undefined : goToInvite} canAct={!scene && !summary} />
+        <PhonePanel withHim={scene ? sceneCast(scene) : undefined} content={withStrangers(content, scene)} state={state} feedError={feedError && feedError.seed === state.weatherSeed && feedError.day === toDate(content.calendar, state.time).dayIndex ? feedError.message : undefined} onRetryFeed={retryFeed} onChange={applyUpdate} onClose={close} initialId={panel.id} initialChat={panel.chat} app={panel.app} onGoToInvite={scene || summary ? undefined : goToInvite} canAct={!scene && !summary} />
       )}
       <div className="toasts">
       {!scene && notice && (

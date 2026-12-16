@@ -11,6 +11,17 @@ const start = (): GameState => createInitialState(content)
 const names = (list: { id: string }[]) => list.map((li) => li.id)
 
 describe('tracking love interests', () => {
+  it('shows both guests at Spell and Sip until the scene ends', () => {
+    const state = { ...start(), locationId: 'spell-and-sip' }
+    const cast = ['isolde', 'caelwen']
+    for (const id of cast) {
+      const guest = { ...content.loveInterests[0], id }
+      expect(locationOf(content, state, guest, cast)).toBe('spell-and-sip')
+      expect(locationOf(content, state, guest)).toBe('shop')
+    }
+    expect(locationOf(content, state, content.loveInterests[0], cast)).toBe('shop')
+  })
+
   it('places them by their schedule', () => {
     expect(names(loveInterestsAt(content, start(), 'shop'))).toEqual(['ana'])
     expect(names(loveInterestsAt(content, start(), 'home'))).toEqual([])

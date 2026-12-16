@@ -119,6 +119,7 @@ import { EmojiPicker } from './EmojiPicker'
 import { t, weekdayName, type MessageKey } from '../../../shared/i18n'
 
 interface Props {
+  withHim?: string[]
   content: ContentPack
   state: GameState
   /** Applied to the newest state, since a reply can arrive after other things have changed. */
@@ -171,12 +172,13 @@ function messageable(content: ContentPack): LoveInterest[] {
 }
 
 /** Where she is right now, with a dot that is lit when she can be found. */
-function Presence({ content, state, li }: { content: ContentPack; state: GameState; li: LoveInterest }) {
-  const where = content.locations.find((l) => l.id === locationOf(content, state, li))
+function Presence({ withHim, content, state, li }: { withHim: string[]; content: ContentPack; state: GameState; li: LoveInterest }) {
+  const locationId = locationOf(content, state, li, withHim)
+  const where = content.locations.find((l) => l.id === locationId)
   return (
     <span className={where ? 'presence' : 'presence away'}>
       <i />
-      {where ? t(inClass(content, state, li) ? 'panels.phone.inClassAt' : 'panels.phone.at', { place: where.name }) : t('panels.phone.whereaboutsUnknown')}
+      {where ? t(!withHim.includes(li.id) && inClass(content, state, li) ? 'panels.phone.inClassAt' : 'panels.phone.at', { place: where.name }) : t('panels.phone.whereaboutsUnknown')}
     </span>
   )
 }
@@ -191,7 +193,7 @@ function PlayerFace({ content, state, size }: { content: ContentPack; state: Gam
  * The player's phone: his Bloomr DMs for messages, Friends to keep track of everyone he is
  * getting to know, the Bloomr feed for what they post, and Jobs for work.
  */
-export function PhonePanel({ content, state, onChange, onClose, initialId, initialChat, app: shown, onGoToInvite, canAct = true, feedError, onRetryFeed }: Props) {
+export function PhonePanel({ withHim = [], content, state, onChange, onClose, initialId, initialChat, app: shown, onGoToInvite, canAct = true, feedError, onRetryFeed }: Props) {
   // Everyone who can be in his DMs: the love interests, and any NPC he has worked for.
   const people = messageable(content)
   const [app, setApp] = useState<App>(shown ?? (initialId === undefined ? 'chats' : 'friends'))
@@ -289,8 +291,8 @@ export function PhonePanel({ content, state, onChange, onClose, initialId, initi
         </header>
 
         <div className={`phone-screen ${app}`}>
-          {app === 'chats' && <Chats content={content} state={state} onChange={onChange} selectedId={chatId} onSelect={setChatId} onGoToInvite={onGoToInvite} canAct={canAct} />}
-          {app === 'friends' && <Friends content={content} state={state} selectedId={friendId} onSelect={setFriendId} onMessage={message} canMessage={canMessage} onChange={onChange} />}
+          {app === 'chats' && <Chats withHim={withHim} content={content} state={state} onChange={onChange} selectedId={chatId} onSelect={setChatId} onGoToInvite={onGoToInvite} canAct={canAct} />}
+          {app === 'friends' && <Friends withHim={withHim} content={content} state={state} selectedId={friendId} onSelect={setFriendId} onMessage={message} canMessage={canMessage} onChange={onChange} />}
           {app === 'updates' && <Updates content={content} state={state} onChange={onChange} onMessage={message} canMessage={canMessage} error={feedError} onRetry={onRetryFeed} />}
           {app === 'jobs' && <Jobs content={content} state={state} onChange={onChange} onMessage={message} />}
           {app === 'societies' && <Societies content={content} state={state} onChange={onChange} />}
@@ -307,6 +309,7 @@ export function PhonePanel({ content, state, onChange, onClose, initialId, initi
 }
 
 interface ChatsProps {
+  withHim: string[]
   content: ContentPack
   state: GameState
   onChange: (update: (state: GameState) => GameState) => void
@@ -317,7 +320,7 @@ interface ChatsProps {
 }
 
 /** His Bloomr DMs: every conversation on the left, the open one on the right. */
-function Chats({ content, state, onChange, selectedId, onSelect, onGoToInvite, canAct }: ChatsProps) {
+function Chats({ withHim, content, state, onChange, selectedId, onSelect, onGoToInvite, canAct }: ChatsProps) {
   const today = toDate(content.calendar, state.time).dayIndex
   const stamp = (time: number) => {
     if (time === state.time) return t('panels.phone.now')
@@ -400,7 +403,7 @@ function Chats({ content, state, onChange, selectedId, onSelect, onGoToInvite, c
                 <strong>{selected.name}</strong>
                 <span className="handle">{handleOf(selected)}</span>
               </div>
-              <Presence content={content} state={state} li={selected} />
+              <Presence withHim={withHim} content={content} state={state} li={selected} />
             </div>
             <Thread key={selected.id} content={content} state={state} li={selected} onChange={onChange} onGoToInvite={onGoToInvite} canAct={canAct} />
           </>
@@ -838,6 +841,7 @@ function GroupThread({ content, state, chatId, onChange }: { content: ContentPac
 }
 
 interface FriendsProps {
+  withHim: string[]
   content: ContentPack
   state: GameState
   selectedId: string | undefined
@@ -848,7 +852,7 @@ interface FriendsProps {
 }
 
 /** Friends: a card for everyone the player has met, and a page on each of them behind it. */
-function Friends({ content, state, selectedId, onSelect, onMessage, canMessage, onChange }: FriendsProps) {
+function Friends({ withHim, content, state, selectedId, onSelect, onMessage, canMessage, onChange }: FriendsProps) {
   const affection = (li: LoveInterest) => state.relationships[li.id]?.affection ?? 0
   // Closest first; among equals, as the content lists them.
   const listed = [...content.loveInterests, ...content.npcs.filter((npc) => npc.male)].filter((li) => hasMet(state, li.id)).sort((a, b) => affection(b) - affection(a))
@@ -878,7 +882,7 @@ function Friends({ content, state, selectedId, onSelect, onMessage, canMessage, 
             <h1>{selected.name}</h1>
             <span className="handle">{handleOf(selected)}</span>
             <span className="caps">{describeStudies(selected)}</span>
-            <Presence content={content} state={state} li={selected} />
+            <Presence withHim={withHim} content={content} state={state} li={selected} />
           </div>
         </div>
         <About content={content} state={state} li={selected} />
@@ -912,7 +916,7 @@ function Friends({ content, state, selectedId, onSelect, onMessage, canMessage, 
                   <strong>{li.name}</strong>
                   <span className="handle">{handleOf(li)}</span>
                   <span className="caps">{describeStudies(li)}</span>
-                  <Presence content={content} state={state} li={li} />
+                  <Presence withHim={withHim} content={content} state={state} li={li} />
                 </span>
                 <span className={close ? 'chip madder' : 'chip'}>{standing}</span>
               </button>

@@ -268,7 +268,9 @@ courses, the player's start, locations, jobs, societies and ComfyUI.
   act, trait or major whose id or code is already there is left as it is. A whole character's
   friends and enemies are kept only where the game has them.
   Nothing in a zip is trusted: only files `pack.json` names are read, they have to be
-  pictures or clips, and the game names where they go.
+  pictures or clips, and the game names where they go. An imported pack always goes to the user's
+  add-on folder, never into `content/default`, even run from source where the editor otherwise
+  changes the game itself; there it shows only under `BREEDHAVEN_ADDONS=1`.
   A pack with a whole character in it gets a **share card** beside it, `<pack>.card.zip`, for
   listing it in Community: `card.json` (`ShareCardSchema` in `src/shared/community.ts`, made by
   `cardFromManifest` in `src/shared/shareCard.ts` from the pack's own manifest) and `cover.jpg`. The card
