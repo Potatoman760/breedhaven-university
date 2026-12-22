@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { backgroundPrompt, birthPrompt, framingFor, nsfwPrompt, sizeFor, spritePrompt, walkPrompt } from '../../../../shared/comfy'
 import { isSafeId, slugify } from '../../../../shared/editor'
-import { facesOf, isPregnantPose, posesOf, outfitDescription, SKIN_TONES, STANDARD_OUTFITS, type Animation, type SkinTone, type Looks, type LoveInterest, type Outfit } from '../../../../shared/model'
+import { faceDraws, facesOf, isPregnantPose, posesOf, outfitDescription, SKIN_TONES, STANDARD_OUTFITS, type Animation, type SkinTone, type Looks, type LoveInterest, type Outfit } from '../../../../shared/model'
 import { errorMessage } from '../../errors'
 import { ArtTool } from '../art/ArtTool'
 import { BatchProgress, useBatch, type BatchOutcome } from '../art/batch'
@@ -88,7 +88,7 @@ export function SpritesTab({ draft, set, plain, eventOutfits = [], looks = NO_LO
   // Every face an outfit has a slot for, and every sex-act the NSFW section has: the standard ones and those added.
   const faces = facesOf(looks).filter((face) => !draft.male || face !== 'aroused')
   const slots = posesOf(looks)
-  const drawsFace = (face: string) => looks.expressions.find((one) => one.id === face)?.draws
+  const drawsFace = (face: string) => faceDraws(looks, face)
   // The art tool open on her walking profile, and that picture shown large.
   const [walking, setWalking] = useState(false)
   const [walkViewing, setWalkViewing] = useState(false)
@@ -837,7 +837,7 @@ export function SpritesTab({ draft, set, plain, eventOutfits = [], looks = NO_LO
       )}
       {drawing && (
         <ArtTool
-          target={{ kind: 'sprite', who: draft, outfitId: drawing.outfitId, expression: drawing.expression, faces: looks.expressions, onUse: useGenerated }}
+          target={{ kind: 'sprite', who: draft, outfitId: drawing.outfitId, expression: drawing.expression, faces: looks.expressions, drawsFace, onUse: useGenerated }}
           onClose={() => setDrawing(null)}
         />
       )}

@@ -12,14 +12,14 @@ import { sceneRelicUses } from '../shared/game/relics'
 import { CONTENT_SCHEME, resolveContentPath, serveContent } from './content/assets'
 import { deleteLoveInterest,
   removeUnusedAssets,
-  deleteLook, saveLook, saveActPrompts,
+  deleteLook, saveLook, saveStandardLook,
   deleteGroup, groupAssets, saveGroup,
   deleteTrait, deleteJob, saveJob, deleteSociety, saveSociety, importAsset, loadBase, loadWithAddons, rebuildCatalogue, saveCatalogue, saveMajor, deleteMajor, saveLocation, deleteLocation, saveLoveInterest, saveTrait,
   resetPlayer,
   savePlayer
 } from './content/addons'
 import { installPack, readPackManifest, unpackFiles, writePack, type PackInstall } from './content/packs'
-import { ADDON_PREFIX, LOOK_KINDS, isSafeId, slugify, type EditorInfo, type EditorResult } from '../shared/editor'
+import { ADDON_PREFIX, LOOK_KINDS, isSafeId, lookUsers, slugify, type EditorInfo, type EditorResult } from '../shared/editor'
 import { PackSelectionSchema, packManifest, packPreview, type PackManifest, type PackPreview } from '../shared/packs'
 import { cardFromManifest, listable } from '../shared/shareCard'
 import { cardFace, cardPath, fileFacts, writeCard } from './community/card'
@@ -407,11 +407,18 @@ function registerIpc(
     change(() => deleteTrait(info.addonDir, content, baseTraitIds(), z.string().parse(raw)))
   )
   ipcMain.handle(IPC.editorSaveLook, (_event, raw: unknown) => change(() => saveLook(info.addonDir, content, raw)))
-  // Only while the game is being written: a player's game keeps the standard ones as they come.
-  ipcMain.handle(IPC.editorSaveActPrompts, (_event, raw: unknown) => change(() => (info.base ? saveActPrompts(info.addonDir, content, raw) : [t('editor.looks.standard')])))
+  // The standard faces and sex-acts as changed: the game's own while it is being written, and a player's over the game's otherwise.
+  ipcMain.handle(IPC.editorSaveStandardLook, (_event, raw: unknown) => change(() => saveStandardLook(info.addonDir, content, raw, info.base ? undefined : packDir)))
   ipcMain.handle(IPC.editorDeleteLook, (_event, raw: unknown) => {
     const { kind, id } = z.object({ kind: z.enum(LOOK_KINDS), id: z.string() }).parse(raw)
-    return change(() => deleteLook(info.addonDir, content, kind, id))
+    // Those who had a picture under it are saved without it: what of their files nothing names now goes too.
+    const { people, groups } = lookUsers(content, kind, id)
+    const result = change(() => deleteLook(info.addonDir, content, kind, id))
+    if (result.issues.length > 0) return result
+    let removed = 0
+    for (const who of [...content.loveInterests, ...content.npcs]) if (people.some((one) => one.id === who.id)) removed += removeUnusedAssets(info.addonDir, who, info.assetPrefix).length
+    for (const group of content.groups) if (groups.some((one) => one.id === group.id)) removed += removeUnusedAssets(info.addonDir, groupAssets(group), info.assetPrefix).length
+    return { ...result, removed }
   })
   ipcMain.handle(IPC.editorSaveGroup, (_event, raw: unknown) =>
     saveAndTidy(raw, () => saveGroup(info.addonDir, content, raw), (id) => {
@@ -917,10 +924,10 @@ function registerIpc(
     const showing = poser !== undefined && !npc && pregnancyStage(content, state, poser.id)?.showing === true
     const shown = (showing && pose && poser?.animations.find((a) => a.id === pregnantPoseId(pose.id) && drawn(a))) || pose
     // A moment is shown once: asked for again in the very next reply, it is not put up a second time.
-    const again = pose !== undefined && shown !== undefined && isMoment(basePoseId(pose.id), content.looks.acts) && scene.animationId === shown.id && (scene.animationOf ?? scene.loveInterestId) === poser?.id && scene.animationGroup === undefined
+    const again = pose !== undefined && shown !== undefined && isMoment(basePoseId(pose.id), content.looks.acts, content.looks.prompts) && scene.animationId === shown.id && (scene.animationOf ?? scene.loveInterestId) === poser?.id && scene.animationGroup === undefined
     // In a scene of exactly a group, the group's own picture of the act is shown in place of the one woman's, where it has one.
     const together = npc ? undefined : groupPose(content, state, scene, look.animationId, willing)
-    const againTogether = together !== undefined && isMoment(together.pose.id, content.looks.acts) && scene.animationGroup === together.group.id && scene.animationId === together.pose.id
+    const againTogether = together !== undefined && isMoment(together.pose.id, content.looks.acts, content.looks.prompts) && scene.animationGroup === together.group.id && scene.animationId === together.pose.id
     const posed =
       look.animationId === null
         ? { animationId: null }
@@ -945,9 +952,9 @@ function registerIpc(
         : [
             ...new Set([
               ...seededIds,
-              ...(pose && poser && isSeeding(basePoseId(pose.id), content.looks.acts) && willing(poser.id) ? [poser.id] : []),
+              ...(pose && poser && isSeeding(basePoseId(pose.id), content.looks.acts, content.looks.prompts) && willing(poser.id) ? [poser.id] : []),
               // The group's act shows him finishing inside the one it was named for, as hers would.
-              ...(together && isSeeding(together.pose.id, content.looks.acts) ? [poser?.id ?? scene.loveInterestId] : [])
+              ...(together && isSeeding(together.pose.id, content.looks.acts, content.looks.prompts) ? [poser?.id ?? scene.loveInterestId] : [])
             ])
           ],
       rolls,
@@ -1211,10 +1218,11 @@ function registerIpc(
 
   // Never fails: the moment plays whether or not anyone has anything to say.
   ipcMain.handle(IPC.momentLines, async (_event, raw: unknown): Promise<BanterResponse> => {
-    const { state, ids, moment, history, tripId } = MomentLinesRequestSchema.parse(raw)
+    const { state, ids, moment, history, tripId, chatId } = MomentLinesRequestSchema.parse(raw)
     const content = readBy(state)
     try {
-      const { system, user } = buildMomentPrompt(content, state, ids, moment, history, tripId)
+      const plan = chatId ? state.groupChats[chatId]?.plan : undefined
+      const { system, user } = buildMomentPrompt(content, state, ids, moment, history, tripId, plan)
       const { reply } = await completeWithFallback(settings.get(), false, { system, messages: [{ role: 'user', content: user }] })
       return { lines: parseMomentLines(reply, content, ids) }
     } catch {

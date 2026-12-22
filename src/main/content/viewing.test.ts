@@ -1,7 +1,6 @@
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import {
-  answerHousingOffer,
   attendViewing,
   buildCharacterPrompt,
   courierThread,
@@ -19,20 +18,17 @@ import {
 import { SceneSchema, type GameState } from '../../shared/model'
 import { loadContentPack } from './loader'
 
-/** Being shown the house, played through on the game's own content: yes to the offer, the hour set, the scene, the keys. */
+/** Being shown the house, played through on the game's own content: the house given, the hour set, the scene, the keys. */
 describe('the viewing of the house', () => {
   const written = loadContentPack(join(process.cwd(), 'content', 'default'))
   const housing = written.housing!
   const seen = (state: GameState) => withHousing(written, state)
   const start = createInitialState(seen(createInitialState(written)))
   const mother = written.loveInterests.find((li) => li.kind !== 'npc' && li.id !== housing.nannyId)!.id
-  // She is carrying his child and they have an arrangement: that is what the Office writes about.
-  const offered = sendHousingOffer(seen(start), { ...start, pregnancies: { [mother]: { conceivedAt: 0, dueAt: 2000 } }, bonds: [{ statusId: 'casual', memberIds: [mother], since: 0 }] })
-  const offerAt = courierThread(offered, housing.officerId).findIndex((note) => note.offer === 'housing')
-  const accepted = answerHousingOffer(seen(offered), offered, offerAt, true)
+  // She is carrying his child, with nothing agreed between them: that is enough for the Office.
+  const accepted = sendHousingOffer(seen(start), { ...start, pregnancies: { [mother]: { conceivedAt: 0, dueAt: 2000 } } })
 
-  it('is what saying yes sets in train: the house is not his yet', () => {
-    expect(offerAt).toBeGreaterThanOrEqual(0)
+  it('is what the Office giving him the house sets in train: the house is not his yet', () => {
     expect(accepted.housing.status).toBe('accepted')
     expect(isResident(seen(accepted), accepted)).toBe(false)
     expect(seen(accepted).locations.some((l) => l.id === housing.locationId)).toBe(false)
@@ -52,7 +48,13 @@ describe('the viewing of the house', () => {
     const others = dayAgenda(seen(accepted), accepted, date.dayIndex).filter((item) => item.startHour !== undefined && item.startHour < date.hour + plan.hours && date.hour < item.startHour + (item.hours ?? 1))
     expect(others).toEqual([])
     expect(dayAgenda(seen(set), set, date.dayIndex).find((item) => item.id === 'plan-house-viewing')?.title).toBe(`Viewing of ${housing.name}`)
-    expect(courierThread(set, housing.officerId).at(-1)?.text).toContain('I show every Sire his house in person')
+    // The one message tells him all of it, the house's terms and the hour, and asks nothing.
+    const told = courierThread(set, housing.officerId)
+    expect(told).toHaveLength(1)
+    expect(told[0]).toMatchObject({ offer: 'housing' })
+    expect(told[0].text).toContain('I show every Sire his house in person')
+    expect(told[0].text).toContain('the rent is $')
+    expect(told[0].text).toContain(housing.name)
     // Once is enough.
     expect(scheduleViewing(seen(set), set)).toBe(set)
   })
@@ -64,6 +66,7 @@ describe('the viewing of the house', () => {
     const again = scheduleViewing(seen(late), late)
     expect(viewingAppointment(again)!.time).toBeGreaterThan(late.time)
     expect(again.appointments.filter((one) => one.kind === 'viewing')).toHaveLength(1)
+    expect(courierThread(again, housing.officerId).at(-1)?.offer).toBeUndefined()
     expect(courierThread(again, housing.officerId).at(-1)?.text).toContain('you were not at')
     expect(again.housing.status).toBe('accepted')
   })

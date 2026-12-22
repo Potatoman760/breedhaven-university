@@ -4,13 +4,19 @@ import { PlanCompare } from './PlanCompare'
 import type { ContentPack, GameState } from '../../../shared/model'
 import { Button } from './Button'
 import { Dialog } from './Dialog'
+import { Portrait } from './Portrait'
 import { t } from '../../../shared/i18n'
 
 interface Props {
   content: ContentPack
   state: GameState
-  /** Those in the scene a plan can be made with, the scene's lead first. */
+  /** Those a plan can be made with: in a scene, those in it, the lead first; from his phone, everyone he can message. */
   withIds: string[]
+  /**
+   * From his phone: nobody is chosen to begin with, they are picked by their pictures, and no more than this many.
+   * In a scene everyone in it is, and he unticks those he leaves out.
+   */
+  pick?: number
   onSchedule: (request: ScheduleRequest) => void
   onClose: () => void
 }
@@ -22,7 +28,7 @@ const USUAL_LENGTH = 2
 const USUAL_HOUR = 18
 
 /** A plan he puts to those with him: what, where, when, for how long, and with whom of them. */
-export function ScheduleDialog({ content, state, withIds, onSchedule, onClose }: Props) {
+export function ScheduleDialog({ content, state, withIds, pick, onSchedule, onClose }: Props) {
   const days = scheduleDays(content, state)
   const [title, setTitle] = useState('')
   const [locationId, setLocationId] = useState(state.locationId)
@@ -31,13 +37,15 @@ export function ScheduleDialog({ content, state, withIds, onSchedule, onClose }:
   // Today, when the evening has not gone yet; otherwise tomorrow.
   const [day, setDay] = useState(days.find((midnight) => midnight + USUAL_HOUR > state.time) ?? days[0])
   const [hour, setHour] = useState(USUAL_HOUR)
-  const [who, setWho] = useState(withIds)
+  const [who, setWho] = useState(pick ? [] : withIds)
   const at = hourChoices.includes(hour) ? hour : (hourChoices.at(-1) ?? hour)
-  const toggle = (id: string) => setWho((now) => (now.includes(id) ? now.filter((one) => one !== id) : withIds.filter((one) => one === id || now.includes(one))))
+  const full = pick !== undefined && who.length >= pick
+  const toggle = (id: string) =>
+    setWho((now) => (now.includes(id) ? now.filter((one) => one !== id) : full ? now : withIds.filter((one) => one === id || now.includes(one))))
   const name = (id: string) => content.loveInterests.find((li) => li.id === id)?.name.split(' ')[0] ?? id
 
   return (
-    <Dialog title={t('screens.schedule.title')} onClose={onClose} narrow>
+    <Dialog title={pick !== undefined ? t('screens.schedule.planTitle') : t('screens.schedule.title')} onClose={onClose} narrow>
       <form
         className="settings-form"
         onSubmit={(event) => {
@@ -93,7 +101,19 @@ export function ScheduleDialog({ content, state, withIds, onSchedule, onClose }:
         </div>
         {/* His day and theirs beside the plan, so that he can move it himself before it is moved for him. */}
         <PlanCompare content={content} state={state} plan={{ time: day + at, hours }} id="schedule" withIds={who} />
-        {withIds.length > 1 && (
+        {pick !== undefined ? (
+          <div className="trip-who-list">
+            {withIds.flatMap((id) => content.loveInterests.find((li) => li.id === id) ?? []).map((li) => {
+              const chosen = who.includes(li.id)
+              return (
+                <button key={li.id} type="button" aria-pressed={chosen} className={chosen ? 'trip-who-row picked' : 'trip-who-row'} disabled={!chosen && full} onClick={() => toggle(li.id)}>
+                  <Portrait who={li} size={44} />
+                  <span>{name(li.id)}</span>
+                </button>
+              )
+            })}
+          </div>
+        ) : withIds.length > 1 && (
           <div className="row checks">
             {withIds.map((id) => (
               <label key={id} className="inline">
@@ -105,7 +125,7 @@ export function ScheduleDialog({ content, state, withIds, onSchedule, onClose }:
         )}
         <div className="actions">
           <Button type="submit" variant="primary" disabled={who.length === 0}>
-            {t('screens.schedule.offer')}
+            {pick !== undefined ? t('screens.schedule.send', { n: who.length, most: pick }) : t('screens.schedule.offer')}
           </Button>
         </div>
       </form>

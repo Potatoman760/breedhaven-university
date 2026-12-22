@@ -36,7 +36,7 @@ describe('the wording of the default pack', () => {
       'i'
     )
     // Kept as they are: a coffee, the programming course's queues, and music's sharps and flats.
-    const kept = /flat white|sharps or flats|Dictionaries and Queues|A queue serves|in a queue$/g
+    const kept = /flat white|sharps or flats|Dictionaries and Queues|A queue serves|in a queue$|priority queue/g
     const slips = files.flatMap((file) =>
       texts(JSON.parse(readFileSync(file, 'utf8')))
         .map((text) => text.replace(kept, ''))

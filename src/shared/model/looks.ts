@@ -39,22 +39,64 @@ export const CustomActSchema = z.object({
 })
 export type CustomAct = z.infer<typeof CustomActSchema>
 
-/** A standard sex-act's image prompts as the pack has rewritten them, over the ones in the code: any left out are the code's. */
-export const ActPromptsSchema = z.object({
+/**
+ * A standard sex-act as it is changed from the code: what the LLM is told of it, its picture prompts and its ticks. Any
+ * left out are the code's. Its id and name stay, since everything is filed and asked for under them.
+ */
+export const StandardActChangeSchema = z.object({
+  description: z.string().optional(),
   draws: z.string().optional(),
   groupDraws: z.string().optional(),
-  foursomeDraws: z.string().optional()
+  foursomeDraws: z.string().optional(),
+  moment: z.boolean().optional(),
+  seeding: z.boolean().optional(),
+  manShown: z.boolean().optional()
 })
-export type ActPrompts = z.infer<typeof ActPromptsSchema>
+export type StandardActChange = z.infer<typeof StandardActChangeSchema>
+
+/** A standard face as it is changed from the code: what the LLM is told of it, and its picture prompt. */
+export const StandardFaceChangeSchema = z.object({
+  description: z.string().optional(),
+  draws: z.string().optional()
+})
+export type StandardFaceChange = z.infer<typeof StandardFaceChangeSchema>
 
 /** The faces and sex-acts added in the editor's section for them, over the standard ones in the code. */
 export const LooksSchema = z.object({
   expressions: z.array(CustomExpressionSchema).default([]),
   acts: z.array(CustomActSchema).default([]),
-  /** The standard sex-acts' image prompts, by id, where the pack words them its own way. Written in the editor while the game is written. */
-  prompts: z.record(z.string(), ActPromptsSchema).optional()
+  /**
+   * The standard sex-acts, by id, where they are changed from the code: by the game in its own pack, and by a player
+   * in their add-ons, laid over the game's field by field. Named for what it first held, their picture prompts.
+   */
+  prompts: z.record(z.string(), StandardActChangeSchema).optional(),
+  /** The same for the standard faces. */
+  facePrompts: z.record(z.string(), StandardFaceChangeSchema).optional()
 })
 export type Looks = z.infer<typeof LooksSchema>
+
+/** What of a change says something: words that are not empty, and ticks. */
+function said<T extends Record<string, string | boolean | undefined>>(change: T): Partial<T> {
+  return Object.fromEntries(Object.entries(change).filter(([, value]) => typeof value === 'boolean' || (typeof value === 'string' && value.trim() !== ''))) as Partial<T>
+}
+
+/** Changes laid over others, by id: each field the upper one says, and the lower one's for the rest. */
+export function changesOver<T extends Record<string, string | boolean | undefined>>(lower: Record<string, T> = {}, upper: Record<string, T> = {}): Record<string, T> {
+  const merged: Record<string, T> = { ...lower }
+  for (const [id, fields] of Object.entries(upper)) merged[id] = { ...lower[id], ...said(fields) } as T
+  return merged
+}
+
+/** A face's image prompt as this pack words it: an added face's own, or a standard one's as changed. Nothing when it is the code's. */
+export function faceDraws(looks: Looks, face: string): string | undefined {
+  const own = looks.expressions.find((one) => one.id === face)?.draws || looks.facePrompts?.[face]?.draws
+  return own?.trim() ? own : undefined
+}
+
+/** What the LLM is told of a standard face, where this pack says: nothing, as the code has it, otherwise. */
+export function faceDescription(looks: Looks, face: string): string {
+  return looks.facePrompts?.[face]?.description?.trim() ?? ''
+}
 
 /** Every face an outfit has a slot for: the standard ones, then those added. */
 export function facesOf(looks: Looks): string[] {
@@ -79,12 +121,13 @@ export interface StandardPose {
  * drawn pregnant (`pregnant`).
  */
 export function posesOf(looks: Looks): { poses: StandardPose[]; pregnant: StandardPose[]; all: StandardPose[] } {
-  // A standard one as the pack words it, where it does; its pregnant form is drawn from the same words.
+  // A standard one as the pack has changed it, where it has; its pregnant form is drawn from the same words. What the
+  // LLM is told of it is `poseDescription`'s, and its ticks `isMoment`'s and `isSeeding`'s.
   const worded = <P extends StandardPose>(pose: P, id: string): P => {
     const own = looks.prompts?.[id]
     if (!own) return pose
-    const kept = Object.fromEntries(Object.entries(own).filter(([, text]) => text !== undefined && text.trim() !== ''))
-    return { ...pose, ...kept }
+    const { description: _description, moment: _moment, seeding: _seeding, ...drawn } = said(own)
+    return { ...pose, ...drawn }
   }
   const poses: StandardPose[] = [...NSFW_POSES.map((pose) => worded(pose, pose.id)), ...looks.acts]
   const pregnant: StandardPose[] = [...NSFW_PREGNANT_POSES.map((pose) => worded(pose, pose.base)), ...looks.acts.map((act) => ({ ...act, id: pregnantPoseId(act.id), name: `${act.name}, pregnant` }))]

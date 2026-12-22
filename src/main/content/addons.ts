@@ -7,8 +7,15 @@ import {
   DEFAULT_VIEW,
   LocationSchema,
   LooksSchema,
-  ActPromptsSchema,
+  StandardActChangeSchema,
+  StandardFaceChangeSchema,
+  changesOver,
+  isMoment,
+  isSeeding,
+  poseDescription,
+  EXPRESSIONS,
   NSFW_POSES,
+  posesOf,
   GroupSchema,
   CanonEventSchema,
   type CanonEvent,
@@ -16,7 +23,6 @@ import {
   CustomActSchema,
   CustomExpressionSchema,
   LoveInterestSchema,
-  pregnantPoseId,
   MAJOR_COURSES,
   MajorSchema,
   NewGameSchema,
@@ -40,7 +46,8 @@ import {
   type Major,
   type Trait
 } from '../../shared/model'
-import { ADDON_PREFIX, LOOK_KINDS, isSafeId, type ContentOrigin, type EditorInfo, type LookKind } from '../../shared/editor'
+import { FACES } from '../../shared/comfy'
+import { ADDON_PREFIX, LOOK_KINDS, isSafeId, lookUsers, withoutAct, type ContentOrigin, type EditorInfo, type LookKind } from '../../shared/editor'
 import { readPack } from './loader'
 import { t } from '../../shared/i18n'
 import { catalogueBasis, catalogueIsStale, catalogueOf, writtenCatalogue } from '../../shared/game/catalogue'
@@ -106,6 +113,18 @@ function readAddonLooks(addonDir: string, issues: string[]): Record<LookKind, un
   } catch (error) {
     issues.push(t('editor.addons.issue', { path: LOOKS_FILE, message: (error as Error).message }))
     return { expressions: [], acts: [] }
+  }
+}
+
+/** How a `looks.json` words the standard sex-acts and faces. Unreadable, or not worded so, it words nothing. */
+function readOwnPrompts(dir: string): Pick<Looks, 'prompts' | 'facePrompts'> {
+  const path = join(dir, LOOKS_FILE)
+  if (!existsSync(path)) return {}
+  try {
+    const parsed = LooksSchema.pick({ prompts: true, facePrompts: true }).safeParse(readJsonFile(path))
+    return parsed.success ? parsed.data : {}
+  } catch {
+    return {}
   }
 }
 
@@ -318,6 +337,16 @@ export function loadWithAddons(packDir: string, addonDir: string, languageDir?: 
   const baseLooks: Looks = parsedLooks.success ? parsedLooks.data : { expressions: [], acts: [] }
   const addonLooks = readAddonLooks(addonDir, issues)
   const acceptedLooks: Looks = { expressions: [], acts: [] }
+  // The player's wording of the standard sex-acts and faces is laid over the game's, field by field, so that what they
+  // left alone follows the game when it changes. Wording that would not load is left out with the rest of the file's.
+  const ownPrompts = readOwnPrompts(addonDir)
+  const worded: Pick<Looks, 'prompts' | 'facePrompts'> = { prompts: changesOver(baseLooks.prompts, ownPrompts.prompts), facePrompts: changesOver(baseLooks.facePrompts, ownPrompts.facePrompts) }
+  try {
+    validateContentPack({ ...base, looks: { ...baseLooks, ...worded } })
+    Object.assign(baseLooks, worded)
+  } catch (error) {
+    issues.push(t('editor.addons.issue', { path: LOOKS_FILE, message: (error as Error).message }))
+  }
   const looksOf = (added: Looks): Looks => ({ ...baseLooks, expressions: overlay(baseLooks.expressions, added.expressions), acts: overlay(baseLooks.acts, added.acts) })
   for (const kind of LOOK_KINDS) {
     for (const raw of addonLooks[kind]) {
@@ -761,9 +790,11 @@ export function saveTrait(addonDir: string, raw: unknown): string[] {
 export function deleteTrait(addonDir: string, content: ContentPack, baseTraitIds: string[], id: string): string[] {
   const mine = addonTraits(addonDir)
   if (!mine.some((trait) => trait.id === id)) return [t('editor.addons.traitNotAddon')]
+  // One of the add-ons' own is taken off whoever has it, as a pack's is off the characters it came with. One that
+  // changes a trait of the game's goes back to the game's, which they keep.
   if (!baseTraitIds.includes(id)) {
-    const users = content.loveInterests.filter((li) => li.traitIds.includes(id)).map((li) => li.name)
-    if (users.length > 0) return [t('editor.addons.traitInUse', { names: users.join(', '), count: users.length })]
+    const issues = content.loveInterests.filter((li) => li.traitIds.includes(id)).flatMap((li) => saveLoveInterest(addonDir, content, { ...li, traitIds: li.traitIds.filter((one) => one !== id) }))
+    if (issues.length > 0) return issues
   }
   writeTraits(addonDir, mine.filter((trait) => trait.id !== id))
   return []
@@ -777,25 +808,58 @@ function writeLooks(addonDir: string, looks: Record<string, unknown>): void {
   writeFileSync(path, `${JSON.stringify({ ...before, ...looks }, null, 2)}\n`)
 }
 
+type Change = Record<string, string | boolean | undefined>
+
+/** What of a change differs from what is beneath it: words not empty and not the same, and ticks the other way. */
+function differing(change: Change, beneath: Change): Change {
+  return Object.fromEntries(
+    Object.entries(change).filter(([key, value]) =>
+      typeof value === 'boolean' ? value !== beneath[key] : typeof value === 'string' && value.trim() !== '' && value.trim() !== String(beneath[key] ?? '').trim()
+    )
+  )
+}
+
 /**
- * Words a standard sex-act's image prompts the pack's own way, after checking the game would still load with them. For
- * the game being written: kept in the base pack's `looks.json`, over the wording in the code. A prompt left empty is
- * the code's again.
+ * Changes a standard sex-act or face (`expressions`), after checking the game would still load with it, and keeps that
+ * in `looks.json` of the folder given. While the game is written that is the base pack's, over the code; for a player
+ * it is their add-ons', over the game's (`packDir`, whose own changes are what is beneath). Only what differs from what
+ * is beneath is kept, so what was left alone follows the game, and words left empty are the game's again.
  */
-export function saveActPrompts(addonDir: string, content: ContentPack, raw: unknown): string[] {
-  const parsed = z.object({ id: z.string(), prompts: ActPromptsSchema }).safeParse(raw)
+export function saveStandardLook(addonDir: string, content: ContentPack, raw: unknown, packDir?: string): string[] {
+  const parsed = z.discriminatedUnion('kind', [
+    z.object({ kind: z.literal('acts'), id: z.string(), change: StandardActChangeSchema }),
+    z.object({ kind: z.literal('expressions'), id: z.string(), change: StandardFaceChangeSchema })
+  ]).safeParse(raw)
   if (!parsed.success) return parsed.error.issues.map((issue) => t('editor.addons.issue', { path: issue.path.join('.') || t('editor.addons.whatLook'), message: issue.message }))
-  const { id, prompts } = parsed.data
-  if (!NSFW_POSES.some((pose) => pose.id === id)) return [t('editor.addons.lookNotAddon')]
-  const kept = Object.fromEntries(Object.entries(prompts).filter((entry): entry is [string, string] => typeof entry[1] === 'string' && entry[1].trim() !== ''))
-  const { [id]: _was, ...others } = content.looks.prompts ?? {}
+  const { kind, id, change } = parsed.data
+  const lower = packDir === undefined ? {} : readOwnPrompts(packDir)
+  const key = kind === 'acts' ? 'prompts' : 'facePrompts'
+  let beneath: Change
+  if (kind === 'acts') {
+    const pose = posesOf({ expressions: [], acts: [], prompts: lower.prompts }).poses.find((one) => one.id === id)
+    if (!NSFW_POSES.some((one) => one.id === id) || !pose) return [t('editor.addons.lookNotAddon')]
+    beneath = {
+      description: poseDescription({ id, description: '' }, [], lower.prompts),
+      draws: pose.draws,
+      groupDraws: pose.groupDraws,
+      foursomeDraws: pose.foursomeDraws,
+      moment: isMoment(id, [], lower.prompts),
+      seeding: isSeeding(id, [], lower.prompts),
+      manShown: pose.manShown ?? true
+    }
+  } else {
+    if (!(EXPRESSIONS as readonly string[]).includes(id)) return [t('editor.addons.lookNotAddon')]
+    beneath = { description: lower.facePrompts?.[id]?.description ?? '', draws: lower.facePrompts?.[id]?.draws?.trim() || (FACES[id] ?? '') }
+  }
+  const kept = differing(change, beneath)
+  const { [id]: _was, ...others } = (readOwnPrompts(addonDir)[key] ?? {}) as Record<string, Change>
   const next = Object.keys(kept).length > 0 ? { ...others, [id]: kept } : others
   try {
-    validateContentPack({ ...content, looks: { ...content.looks, prompts: next } })
+    validateContentPack({ ...content, looks: { ...content.looks, [key]: changesOver(lower[key] as Record<string, Change> | undefined, next) } })
   } catch (error) {
     return (error as { issues?: string[] }).issues ?? [(error as Error).message]
   }
-  writeLooks(addonDir, { prompts: next })
+  writeLooks(addonDir, { [key]: next })
   return []
 }
 
@@ -823,17 +887,24 @@ export function saveLook(addonDir: string, content: ContentPack, raw: unknown): 
 }
 
 /**
- * Takes away a face or a sex-act added in the editor. Not while any character has a picture filed under it: that
- * picture would be left in no slot.
+ * Takes away a face or a sex-act added in the editor or by a pack, and every picture filed under it: each character
+ * and group who has one is saved without it, so that nothing is left in a slot that is not there. Their files are
+ * the caller's to clear out afterwards (`removeUnusedAssets`).
  */
 export function deleteLook(addonDir: string, content: ContentPack, kind: LookKind, id: string): string[] {
   const mine = readAddonLooks(addonDir, [])
   if (!(mine[kind] as Partial<WithId>[]).some((look) => look?.id === id)) return [t('editor.addons.lookNotAddon')]
-  const everyone = [...content.loveInterests, ...content.npcs]
-  const users = everyone.filter((who) =>
-    kind === 'expressions' ? who.outfits.some((outfit) => id in outfit.sprites) : who.animations.some((pose) => (pose.id === id || pose.id === pregnantPoseId(id)) && poseMedia(pose).length > 0)
-  )
-  if (users.length > 0) return [t('editor.addons.lookInUse', { names: users.map((who) => who.name.split(' ')[0]).join(', '), count: users.length })]
+  const { people, groups } = lookUsers(content, kind, id)
+  const issues: string[] = []
+  for (const who of people) {
+    const stripped =
+      kind === 'expressions'
+        ? { ...who, outfits: who.outfits.map((outfit) => ({ ...outfit, sprites: Object.fromEntries(Object.entries(outfit.sprites).filter(([face]) => face !== id)) })) }
+        : withoutAct(who, id)
+    issues.push(...saveLoveInterest(addonDir, content, stripped))
+  }
+  for (const group of groups) issues.push(...saveGroup(addonDir, content, withoutAct(group, id)))
+  if (issues.length > 0) return issues
   writeLooks(addonDir, { ...mine, [kind]: (mine[kind] as Partial<WithId>[]).filter((look) => look?.id !== id) })
   return []
 }

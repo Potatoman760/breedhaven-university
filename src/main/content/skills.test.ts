@@ -71,22 +71,25 @@ describe('the courses of the default pack', () => {
     expect(content.items.find((item) => item.id === 'charmed-confection')?.lovedByAll).toBe(true)
   })
 
-  it('have six classes written for each, and none of it speaks to the player', () => {
+  it('have thirty-six classes written for each, each with a question, and none of it speaks to the player', () => {
     for (const course of courses) {
       const topics = topicsOf(content, courseOf(course))
-      expect(topics, course.number).toHaveLength(6)
-      for (const topic of topics) {
+      expect(topics, course.number).toHaveLength(36)
+      expect(new Set(topics.map((topic) => topic.id)).size, course.number).toBe(36)
+      topics.forEach((topic, n) => {
         expect(topic.title.trim().length, `${course.number}: ${topic.title}`).toBeGreaterThan(0)
-        expect(topic.content.length, `${course.number}: ${topic.title}`).toBeGreaterThanOrEqual(300)
-        expect(topic.content.length, `${course.number}: ${topic.title}`).toBeLessThanOrEqual(560)
+        // The first six are the survey, written at length; the thirty after them are a line each.
+        expect(topic.content.length, `${course.number}: ${topic.title}`).toBeGreaterThanOrEqual(n < 6 ? 300 : 60)
+        expect(topic.content.length, `${course.number}: ${topic.title}`).toBeLessThanOrEqual(n < 6 ? 560 : 300)
         expect(topic.content, `${course.number}: ${topic.title}`).not.toMatch(/\{player\}|\byou\b|—/i)
-      }
+        expect(topic.question, `${course.number}: ${topic.title}`).toBeDefined()
+      })
     }
     // Some courses are written and not given this term, for want of anyone to read or teach them: they have their classes all the same.
     const dormant = dormantCourses(content, courses).map((course) => course.number)
     expect(dormant).toEqual([])
     // One syllabus to a written course, however many sections of it are given.
     expect(content.syllabus).toHaveLength(new Set(courses.map(courseOf)).size + dormant.length)
-    for (const entry of content.syllabus) expect(entry.topics, entry.courseId).toHaveLength(6)
+    for (const entry of content.syllabus) expect(entry.topics, entry.courseId).toHaveLength(36)
   })
 })

@@ -90,11 +90,11 @@ export function applyForJob(content: ContentPack, state: GameState, jobId: strin
   })
 }
 
-/** Leaves the job. It is his to do at any time, and they will not take him back. */
+/** Leaves the job. It is his to do at any time, and having left with his strikes short of the last, he may apply again. */
 export function quitJob(content: ContentPack, state: GameState): GameState {
   const job = currentJob(content, state)
   if (!job || !state.job) return state
-  return { ...state, job: null, formerJobs: [...state.formerJobs, job.id] }
+  return { ...state, job: null, quitJobs: [...state.quitJobs.filter((id) => id !== job.id), job.id] }
 }
 
 /** The game time at which a shift on a given day begins. */
@@ -293,7 +293,9 @@ export function jobFacts(content: ContentPack, state: GameState, npcId: string):
   const config = content.jobs
   if (!job || !state.job || !config || job.bossId !== npcId) {
     const former = content.jobs?.jobs.find((j) => j.bossId === npcId && state.formerJobs.includes(j.id))
-    return former ? [t('game.jobs.facts.former', { player: state.player.name, job: former.title.toLowerCase() })] : []
+    if (former) return [t('game.jobs.facts.former', { player: state.player.name, job: former.title.toLowerCase() })]
+    const left = content.jobs?.jobs.find((j) => j.bossId === npcId && state.quitJobs.includes(j.id))
+    return left ? [t('game.jobs.facts.quit', { player: state.player.name, job: left.title.toLowerCase() })] : []
   }
   const today = shiftLaterToday(content, state)
   const { dayIndex } = toDate(content.calendar, state.time)

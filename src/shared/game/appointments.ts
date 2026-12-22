@@ -209,6 +209,36 @@ export function scheduleDays(content: ContentPack, state: GameState): number[] {
 }
 
 /**
+ * What is in the way of a plan at a time, split as a plan from his phone needs it: what stops it whoever comes (`mine`:
+ * the hour gone or not civil, the place shut, his own calendar) and what keeps each of them (`theirs`, by id, only those
+ * with something).
+ */
+export function planObstacles(
+  content: ContentPack,
+  state: GameState,
+  plan: { locationId: string; hours: number; loveInterestIds: string[] },
+  time: number
+): { mine: string[]; theirs: Record<string, string[]> } {
+  const { calendar } = content
+  const location = content.locations.find((l) => l.id === plan.locationId)
+  const { hour } = toDate(calendar, time)
+  const latestEnd = Math.min(LATEST_END_HOUR, calendar.hoursPerDay)
+  const his = busyWith(content, state, [], time, plan.hours)
+  const mine = [
+    ...(time <= state.time ? [t('game.appointments.past')] : []),
+    ...(hour < EARLIEST_HOUR || hour + plan.hours > latestEnd ? [t('game.appointments.lateHour')] : []),
+    ...(!location || (isOpen(location, hour) && isOpen(location, hour + plan.hours - 1)) ? [] : [t('game.appointments.closed', { place: location.name })]),
+    ...his
+  ]
+  const theirs: Record<string, string[]> = {}
+  for (const id of plan.loveInterestIds) {
+    const hers = busyWith(content, state, [id], time, plan.hours).filter((reason) => !his.includes(reason))
+    if (hers.length > 0) theirs[id] = hers
+  }
+  return { mine, theirs }
+}
+
+/**
  * What comes of a plan he puts to them himself. When he and all of them are free then, and the place is open throughout,
  * it is theirs as he asked it (no `clash`). Otherwise it is moved to the nearest time after it that does fit, and `clash`
  * says what was in the way. With nothing in the next two weeks, `error` says so.
@@ -218,15 +248,9 @@ export function schedulePlan(content: ContentPack, state: GameState, request: Sc
   const location = content.locations.find((l) => l.id === request.locationId)
   const [loveInterestId, ...companionIds] = request.loveInterestIds
   if (!location || !loveInterestId) return { error: t('game.appointments.scheduleIncomplete') }
-  const latestEnd = Math.min(LATEST_END_HOUR, calendar.hoursPerDay)
   const why = (time: number): string[] => {
-    const { hour } = toDate(calendar, time)
-    return [
-      ...(time <= state.time ? [t('game.appointments.past')] : []),
-      ...(hour < EARLIEST_HOUR || hour + request.hours > latestEnd ? [t('game.appointments.lateHour')] : []),
-      ...(isOpen(location, hour) && isOpen(location, hour + request.hours - 1) ? [] : [t('game.appointments.closed', { place: location.name })]),
-      ...busyWith(content, state, request.loveInterestIds, time, request.hours)
-    ]
+    const { mine, theirs } = planObstacles(content, state, request, time)
+    return [...new Set([...mine, ...Object.values(theirs).flat()])]
   }
   const plan = (time: number): Proposal => ({ loveInterestId, companionIds: companionIds.slice(0, MAX_SCENE_CAST - 1), title: request.title.trim() || t('game.appointments.meetUp'), time, hours: request.hours, locationId: location.id })
   const clash = why(request.time)

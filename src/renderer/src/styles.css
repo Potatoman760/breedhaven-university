@@ -4257,6 +4257,11 @@ button.btn.back-button.phone-back {
   background: transparent;
 }
 
+.chat-list-head {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 6px;
+}
 .chat-rows {
   flex: 1;
   display: flex;
@@ -11798,6 +11803,21 @@ button.trip-who-row {
 button.trip-who-row.picked {
   border-color: var(--moss);
   background: var(--moss-tint);
+}
+/* Planning from the phone: everyone he can message, in rows of pictures that wrap, the dialog not growing past a few rows. */
+.settings-form .trip-who-list {
+  flex-direction: row;
+  flex-wrap: wrap;
+  max-height: 240px;
+}
+.settings-form button.trip-who-row {
+  flex: 0 0 calc(50% - 3px);
+  box-sizing: border-box;
+}
+/* What keeps a plan from his phone from going as he made it, one line each. */
+.plan-busy {
+  margin: 0 0 12px;
+  padding-left: 18px;
 }
 .trip-price {
   display: flex;

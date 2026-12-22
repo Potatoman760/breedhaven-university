@@ -2,12 +2,14 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { NSFW_POSES, posesOf } from '../../shared/model'
+import { NSFW_POSES, faceDescription, faceDraws, isMoment, isSeeding, poseDescription, posesOf } from '../../shared/model'
+import { FACES } from '../../shared/comfy'
+import { lookUsers } from '../../shared/editor'
 import { resolveContentPath } from './assets'
 import { GAME_OUTFITS } from '../../shared/game/gameOutfits'
 import { wornOutfit } from '../../shared/game/pregnancy'
 import { createInitialState } from '../../shared/game/state'
-import { deleteGroup, saveGroup, deleteLocation, deleteLook, deleteLoveInterest, deleteTrait, saveActPrompts, saveLook, importAsset, loadWithAddons, rebuildCatalogue, saveMajor, deleteMajor, removeUnusedAssets, resetPlayer, saveLocation, saveLoveInterest, savePlayer, saveTrait } from './addons'
+import { deleteGroup, saveGroup, deleteLocation, deleteLook, deleteLoveInterest, deleteTrait, saveStandardLook, saveLook, importAsset, loadWithAddons, rebuildCatalogue, saveMajor, deleteMajor, removeUnusedAssets, resetPlayer, saveLocation, saveLoveInterest, savePlayer, saveTrait } from './addons'
 
 // The game's own pack is the base; each test gets an empty add-on folder of its own.
 const packDir = join(process.cwd(), 'content', 'default')
@@ -152,8 +154,11 @@ describe('saveLoveInterest', () => {
 describe('faces and sex-acts added in the editor', () => {
   it("word a standard sex-act's picture the pack's own way, over the code's, and keep the rest of the file", () => {
     const dir = addons()
+    // The folder stands for the base pack, whose file already words some its own way.
+    mkdirSync(dir, { recursive: true })
+    writeFileSync(join(dir, 'looks.json'), JSON.stringify({ prompts: base.content.looks.prompts }))
     expect(saveLook(dir, base.content, { kind: 'acts', look: press })).toEqual([])
-    expect(saveActPrompts(dir, base.content, { id: 'doggy', prompts: { draws: 'from behind, seen from the side', groupDraws: '', foursomeDraws: 'three of them' } })).toEqual([])
+    expect(saveStandardLook(dir, base.content, { kind: 'acts', id: 'doggy', change: { draws: 'from behind, seen from the side', groupDraws: '', foursomeDraws: 'three of them' } })).toEqual([])
     const file = JSON.parse(readFileSync(join(dir, 'looks.json'), 'utf8'))
     // Beside whatever the pack already words its own way.
     expect(file.prompts).toEqual({ ...base.content.looks.prompts, doggy: { draws: 'from behind, seen from the side', foursomeDraws: 'three of them' } })
@@ -163,13 +168,51 @@ describe('faces and sex-acts added in the editor', () => {
     // Left empty, the code's wording stands; and the pregnant form is drawn from the same words.
     expect(doggy.groupDraws).toBe(NSFW_POSES.find((pose) => pose.id === 'doggy')!.groupDraws)
     expect(posesOf({ ...base.content.looks, prompts: file.prompts }).pregnant.find((pose) => pose.id === 'pregnant-doggy')!.draws).toBe('from behind, seen from the side')
-    expect(saveActPrompts(dir, base.content, { id: 'press', prompts: { draws: 'x' } })).not.toEqual([])
+    expect(saveStandardLook(dir, base.content, { kind: 'acts', id: 'press', change: { draws: 'x' } })).not.toEqual([])
+  })
+
+  it("let a player change a standard one over the game's, keeping only what they changed", () => {
+    const dir = addons()
+    const game = posesOf(base.content.looks).poses.find((pose) => pose.id === 'doggy')!
+    const said = poseDescription({ id: 'doggy', description: '' }, [], base.content.looks.prompts)
+    // Everything comes back as the editor shows it; only what was changed is kept.
+    const doggyAsShown = { description: said, draws: game.draws, groupDraws: game.groupDraws, foursomeDraws: game.foursomeDraws, moment: false, seeding: false, manShown: true }
+    expect(saveStandardLook(dir, base.content, { kind: 'acts', id: 'doggy', change: { ...doggyAsShown, groupDraws: 'both of them on all fours' } }, packDir)).toEqual([])
+    expect(saveStandardLook(dir, base.content, { kind: 'acts', id: 'creampie', change: { description: 'he finishes inside her', seeding: false, moment: true } }, packDir)).toEqual([])
+    expect(JSON.parse(readFileSync(join(dir, 'looks.json'), 'utf8')).prompts).toEqual({
+      doggy: { groupDraws: 'both of them on all fours' },
+      creampie: { description: 'he finishes inside her', seeding: false }
+    })
+    expect(saveStandardLook(dir, base.content, { kind: 'expressions', id: 'happy', change: { description: 'glad to see him', draws: 'a beaming smile' } }, packDir)).toEqual([])
+    // The game's own wording of this one is the same as the code's: saved unchanged, nothing is kept of it.
+    expect(saveStandardLook(dir, base.content, { kind: 'expressions', id: 'sad', change: { description: '', draws: FACES.sad } }, packDir)).toEqual([])
+    expect(JSON.parse(readFileSync(join(dir, 'looks.json'), 'utf8')).facePrompts).toEqual({ happy: { description: 'glad to see him', draws: 'a beaming smile' } })
+    expect(saveStandardLook(dir, base.content, { kind: 'expressions', id: 'smirk', change: { draws: 'x' } }, packDir)).not.toEqual([])
+
+    const loaded = loadWithAddons(packDir, dir)
+    expect(loaded.info.issues).toEqual([])
+    const { looks } = loaded.content
+    expect(posesOf(looks).poses.find((pose) => pose.id === 'doggy')!).toMatchObject({ draws: game.draws, groupDraws: 'both of them on all fours', foursomeDraws: game.foursomeDraws })
+    // What the rules read of a standard act follows the change.
+    expect(poseDescription({ id: 'creampie', description: '' }, looks.acts, looks.prompts)).toBe('he finishes inside her')
+    expect(isSeeding('creampie', looks.acts, looks.prompts)).toBe(false)
+    expect(isMoment('creampie', looks.acts, looks.prompts)).toBe(true)
+    expect(faceDraws(looks, 'happy')).toBe('a beaming smile')
+    expect(faceDescription(looks, 'happy')).toBe('glad to see him')
+    // The game's files are not touched.
+    const untouched = loadWithAddons(packDir, addons()).content.looks
+    expect(posesOf(untouched).poses.find((pose) => pose.id === 'doggy')!.groupDraws).toBe(game.groupDraws)
+    expect(isSeeding('creampie', untouched.acts, untouched.prompts)).toBe(true)
+
+    // Emptied, it is the game's again.
+    expect(saveStandardLook(dir, loaded.content, { kind: 'acts', id: 'doggy', change: { ...doggyAsShown, description: '', draws: '', groupDraws: '', foursomeDraws: '' } }, packDir)).toEqual([])
+    expect(posesOf(loadWithAddons(packDir, dir).content.looks).poses.find((pose) => pose.id === 'doggy')!.groupDraws).toBe(game.groupDraws)
   })
 
   const smug = { id: 'smug', name: 'Smug', description: 'pleased with herself', draws: 'a smug expression' }
   const press = { id: 'press', name: 'Press', description: 'legs pinned back', draws: 'she lies on her back, legs pinned back', seeding: true }
 
-  it('are saved, loaded for every character, and taken away once nobody has a picture for them', () => {
+  it('are saved, loaded for every character, and taken away with every picture filed under them', () => {
     const dir = addons()
     expect(saveLook(dir, base.content, { kind: 'expressions', look: smug })).toEqual([])
     expect(saveLook(dir, base.content, { kind: 'acts', look: press })).toEqual([])
@@ -180,18 +223,27 @@ describe('faces and sex-acts added in the editor', () => {
     expect(loaded.content.looks.acts).toEqual([...base.content.looks.acts, { ...press, groupDraws: '', foursomeDraws: '', moment: false, manShown: true }])
     expect(loaded.info.looks).toMatchObject({ expressions: { smug: 'addon' }, acts: { press: 'addon' } })
 
-    // Her picture for it keeps it: it would be left in no slot.
-    const pictured = { ...mira, outfits: mira.outfits.map((o) => (o.id === mira.defaultOutfitId ? { ...o, sprites: { ...o.sprites, smug: { image: 'x.png', description: '' } } } : o)), animations: [{ id: 'pregnant-press', name: 'Press, pregnant', description: '', image: 'p.png', loop: true }] }
+    // Her pictures for them, as a pack brings them, go with them: nothing is left in a slot that is not there.
+    const pictured = {
+      ...mira,
+      outfits: mira.outfits.map((o) => (o.id === mira.defaultOutfitId ? { ...o, sprites: { ...o.sprites, smug: { image: 'x.png', description: '' } } } : o)),
+      animations: [{ id: 'pregnant-press', name: 'Press, pregnant', description: '', image: 'p.png', loop: true }],
+      tonedAnimations: { dark: [{ id: 'press', name: 'Press', description: '', image: 'd.png', loop: true }] }
+    }
     expect(saveLoveInterest(dir, loaded.content, pictured)).toEqual([])
     loaded = loadWithAddons(packDir, dir)
-    expect(deleteLook(dir, loaded.content, 'expressions', 'smug')).toEqual(['Mira has a picture for it. Remove the picture first.'])
-    expect(deleteLook(dir, loaded.content, 'acts', 'press')).toEqual(['Mira has a picture for it. Remove the picture first.'])
-
-    expect(saveLoveInterest(dir, loaded.content, mira)).toEqual([])
-    loaded = loadWithAddons(packDir, dir)
+    expect(lookUsers(loaded.content, 'expressions', 'smug').people.map((who) => who.id)).toEqual(['mira'])
+    expect(lookUsers(loaded.content, 'acts', 'press').people.map((who) => who.id)).toEqual(['mira'])
     expect(deleteLook(dir, loaded.content, 'expressions', 'smug')).toEqual([])
+    loaded = loadWithAddons(packDir, dir)
     expect(deleteLook(dir, loaded.content, 'acts', 'press')).toEqual([])
-    expect(loadWithAddons(packDir, dir).content.looks).toEqual(base.content.looks)
+    loaded = loadWithAddons(packDir, dir)
+    expect(loaded.info.issues).toEqual([])
+    expect(loaded.content.looks).toEqual(base.content.looks)
+    const after = loaded.content.loveInterests.find((li) => li.id === 'mira')!
+    expect(after.outfits.some((o) => 'smug' in o.sprites)).toBe(false)
+    expect(after.animations).toEqual([])
+    expect(after.tonedAnimations.dark ?? []).toEqual([])
     expect(deleteLook(dir, loaded.content, 'acts', 'press')).toEqual(['That one came with the game.'])
   })
 
@@ -211,7 +263,7 @@ describe('faces and sex-acts added in the editor', () => {
 })
 
 describe('traits', () => {
-  it('can be added, changed, and removed when nobody has them', () => {
+  it('can be added, changed, and removed, coming off whoever has them', () => {
     const dir = addons()
     expect(saveTrait(dir, { id: 'star-gazer', name: 'Star-gazer', definition: 'Happiest looking up.' })).toEqual([])
     expect(saveTrait(dir, { id: 'Bad Id', name: 'x', definition: 'y' })[0]).toMatch(/lower-case letters/)
@@ -221,11 +273,11 @@ describe('traits', () => {
     expect(saveLoveInterest(dir, loaded.content, { ...mira, traitIds: ['star-gazer'] })).toEqual([])
     loaded = loadWithAddons(packDir, dir)
     const baseIds = Object.keys(base.info.traits)
-    expect(deleteTrait(dir, loaded.content, baseIds, 'star-gazer')).toEqual(['Mira Vale has this trait. Take it off them first.'])
-
-    expect(saveLoveInterest(dir, loaded.content, mira)).toEqual([])
-    expect(deleteTrait(dir, loadWithAddons(packDir, dir).content, baseIds, 'star-gazer')).toEqual([])
-    expect(loadWithAddons(packDir, dir).info.traits['star-gazer']).toBeUndefined()
+    expect(deleteTrait(dir, loaded.content, baseIds, 'star-gazer')).toEqual([])
+    loaded = loadWithAddons(packDir, dir)
+    expect(loaded.info.issues).toEqual([])
+    expect(loaded.info.traits['star-gazer']).toBeUndefined()
+    expect(loaded.content.loveInterests.find((li) => li.id === 'mira')!.traitIds).toEqual([])
     expect(deleteTrait(dir, base.content, baseIds, baseIds[0])).toEqual(['That trait is not an add-on.'])
   })
 

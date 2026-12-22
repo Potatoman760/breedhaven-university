@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { slugify, type EditorInfo, type EditorResult } from '../../../../shared/editor'
 import type { ContentPack, LoveInterest, Trait } from '../../../../shared/model'
 import { Text } from './fields'
+import { useConfirm } from '../Confirm'
 import { t } from '../../../../shared/i18n'
 
 interface Props {
@@ -24,9 +25,23 @@ export function TraitsTab({ content, info, draft, set, onResult }: Props) {
   // The trait open in a form in the list: one from the library, or a new one.
   const [editing, setEditing] = useState<{ trait: Trait; isNew: boolean } | null>(null)
   const [issues, setIssues] = useState<string[]>([])
+  const { ask, dialog } = useConfirm()
 
   async function apply(change: Promise<EditorResult>) {
     const result = await change
+    setIssues(result.issues)
+    onResult(result)
+    if (result.issues.length === 0) setEditing(null)
+  }
+
+  // One of the add-ons' own is taken off everyone who has it, the character open here too: who they are is asked first.
+  async function remove(one: Trait) {
+    if (info.traits[one.id] === 'addon') {
+      const holders = content.loveInterests.filter((li) => li.id === draft.id ? has(one.id) : li.traitIds.includes(one.id)).map((li) => li.name.split(' ')[0])
+      if (holders.length > 0 && !(await ask({ title: t('editor.common.deleteNamed', { name: one.name }), detail: t('editor.traits.deleteDetail', { names: holders.join(', '), count: holders.length }), confirm: t('editor.common.delete'), grave: true }))) return
+    }
+    const result = await window.api.editor.deleteTrait(one.id)
+    if (result.issues.length === 0 && info.traits[one.id] === 'addon' && has(one.id)) set({ traitIds: draft.traitIds.filter((id) => id !== one.id) })
     setIssues(result.issues)
     onResult(result)
     if (result.issues.length === 0) setEditing(null)
@@ -66,7 +81,7 @@ export function TraitsTab({ content, info, draft, set, onResult }: Props) {
           {t('editor.traits.save')}
         </Button>
         {!editing.isNew && info.traits[trait.id] !== 'base' && (
-          <Button onClick={() => apply(window.api.editor.deleteTrait(trait.id))}>
+          <Button onClick={() => void remove(trait)}>
             {info.traits[trait.id] === 'addon' ? t('editor.traits.delete') : t('editor.common.putBack')}
           </Button>
         )}
@@ -79,6 +94,7 @@ export function TraitsTab({ content, info, draft, set, onResult }: Props) {
 
   return (
     <div className="traits">
+      {dialog}
       <aside className="trait-rail">
         <Button variant="primary" disabled={editing?.isNew} onClick={() => open(BLANK, true)}>
           {t('editor.traits.new')}

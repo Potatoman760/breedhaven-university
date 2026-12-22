@@ -51,6 +51,7 @@ export function createInitialState(
     groupChats: {},
     job: null,
     formerJobs: [],
+    quitJobs: [],
     met: known,
     contacts: [...known],
     courierDay: -1,

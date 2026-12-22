@@ -64,8 +64,9 @@ Read the section for a system before changing it. For what the game is and how t
   what they were given and how they feel about it.
 - **The curriculum** (`curriculum.json`, `src/shared/model/curriculum.ts`) is everything the
   University teaches, written down: its colleges, the subjects in them, and each subject's
-  courses, each with its number, title, description, the six topics of its syllabus and the
-  one skill it teaches. A course's number (`"number": "132"`, shown as `BUS 132`) is a label
+  courses, each with its number, title, description, the topics of its syllabus (36 for the
+  game's own courses: six written at length, then thirty of a line each; any number for one
+  made in the editor, which starts with six) and the one skill it teaches. A course's number (`"number": "132"`, shown as `BUS 132`) is a label
   in the 100s, not a year: there are no levels, and any student may take any course. Nothing
   makes a subject up while a game is played. A character's file names what she studies (`"studies": { "major":
   "POL", "level": 1 }`, the level being her year, background only) or the courses she gives
@@ -250,7 +251,8 @@ courses, the player's start, locations, jobs, societies and ComfyUI.
   copies the chosen file into the character's add-on folder; content paths that start
   with `addons/` are served from there.
 - **Traits**: toggle a character's traits, and add, change or remove traits in the shared
-  library. A trait someone still has can't be deleted.
+  library. One an add-on or pack brought can be deleted even while someone has it: it is taken
+  off them, after a confirmation that names them.
 - **Packs** (`PacksEditor.tsx`, in both builds): a zip of outfits, custom expressions,
   sex-acts, whole characters and majors, chosen character by character, to pass to another
   player, and the way to import one. It holds `pack.json` and the files it names under `files/`
@@ -311,8 +313,21 @@ courses, the player's start, locations, jobs, societies and ComfyUI.
   `posesOf`). The LLM is offered an added face only for a girl whose outfit has its picture,
   in its own words unless the picture has some (`ownFaces` in `prompt.ts`; in a group, a line
   per girl for the outfit she has on), and an added act only where she has its picture, as
-  any act. The standard ones are listed but locked, and an added one can't take a standard
-  id or start with `pregnant-`. One a character has a picture for can't be deleted.
+  any act. The standard ones can be changed too, all but their id and name: a sex-act's
+  description for the LLM, its one-woman, two-women and three-women prompts and its three ticks,
+  and a face's description (added to the faces line of the scene prompt, `faceDescription`) and
+  words. Changes go in `looks.json` as `prompts` and `facePrompts` (`StandardActChangeSchema`,
+  `StandardFaceChangeSchema`), in the base pack from source (over the code) and in the add-on
+  folder otherwise, where they are laid over the game's field by field (`changesOver`,
+  `saveStandardLook`). The rules read them: `poseDescription`, `isMoment` and `isSeeding` take
+  `looks.prompts`, so a creampie with its tick off no longer counts as insemination. Only what
+  differs from what is beneath is written, so what a player left alone follows the game; words
+  emptied are the game's again. Clip prompts
+  are the ComfyUI side's, kept the same way in the player's `comfy.json` over the game's
+  `bundle.json`. An added one can't take a standard
+  id or start with `pregnant-`. Any added one, the editor's or a pack's, can be deleted: every
+  picture filed under it, a character's or a group's, in every skin tone, goes with it (`lookUsers`,
+  `deleteLook`, then `removeUnusedAssets`), after a confirmation that names who loses one.
 
 ## Community
 
@@ -669,20 +684,23 @@ asked to write. The choice is kept in `settings.json` with the LLM profiles.
     tone where that act has a picture of its own there, the light ones otherwise, and an act comes whole from one
     or the other, so that what then stands in for it pregnant is the same man. A group's sex-acts are kept and shown
     the same way (`tonedAnimations` on the group, the tabs on the Groups editor).
-- **Sire housing** (`housing.json`, optional; `src/shared/game/housing.ts`): once a love
-  interest he is in any agreed relationship with is carrying his child, the housing
-  officer of the Sire Relations Office (an NPC, `officerId`) DMs him the offer of a house,
-  which the thread shows with Accept and Decline. Declined, it can still be taken.
-  - **The viewing** (`viewing` in `housing.json`, `src/shared/game/viewing.ts`): saying yes
-    does not move him in. The officer sets an hour to show him the house (`scheduleViewing`):
-    the first stretch from the next day on, in office hours, that is free of everything else
-    of his, at `meetLocationId`. It is on his calendar and he has to be there; missed, it is
+- **Sire housing** (`housing.json`, optional; `src/shared/game/housing.ts`): once any woman
+  is carrying his child, relationship or not, the Sire Relations Office gives him a house
+  (`housingOfferDue`, `sendHousingOffer`). There is no answering it: the housing officer (an
+  NPC, `officerId`) DMs him the terms with the hour and place of the viewing
+  (`viewing.text`), and the thread shows the house's card without buttons. A save from when
+  the offer could be turned down, pending or declined, is given the house the same way.
+  - **The viewing** (`viewing` in `housing.json`, `src/shared/game/viewing.ts`): the house
+    is not his until he is shown it. The officer sets the hour (`scheduleViewing`), in the same
+    tick as the house is given: the first stretch from the next day on, in office hours, that is
+    free of everything else of his (failing that, the one that costs him least), at
+    `meetLocationId`. It is on his calendar and he has to be there; missed, it is
     simply set again. Kept (`attendViewing`), the officer hands him the keys and the nanny sets out
     how a child does in the house (`viewing.cutscene`, read before the scene): its cot, the weekly
     keep, the five levels of health, and that the house's comfort decides how high they can go. Then
     it is a scene at the house with the nanny, the officer there as its guide (`guideId` on the
     scene), and the house is his as it opens: the Home button is there when the scene ends. A pack
-    without `viewing` moves him in on yes.
+    without `viewing` moves him in at once, with the officer's `texts.offer`.
   - **The house is put into the content**, not handled beside it. `withHousing(content,
     state)` gives the pack as one game sees it, and is applied wherever content is prepared
     for a state (`App.tsx` and `readBy` in `src/main/index.ts`). Until he lives there the
@@ -784,6 +802,18 @@ asked to write. The choice is kept in `settings.json` with the LLM profiles.
   with no reason, and grows with appeal and affection (`chanceOfWriting` in
   `src/shared/game/courier.ts`). The last 2,400 characters (about 600 tokens) of the
   exchange are put into the prompt of every scene with that love interest.
+- **Plans from his phone** (`src/shared/game/groupPlan.ts`, `ui/PlanEventDialog.tsx`): Plan something, at the top of
+  his DMs, is Schedule something for women who are not with him: what, where, when, how long, and up to three of those
+  whose Bloomr he has (`MAX_INVITED`, a group scene's cast), picked by their pictures. When anyone is busy then, or the
+  hour or the place will not do, he is told why (`checkGroupPlan`) and offered the nearest time all of them can (as
+  Schedule something finds it) or, when only some are busy, the plan with just those who are free. Sent
+  (`sendGroupPlan`), it opens a group chat named for it (`plan:<n>`) with his invitation, and who comes is the game's,
+  not the LLM's (`answersTo`): taken fondest of him first, each says yes unless she is a Stranger to him, is hurt or
+  angry over something about him (her mood, from a quarrel over him or gossip about him), or is enemies with one who has
+  already said yes. The plan goes on his calendar with those who said yes, the fondest leading it, and is kept as any
+  plan with companions; with nobody, there is none. The chat keeps the plan and every answer (`plan` on the group chat),
+  and every line the LLM writes in it is told them as standing (`plan-invited` for the first answers, then the `group`
+  moment told of the plan instead of a trip). A no for an enemy is said in her own words, which is how he hears of it.
 - **Bloomr** (`src/shared/game/feed.ts`) is the photo feed: pictures with a caption. It needs
   both the Main LLM (captions) and ComfyUI (pictures) set up; without both there are no
   posts. As each day begins the day is planned by rule (`feedRound`): some of the love
@@ -1107,7 +1137,8 @@ asked to write. The choice is kept in `settings.json` with the LLM profiles.
   that asks nothing pays no bonus. A shift that ends
   without him is a strike, or half of one if he messaged his boss that day before it began
   (she records it with the `excuse_shift` tool); at three he is let go. He may quit at any
-  time. A job he has quit or lost will not have him back. The game's own jobs keep
+  time, and may apply again later to a job he quit (`quitJobs`); one that let him go will not
+  have him back (`formerJobs`). The game's own jobs keep
   clear of the teaching day: shifts are on weekday evenings, after the last class, and on the
   two days no classes meet (`economy.test.ts` pins it). An add-on's may overlap his classes;
   the board says where they do.

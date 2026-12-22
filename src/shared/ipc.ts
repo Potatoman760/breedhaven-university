@@ -49,7 +49,7 @@ export const IPC = {
   editorSaveTrait: 'editor:saveTrait',
   editorDeleteTrait: 'editor:deleteTrait',
   editorSaveLook: 'editor:saveLook',
-  editorSaveActPrompts: 'editor:saveActPrompts',
+  editorSaveStandardLook: 'editor:saveStandardLook',
   editorDeleteLook: 'editor:deleteLook',
   editorSaveGroup: 'editor:saveGroup',
   achievementsList: 'achievements:list',

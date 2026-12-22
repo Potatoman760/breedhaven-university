@@ -14,7 +14,7 @@ import { PostPlanSchema, PostSchema } from './feed'
 import { NewsItemSchema, NewsPlanSchema } from './news'
 import { CanonChangeSchema, CanonFiredSchema } from './canon'
 import { HappeningSchema } from './social'
-import { CourierNoteSchema, StatSchema } from './stats'
+import { CourierNoteSchema, GroupPlanSchema, StatSchema } from './stats'
 import { SkinToneSchema } from './skin'
 
 export const PlayerSchema = z.object({
@@ -147,8 +147,14 @@ export const GameStateSchema = z.object({
   revealed: z.record(z.string(), z.array(z.string())),
   /** Messages exchanged in Bloomr DMs, by love interest id, oldest first. */
   courier: z.record(z.string(), z.array(CourierNoteSchema)),
-  /** Group chats on Bloomr, by id: what each is called, who is in it besides him, and what has been said in it. */
-  groupChats: z.record(z.string(), z.object({ name: z.string(), memberIds: z.array(z.string()), notes: z.array(CourierNoteSchema) })).default({}),
+  /**
+   * Group chats on Bloomr, by id: what each is called, who is in it besides him, and what has been said in it. One he
+   * started to invite them to something has the plan he put to them, and who said yes and who no and why, so that
+   * what they write in it keeps to that.
+   */
+  groupChats: z
+    .record(z.string(), z.object({ name: z.string(), memberIds: z.array(z.string()), notes: z.array(CourierNoteSchema), plan: GroupPlanSchema.optional() }))
+    .default({}),
   /** The love interests the player has met, by id: everyone he has been in a scene with. */
   met: z.array(z.string()),
   /** The job the player holds, or null when he has none. */
@@ -185,8 +191,13 @@ export const GameStateSchema = z.object({
     .optional(),
   /** He is in his own room, in the place it is in, and not merely somewhere in that place: what is shown behind him is the room. */
   inOwnRoom: z.boolean().default(false),
-  /** Jobs he has quit or been let go from. None of them will have him back. */
+  /**
+   * Jobs he has been let go from. None of them will have him back. A save from before quitting was told apart from it
+   * has the jobs he quit here as well.
+   */
   formerJobs: z.array(z.string()),
+  /** Jobs he left of his own accord. They would have him back. */
+  quitJobs: z.array(z.string()).default([]),
   /** Those who can be messaged, by id: love interests who have given the player their Bloomr, and the boss of any job he has held. */
   contacts: z.array(z.string()),
   /** The last day on which love interests had their chance to write unprompted. */

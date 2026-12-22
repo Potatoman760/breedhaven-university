@@ -297,16 +297,23 @@ type AddedAct = {
   seeding: boolean;
 };
 
+/** How the standard sex-acts are changed from the code, by id: `prompts` in `looks.json`, as far as the rules read it. */
+type StandardChanges = Readonly<
+  Record<string, { description?: string; moment?: boolean; seeding?: boolean }>
+>;
+
 /**
  * Whether a pose is a moment: shown for the one reply it happens in, and never for the
- * next as well, however the LLM asks. One added in the editor is when it says so.
+ * next as well, however the LLM asks. One added in the editor is when it says so, and a
+ * standard one as it is changed, where it is.
  */
 export function isMoment(
   poseId: string,
   added: readonly AddedAct[] = [],
+  changed: StandardChanges = {},
 ): boolean {
   return (
-    MOMENTS.includes(poseId) ||
+    (changed[poseId]?.moment ?? MOMENTS.includes(poseId)) ||
     added.some((act) => act.id === poseId && act.moment)
   );
 }
@@ -321,9 +328,10 @@ const SEEDING: readonly string[] = ["creampie"];
 export function isSeeding(
   poseId: string,
   added: readonly AddedAct[] = [],
+  changed: StandardChanges = {},
 ): boolean {
   return (
-    SEEDING.includes(poseId) ||
+    (changed[poseId]?.seeding ?? SEEDING.includes(poseId)) ||
     added.some((act) => act.id === poseId && act.seeding)
   );
 }
@@ -370,15 +378,20 @@ export function pregnantPoseId(poseId: string): string {
   return `${PREGNANT_POSE}${poseId}`;
 }
 
-/** What a pose shows, as the LLM is told it: her own words for it, or the standard ones, or those of one added in the editor. */
+/**
+ * What a pose shows, as the LLM is told it: her own words for it, or the standard ones (as changed, where they are),
+ * or those of one added in the editor.
+ */
 export function poseDescription(
   pose: Pick<Animation, "id" | "description">,
   added: readonly Pick<AddedAct, "id" | "description">[] = [],
+  changed: StandardChanges = {},
 ): string {
   return (
     pose.description.trim() ||
     (NSFW_POSES.some((known) => known.id === pose.id)
-      ? t(`game.pose.${pose.id as (typeof NSFW_POSES)[number]["id"]}`)
+      ? changed[pose.id]?.description?.trim() ||
+        t(`game.pose.${pose.id as (typeof NSFW_POSES)[number]["id"]}`)
       : (added.find((act) => act.id === pose.id)?.description.trim() ?? ""))
   );
 }

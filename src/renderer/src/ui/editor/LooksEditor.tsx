@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react'
-import { isSafeId, slugify, type EditorInfo, type EditorResult, type LookKind } from '../../../../shared/editor'
+import { isSafeId, lookUsers, slugify, type EditorInfo, type EditorResult, type LookKind } from '../../../../shared/editor'
 import { FACES } from '../../../../shared/comfy'
-import { EXPRESSIONS, NSFW_POSES, isMoment, isSeeding, poseDescription, posesOf, type ContentPack, type CustomAct, type CustomExpression } from '../../../../shared/model'
+import { EXPRESSIONS, NSFW_POSES, faceDescription, faceDraws, isMoment, isSeeding, poseDescription, posesOf, type ContentPack, type CustomAct, type CustomExpression } from '../../../../shared/model'
 import { errorMessage } from '../../errors'
 import { Button } from '../Button'
 import { useConfirm } from '../Confirm'
@@ -40,28 +40,29 @@ function saved(draft: Draft): CustomExpression | CustomAct {
 const draftOf = (kind: LookKind, look: CustomExpression | CustomAct): Draft => ({ ...blank(kind), ...look })
 
 /**
- * The standard ones, as the game has them in its code: shown as the added ones are, to be looked at and not changed.
+ * The standard ones, as the game has them, with whatever changes are laid over the code: shown as the added ones are.
  * Made as they are shown, so that what the LLM is told of an act is in the language the game is in now.
  */
 const standardOf = (looks: ContentPack['looks']): Record<LookKind, Draft[]> => ({
-  expressions: EXPRESSIONS.map((face) => ({ ...blank('expressions'), id: face, name: face, draws: FACES[face] ?? '' })),
+  expressions: EXPRESSIONS.map((face) => ({ ...blank('expressions'), id: face, name: face, description: faceDescription(looks, face), draws: faceDraws(looks, face) ?? FACES[face] ?? '' })),
   acts: posesOf(looks).poses.filter((pose) => NSFW_POSES.some((known) => known.id === pose.id)).map((pose) => ({
     ...blank('acts'),
     id: pose.id,
     name: pose.name,
-    description: poseDescription({ id: pose.id, description: '' }),
+    description: poseDescription({ id: pose.id, description: '' }, [], looks.prompts),
     draws: pose.draws,
     groupDraws: pose.groupDraws ?? '',
     foursomeDraws: pose.foursomeDraws ?? '',
     manShown: pose.manShown ?? true,
-    moment: isMoment(pose.id),
-    seeding: isSeeding(pose.id)
+    moment: isMoment(pose.id, [], looks.prompts),
+    seeding: isSeeding(pose.id, [], looks.prompts)
   }))
 })
 
 /**
  * Faces and sex-acts added to the standard ones. Each is a slot for every character in her Media tab, offered to the
- * LLM for one who has its picture. The standard ones are listed and cannot be changed: the game's rules lean on them.
+ * LLM for one who has its picture. The standard ones can be changed over the game's, all but their id and name, which
+ * everything is filed and asked for under.
  */
 export function LooksEditor({ content, onContent, switcher }: Props) {
   const first = content.looks.expressions[0]
@@ -121,18 +122,21 @@ export function LooksEditor({ content, onContent, switcher }: Props) {
   }
 
   const standard = standardOf(content.looks)
-  // While the game is being written, a standard one's image prompts are its own to change, and kept in the base pack.
-  const authoring = info?.base === true
-  const wording = locked && authoring
-  async function saveWording() {
+  // A standard one is changed over the game's: into the base pack while the game is being written, and into the
+  // player's add-ons otherwise. Words emptied are the game's again.
+  async function saveStandard() {
     setBusy(true)
     try {
-      const result = await window.api.editor.saveActPrompts({ id: draft.id, prompts: { draws: draft.draws, groupDraws: draft.groupDraws, foursomeDraws: draft.foursomeDraws } })
+      const { description, draws, groupDraws, foursomeDraws, moment, seeding, manShown } = draft
+      const result =
+        draft.kind === 'acts'
+          ? await window.api.editor.saveStandardLook({ kind: 'acts', id: draft.id, change: { description, draws, groupDraws, foursomeDraws, moment, seeding, manShown } })
+          : await window.api.editor.saveStandardLook({ kind: 'expressions', id: draft.id, change: { description, draws } })
       setIssues(result.issues)
       if (result.issues.length > 0) return
       onContent(result.content)
       setInfo(result.info)
-      const next = standardOf(result.content.looks).acts.find((one) => one.id === draft.id) ?? null
+      const next = standardOf(result.content.looks)[draft.kind].find((one) => one.id === draft.id) ?? null
       setOriginal(next)
       if (next) setDraft(next)
       setStatus(t('editor.common.saved'))
@@ -141,6 +145,12 @@ export function LooksEditor({ content, onContent, switcher }: Props) {
     } finally {
       setBusy(false)
     }
+  }
+  // Taking one away takes every picture filed under it: who loses one is named before it is done.
+  const deleteDetail = (): string => {
+    const { people, groups } = lookUsers(content, draft.kind, draft.id)
+    const names = [...people.map((who) => who.name.split(' ')[0]), ...groups.map((group) => group.name)]
+    return names.length === 0 ? t('editor.looks.deleteDetail') : t('editor.looks.deletePictures', { names: names.join(', '), count: names.length })
   }
   const isOpen = (kind: LookKind, id: string, standardOne: boolean) => !isNew && locked === standardOne && draft.kind === kind && id === original?.id
 
@@ -198,12 +208,11 @@ export function LooksEditor({ content, onContent, switcher }: Props) {
               <Text label={t('editor.common.name')} value={draft.name} disabled={locked} onChange={(name) => set(isNew ? { name, id: slugify(name) } : { name })} />
               <Text label={t('editor.common.id')} value={draft.id} disabled={!isNew} onChange={(id) => set({ id: slugify(id) })} hint={isNew ? t('editor.common.idFixed') : undefined} />
             </div>
-            <Text label={t('editor.looks.description')} llm value={draft.description} rows={2} disabled={locked} onChange={(description) => set({ description })} />
+            <Text label={t('editor.looks.description')} llm value={draft.description} rows={2} onChange={(description) => set({ description })} />
             <Text
               label={t('editor.looks.draws')}
               value={draft.draws}
               rows={draft.kind === 'acts' ? 3 : 2}
-              disabled={locked && !wording}
               placeholder={draft.kind === 'acts' ? NSFW_POSES[0].draws : t('editor.looks.drawsFace')}
               onChange={(draws) => set({ draws })}
             />
@@ -212,7 +221,6 @@ export function LooksEditor({ content, onContent, switcher }: Props) {
                 label={t('editor.looks.groupDraws')}
                 value={draft.groupDraws}
                 rows={3}
-                disabled={locked && !wording}
                 placeholder={NSFW_POSES[0].groupDraws}
                 onChange={(groupDraws) => set({ groupDraws })}
               />
@@ -222,7 +230,6 @@ export function LooksEditor({ content, onContent, switcher }: Props) {
                 label={t('editor.looks.foursomeDraws')}
                 value={draft.foursomeDraws}
                 rows={3}
-                disabled={locked && !wording}
                 placeholder={NSFW_POSES[0].foursomeDraws}
                 onChange={(foursomeDraws) => set({ foursomeDraws })}
               />
@@ -230,15 +237,15 @@ export function LooksEditor({ content, onContent, switcher }: Props) {
             {draft.kind === 'acts' && (
               <div className="row checks">
                 <label className="inline" title={t('editor.looks.momentTitle')}>
-                  <input type="checkbox" checked={draft.moment} disabled={locked} onChange={(e) => set({ moment: e.target.checked })} />
+                  <input type="checkbox" checked={draft.moment} onChange={(e) => set({ moment: e.target.checked })} />
                   {t('editor.looks.moment')}
                 </label>
                 <label className="inline" title={t('editor.looks.manShownTitle')}>
-                  <input type="checkbox" checked={draft.manShown} disabled={locked} onChange={(e) => set({ manShown: e.target.checked })} />
+                  <input type="checkbox" checked={draft.manShown} onChange={(e) => set({ manShown: e.target.checked })} />
                   {t('editor.looks.manShown')}
                 </label>
                 <label className="inline" title={t('editor.looks.seedingTitle')}>
-                  <input type="checkbox" checked={draft.seeding} disabled={locked} onChange={(e) => set({ seeding: e.target.checked })} />
+                  <input type="checkbox" checked={draft.seeding} onChange={(e) => set({ seeding: e.target.checked })} />
                   {t('editor.looks.seeding')}
                 </label>
               </div>
@@ -246,7 +253,7 @@ export function LooksEditor({ content, onContent, switcher }: Props) {
           </Group>
         </div>
 
-        {wording && (
+        {locked && (
           <EditorFoot
             issues={issues}
             status={status}
@@ -254,7 +261,7 @@ export function LooksEditor({ content, onContent, switcher }: Props) {
             dirty={dirty}
             canSave
             onUndo={() => (setDraft(original ?? blank(draft.kind)), setIssues([]))}
-            onSave={() => void saveWording()}
+            onSave={() => void saveStandard()}
           />
         )}
         {!locked && <EditorFoot
@@ -270,7 +277,7 @@ export function LooksEditor({ content, onContent, switcher }: Props) {
               ? {
                   label: t('editor.common.delete'),
                   onClick: async () =>
-                    (await ask({ title: t('editor.common.deleteNamed', { name: draft.name }), detail: t('editor.looks.deleteDetail'), confirm: t('editor.common.delete'), grave: true })) &&
+                    (await ask({ title: t('editor.common.deleteNamed', { name: draft.name }), detail: deleteDetail(), confirm: t('editor.common.delete'), grave: true })) &&
                     apply(window.api.editor.deleteLook({ kind: draft.kind, id: draft.id }), t('editor.common.deleted'), draft.kind, '')
                 }
               : undefined

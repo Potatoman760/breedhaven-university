@@ -339,7 +339,7 @@
   "courier.cancel": "I'm sorry, I can't make {title} on {when}. Something has come up.",
   "courier.invitation": " [invitation: {title}, {when}; {answer, select, cancelled {accepted, then called off by {player}} accepted {accepted} declined {declined} lapsed {lapsed} other {not yet answered}}]",
   "courier.selfie": " [sent with a selfie]",
-  "courier.housingOffer": " [offer of Sire housing: {answer, select, accepted {accepted} declined {declined} lapsed {lapsed} cancelled {cancelled} other {not yet answered}}]",
+  "courier.housingOffer": " [Sire housing given to {player}]",
   "courier.meetUp": "Meet up",
   "courier.invite": "{player}, come and find me at {where}: {when}. Let me know?",
   "stats.ordinary": "ordinary",

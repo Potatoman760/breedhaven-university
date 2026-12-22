@@ -2,14 +2,14 @@ import type { CalendarConfig, Child, ContentPack, GameState, HouseRoom, Househol
 import type { PerformCheck } from './activities'
 import { bondOf } from './bonds'
 import { formatDate, isGameOver, toDate } from './calendar'
-import { addNote, courierThread, giveContact } from './courier'
+import { addNote, giveContact } from './courier'
 import { addMemory, applyFeelings } from './memory'
 import { childrenOf, pregnancyOf } from './pregnancy'
 import { bonus, factor } from './modifiers'
 import { t } from '../i18n'
 
 /**
- * Sire housing. The Sire Relations Office lets him a house once someone he is with is carrying his child. He pays
+ * Sire housing. The Sire Relations Office lets him a house once a woman is carrying his child. He pays
  * rent on it, builds it out room by room, and the mothers of his children can come to live there. The children who
  * live in it cost money each week, and are well or poorly according to whether he found it.
  *
@@ -288,18 +288,26 @@ function fill(config: HousingConfig, text: string, more: Record<string, string> 
   return text.replace(/\{(\w+)\}/g, (whole, name: string) => values[name] ?? whole)
 }
 
-/** Whether it is time the Office wrote to him: someone he is in a relationship with is carrying his child, and it has not written yet. */
+/**
+ * Whether it is time the Office gave him the house: a woman is carrying his child, and it has not yet. A save from
+ * when the house was offered and could be turned down, still waiting on an answer or turned down, is due as well.
+ */
 export function housingOfferDue(content: ContentPack, state: GameState): boolean {
-  if (!content.housing || state.housing.status !== 'none') return false
-  return Object.keys(state.pregnancies).some((id) => pregnancyOf(state, id) !== undefined && bondOf(state, id) !== undefined)
+  if (!content.housing) return false
+  if (state.housing.status === 'offered' || state.housing.status === 'declined') return true
+  return state.housing.status === 'none' && Object.keys(state.pregnancies).some((id) => pregnancyOf(state, id) !== undefined)
 }
 
-/** The officer writes to him with the offer of the house. */
+/**
+ * The house is his: there is no saying no to it. Where the Office shows a house first, the viewing set next is how he
+ * hears of it, with the terms, the hour and the place; where it does not, the officer writes and he moves in.
+ */
 export function sendHousingOffer(content: ContentPack, state: GameState): GameState {
   const config = content.housing
   if (!config || !housingOfferDue(content, state)) return state
-  const offered: GameState = { ...state, housing: { ...state.housing, status: 'offered' } }
-  return addNote(giveContact(offered, config.officerId), config.officerId, { from: 'them', text: fill(config, config.texts.offer), offer: 'housing', read: false })
+  const accepted: GameState = { ...state, housing: { ...state.housing, status: 'accepted' } }
+  if (config.viewing) return accepted
+  return moveIn(content, addNote(giveContact(accepted, config.officerId), config.officerId, { from: 'them', text: fill(config, config.texts.offer), offer: 'housing', read: false }))
 }
 
 /** Whether the offer can still be taken up: it has been made, and he has neither moved in nor lost the house. */
@@ -310,19 +318,6 @@ export function canTakeHouse(content: ContentPack, state: Pick<GameState, 'housi
 /** Fills a text of the housing rules in: the house, the rent, and whatever else is given. */
 export function fillHousingText(config: HousingConfig, text: string, more: Record<string, string> = {}): string {
   return fill(config, text, more)
-}
-
-/** Answers the offer in the given note of the officer's thread. Declined, it can be taken after all. */
-export function answerHousingOffer(content: ContentPack, state: GameState, noteIndex: number, accept: boolean): GameState {
-  const config = content.housing
-  if (!config || !canTakeHouse(content, state)) return state
-  const thread = courierThread(state, config.officerId)
-  if (thread[noteIndex]?.offer !== 'housing') return state
-  const answer = accept ? ('accepted' as const) : ('declined' as const)
-  const answered: GameState = { ...state, courier: { ...state.courier, [config.officerId]: thread.map((note, i) => (i === noteIndex ? { ...note, answer } : note)) } }
-  if (!accept) return { ...answered, housing: { ...answered.housing, status: 'declined' } }
-  // Where the Office shows a house before it hands it over, yes only sets that in train: the hour is set, and he has to be there.
-  return config.viewing ? { ...answered, housing: { ...answered.housing, status: 'accepted' } } : moveIn(content, answered)
 }
 
 /**

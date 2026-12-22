@@ -26,6 +26,24 @@ export const STAT_NAMES: Record<Stat, string> = {
   get wisdom() { return t('game.stats.wisdom') }
 }
 
+/** Why one he invited to a plan of his said no: she barely knows him, she is upset with him, or one she cannot stand said yes. */
+export const DECLINE_REASONS = ['stranger', 'upset', 'enemies'] as const
+
+/** A plan he put to some of them in a group chat of his own, and how each answered. */
+export const GroupPlanSchema = z.object({
+  title: z.string(),
+  locationId: z.string(),
+  time: z.number().int().min(0),
+  hours: z.number().int().min(1),
+  /** Those who said yes. The plan on his calendar is with them; with none, there is none. */
+  comingIds: z.array(z.string()),
+  /** Those who said no, each with why: for `enemies`, the one she would not go with. */
+  declined: z.array(z.object({ id: z.string(), why: z.enum(DECLINE_REASONS), otherId: z.string().optional() })),
+  /** The plan it put on his calendar, by its id. */
+  appointmentId: z.string().optional()
+})
+export type GroupPlan = z.infer<typeof GroupPlanSchema>
+
 /** A note sent between the player and a love interest by the intercampus courier. */
 export const CourierNoteSchema = z.object({
   from: z.enum(['player', 'them']),

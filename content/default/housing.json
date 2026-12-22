@@ -93,7 +93,7 @@
     }
   },
   "texts": {
-    "offer": "{player}, good morning. Una Fairweather, Sire Relations Office. I understand congratulations are in order, and so the Office's housing scheme is open to you. For the file, the terms: {house}, a secure family house on Quince Row, with a nanny of ours living in. The rent is {rent} on the first of each month, which is the subsidized rate. You would give up your room in the Halls. You may build onto the house and fit it out at your own cost, and the mothers of your children may live there with you. Tell me whether you will take it.",
+    "offer": "{player}, good morning. Una Fairweather, Sire Relations Office. I understand congratulations are in order, and so the Office has allotted you {house}, a secure family house on Quince Row, with a nanny of ours living in. For the file, the terms: the rent is {rent} on the first of each month, which is the subsidized rate, and the house takes the place of your room in the Halls. You may build onto the house and fit it out at your own cost, and the mothers of your children may live there with you. The keys are logged to you as of today.",
     "welcome": "The keys to {house} are logged to you as of this hour, and the wards know you. Your first rent of {rent} falls due on the first of next month. Rent not paid is carried for seven days and no longer. Zélie Marchand, your nanny, is already in the house. Welcome home, {player}.",
     "nannyHello": "Bonjour, monsieur. Zélie. I come with the house, non? Your room is aired, there is coffee, and I have put the bassinet where no draught will find it. Come home when you like. The door knows you now, and so do I.",
     "arrears": "{player}, for the file: this month's rent on {house} was not met. {amount} is now owing. It must be paid by {date}, or the Office takes the house back and everyone in it goes home. I would rather not write that letter. Pay it from the house's own accounts.",
@@ -103,7 +103,7 @@
   "viewing": {
     "meetLocationId": "health-centre",
     "hours": 2,
-    "text": "Noted for the file, {player}: accepted. Before the keys are logged to you I show every Sire his house in person. Meet me at {place}, {date}, and I will walk you over to {house}, take you through it room by room and introduce you to your nanny. Two hours. Please be there.",
+    "text": "{player}, good morning. Una Fairweather, Sire Relations Office. I understand congratulations are in order, and so the Office has allotted you {house}, a secure family house on Quince Row, with a nanny of ours living in. For the file, the terms: the rent is {rent} on the first of each month, which is the subsidized rate, and the house takes the place of your room in the Halls. You may build onto the house and fit it out at your own cost, and the mothers of your children may live there with you. Before the keys are logged to you I show every Sire his house in person. Meet me at {place}, {date}, and I will take you through it room by room and introduce you to your nanny. Two hours. I have put it in your calendar.",
     "missedText": "{player}, you were not at {place} at the hour we set. The house is not yours until you have been shown it. I have put the viewing down again: {date}, at {place}. Please be there this time.",
     "cutscene": {
       "speakerId": "zelie",

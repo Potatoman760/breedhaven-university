@@ -5,7 +5,6 @@ import { dayAgenda } from './agenda'
 import { courierThread, hasContact } from './courier'
 import { buildEpilogue } from './epilogue'
 import {
-  answerHousingOffer,
   askToLeave,
   babiesAtHome,
   buildRoom,
@@ -104,11 +103,8 @@ const bonded = (state: GameState, id: string, affection = 50): GameState => ({
 /** The pack as a game sees it. */
 const seen = (state: GameState) => withHousing(written, state)
 const expecting: GameState = { ...bonded(start, 'ana'), pregnancies: { ana: { conceivedAt: 0, dueAt: 9999 } } }
-/** He has taken the house, on day 0. */
-const moved = (() => {
-  const offered = sendHousingOffer(seen(expecting), expecting)
-  return answerHousingOffer(seen(offered), offered, 0, true)
-})()
+/** He has been given the house, on day 0. The fixture's Office shows no house first, so he is in it at once. */
+const moved = sendHousingOffer(seen(expecting), expecting)
 
 describe('before he has a house', () => {
   it('there is none: nowhere to go, and nobody has heard of the nanny', () => {
@@ -124,32 +120,31 @@ describe('before he has a house', () => {
     expect(sceneDestinations(pack, start, { loveInterestId: 'ana', companionIds: [], npc: false }).map((d) => d.id)).not.toContain('house')
   })
 
-  it('is offered once someone he is in a relationship with is carrying his child, and only once', () => {
+  it('is given him once any woman is carrying his child, with nothing to answer, and only once', () => {
     expect(housingOfferDue(seen(start), start)).toBe(false)
-    // Carrying his child, but nothing agreed between them.
-    expect(housingOfferDue(seen(start), { ...start, pregnancies: expecting.pregnancies })).toBe(false)
     // Something agreed, but no child.
     expect(housingOfferDue(seen(start), bonded(start, 'ana'))).toBe(false)
-    expect(housingOfferDue(seen(expecting), expecting)).toBe(true)
+    // Carrying his child with nothing agreed between them is enough.
+    const carrying: GameState = { ...start, pregnancies: expecting.pregnancies }
+    expect(housingOfferDue(seen(carrying), carrying)).toBe(true)
 
-    const offered = sendHousingOffer(seen(expecting), expecting)
-    expect(offered.housing.status).toBe('offered')
-    expect(hasContact(offered, 'una')).toBe(true)
-    expect(courierThread(offered, 'una')).toMatchObject([{ from: 'them', text: 'The offer of Quince House at $10.', offer: 'housing', read: false }])
-    expect(housingOfferDue(seen(offered), offered)).toBe(false)
-    expect(sendHousingOffer(seen(offered), offered)).toBe(offered)
-    expect(housingFacts(seen(offered), offered, 'una')[0]).toContain('he has not answered yet')
-    expect(housingFacts(seen(offered), offered, 'ana')).toEqual([])
+    const given = sendHousingOffer(seen(carrying), carrying)
+    expect(given.housing.status).toBe('resident')
+    expect(hasContact(given, 'una')).toBe(true)
+    const [told] = courierThread(given, 'una')
+    expect(told).toMatchObject({ from: 'them', text: 'The offer of Quince House at $10.', offer: 'housing', read: false })
+    expect(told.answer).toBeUndefined()
+    expect(housingOfferDue(seen(given), given)).toBe(false)
+    expect(sendHousingOffer(seen(given), given)).toBe(given)
+    expect(housingFacts(seen(given), given, 'ana')).toEqual([])
   })
 
-  it('can be turned down, and taken after all', () => {
-    const offered = sendHousingOffer(seen(expecting), expecting)
-    const declined = answerHousingOffer(seen(offered), offered, 0, false)
-    expect(declined.housing.status).toBe('declined')
-    expect(courierThread(declined, 'una')[0].answer).toBe('declined')
-    const taken = answerHousingOffer(seen(declined), declined, 0, true)
-    expect(taken.housing.status).toBe('resident')
-    expect(courierThread(taken, 'una')[0].answer).toBe('accepted')
+  it('is given him in a save from when it could be left unanswered or turned down', () => {
+    for (const status of ['offered', 'declined'] as const) {
+      const old: GameState = { ...start, housing: { ...start.housing, status } }
+      expect(housingOfferDue(seen(old), old)).toBe(true)
+      expect(sendHousingOffer(seen(old), old).housing.status).toBe('resident')
+    }
   })
 })
 

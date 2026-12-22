@@ -57,8 +57,6 @@ import {
   markGroupRead,
   unreadInGroup,
   pregnancyOf,
-  answerHousingOffer,
-  canTakeHouse,
   pregnancyStage,
   revealedIds,
   revealFacts,
@@ -83,9 +81,12 @@ import {
   joinSociety,
   leaveSociety,
   buildSelfiePrompt,
-  setEchoOutfit
+  setEchoOutfit,
+  sendGroupPlan,
+  type GroupPlanRequest
 } from '../../../shared/game'
 import { Button } from './Button'
+import { PlanEventDialog } from './PlanEventDialog'
 import { PlanCompare } from './PlanCompare'
 import { useModelName } from '../modelName'
 import type { PhoneApp } from './panels'
@@ -335,10 +336,32 @@ function Chats({ withHim, content, state, onChange, selectedId, onSelect, onGoTo
   const groups = Object.entries(state.groupChats).sort(([, a], [, b]) => (b.notes.at(-1)?.time ?? -1) - (a.notes.at(-1)?.time ?? -1))
   const group = groups.find(([id]) => `${GROUP}${id}` === selectedId)
   const nameOf = (id: string) => content.loveInterests.find((li) => li.id === id)?.name.split(' ')[0] ?? id
+  const [planning, setPlanning] = useState(false)
+
+  /** Sends a plan of his: its group chat is opened, and how each answered comes in as their lines are written. */
+  function sendPlan(request: GroupPlanRequest) {
+    setPlanning(false)
+    const { state: sent, chatId } = sendGroupPlan(content, state, request)
+    onChange(() => sent)
+    onSelect(`${GROUP}${chatId}`)
+    const chat = sent.groupChats[chatId]
+    const history = chat.notes.map((note) => ({ speaker: sent.player.name, text: note.text }))
+    void window.api.momentLines({ state: sent, ids: chat.memberIds, moment: 'plan-invited', history, chatId }).then(({ lines }) =>
+      onChange((current) => lines.reduce((next, line) => addGroupNote(next, chatId, { from: 'them', speakerId: line.speakerId, text: line.text, read: false }), current))
+    )
+  }
 
   return (
     <>
       <div className="chat-list">
+        {listed.length > 0 && (
+          <div className="chat-list-head">
+            <Button size="small" disabled={!canAct} title={canAct ? undefined : t('panels.phone.disabledInScene')} onClick={() => setPlanning(true)}>
+              {t('panels.phone.plan')}
+            </Button>
+          </div>
+        )}
+        {planning && <PlanEventDialog content={content} state={state} contactIds={listed.map((li) => li.id)} onSend={sendPlan} onClose={() => setPlanning(false)} />}
         <div className="chat-rows">
           {listed.length === 0 && groups.length === 0 && <p className="hint">{t('panels.phone.noContacts')}</p>}
           {groups.map(([id, chat]) => {
@@ -405,7 +428,7 @@ function Chats({ withHim, content, state, onChange, selectedId, onSelect, onGoTo
               </div>
               <Presence withHim={withHim} content={content} state={state} li={selected} />
             </div>
-            <Thread key={selected.id} content={content} state={state} li={selected} onChange={onChange} onGoToInvite={onGoToInvite} canAct={canAct} />
+            <Thread key={selected.id} content={content} state={state} li={selected} onChange={onChange} onGoToInvite={onGoToInvite} />
           </>
         ) : (
           <p className="hint phone-empty">{listed.length === 0 ? t('panels.phone.noConversations') : t('panels.phone.pickConversation')}</p>
@@ -421,11 +444,10 @@ interface ThreadProps {
   li: LoveInterest
   onChange: (update: (state: GameState) => GameState) => void
   onGoToInvite?: (loveInterestId: string, noteIndex: number) => void
-  canAct: boolean
 }
 
 /** The messages that have gone between the player and one love interest. */
-function Thread({ content, state, li, onChange, onGoToInvite, canAct }: ThreadProps) {
+function Thread({ content, state, li, onChange, onGoToInvite }: ThreadProps) {
   const { model, look } = useModelName()
   const [draft, setDraft] = useState('')
   const [waiting, setWaiting] = useState(false)
@@ -614,7 +636,7 @@ function Thread({ content, state, li, onChange, onGoToInvite, canAct }: ThreadPr
                 </Button>
               )}
               <p className="bubble">{note.text}</p>
-              {/* A house offered to him: taken or left here, and one that was left can still be taken. */}
+              {/* The house given him: what it is and what it costs. There is nothing to answer. */}
               {note.offer === 'housing' && content.housing && (
                 <div className="proposal special house">
                   <span className="proposal-badge" aria-hidden="true">
@@ -626,20 +648,7 @@ function Thread({ content, state, li, onChange, onGoToInvite, canAct }: ThreadPr
                       {t('panels.phone.housingTerms', { rent: content.housing.rent })}
                     </span>
                   </div>
-                  {canTakeHouse(content, state) ? (
-                    <>
-                      <button disabled={!canAct} title={canAct ? undefined : t('panels.phone.busy')} onClick={() => onChange((s) => answerHousingOffer(content, s, i, true))}>
-                        {note.answer === 'declined' ? t('panels.phone.takeAfterAll') : t('panels.phone.accept')}
-                      </button>
-                      {!note.answer && (
-                        <button className="secondary" onClick={() => onChange((s) => answerHousingOffer(content, s, i, false))}>
-                          {t('panels.phone.decline')}
-                        </button>
-                      )}
-                    </>
-                  ) : (
-                    <span className="chip">{state.housing.status === 'evicted' ? t('panels.phone.takenBack') : t(ANSWERS[note.answer ?? 'accepted'])}</span>
-                  )}
+                  {state.housing.status === 'evicted' && <span className="chip">{t('panels.phone.takenBack')}</span>}
                 </div>
               )}
               {/* The way down below: set for him already, and shown here with when and where while it is on his calendar. */}
@@ -788,7 +797,7 @@ function GroupThread({ content, state, chatId, onChange }: { content: ContentPac
       const history = (sent.groupChats[chatId]?.notes ?? []).map((note) => ({ speaker: note.from === 'player' ? state.player.name : (who(note.speakerId)?.name.split(' ')[0] ?? t('panels.phone.someone')), text: note.text }))
       // A trip's chat is about that trip.
       const tripId = chatId.startsWith(TRIP_CHAT) ? chatId.slice(TRIP_CHAT.length) : undefined
-      const { lines } = await window.api.momentLines({ state: sent, ids: chat.memberIds, moment: 'group', history, tripId })
+      const { lines } = await window.api.momentLines({ state: sent, ids: chat.memberIds, moment: 'group', history, tripId, chatId })
       onChange((current) => lines.reduce((next, line) => addGroupNote(next, chatId, { from: 'them', speakerId: line.speakerId, text: line.text, read: false }), current))
     } catch (error) {
       setNotice(t('panels.phone.noAnswer', { error: errorMessage(error) }))

@@ -8,7 +8,7 @@ import { sceneBaseline } from './scene'
 import { t } from '../i18n'
 
 /**
- * Being shown the house. Saying yes to the Office does not put the keys in his hand: the housing officer sets an hour
+ * Being shown the house. The Office giving him the house does not put the keys in his hand: the housing officer sets an hour
  * to walk him round it, he has to be there, and the house is his when she has. It is put where his day is free, and
  * put down again, as often as it takes, when he does not come.
  */
@@ -26,7 +26,7 @@ export function viewingAppointment(state: Pick<GameState, 'appointments'>): Appo
 }
 
 /**
- * Sets the hour of the viewing once he has said yes and none is set: the first stretch from tomorrow on that is free
+ * Sets the hour of the viewing once the house is his and none is set: the first stretch from tomorrow on that is free
  * of everything else of his, and failing that the one that costs him least. One that went by without him is taken
  * off and another set in its place. The officer writes to say when. Returns the same state when there is nothing to do.
  */
@@ -49,7 +49,8 @@ export function scheduleViewing(content: ContentPack, state: GameState): GameSta
   const plan: Appointment = { id: VIEWING_ID, kind: 'viewing', loveInterestId: config.officerId, companionIds: [], title: t('scene.viewing.title', { house: config.name }), time: best.time, hours, locationId: meetLocationId }
   const place = content.locations.find((l) => l.id === meetLocationId)?.name ?? meetLocationId
   const text = fillHousingText(config, missed ? config.viewing.missedText : config.viewing.text, { date: describeWhen(content, best.time), place })
-  return addNote(giveContact({ ...cleared, appointments: [...cleared.appointments, plan].sort((a, b) => a.time - b.time) }, config.officerId), config.officerId, { from: 'them', text, read: false })
+  // The first is how he hears the house is his, and shows it with its terms.
+  return addNote(giveContact({ ...cleared, appointments: [...cleared.appointments, plan].sort((a, b) => a.time - b.time) }, config.officerId), config.officerId, { from: 'them', text, ...(missed ? {} : { offer: 'housing' as const }), read: false })
 }
 
 /**

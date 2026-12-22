@@ -21,12 +21,10 @@ import { loadContentPack } from '../src/main/content/loader'
 import { SaveStore } from '../src/main/saves/store'
 import {
   addMemory,
-  answerHousingOffer,
   applyForJob,
   buildRoom,
   canEnrol,
   courseLoad,
-  courierThread,
   createInitialState,
   deliverChild,
   examSlot,
@@ -198,7 +196,6 @@ if (house && content.housing) {
   const movedAt = timeOn(content, DAY - 30, 10)
   let then: GameState = { ...state, time: movedAt }
   then = sendHousingOffer(content, then)
-  then = answerHousingOffer(content, then, courierThread(then, config.officerId).length - 1, true)
   // The Office shows the house before it hands it over: he has been shown it.
   then = moveIn(content, then)
   const home = withHousing(written, then)

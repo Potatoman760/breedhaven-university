@@ -83,15 +83,19 @@ describe('getting a job', () => {
     expect(courierThread(hired, 'bryn')[0].text).toContain('Shop clerk at the Shop. Your shifts are Two 08:00-11:00, Three 06:00-08:00')
   })
 
-  it('is one at a time, and a job he has left will not have him back', () => {
+  it('is one at a time, and a job he quit will have him back', () => {
     const mighty = { ...hired, player: { ...hired.player, stats: { strength: 20 } } }
     expect(canApply(content, mighty, 'porter').reasons).toEqual(['You already have a job: Shop clerk'])
     const gone = quitJob(content, mighty)
     expect(gone.job).toBeNull()
-    expect(gone.formerJobs).toEqual(['clerk'])
-    expect(canApply(content, gone, 'clerk').reasons).toEqual(['They will not have you back'])
+    expect(gone.formerJobs).toEqual([])
+    expect(gone.quitJobs).toEqual(['clerk'])
+    expect(canApply(content, gone, 'clerk').ok).toBe(true)
     expect(canApply(content, gone, 'porter').ok).toBe(true)
-    expect(jobFacts(content, gone, 'bryn')[0]).toContain('used to work for you')
+    expect(jobFacts(content, gone, 'bryn')[0]).toContain('left of his own accord')
+    // Back again, and quit again: once on the list is enough.
+    const again = quitJob(content, applyForJob(content, gone, 'clerk'))
+    expect(again.quitJobs).toEqual(['clerk'])
   })
 
   it('warns of shifts that fall in his classes', () => {

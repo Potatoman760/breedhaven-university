@@ -1,4 +1,4 @@
-import { MEMORY_LEVEL_LABELS, picturedOutfit, EXPRESSIONS, isPregnantPose, poseDescription, poseMedia, kindOf, classYear, outfitDescription, outfitUse, type ChatMessage, type ContentPack, type LoveInterest, type Memory, type Outfit, type Departure, type GameState, type Lesson, type Npc, type Proposal, type Scene, type SceneBeat, type SceneGift, type ScenePresent, type RelicUse } from '../model'
+import { MEMORY_LEVEL_LABELS, picturedOutfit, EXPRESSIONS, faceDescription, isPregnantPose, poseDescription, poseMedia, kindOf, classYear, outfitDescription, outfitUse, type ChatMessage, type ContentPack, type LoveInterest, type Memory, type Outfit, type Departure, type GameState, type Lesson, type Npc, type Proposal, type Scene, type SceneBeat, type SceneGift, type ScenePresent, type RelicUse } from '../model'
 import { describeGift } from './market'
 import { examNotes } from './exams'
 import { attendees, describeWhen, upcomingAppointments } from './appointments'
@@ -580,7 +580,12 @@ export function buildCharacterPrompt(input: PromptInput): string {
         group
           ? t('scene.prompt.appear.beginGroup', { tags: voices.map((c) => `[EXPRESSION: ${c.name.split(' ')[0]}=happy]`).join(' ') })
           : t('scene.prompt.appear.begin', { tag: '[EXPRESSION: happy]' }),
-        t('scene.prompt.appear.faces', { faces: EXPRESSIONS.filter((face) => !li.male || face !== 'aroused').join(', '), group }),
+        t('scene.prompt.appear.faces', {
+          faces: EXPRESSIONS.filter((face) => !li.male || face !== 'aroused')
+            .map((face) => (faceDescription(content.looks, face) ? `${face} (${faceDescription(content.looks, face)})` : face))
+            .join(', '),
+          group
+        }),
         ...(group
           ? [
               t('scene.prompt.appear.outfitGroup', { tag: '[OUTFIT: Name=id]' }),
@@ -611,9 +616,9 @@ export function buildCharacterPrompt(input: PromptInput): string {
                       pose: look.animationId,
                       first: cast.find((c) => c.id === (look.animationOf ?? li.id))?.name.split(' ')[0] ?? firstName
                     }),
-                    ...cast.filter((c) => actsOf(c).length > 0).map((c) => `- ${c.name.split(' ')[0]}: ${actsOf(c).map((a) => `${a.id} (${poseDescription(a, content.looks.acts) || a.name})`).join('; ')}`),
+                    ...cast.filter((c) => actsOf(c).length > 0).map((c) => `- ${c.name.split(' ')[0]}: ${actsOf(c).map((a) => `${a.id} (${poseDescription(a, content.looks.acts, content.looks.prompts) || a.name})`).join('; ')}`),
                     together &&
-                      t('scene.prompt.appear.actsTogether', { acts: together.acts.map((a) => `${a.id} (${poseDescription(a, content.looks.acts) || a.name})`).join('; ') }),
+                      t('scene.prompt.appear.actsTogether', { acts: together.acts.map((a) => `${a.id} (${poseDescription(a, content.looks.acts, content.looks.prompts) || a.name})`).join('; ') }),
                     t('scene.prompt.appear.actsGroupRules', { tag: '[SEX-ACT: Name=id]', bare: SEX_ACT_TAG, ...ONE_MOMENT })
                   ]
                 : [])
@@ -638,7 +643,7 @@ export function buildCharacterPrompt(input: PromptInput): string {
               ...(animations.length > 0
                 ? [
                     look.animationId ? t('scene.prompt.appear.actsUp', { pose: look.animationId }) : t('scene.prompt.appear.acts'),
-                    ...animations.map((a) => t('scene.prompt.appear.option', { id: a.id, name: a.name, about: poseDescription(a, content.looks.acts) || t('scene.prompt.noDescription') })),
+                    ...animations.map((a) => t('scene.prompt.appear.option', { id: a.id, name: a.name, about: poseDescription(a, content.looks.acts, content.looks.prompts) || t('scene.prompt.noDescription') })),
                     t('scene.prompt.appear.actsRules', {
                       expression: EXPRESSION_TAG,
                       outfit: OUTFIT_TAG,

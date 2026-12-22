@@ -24,7 +24,7 @@ import {
 } from './model'
 import type { EditorInfo, EditorResult, ImportAssetRequest, LookKind, OptimizedPicture } from './editor'
 import type { Language, Messages } from './i18n'
-import type { MemoryLevel } from './model'
+import type { MemoryLevel, StandardActChange, StandardFaceChange } from './model'
 import type { PostDraft } from './game/feed'
 import type { Outing } from './game/outing'
 import type { SceneLook } from './game/scene'
@@ -137,7 +137,9 @@ export const MomentLinesRequestSchema = z.object({
   moment: z.enum(MOMENTS),
   history: z.array(z.object({ speaker: z.string(), text: z.string() })).default([]),
   /** For a moment of a trip: which, by its event's id. */
-  tripId: z.string().optional()
+  tripId: z.string().optional(),
+  /** For a group chat: which, by its id, so that one about a plan of his is told of the plan and how each answered. */
+  chatId: z.string().optional()
 })
 export type MomentLinesRequest = z.input<typeof MomentLinesRequestSchema>
 
@@ -364,8 +366,10 @@ export interface RendererApi {
     deleteTrait(id: string): Promise<EditorResult>
     /** Adds or changes a face (`expressions`) or a sex-act (`acts`) added to the standard ones. */
     saveLook(change: { kind: LookKind; look: unknown }): Promise<EditorResult>
-    /** A standard sex-act's image prompts, for the game being written: kept in the base pack. */
-    saveActPrompts(change: { id: string; prompts: { draws?: string; groupDraws?: string; foursomeDraws?: string } }): Promise<EditorResult>
+    /** A standard sex-act or face as changed: kept in the base pack while the game is written, and in the add-ons over it otherwise. */
+    saveStandardLook(
+      change: { kind: 'acts'; id: string; change: StandardActChange } | { kind: 'expressions'; id: string; change: StandardFaceChange }
+    ): Promise<EditorResult>
     deleteLook(which: { kind: LookKind; id: string }): Promise<EditorResult>
     /** Adds a group or changes one, then clears out whatever of its pictures and clips the saved group no longer uses. */
     saveGroup(group: unknown): Promise<EditorResult>

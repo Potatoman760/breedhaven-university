@@ -820,7 +820,7 @@ function Game({ content: written, initial, onLoad, onExit }: GameProps) {
     setNotice(earned.map((skill) => t('shell.app.skillEarned', { improved: skill.level === 2 && state.skillsTold.includes(skill.id), name: skill.level === 2 ? t('shell.common.skillTwo', { name: skill.name }) : skill.name, description: skill.description })).join(' '))
   }, [idle, state, content])
 
-  // Once he has said yes to the house, the officer sets an hour to show him round it, and sets another if he does not come.
+  // Once the house is his, the officer sets an hour to show him round it, and sets another if he does not come.
   useEffect(() => {
     if (!idle || over || scheduleViewing(content, state) === state) return
     setState((current) => scheduleViewing(content, current))
@@ -841,10 +841,10 @@ function Game({ content: written, initial, onLoad, onExit }: GameProps) {
     setState((current) => scheduleDescent(content, current))
   }, [idle, over, state, content])
 
-  // Once someone he is with is carrying his child, the Sire Relations Office writes to him about a house.
+  // Once a woman is carrying his child, the Sire Relations Office gives him a house and sets the hour he is shown it.
   useEffect(() => {
     if (!idle || over || !housingOfferDue(content, state)) return
-    setState((current) => sendHousingOffer(content, current))
+    setState((current) => scheduleViewing(content, sendHousingOffer(content, current)))
   }, [idle, over, state, content])
 
   // As the days go by the house is reckoned up: rent on the first of the month, the children's keep each week.

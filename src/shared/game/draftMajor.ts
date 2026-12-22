@@ -1,6 +1,6 @@
 import { z } from 'zod'
 import { slugify } from '../editor'
-import { MAJOR_COURSES, MajorSchema, STATS, TOPICS_PER_COURSE, type ContentPack, type Major, type ModifierKind } from '../model'
+import { MAJOR_COURSES, MajorSchema, NEW_COURSE_TOPICS, STATS, type ContentPack, type Major, type ModifierKind } from '../model'
 import { extractObject } from './draftCharacter'
 import { t, type MessageKey } from '../i18n'
 
@@ -63,7 +63,7 @@ export function majorDraftSchema() {
     number: z.string().regex(/^1\d\d$/).describe(t('llm.draftMajor.number')),
     title: z.string().describe(t('llm.draftMajor.courseTitle')),
     description: z.string().describe(t('llm.draftMajor.courseDescription')),
-    topics: z.array(topic).length(TOPICS_PER_COURSE).describe(t('llm.draftMajor.topics')),
+    topics: z.array(topic).length(NEW_COURSE_TOPICS).describe(t('llm.draftMajor.topics')),
     skill: z.object({
       name: z.string().describe(t('llm.draftMajor.skillName')),
       description: z.string().describe(t('llm.draftMajor.skillDescription')),

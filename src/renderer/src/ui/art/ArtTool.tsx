@@ -33,6 +33,8 @@ export type ArtTarget =
       expression: string
       /** Faces added in the editor, offered beside the standard ones and drawn in their own words. */
       faces?: readonly CustomExpression[]
+      /** A face's prompt as this game words it, standard ones included. Left out, an added face's own. */
+      drawsFace?: (expression: string) => string | undefined
       onUse: (outfitId: string, expression: string, path: string) => void | Promise<void>
     }
   | {
@@ -206,7 +208,7 @@ function Generate({ target, settings, list }: GenerateProps) {
   /** The prompt as the content would have it, for what is picked. */
   const written = (): string => {
     const framing = framingFor(settings, kind)
-    if (target.kind === 'sprite') return spritePrompt(target.who, outfitId, expression, framing, target.faces?.find((face) => face.id === expression)?.draws)
+    if (target.kind === 'sprite') return spritePrompt(target.who, outfitId, expression, framing, target.drawsFace ? target.drawsFace(expression) : target.faces?.find((face) => face.id === expression)?.draws)
     if (target.kind === 'background') return backgroundPrompt(target.location, view, period, framing)
     // A pose drawn pregnant is the same pose, with her pregnant nude in place of her nude.
     if (target.kind === 'birth') return birthPrompt(target.who, framing, target.tone)

@@ -4,8 +4,12 @@ import { ModifierSchema } from './modifier'
 import { StatSchema } from './stats'
 import { TopicSchema } from './syllabus'
 
-/** How many classes of a course are written: one for each topic of its syllabus. */
-export const TOPICS_PER_COURSE = 6
+/**
+ * How many classes a new course is written with: a blank one in the editor, or one the LLM drafts, kept short enough
+ * to draft in one reply. The game's own courses have 36; a course may have any number, and its classes come round
+ * again once all are taught.
+ */
+export const NEW_COURSE_TOPICS = 6
 
 /** A skill as its course writes it: everything but which course teaches it. */
 const WrittenSkillSchema = z.object({
@@ -29,7 +33,7 @@ export const WrittenCourseSchema = z.object({
   /** Open to everyone though its subject is one that is read: the first course of a department every student passes through. */
   general: z.boolean().default(false),
   /** Its syllabus: what each class is on, in the order they are taught. */
-  topics: z.array(TopicSchema).length(TOPICS_PER_COURSE),
+  topics: z.array(TopicSchema).min(1),
   /** What he learns to do by getting far enough in it. The course is what teaches it, so the skill does not say which. */
   skill: WrittenSkillSchema.optional()
 })

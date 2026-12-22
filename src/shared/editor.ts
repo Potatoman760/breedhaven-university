@@ -1,4 +1,4 @@
-import type { ContentPack } from './model'
+import { pregnantPoseId, type Animation, type ContentPack, type Group, type LoveInterest } from './model'
 
 /** Paths in content that start with this are served from the user's add-on folder, not the game's own. */
 export const ADDON_PREFIX = 'addons/'
@@ -9,6 +9,29 @@ export type ContentOrigin = 'base' | 'addon' | 'override'
 /** The two lists of `looks.json`: faces and sex-acts added to the standard ones. */
 export const LOOK_KINDS = ['expressions', 'acts'] as const
 export type LookKind = (typeof LOOK_KINDS)[number]
+
+type Posed = Pick<LoveInterest, 'animations' | 'tonedAnimations'>
+
+/** Whether a pose is a sex-act's slot, or the slot of it drawn pregnant. */
+const isSlotOf = (id: string) => (pose: Animation) => pose.id === id || pose.id === pregnantPoseId(id)
+
+/** The poses of a character or group with a sex-act's slots taken out, in every skin tone. */
+export function withoutAct<T extends Posed>(who: T, id: string): T {
+  const off = isSlotOf(id)
+  return {
+    ...who,
+    animations: who.animations.filter((pose) => !off(pose)),
+    tonedAnimations: Object.fromEntries(Object.entries(who.tonedAnimations).map(([tone, poses]) => [tone, (poses ?? []).filter((pose) => !off(pose))]))
+  }
+}
+
+const hasAct = (who: Posed, id: string): boolean => [who.animations, ...Object.values(who.tonedAnimations)].some((poses) => (poses ?? []).some(isSlotOf(id)))
+
+/** The characters and groups with a picture filed under a face or sex-act: they lose it when it is taken away. */
+export function lookUsers(content: ContentPack, kind: LookKind, id: string): { people: LoveInterest[]; groups: Group[] } {
+  const people = [...content.loveInterests, ...content.npcs].filter((who) => (kind === 'expressions' ? who.outfits.some((outfit) => id in outfit.sprites) : hasAct(who, id)))
+  return { people, groups: kind === 'acts' ? content.groups.filter((group) => hasAct(group, id)) : [] }
+}
 
 /** Ids become file and folder names, so they are kept plain. */
 export function isSafeId(id: string): boolean {

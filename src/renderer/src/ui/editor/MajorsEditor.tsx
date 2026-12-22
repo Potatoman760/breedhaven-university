@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { slugify, type EditorResult } from '../../../../shared/editor'
-import { MAJOR_COURSES, STAT_LABELS, STATS, TOPICS_PER_COURSE, type ContentPack, type Major, type ModifierKind, type Stat, type WrittenCourse } from '../../../../shared/model'
+import { MAJOR_COURSES, STAT_LABELS, STATS, NEW_COURSE_TOPICS, type ContentPack, type Major, type ModifierKind, type Stat, type WrittenCourse } from '../../../../shared/model'
 import { COURSE_SKILL_KINDS } from '../../../../shared/game/draftMajor'
 import { errorMessage } from '../../errors'
 import { Button } from '../Button'
@@ -24,7 +24,7 @@ type Skill = NonNullable<WrittenCourse['skill']>
 
 const blankTopic = (n: number): Topic => ({ title: `Class ${n + 1}`, content: '', question: { ask: '', answer: '', wrong: ['', '', ''] } })
 const blankSkill = (): Skill => ({ id: '', name: '', description: '', at: 30, passive: { kind: 'training', amount: 1.5, stats: ['intelligence'] }, upgrade: { at: 70, description: '', passive: { kind: 'training', amount: 2, stats: ['intelligence'] } } })
-const blankCourse = (number: string): WrittenCourse => ({ number, title: '', description: '', general: false, topics: Array.from({ length: TOPICS_PER_COURSE }, (_, n) => blankTopic(n)), skill: blankSkill() })
+const blankCourse = (number: string): WrittenCourse => ({ number, title: '', description: '', general: false, topics: Array.from({ length: NEW_COURSE_TOPICS }, (_, n) => blankTopic(n)), skill: blankSkill() })
 
 /**
  * The University's subjects: the game's own, to look at, and those made here, which a student can read as her own and
