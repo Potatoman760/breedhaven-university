@@ -180,21 +180,46 @@ export interface Summary {
 /** What she feels when there was no LLM to ask: a little fonder for the time, and nothing else. */
 export const PLAIN_FEELINGS: Feelings = { affection: 1, trust: 0, desire: 0, reason: '' }
 
-/**
- * Reads the LLM's answer: the memory, and the changes in what she feels, each a word of `SCENE_CHANGES` that the content
- * puts a number on. A word it does not know changes nothing. An answer that is not the JSON asked for is taken as the
- * memory alone.
- */
+// Some models leave a comma after the last field or list entry. Skip quoted text,
+// including escaped quotes, so a literal ",}" inside a memory survives intact.
+function withoutTrailingCommas(source: string): string {
+  let quoted = false
+  let result = ''
+  for (let i = 0; i < source.length; i++) {
+    const ch = source[i]
+    if (quoted && ch === '\\') {
+      result += source.slice(i, i + 2)
+      i++
+      continue
+    }
+    if (ch === '"') quoted = !quoted
+    if (!quoted && ch === ',' && /^\s*[}\]]/.test(source.slice(i + 1))) {
+      if (/[\[{,]$/.test(result.trimEnd())) return source
+      continue
+    }
+    result += ch
+  }
+  return result
+}
+
+/** Keep plain prose as a memory. An unreadable object leaves the caller to use the activity summary. */
 export function parseSummary(content: ContentPack, reply: string): Summary {
   const start = reply.indexOf('{')
   const end = reply.lastIndexOf('}')
+  const fallback = () => ({ memory: /^\s*(?:\{|```)|"memory"\s*:/.test(reply) ? '' : reply.trim() })
+  if (start < 0 || end < start) return fallback()
+  const source = reply.slice(start, end + 1)
   let read: unknown
   try {
-    read = start < 0 || end < start ? undefined : JSON.parse(reply.slice(start, end + 1))
+    read = JSON.parse(source)
   } catch {
-    read = undefined
+    try {
+      read = JSON.parse(withoutTrailingCommas(source))
+    } catch {
+      return fallback()
+    }
   }
-  if (typeof read !== 'object' || read === null) return { memory: reply.trim() }
+  if (typeof read !== 'object' || read === null) return { memory: '' }
   const given = read as Record<string, unknown>
   const memory = typeof given['memory'] === 'string' ? given['memory'].trim() : ''
   const change = (value: unknown) => {
