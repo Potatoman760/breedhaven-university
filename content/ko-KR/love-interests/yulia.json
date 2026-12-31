@@ -1,0 +1,924 @@
+{
+  "id": "yulia",
+  "name": "Yulia Starkfelt",
+  "role": "",
+  "age": 21,
+  "pronouns": "she/her",
+  "bio": "스타크랜드 출신의 3학년 편입생으로, 마법 공학을 전공하며 매일 밤을 축제처럼 보냅니다. 그녀는 파티, 약물, 그리고 즐거운 시간을 위해 여기에 왔으며, 대략 그 순서입니다.",
+  "appearance": "A tall young woman of twenty-one with pale skin, high cheekbones, a heart-shaped face, and bright green eyes with winged eyeliners. Her lips are full and glossy pink. Her platinum blonde hair falls past her shoulders in thick, tousled waves. She has a curvaceous hourglass figure, big breasts, long legs",
+  "personality": "Bold, hedonistic, and utterly without shame about what she enjoys. She is louder and sharper than she looks, and underneath the party-girl act she is lonely in a country that is not her own.",
+  "traitIds": [
+    "promiscuous",
+    "easygoing",
+    "exhibitionist"
+  ],
+  "likes": [
+    "potions",
+    "ale",
+    "sweets",
+    "music",
+    "gadgets"
+  ],
+  "dislikes": [
+    "books",
+    "devotional",
+    "ledgers",
+    "maps"
+  ],
+  "admires": [
+    "charisma",
+    "endurance",
+    "strength"
+  ],
+  "friends": [],
+  "enemies": [],
+  "handle": "yulababy",
+  "outfits": [
+    {
+      "id": "default",
+      "name": "평소 옷차림",
+      "description": "껌 핑크색 크롭 가디건, 흰색 스위트하트 탑, 흰색 플리츠 미니 스커트, 금색 링 귀걸이, 그리고 작은 검은색 숄더백.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/default-neutral-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yulia/default-angry-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yulia/default-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yulia/default-aroused-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yulia/default-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yulia/default-sad-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yulia/default-surprised-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "pregnant",
+      "name": "임신",
+      "description": "둥글고 드러난 임신 배.",
+      "inherits": "default",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/pregnant-neutral-2-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yulia/pregnant-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yulia/pregnant-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yulia/pregnant-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yulia/pregnant-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yulia/pregnant-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yulia/pregnant-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "nude",
+      "name": "나체",
+      "description": "아무것도 없음, 완전히 나체",
+      "sprites": {
+        "sad": {
+          "image": "sprites/yulia/nude-sad-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yulia/nude-aroused-cutout.webp",
+          "description": ""
+        },
+        "neutral": {
+          "image": "sprites/yulia/nude-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yulia/nude-happy-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yulia/nude-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yulia/nude-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yulia/nude-embarrassed-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "nude-pregnant",
+      "name": "나체, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "nude",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/nude-pregnant-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yulia/nude-pregnant-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yulia/nude-pregnant-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yulia/nude-pregnant-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yulia/nude-pregnant-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yulia/nude-pregnant-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yulia/nude-pregnant-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "casual",
+      "name": "낮",
+      "description": "짧은 소매의 흰색 오프숄더 골지 크롭 탑, 무릎 부분이 찢어진 로우라이즈 연하늘색 청바지, 머리에 꽂은 핑크색 나비 클립, 그리고 골드 링 귀걸이",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/casual-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yulia/casual-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yulia/casual-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yulia/casual-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yulia/casual-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yulia/casual-embarrassed-2.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yulia/casual-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "day": true
+    },
+    {
+      "id": "casual-pregnant",
+      "name": "낮, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/casual-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yulia/casual-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yulia/casual-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yulia/casual-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yulia/casual-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yulia/casual-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yulia/casual-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "lingerie",
+      "name": "껌 핑크 메쉬",
+      "description": "가슴부터 허벅지 윗부분까지 걸쳐진 비치는 흰색 베이비돌 아래로, 껌 핑크색 메쉬 브라와 세트인 하이컷 팬티",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/lingerie-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yulia/lingerie-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yulia/lingerie-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yulia/lingerie-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yulia/lingerie-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yulia/lingerie-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yulia/lingerie-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "lingerie-pregnant",
+      "name": "껌 핑크 메쉬, 임신",
+      "description": "가슴과 팬티 사이로 크고 둥글게, 임신한 배가 드러나 있고, 팬티는 그 아래로 낮게 자리 잡고 있습니다. 그녀의 얇은 배드돌 원피스가 그 주위로 벌어져 있습니다.",
+      "inherits": "lingerie",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/lingerie-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yulia/lingerie-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yulia/lingerie-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yulia/lingerie-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yulia/lingerie-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yulia/lingerie-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yulia/lingerie-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "bathrobe",
+      "name": "가운",
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/bathrobe-neutral-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "bathrobe-pregnant",
+      "name": "가운, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "bathrobe",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/bathrobe-pregnant-neutral-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "baby-light",
+      "name": "아기 (밝)",
+      "description": "그녀는 아기를 품에 안고, 가슴에 안은 채, 부드러운 크림색 담요에 단단히 싸여 작은 얼굴만 내밀고 잠든 아기를 안고 있다. 아기는 옅고 밝은 피부를 가졌다.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/baby-light-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "oneOff": true,
+      "babyTone": "light"
+    },
+    {
+      "id": "baby-medium",
+      "name": "아기와 함께 (중간)",
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/baby-medium-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "oneOff": true,
+      "babyTone": "medium"
+    },
+    {
+      "id": "swimsuit",
+      "name": "수영복",
+      "description": "껌 핑크색 하이컷 비키니",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/swimsuit-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "swimsuit-pregnant",
+      "name": "수영복, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "swimsuit",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/swimsuit-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "ao-dai",
+      "name": "아오자이",
+      "description": "풍성한 버블껌 핑크 실크 베트남 아오자이: 몸매를 따라 흐르는 두꺼운 불투명 실크의 긴 몸에 딱 맞는 상의로, 배 위로는 매끄럽고 끊김 없이 놓여 있으며, 높은 만다린 칼라와 긴 소매, 허리까지 오는 옆트임이 있고, 작은 흰 꽃으로 자수되어 있으며, 헐렁하게 흐르는 흰색 실크 바지 위에 입음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/ao-dai-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "ao-dai-pregnant",
+      "name": "아오자이, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "ao-dai",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/ao-dai-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "sari",
+      "name": "사리",
+      "description": "은색 직조 테두리가 있는 전통적인 버블껌 핑크 실크 사리: 팔루를 한쪽 어깨에 걸치고, 같은 색상의 짧고 몸에 맞는 블라우스와 얇은 은색 팔찌를 착용",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/sari-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "sari-pregnant",
+      "name": "사리, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "sari",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/sari-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "holi",
+      "name": "축제 흰옷",
+      "description": "심플한 흰색 면 쿠르타 상의와 헐렁한 흰색 면 바지, 그리고 얇은 버블껌 핑크 스카프를 매고 있음. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 초록색, 파란색 축제 색 가루가 묻고 얼룩져 있음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/holi-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "holi-pregnant",
+      "name": "축제 흰옷, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "holi",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/holi-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "sarong",
+      "name": "사롱",
+      "description": "크고 은색과 흰색의 열대 히비스커스 꽃이 프린트된 긴 버블껌 핑크 실크 사롱: 몸을 감싸 목 뒤에 하네스 드레스처럼 묶었으며, 두꺼운 불투명한 천이 가슴에서 느슨하고 매끄럽게 늘어져 배를 완전히 가리고, 중간 종아리까지 내려오며, 어깨는 노출되어 있고, 목에는 신선한 흰색과 분홍색 플루메리아 꽃 목걸이가 걸려 있음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/sarong-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "sarong-pregnant",
+      "name": "사롱, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "sarong",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/sarong-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "echoes",
+      "name": "스와시블러 코트",
+      "description": "판타지 스와시블러 복장: 은색 트리밍이 있는 버블껌 핑크 긴 코트를 입고, 안에는 앞부분에 묶은 흰색 러플 블라우스, 넓은 은색 버클 벨트, 몸에 꼭 맞는 흰색 브리치즈, 흰 깃털이 달린 핑크색 트리콘 모자, 그리고 허리춤에 커틀라스를 차고 있음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/echoes-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yulia/echoes-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yulia/echoes-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yulia/echoes-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yulia/echoes-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yulia/echoes-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yulia/echoes-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "locked": "echoes",
+      "day": true
+    },
+    {
+      "id": "echoes-pregnant",
+      "name": "스와시블러 코트, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "echoes",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yulia/echoes-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yulia/echoes-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yulia/echoes-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yulia/echoes-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yulia/echoes-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yulia/echoes-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yulia/echoes-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    }
+  ],
+  "defaultOutfitId": "default",
+  "faceY": 4,
+  "imageSeed": 60,
+  "stageHeight": 100,
+  "kind": "student",
+  "partyRole": "striker",
+  "ultimate": {
+    "id": "no-shame",
+    "name": "수치심 없음",
+    "kind": "attack",
+    "power": 34,
+    "cooldown": 0,
+    "all": false,
+    "stuns": 0,
+    "cleanses": false,
+    "once": false
+  },
+  "studies": {
+    "major": "MEN",
+    "level": 3
+  },
+  "animations": [
+    {
+      "id": "blowjob",
+      "name": "구강성교",
+      "description": "",
+      "image": "sprites/yulia/nsfw-blowjob.webp",
+      "clip": "sprites/yulia/nsfw-blowjob.mp4",
+      "loop": true
+    },
+    {
+      "id": "facial",
+      "name": "얼굴",
+      "description": "",
+      "image": "sprites/yulia/nsfw-facial.webp",
+      "clip": "sprites/yulia/nsfw-facial.mp4",
+      "loop": true
+    },
+    {
+      "id": "missionary",
+      "name": "여성 상위",
+      "description": "",
+      "image": "sprites/yulia/nsfw-missionary.webp",
+      "clip": "sprites/yulia/nsfw-missionary.mp4",
+      "loop": true
+    },
+    {
+      "id": "doggy",
+      "name": "도기",
+      "description": "",
+      "image": "sprites/yulia/nsfw-doggy.webp",
+      "clip": "sprites/yulia/nsfw-doggy.mp4",
+      "loop": true
+    },
+    {
+      "id": "cowgirl",
+      "name": "카우걸",
+      "description": "",
+      "image": "sprites/yulia/nsfw-cowgirl.webp",
+      "clip": "sprites/yulia/nsfw-cowgirl.mp4",
+      "loop": true
+    },
+    {
+      "id": "creampie",
+      "name": "크림파이",
+      "description": "",
+      "image": "sprites/yulia/nsfw-creampie.webp",
+      "clip": "sprites/yulia/minimax-h3-00086.mp4",
+      "loop": true
+    },
+    {
+      "id": "pregnant-blowjob",
+      "name": "구강성교, 임신",
+      "description": "",
+      "image": "sprites/yulia/nsfw-pregnant-blowjob.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-missionary",
+      "name": "선교사, 임신 중",
+      "description": "",
+      "image": "sprites/yulia/nsfw-pregnant-missionary.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-doggy",
+      "name": "도기 자세, 임신 중",
+      "description": "",
+      "image": "sprites/yulia/nsfw-pregnant-doggy.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-cowgirl",
+      "name": "카우걸 자세, 임신 중",
+      "description": "",
+      "image": "sprites/yulia/nsfw-pregnant-cowgirl.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-creampie",
+      "name": "크림파이, 임신 중",
+      "description": "",
+      "image": "sprites/yulia/nsfw-pregnant-creampie.webp",
+      "loop": true
+    }
+  ],
+  "tonedAnimations": {
+    "medium": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/yulia/nsfw-medium-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/yulia/nsfw-medium-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/yulia/nsfw-medium-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/yulia/nsfw-medium-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-blowjob",
+        "name": "구강성교, 임신",
+        "description": "",
+        "image": "sprites/yulia/nsfw-medium-pregnant-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-missionary",
+        "name": "선교사, 임신 중",
+        "description": "",
+        "image": "sprites/yulia/nsfw-medium-pregnant-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-doggy",
+        "name": "도기 자세, 임신 중",
+        "description": "",
+        "image": "sprites/yulia/nsfw-medium-pregnant-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-cowgirl",
+        "name": "카우걸 자세, 임신 중",
+        "description": "",
+        "image": "sprites/yulia/nsfw-medium-pregnant-cowgirl.webp",
+        "loop": true
+      }
+    ],
+    "dark": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/yulia/nsfw-dark-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/yulia/nsfw-dark-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/yulia/nsfw-dark-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/yulia/nsfw-dark-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-blowjob",
+        "name": "구강성교, 임신",
+        "description": "",
+        "image": "sprites/yulia/nsfw-dark-pregnant-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-missionary",
+        "name": "선교사, 임신 중",
+        "description": "",
+        "image": "sprites/yulia/nsfw-dark-pregnant-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-doggy",
+        "name": "도기 자세, 임신 중",
+        "description": "",
+        "image": "sprites/yulia/nsfw-dark-pregnant-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-cowgirl",
+        "name": "카우걸 자세, 임신 중",
+        "description": "",
+        "image": "sprites/yulia/nsfw-dark-pregnant-cowgirl.webp",
+        "loop": true
+      }
+    ]
+  },
+  "reactions": {
+    "giggle": "sounds/voices/yulia/giggle.ogg",
+    "sigh": "sounds/voices/yulia/sigh.ogg",
+    "sigh-content": "sounds/voices/yulia/sigh-content.ogg",
+    "gasp": "sounds/voices/yulia/gasp.ogg",
+    "huff": "sounds/voices/yulia/huff.ogg",
+    "surprised": "sounds/voices/yulia/surprised.ogg",
+    "yawn": "sounds/voices/yulia/yawn.ogg",
+    "aww": "sounds/voices/yulia/aww.ogg",
+    "satisfied": "sounds/voices/yulia/satisfied.ogg"
+  },
+  "catchphrases": {
+    "babe": "sounds/voices/yulia/phrase-babe.ogg",
+    "that's so Breedhaven": "sounds/voices/yulia/phrase-that-s-so-breedhaven.ogg"
+  },
+  "firstLine": "와, 잠깐만. 진짜 남자애잖아? 숨지도 않고? 예의 바르게 구는 것 좀 봐. 완전 Breedhaven답네! 난 Yulia Starkfelt야, 자기. 이제 훨씬 더 재미있어질 거야.",
+  "schedule": [
+    {
+      "weekdays": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "periods": [
+        "morning"
+      ],
+      "locationId": "lecture-halls"
+    },
+    {
+      "weekdays": [
+        "Tuesday",
+        "Wednesday"
+      ],
+      "periods": [
+        "afternoon"
+      ],
+      "locationId": "foundry"
+    },
+    {
+      "periods": [
+        "evening"
+      ],
+      "locationId": "honeyed-bee-inn"
+    },
+    {
+      "weekdays": [
+        "Saturday",
+        "Sunday"
+      ],
+      "periods": [
+        "night"
+      ],
+      "locationId": "undergrowth"
+    },
+    {
+      "weekdays": [
+        "Monday"
+      ],
+      "periods": [
+        "afternoon"
+      ],
+      "locationId": "market"
+    }
+  ],
+  "room": {
+    "name": "랜턴 로의 Byte & Bloom 위 아파트",
+    "description": "작고 어수선하며 알록달록한 장식 조명으로 비추는 스튜디오 아파트. 침대는 정리가 안 되어 쿠션과 코트로 산더미 같다. 선반에는 반쯤 죽은 화분들과 스피커 스택, 그리고 금 간 거울 옆에 비약과 가루들이 담긴 쟁반이 놓여 있다. 창문은 거리의 소음과 등불 빛으로 열려 있고, 공기에서는 향수와 연기 냄새가 난다.",
+    "locationId": "lantern-row",
+    "images": {
+      "day": "generated/backgrounds/yulia/view.webp"
+    }
+  },
+  "skinTone": "light",
+  "birthPictures": {
+    "light": "sprites/yulia/birth-light.webp",
+    "medium": "sprites/yulia/birth-medium.webp"
+  },
+  "walkSprite": "sprites/yulia/walk-cutout.webp",
+  "walkHead": {
+    "top": 2.5,
+    "chin": 21,
+    "x": 51.1
+  },
+  "childNames": {
+    "daughters": [
+      "Saga",
+      "Ingrid",
+      "Liv",
+      "Svea",
+      "Runa"
+    ],
+    "sons": [
+      "Joven",
+      "Torvald"
+    ]
+  },
+  "birthControl": true,
+  "ai": {
+    "speechPattern": "She talks fast and loose, dropping contractions and trailing off into laughs. She code-switches between normal and valley girl when excited or angry, slipping in words nobody else uses. She asks questions she already knows the answers to, because she likes hearing people talk.",
+    "tone": "Loud, teasing, careless, warm.",
+    "verbalQuirks": [
+      "Calls everyone 'babe'  regardless of how well she knows them",
+      "Clicks her tongue when she thinks someone is lying",
+      "Says 'that's so Breedhaven' as a gentle tease about anything dull or proper"
+    ],
+    "exampleDialogue": [],
+    "backstory": "Yulia grew up in Hjalmark, a wind-bitten university town in the northern Starkelands, where the magic is older and rougher and the winters are six months long. Her mother is an elemental surveyor who maps storm-lines across the tundra; her older sister followed the same path. Yulia was the disappointment who preferred house parties to fieldwork and got through school on charm and last-minute cramming.\n\nShe transferred to Breedhaven University in her third year, nominally to finish her Magical Engineering degree at a better-equipped college, really because her mother told her to stop embarrassing the family in Hjalmark. The Starkelands are poorer and colder than Breedhaven, and Yulia arrived in Seedblossom with two bags, a fake ID that fooled nobody, and a determination to find out what a rich country feels like from the inside.\n\nShe rents a studio above Byte & Bloom, works the occasional bar shift at the Undergrowth when rent is due, and has built a wide and shallow network of friends across every college. She takes recreational drugs the way other students take coffee: openly, often, and with strong opinions about which alchemist does the best work. The Bloom pulls at her the way it pulls at every woman, and she handles it by not handling it, by staying out late and staying close to whoever is closest.",
+    "knowledge": [],
+    "secrets": [],
+    "extraInstructions": "Play her as genuinely fun, not as a joke. She is careless, not stupid, and she notices more than she lets on. Let her Starklandish pride surface when someone assumes she is just a pretty face. She should flirt as easily as breathing but go still and quiet if someone is actually kind to her without wanting something."
+  }
+}

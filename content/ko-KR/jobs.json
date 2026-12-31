@@ -1,0 +1,617 @@
+{
+  "energyPerHour": 5,
+  "strikes": 3,
+  "missedStrike": 1,
+  "excusedStrike": 0.5,
+  "bonusPerPoint": 0.04,
+  "bonusCap": 0.4,
+  "jobs": [
+    {
+      "id": "market-stallhand",
+      "title": "노점상",
+      "icon": "crate",
+      "description": "짐 운반 상자들, 카드 리더기 조심하고 노점상과 흥정하세요.",
+      "locationId": "market",
+      "bossId": "odile",
+      "hourlyRate": 8,
+      "trains": "strength",
+      "requirements": {},
+      "shifts": [
+        {
+          "weekday": "Saturday",
+          "startHour": 8,
+          "hours": 6
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 8,
+          "hours": 6
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-market-stallhand-cutout.webp"
+    },
+    {
+      "id": "commons-kitchen",
+      "title": "주방 보조",
+      "icon": "pot",
+      "description": "설거지하고, 쟁반 나르고, 손님 몰릴 때 뜨거운 카운터에서 서빙해요.",
+      "locationId": "commons",
+      "bossId": "dorrit",
+      "hourlyRate": 8,
+      "trains": "endurance",
+      "requirements": {},
+      "shifts": [
+        {
+          "weekday": "Tuesday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Friday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 8,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-commons-kitchen-cutout.webp"
+    },
+    {
+      "id": "halls-desk",
+      "title": "안내 데스크",
+      "icon": "bell",
+      "description": "클로이스터 홀의 안내 데스크에 앉으세요: 소포에 서명하고, 출입 금지된 사람들을 들여보내고, 평화를 유지하세요.",
+      "locationId": "dormitories",
+      "bossId": "helga",
+      "hourlyRate": 9,
+      "trains": "charisma",
+      "requirements": {},
+      "shifts": [
+        {
+          "weekday": "Monday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Thursday",
+          "startHour": 18,
+          "hours": 3
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 18,
+          "hours": 3
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-halls-desk-cutout.webp"
+    },
+    {
+      "id": "store-tills",
+      "title": "계산대 보조원",
+      "icon": "bag",
+      "description": "계산대에서 일하고, 슬로건 아래의 선반들을 정리하세요.",
+      "locationId": "bloom-and-co",
+      "bossId": "pernille",
+      "hourlyRate": 8,
+      "trains": "charisma",
+      "requirements": {},
+      "shifts": [
+        {
+          "weekday": "Wednesday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Friday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Saturday",
+          "startHour": 13,
+          "hours": 4
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 13,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-store-tills-cutout.webp"
+    },
+    {
+      "id": "lumen-usher",
+      "title": "안내원",
+      "icon": "ticket",
+      "description": "티켓을 찢고, 사람들을 좌석으로 안내하고, 상영관 사이의 팝콘을 쓸어 담으세요.",
+      "locationId": "lumen",
+      "bossId": "coralie",
+      "hourlyRate": 9,
+      "trains": "charisma",
+      "requirements": {},
+      "shifts": [
+        {
+          "weekday": "Monday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Tuesday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Thursday",
+          "startHour": 18,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-lumen-usher-cutout.webp"
+    },
+    {
+      "id": "bathhouse-attendant",
+      "title": "목욕 관리인",
+      "icon": "droplet",
+      "description": "수건을 나눠주고, 타일을 닦고, 수영장 끝부분을 잘 살펴봐.",
+      "locationId": "bathhouse",
+      "bossId": "sunna",
+      "hourlyRate": 10,
+      "trains": "endurance",
+      "requirements": {
+        "endurance": 12
+      },
+      "shifts": [
+        {
+          "weekday": "Monday",
+          "startHour": 18,
+          "hours": 3
+        },
+        {
+          "weekday": "Tuesday",
+          "startHour": 18,
+          "hours": 3
+        },
+        {
+          "weekday": "Saturday",
+          "startHour": 8,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-bathhouse-attendant-cutout.webp"
+    },
+    {
+      "id": "boba-maker",
+      "title": "차 제조사",
+      "icon": "boba",
+      "description": "버블티를 흔들고, 밀봉하고, 서빙하고, 줄에 선 사람들에게 미소 지어줘.",
+      "locationId": "boba-blossom",
+      "bossId": "mimi",
+      "hourlyRate": 10,
+      "trains": "dexterity",
+      "requirements": {
+        "charisma": 12
+      },
+      "shifts": [
+        {
+          "weekday": "Tuesday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Thursday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Friday",
+          "startHour": 18,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-boba-maker-cutout.webp"
+    },
+    {
+      "id": "garden-hand",
+      "title": "정원사",
+      "icon": "leaf",
+      "description": "사계절 내내 가꾸는 정원에서 파고, 잡초 뽑고, 물 주고, 흙을 나르렴.",
+      "locationId": "physic-garden",
+      "bossId": "rowena",
+      "hourlyRate": 11,
+      "trains": "endurance",
+      "requirements": {
+        "endurance": 13
+      },
+      "shifts": [
+        {
+          "weekday": "Saturday",
+          "startHour": 8,
+          "hours": 5
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 8,
+          "hours": 5
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-garden-hand-cutout.webp"
+    },
+    {
+      "id": "library-page",
+      "title": "사서",
+      "icon": "book",
+      "description": "반품을 진열하고, 창고에서 가져오고, 독서실을 조용히 지켜줘.",
+      "locationId": "library",
+      "bossId": "agnes",
+      "hourlyRate": 11,
+      "trains": "intelligence",
+      "requirements": {
+        "intelligence": 13
+      },
+      "shifts": [
+        {
+          "weekday": "Thursday",
+          "startHour": 18,
+          "hours": 3
+        },
+        {
+          "weekday": "Friday",
+          "startHour": 18,
+          "hours": 3
+        },
+        {
+          "weekday": "Saturday",
+          "startHour": 9,
+          "hours": 3
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 9,
+          "hours": 3
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-library-page-cutout.webp"
+    },
+    {
+      "id": "arcade-floor",
+      "title": "바닥 직원",
+      "icon": "gamepad",
+      "description": "거스름돈을 주고, 걸림을 제거하고, 캐비닛을 재설정하고, 에어 하키 경기를 심판해 줘.",
+      "locationId": "pixel-and-rune",
+      "bossId": "jax",
+      "hourlyRate": 10,
+      "trains": "dexterity",
+      "requirements": {
+        "dexterity": 13
+      },
+      "shifts": [
+        {
+          "weekday": "Wednesday",
+          "startHour": 18,
+          "hours": 3
+        },
+        {
+          "weekday": "Friday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Saturday",
+          "startHour": 18,
+          "hours": 3
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 18,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-arcade-floor-cutout.webp"
+    },
+    {
+      "id": "barista",
+      "title": "바리스타",
+      "icon": "coffee",
+      "description": "에스프레소는 뽑고, 페이스트리를 내고, 스터디 부스가 마법에 걸리지 않게 지켜주세요.",
+      "locationId": "spell-and-sip",
+      "bossId": "wren",
+      "hourlyRate": 11,
+      "trains": "charisma",
+      "requirements": {
+        "charisma": 13,
+        "dexterity": 12
+      },
+      "shifts": [
+        {
+          "weekday": "Tuesday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Wednesday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Thursday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 8,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-barista-cutout.webp"
+    },
+    {
+      "id": "armoury-assistant",
+      "title": "무기고 보조",
+      "icon": "sword",
+      "description": "운반 키트, 칼날 거치대, 그리고 틸티아드 작업장에서 송풍기를 돌려주세요.",
+      "locationId": "tiltyard",
+      "bossId": "bryn",
+      "hourlyRate": 13,
+      "trains": "strength",
+      "requirements": {
+        "strength": 14
+      },
+      "shifts": [
+        {
+          "weekday": "Saturday",
+          "startHour": 8,
+          "hours": 6
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 13,
+          "hours": 6
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-armoury-assistant-cutout.webp"
+    },
+    {
+      "id": "bar-staff",
+      "title": "바 직원",
+      "icon": "glass",
+      "description": "파인트는 따르고, 잔을 모으고, 퀴즈 나이트 점수판을 관리해주세요.",
+      "locationId": "honeyed-bee-inn",
+      "bossId": "marda",
+      "hourlyRate": 13,
+      "trains": "charisma",
+      "requirements": {
+        "charisma": 14,
+        "endurance": 13
+      },
+      "shifts": [
+        {
+          "weekday": "Tuesday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Friday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Saturday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 18,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-bar-staff-cutout.webp"
+    },
+    {
+      "id": "clinic-reception",
+      "title": "병원 접수원",
+      "icon": "cross",
+      "description": "예약을 잡고, 처방전을 나눠주고, 아무에게도 아무 말도 하지 마세요.",
+      "locationId": "health-centre",
+      "bossId": "ilse",
+      "hourlyRate": 15,
+      "trains": "wisdom",
+      "requirements": {
+        "wisdom": 16,
+        "charisma": 13
+      },
+      "shifts": [
+        {
+          "weekday": "Monday",
+          "startHour": 18,
+          "hours": 2
+        },
+        {
+          "weekday": "Wednesday",
+          "startHour": 18,
+          "hours": 2
+        },
+        {
+          "weekday": "Saturday",
+          "startHour": 9,
+          "hours": 4
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 9,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-clinic-reception-cutout.webp"
+    },
+    {
+      "id": "gym-floor",
+      "title": "체육관 바닥 직원",
+      "icon": "dumbbell",
+      "description": "역도 선수들을 돌보고, 무게를 거치하고, 초보자 코스를 운영해주세요.",
+      "locationId": "ironroot",
+      "bossId": "kessa",
+      "hourlyRate": 16,
+      "trains": "strength",
+      "requirements": {
+        "strength": 18,
+        "endurance": 16
+      },
+      "shifts": [
+        {
+          "weekday": "Tuesday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Wednesday",
+          "startHour": 18,
+          "hours": 3
+        },
+        {
+          "weekday": "Friday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Saturday",
+          "startHour": 8,
+          "hours": 3
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-gym-floor-cutout.webp"
+    },
+    {
+      "id": "club-door",
+      "title": "문과 바닥 직원",
+      "icon": "door",
+      "description": "클럽의 문과 바닥을 관리하고, 사람들을 조용한 방으로 안내해주세요.",
+      "locationId": "undergrowth",
+      "bossId": "nyx",
+      "hourlyRate": 18,
+      "trains": "strength",
+      "requirements": {
+        "strength": 16,
+        "charisma": 16
+      },
+      "shifts": [
+        {
+          "weekday": "Thursday",
+          "startHour": 20,
+          "hours": 4
+        },
+        {
+          "weekday": "Friday",
+          "startHour": 20,
+          "hours": 4
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 20,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-club-door-cutout.webp"
+    },
+    {
+      "id": "waiter",
+      "title": "웨이터",
+      "icon": "cloche",
+      "description": "불타고 있거나, 영하에 있거나, 윙윙거리는 접시들을 떨어뜨리지 않고 서빙하세요.",
+      "locationId": "cauldron",
+      "bossId": "yann",
+      "hourlyRate": 17,
+      "trains": "dexterity",
+      "requirements": {
+        "charisma": 18,
+        "dexterity": 18
+      },
+      "shifts": [
+        {
+          "weekday": "Thursday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Friday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Saturday",
+          "startHour": 12,
+          "hours": 4
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 18,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-waiter-cutout.webp"
+    },
+    {
+      "id": "foundry-technician",
+      "title": "실험실 기술자",
+      "icon": "flask",
+      "description": "벤치들을 보정하고, 보호막을 재충전하고, 1학년들이 실험실을 폭파시키는 것을 막으세요.",
+      "locationId": "foundry",
+      "bossId": "halla",
+      "hourlyRate": 20,
+      "trains": "intelligence",
+      "requirements": {
+        "intelligence": 20,
+        "dexterity": 18
+      },
+      "shifts": [
+        {
+          "weekday": "Tuesday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Wednesday",
+          "startHour": 18,
+          "hours": 4
+        },
+        {
+          "weekday": "Friday",
+          "startHour": 18,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-foundry-technician-cutout.webp"
+    },
+    {
+      "id": "research-assistant",
+      "title": "연구 보조원",
+      "icon": "scroll",
+      "description": "교수님의 생식자 등록부 책을 위해 기록 보관함들을 읽고, 분류하고, 요약하세요.",
+      "locationId": "lecture-halls",
+      "bossId": "edda",
+      "hourlyRate": 24,
+      "trains": "wisdom",
+      "requirements": {
+        "intelligence": 22,
+        "wisdom": 18
+      },
+      "shifts": [
+        {
+          "weekday": "Saturday",
+          "startHour": 9,
+          "hours": 4
+        },
+        {
+          "weekday": "Sunday",
+          "startHour": 9,
+          "hours": 4
+        }
+      ],
+      "iconImage": "sprites/icons/jobs-research-assistant-cutout.webp"
+    }
+  ]
+}

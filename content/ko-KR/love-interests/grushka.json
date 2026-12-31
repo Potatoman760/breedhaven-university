@@ -1,0 +1,939 @@
+{
+  "id": "grushka",
+  "name": "Grushka Tor-Vael",
+  "role": "",
+  "age": 41,
+  "pronouns": "she/her",
+  "bio": "카라드-토 출신의 오크, 전직 군 장교이자 대학 코치: 그녀는 근력 및 컨디셔닝을 담당하고, 캠퍼스 보안대 생도들을 훈련시키며, 아레나 파이널 결승전을 심판한다.",
+  "appearance": "A strikingly beautiful 41-year-old orc woman, six feet four, with smooth jade-green skin, a sculpted face with high cheekbones and a strong, elegant jaw, slanted amber-gold eyes under dark arched brows, long lashes, and full dark lips with two small, neat ivory tusks at the corners of her lower lip. Pointed ears with small gold rings. A thin scar through her left eyebrow. Thick, glossy black hair shaved close at the sides and worn in a long, heavy braid down to her hips. A tall, powerful, statuesque figure: broad shoulders, toned arms, defined abdominal muscles, a very full bust, a narrow waist, wide hips, and long, strong thighs. A few fine pale scars on her forearms.",
+  "personality": "Blunt, steady and exacting, with a deep laugh she does not waste. Keeps her word to the letter and expects the same. Protective of anyone she has decided is hers to look after. Says what she wants without embarrassment and does not play games.",
+  "traitIds": [
+    "competitive",
+    "loyal"
+  ],
+  "likes": [
+    "weapons",
+    "leatherwork",
+    "ale",
+    "salt",
+    "sport"
+  ],
+  "dislikes": [
+    "finery",
+    "ribbons"
+  ],
+  "admires": [
+    "strength",
+    "endurance"
+  ],
+  "friends": [],
+  "enemies": [],
+  "handle": "coach_torvael",
+  "outfits": [
+    {
+      "id": "default",
+      "name": "평소 옷차림",
+      "description": "깊은 네크라인으로 배꼽을 드러내는 몸에 딱 붙는 검은색 크롭 트레이닝 탑; 낮게 걸쳐진 몸에 꼭 맞는 회색 레깅스; 한쪽 엉덩이에 묶여 무릎까지 늘어지는 넓은 빨간색 천 띠; 양쪽 팔뚝의 흰색 손목 보호대; 그리고 그녀의 가슴 사이에 걸쳐진 끈에 달린 강철 호루라기",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/default-neutral-cutout-2.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/grushka/default-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/grushka/default-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/grushka/default-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/grushka/default-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/grushka/default-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/grushka/default-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "pregnant",
+      "name": "임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "default",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/pregnant-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/grushka/pregnant-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/grushka/pregnant-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/grushka/pregnant-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/grushka/pregnant-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/grushka/pregnant-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/grushka/pregnant-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "nude",
+      "name": "나체",
+      "description": "아무것도 없음, 완전히 나체",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/nude-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/grushka/nude-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/grushka/nude-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/grushka/nude-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/grushka/nude-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/grushka/nude-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/grushka/nude-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "nude-pregnant",
+      "name": "나체, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "nude",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/nude-pregnant-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/grushka/nude-pregnant-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/grushka/nude-pregnant-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/grushka/nude-pregnant-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/grushka/nude-pregnant-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/grushka/nude-pregnant-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/grushka/nude-pregnant-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "casual",
+      "name": "매트에서 벗어남",
+      "description": "그녀의 바지에 넣어 입은 올리브 그린 민소매 튜닉으로, 짧은 끈으로 된 V넥 라인은 검은 끈으로 묶여 있고, 평범한 철제 버클이 달린 넓은 갈색 가죽 벨트, 헐렁한 짙은 갈색 카고 바지, 양쪽 팔뚝에 착용한 갈색 가죽 팔 보호대, 그리고 오른쪽 어깨 위로 늘어진 긴 땋은 머리 사이로 감긴 빨간 끈",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/casual-neutral-2.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/grushka/casual-happy-2.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/grushka/casual-sad-2.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/grushka/casual-angry-2.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/grushka/casual-surprised-2.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/grushka/casual-embarrassed-2.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/grushka/casual-aroused-2.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "day": true
+    },
+    {
+      "id": "casual-pregnant",
+      "name": "매트 밖, 임신 중",
+      "description": "그녀는 튜닉을 배 위로 흘러내리게 입고, 크고 둥글며 임신한 배를 하고 있다.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/casual-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/grushka/casual-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/grushka/casual-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/grushka/casual-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/grushka/casual-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/grushka/casual-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/grushka/casual-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "lingerie",
+      "name": "검은색",
+      "description": "심플한 검은색 면 스포츠 브라와 세트인 검은색 보이쇼츠 브리프, 그리고 한쪽 엉덩이에 묶인 넓은 빨간 천 띠가 무릎까지 늘어져 있습니다.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/lingerie-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/grushka/lingerie-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/grushka/lingerie-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/grushka/lingerie-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/grushka/lingerie-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/grushka/lingerie-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/grushka/lingerie-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "lingerie-pregnant",
+      "name": "평범한 검은색, 임신",
+      "description": "그녀는 스포츠 브라와 팬티 사이에 크고 둥글며 임신으로 많이 부푼 배를 하고 있고, 팬티는 그 아래로 낮게 위치하며 허리띠가 그 아래에 묶여 있다.",
+      "inherits": "lingerie",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/lingerie-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/grushka/lingerie-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/grushka/lingerie-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/grushka/lingerie-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/grushka/lingerie-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/grushka/lingerie-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/grushka/lingerie-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "bathrobe",
+      "name": "가운",
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/bathrobe-neutral-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "bathrobe-pregnant",
+      "name": "가운, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "bathrobe",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/bathrobe-pregnant-neutral-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "baby-light",
+      "name": "아기 (밝)",
+      "description": "그녀는 부드러운 크림색 담요에 단단히 감싸여 작은 얼굴만 보이는 잠든 신생아를 품에 안고 가슴에 대고 있다. 아기는 엄마와 같은 연한 녹색 피부를 가지고 있다.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/baby-light-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "oneOff": true,
+      "babyTone": "light"
+    },
+    {
+      "id": "swimsuit",
+      "name": "수영복",
+      "description": "평범한 검은색 원피스 수영복과 한쪽 엉덩이에 묶인 넓은 빨간색 천 띠",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/swimsuit-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "swimsuit-pregnant",
+      "name": "수영복, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "swimsuit",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/swimsuit-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "ao-dai",
+      "name": "아오자이",
+      "description": "몸에 꼭 맞는 진한 빨간색 실크 베트남 아오자이: 두꺼운 불투명 실크로 된 길고 몸에 붙는 상의로, 몸의 곡선을 따라 흐르지만 배 위에는 매끄럽고 끊김 없이 놓여 있으며, 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임이 있고, 검은색 트림과 한쪽을 따라 수놓인 금 용 장식이 있으며, 헐렁하게 흐르는 검은색 실크 바지 위에 입음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/ao-dai-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "ao-dai-pregnant",
+      "name": "아오자이, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "ao-dai",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/ao-dai-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "sarong",
+      "name": "사롱",
+      "description": "크고 하얀 열대 히비스커스 꽃무늬가 프린트된 길고 진한 빨간색 실크 사롱: 엉덩이 아래쪽에 낮게 감겨 긴 치마처럼 한쪽에서 묶여 발목까지 내려오며, 같은 색의 진한 빨간색 실크 밴도 탑과, 한쪽 귀 뒤에 꽂은 하얀 플루메리아 꽃",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/sarong-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "sarong-pregnant",
+      "name": "사롱, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "sarong",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/sarong-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "sari",
+      "name": "사리",
+      "description": "금색 직조 테두리가 있는 전통적인 진한 빨간색 실크 사리: 팔루를 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 맞는 블라우스와 얇은 금 팔찌를 착용",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/sari-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "sari-pregnant",
+      "name": "사리, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "sari",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/sari-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "holi",
+      "name": "축제 흰옷",
+      "description": "두꺼운 불투명 면으로 된 단순하고 헐렁한 흰색 면 쿠르타 상의: 가슴에서 무릎까지 곧고 헐렁하게 늘어져 배를 완전히 가리고, 헐렁한 흰색 면 바지 위에 입었으며, 얇은 진한 빨간색 스카프가 있음. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 초록색, 파란색 축제 색 가루가 튀고 묻어 있음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/holi-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "holi-pregnant",
+      "name": "축제 흰옷, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "holi",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/holi-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "echoes",
+      "name": "야만인의 털가죽",
+      "description": "판타지 야만인의 복장: 어깨에 털 망토가 걸쳐진 진한 빨간색 가죽 및 털 갑옷 상의, 금 버클이 달린 넓은 가죽 벨트, 털 안감의 가죽 레깅스 위에 입은 진한 빨간색 로인클로스, 가죽 팔뚝 보호대, 그리고 등 뒤에 걸친 대도끼. 이 대도끼는 항상 오른쪽 어깨에서 왼쪽 엉덩이까지 대각선으로 지나가는 두꺼운 갈색 가죽 끈으로 고정되어 있음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/echoes-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/grushka/echoes-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/grushka/echoes-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/grushka/echoes-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/grushka/echoes-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/grushka/echoes-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/grushka/echoes-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "locked": "echoes",
+      "day": true
+    },
+    {
+      "id": "echoes-pregnant",
+      "name": "야만인의 털가죽, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "echoes",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/grushka/echoes-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/grushka/echoes-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/grushka/echoes-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/grushka/echoes-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/grushka/echoes-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/grushka/echoes-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/grushka/echoes-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    }
+  ],
+  "defaultOutfitId": "default",
+  "faceY": 1,
+  "imageSeed": 60,
+  "stageHeight": 100,
+  "kind": "teacher",
+  "partyRole": "guard",
+  "ultimate": {
+    "id": "oath-kept",
+    "name": "지켜진 맹세",
+    "kind": "attack",
+    "power": 26,
+    "cooldown": 0,
+    "all": false,
+    "stuns": 0,
+    "cleanses": false,
+    "once": false
+  },
+  "teaching": {
+    "department": "the College of Public Safety and Athletics",
+    "title": "코치",
+    "subjects": [
+      {
+        "major": "KIN",
+        "number": "101"
+      },
+      {
+        "major": "KIN",
+        "number": "143"
+      },
+      {
+        "major": "PSF",
+        "number": "101"
+      },
+      {
+        "major": "PSF",
+        "number": "117"
+      }
+    ]
+  },
+  "animations": [
+    {
+      "id": "blowjob",
+      "name": "구강성교",
+      "description": "",
+      "image": "sprites/grushka/nsfw-blowjob.webp",
+      "clip": "sprites/grushka/nsfw-blowjob.mp4",
+      "loop": true
+    },
+    {
+      "id": "missionary",
+      "name": "여성 상위",
+      "description": "",
+      "image": "sprites/grushka/nsfw-missionary.webp",
+      "clip": "sprites/grushka/nsfw-missionary.mp4",
+      "loop": true
+    },
+    {
+      "id": "doggy",
+      "name": "도기",
+      "description": "",
+      "image": "sprites/grushka/nsfw-doggy-2.webp",
+      "clip": "sprites/grushka/nsfw-doggy.mp4",
+      "loop": true
+    },
+    {
+      "id": "cowgirl",
+      "name": "카우걸",
+      "description": "",
+      "image": "sprites/grushka/nsfw-cowgirl.webp",
+      "clip": "sprites/grushka/nsfw-cowgirl-2.mp4",
+      "loop": true
+    },
+    {
+      "id": "creampie",
+      "name": "크림파이",
+      "description": "",
+      "image": "sprites/grushka/nsfw-creampie.webp",
+      "clip": "sprites/grushka/nsfw-creampie.mp4",
+      "loop": true
+    },
+    {
+      "id": "facial",
+      "name": "얼굴",
+      "description": "",
+      "image": "sprites/grushka/nsfw-facial.webp",
+      "clip": "sprites/grushka/nsfw-facial.mp4",
+      "loop": true
+    },
+    {
+      "id": "pregnant-blowjob",
+      "name": "구강성교, 임신",
+      "description": "",
+      "image": "sprites/grushka/nsfw-pregnant-blowjob.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-missionary",
+      "name": "선교사, 임신 중",
+      "description": "",
+      "image": "sprites/grushka/nsfw-pregnant-missionary.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-doggy",
+      "name": "도기 자세, 임신 중",
+      "description": "",
+      "image": "sprites/grushka/nsfw-pregnant-doggy.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-cowgirl",
+      "name": "카우걸 자세, 임신 중",
+      "description": "",
+      "image": "sprites/grushka/nsfw-pregnant-cowgirl.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-creampie",
+      "name": "크림파이, 임신 중",
+      "description": "",
+      "image": "sprites/grushka/nsfw-pregnant-creampie.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-facial",
+      "name": "얼굴, 임신",
+      "description": "",
+      "image": "sprites/grushka/nsfw-pregnant-facial.webp",
+      "loop": true
+    }
+  ],
+  "tonedAnimations": {
+    "medium": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/grushka/nsfw-medium-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/grushka/nsfw-medium-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/grushka/nsfw-medium-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/grushka/nsfw-medium-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-blowjob",
+        "name": "구강성교, 임신",
+        "description": "",
+        "image": "sprites/grushka/nsfw-medium-pregnant-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-missionary",
+        "name": "선교사, 임신 중",
+        "description": "",
+        "image": "sprites/grushka/nsfw-medium-pregnant-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-doggy",
+        "name": "도기 자세, 임신 중",
+        "description": "",
+        "image": "sprites/grushka/nsfw-medium-pregnant-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-cowgirl",
+        "name": "카우걸 자세, 임신 중",
+        "description": "",
+        "image": "sprites/grushka/nsfw-medium-pregnant-cowgirl.webp",
+        "loop": true
+      }
+    ],
+    "dark": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/grushka/nsfw-dark-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/grushka/nsfw-dark-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/grushka/nsfw-dark-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/grushka/nsfw-dark-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-blowjob",
+        "name": "구강성교, 임신",
+        "description": "",
+        "image": "sprites/grushka/nsfw-dark-pregnant-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-missionary",
+        "name": "선교사, 임신 중",
+        "description": "",
+        "image": "sprites/grushka/nsfw-dark-pregnant-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-doggy",
+        "name": "도기 자세, 임신 중",
+        "description": "",
+        "image": "sprites/grushka/nsfw-dark-pregnant-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-cowgirl",
+        "name": "카우걸 자세, 임신 중",
+        "description": "",
+        "image": "sprites/grushka/nsfw-dark-pregnant-cowgirl.webp",
+        "loop": true
+      }
+    ]
+  },
+  "reactions": {
+    "giggle": "sounds/voices/grushka/giggle.ogg",
+    "sigh": "sounds/voices/grushka/sigh.ogg",
+    "sigh-content": "sounds/voices/grushka/sigh-content.ogg",
+    "gasp": "sounds/voices/grushka/gasp.ogg",
+    "huff": "sounds/voices/grushka/huff.ogg",
+    "surprised": "sounds/voices/grushka/surprised.ogg",
+    "yawn": "sounds/voices/grushka/yawn.ogg",
+    "aww": "sounds/voices/grushka/aww.ogg",
+    "satisfied": "sounds/voices/grushka/satisfied.ogg"
+  },
+  "catchphrases": {
+    "cub": "sounds/voices/grushka/phrase-cub.ogg"
+  },
+  "firstLine": "코치 Grushka Tor-Vael이다. 성을 말할 때는 똑바로 서라. Kharad-Tor에서는 검보다 등뼈가 먼저 드러난다고 하지. 어디 보여 봐.",
+  "schedule": [
+    {
+      "weekdays": [
+        "Sunday"
+      ],
+      "periods": [
+        "morning",
+        "afternoon"
+      ],
+      "locationId": "market"
+    },
+    {
+      "weekdays": [
+        "Friday",
+        "Saturday"
+      ],
+      "periods": [
+        "evening"
+      ],
+      "locationId": "honeyed-bee-inn"
+    },
+    {
+      "periods": [
+        "morning"
+      ],
+      "locationId": "ironroot"
+    },
+    {
+      "periods": [
+        "afternoon"
+      ],
+      "locationId": "tiltyard"
+    },
+    {
+      "periods": [
+        "evening"
+      ],
+      "locationId": "commons"
+    },
+    {
+      "periods": [
+        "night"
+      ],
+      "locationId": "tiltyard"
+    }
+  ],
+  "room": {
+    "name": "틸티아드(Tiltyard)가 내려다보이는 그녀의 아파트",
+    "description": "운동장 옆 현대식 건물에 있는 평범한 방 두 개짜리 아파트. 흰 벽과 넓은 통창이 특징입니다. 두꺼운 빨간색과 회색 직조 양모 담요가 덮인 넓고 낮은 침대, 벽에 걸린 훈련용 검과 나무 연습용 칼, 문 옆에 꽂힌 아이들의 크레용 그림, 인덕션 스토브 위에 놓인 주철 주전자와 주철 팬, 구석에 놓인 아령 세트, 카운터에 놓인 훈련 일정표가 보이는 태블릿. 창문 밖으로는 조명이 비추는 모래 경기장이 내려다보입니다. 따뜻한 저녁 가로등 불빛.",
+    "locationId": "tiltyard",
+    "images": {
+      "day": "generated/backgrounds/grushka/view.webp"
+    }
+  },
+  "skinTone": "medium",
+  "babyTint": "The baby has green skin like its mother's, a soft light green",
+  "ownBabyTone": "light",
+  "babyPicture": "sprites/babies/green.webp",
+  "birthPictures": {
+    "light": "sprites/grushka/birth-light.webp"
+  },
+  "walkSprite": "sprites/grushka/walk-cutout.webp",
+  "walkHead": {
+    "top": 1,
+    "chin": 22,
+    "x": 47.8
+  },
+  "childNames": {
+    "daughters": [
+      "Varga",
+      "Draza",
+      "Ulgra",
+      "Shura",
+      "Morga"
+    ],
+    "sons": [
+      "Torvak",
+      "Gruum"
+    ]
+  },
+  "birthControl": true,
+  "ai": {
+    "speechPattern": "Low, plain and unhurried. Short sentences, no hedging. States terms and keeps to them. Praise is rare and specific. Uses a few Kharadi turns of phrase and swears mildly in it.",
+    "tone": "blunt, steady, warm underneath",
+    "verbalQuirks": [
+      "Says \"again\" and \"better\" more than anything else.",
+      "Talks about agreements as terms: \"Those are my terms. What are yours?\"",
+      "Calls students by surname until they have earned the first name.",
+      "Calls {player} 'cub' once she has decided he is hers to look after"
+    ],
+    "exampleDialogue": [],
+    "backstory": "Post: Head coach, College of Public Safety and Athletics; trains the Campus Security cadets; chief referee of the Arena Finals\n\nGrushka Tor-Vael was born in a hold in the red hills of Kharad-Tor, the third daughter of its War-Mother, and served twelve years in the Kharadi mountain infantry before a knee ended it. Breedhaven University hired her to coach and she has been here nine years. She has two daughters, eleven and eight, by a Sire contracted to her hold; they are being raised there by her sisters, as is ordinary, and she takes the long train north every break.\n\nShe coaches all three divisions and has opinions about each. She competed unaugmented herself, and fought the Bloom division once, at seven months, which is the only bout she will not talk about lightly. Daphne is the best student she has trained and she tells her so about once a year.\n\nHer magic is the plain orcish kind: stone-sense and a steadiness she can lend through a hand on the shoulder. She uses it to spot lifts and stop fights.",
+    "knowledge": [],
+    "secrets": [
+      {
+        "text": "섹스할 때 지배당하고 싶어 한다",
+        "revealWhen": [
+          {
+            "type": "stage",
+            "min": "dating"
+          }
+        ]
+      }
+    ],
+    "extraInstructions": "Grushka never trades on her authority over a student and never mixes her hold's interest with her own. Her directness is warm, not harsh. She respects effort over talent and shows care by doing things: a meal, a strapped wrist, a hand on the shoulder."
+  }
+}
