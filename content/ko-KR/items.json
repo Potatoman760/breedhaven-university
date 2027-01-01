@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "posy",
+    "name": "들꽃 꽃다발",
+    "description": "실로 묶은 들꽃, 오늘 아침에 꺾었어요.",
+    "price": 5,
+    "icon": "flower",
+    "appearance": "A small bunch of mixed wildflowers, daisies and cornflowers, tied with a loop of twine.",
+    "tags": [
+      "flowers"
+    ],
+    "image": "sprites/items/posy-cutout.webp"
+  },
+  {
+    "id": "potted-fern",
+    "name": "화분 양치류",
+    "description": "토분 속의 작은 양치식물, 죽이기 어렵네요.",
+    "price": 8,
+    "icon": "plant",
+    "appearance": "A small leafy green fern in a round terracotta clay pot.",
+    "tags": [
+      "plants"
+    ],
+    "image": "sprites/items/potted-fern-cutout.webp"
+  },
+  {
+    "id": "moss-ball",
+    "name": "이끼 덩어리",
+    "description": "접시에 담긴 축축하고 벨벳 같은 연못 이끼 덩어리.",
+    "price": 4,
+    "icon": "plant",
+    "appearance": "A round velvety green ball of moss sitting in a shallow white ceramic dish.",
+    "tags": [
+      "moss",
+      "plants"
+    ],
+    "image": "sprites/items/moss-ball-cutout.webp"
+  },
+  {
+    "id": "seed-packets",
+    "name": "씨앗 꾸러미",
+    "description": "손으로 라벨링한 허브와 콩 씨앗 종이 꼬임.",
+    "price": 4,
+    "icon": "plant",
+    "appearance": "Three small brown paper seed packets, hand labeled, fanned out.",
+    "tags": [
+      "gardening"
+    ],
+    "image": "sprites/items/seed-packets-cutout.webp"
+  },
+  {
+    "id": "lavender-soap",
+    "name": "라벤더 비누",
+    "description": "리넨으로 포장된 향기로운 비누 케이크. ",
+    "price": 6,
+    "icon": "soap",
+    "appearance": "A pale purple bar of soap half wrapped in cream linen, with a sprig of lavender laid on it.",
+    "tags": [
+      "soap"
+    ],
+    "image": "sprites/items/lavender-soap-cutout.webp"
+  },
+  {
+    "id": "honey-cakes",
+    "name": "꿀 케이크",
+    "description": "종이봉지에 담긴, 아직 따뜻한 스티키 케이크 세 개.",
+    "price": 4,
+    "icon": "sweet",
+    "appearance": "Three small golden glazed honey cakes spilling from an open paper bag.",
+    "tags": [
+      "sweets"
+    ],
+    "image": "sprites/items/honey-cakes-cutout.webp"
+  },
+  {
+    "id": "candied-plums",
+    "name": "설탕에 절인 자두",
+    "description": "작은 설탕에 절인 자두 상자.",
+    "price": 6,
+    "icon": "sweet",
+    "appearance": "A small open gift box of dark purple sugared plums.",
+    "tags": [
+      "sweets"
+    ],
+    "image": "sprites/items/candied-plums-cutout.webp"
+  },
+  {
+    "id": "loose-leaf-tea",
+    "name": "잎차 통",
+    "description": "작은 그림이 그려진 통에 담긴 고지대 홍차.",
+    "price": 7,
+    "icon": "sweet",
+    "appearance": "A small square painted tea tin with a round lid, decorated with green leaves.",
+    "tags": [
+      "tea"
+    ],
+    "image": "sprites/items/loose-leaf-tea-cutout.webp"
+  },
+  {
+    "id": "coffee-beans",
+    "name": "원두 한 봉지",
+    "description": "Spell & Sip에 원두를 공급하는 분들이 이번 주에 로스팅했어요.",
+    "price": 8,
+    "icon": "sweet",
+    "appearance": "A brown paper bag of roasted coffee beans, folded at the top, a few beans beside it.",
+    "tags": [
+      "coffee"
+    ],
+    "image": "sprites/items/coffee-beans-cutout.webp"
+  },
+  {
+    "id": "spiced-cider",
+    "name": "향신료 사이다 한 병",
+    "description": "진하고 달콤해서 함께 마실 때 가장 좋아요.",
+    "price": 7,
+    "icon": "bottle",
+    "appearance": "A dark amber glass bottle of cider with a swing-top stopper and an apple on its label.",
+    "tags": [
+      "ale"
+    ],
+    "image": "sprites/items/spiced-cider-cutout.webp"
+  },
+  {
+    "id": "salt-pretzels",
+    "name": "소금 프레첼",
+    "description": "거친 소금으로 덮인 덩어리 빵.",
+    "price": 3,
+    "icon": "salt",
+    "appearance": "Two knotted brown pretzels crusted with coarse white salt.",
+    "tags": [
+      "salt"
+    ],
+    "image": "sprites/items/salt-pretzels-cutout.webp"
+  },
+  {
+    "id": "blank-ledger",
+    "name": "줄 노트",
+    "description": "여전히 종이에 더 잘 적는다고 생각하는 사람들을 위한 줄 노트.",
+    "price": 10,
+    "icon": "book",
+    "appearance": "A closed hardback accounts ledger with a dark green cloth cover and red corners.",
+    "tags": [
+      "ledgers"
+    ],
+    "image": "sprites/items/blank-ledger-cutout.webp"
+  },
+  {
+    "id": "trade-treatise",
+    "name": "화폐와 신용",
+    "description": "낡은 학생 페이퍼백에 실린, 오랫동안 논쟁이 된 경제학 고전.",
+    "price": 12,
+    "icon": "book",
+    "appearance": "A battered thick paperback book with a plain blue cover and a gold coin emblem.",
+    "tags": [
+      "books",
+      "trade"
+    ],
+    "image": "sprites/items/trade-treatise-cutout.webp"
+  },
+  {
+    "id": "book-of-hymns",
+    "name": "밭의 찬송가 책",
+    "description": "리본 표시가 있는 기사단의 찬송가 작은 책자.",
+    "price": 9,
+    "icon": "book",
+    "appearance": "A small pocket hymn book in dark red leather with a ribbon marker hanging from it.",
+    "tags": [
+      "devotional"
+    ],
+    "image": "sprites/items/book-of-hymns-cutout.webp"
+  },
+  {
+    "id": "sketchbook",
+    "name": "분홍색 스케치북",
+    "description": "장미색 판지 사이에 끼워진 두꺼운 드로잉 용지.",
+    "price": 10,
+    "icon": "book",
+    "appearance": "A sketchbook with rose pink board covers and a black elastic band, a pencil laid across it.",
+    "tags": [
+      "art"
+    ],
+    "image": "sprites/items/sketchbook-cutout.webp"
+  },
+  {
+    "id": "old-map",
+    "name": "광활한 지역의 오래된 철도 지도",
+    "description": "시대에 뒤떨어졌지만 아름답게 그려졌고, 약간 얼룩진. 포털 라인 두 개가 그려져 있는데, 실제로는 지어지지 않은 것들이다.",
+    "price": 8,
+    "icon": "map",
+    "appearance": "An old folded railway map, yellowed, partly unfolded to show fine drawn lines.",
+    "tags": [
+      "maps"
+    ],
+    "image": "sprites/items/old-map-cutout.webp"
+  },
+  {
+    "id": "playing-cards",
+    "name": "카드 덱",
+    "description": "낡은 카드 덱. 혹시 표시가 되어 있을지도 몰라요. 판매자는 말하기를 꺼리네요.",
+    "price": 6,
+    "icon": "cards",
+    "appearance": "A worn deck of playing cards fanned out, the ace on top, with a creased card box.",
+    "tags": [
+      "cards"
+    ],
+    "image": "sprites/items/playing-cards-cutout.webp"
+  },
+  {
+    "id": "silk-ribbon",
+    "name": "비단 리본",
+    "description": "머리나 손목에 둘 밝은 비단 조각.",
+    "price": 5,
+    "icon": "ribbon",
+    "appearance": "A coiled length of bright red silk ribbon.",
+    "tags": [
+      "ribbons"
+    ],
+    "image": "sprites/items/silk-ribbon-cutout.webp"
+  },
+  {
+    "id": "lace-choker",
+    "name": "레이스 초커",
+    "description": "작은 은색 버클이 달린 고급 검은 레이스.",
+    "price": 12,
+    "icon": "necklace",
+    "appearance": "A black lace choker necklace with a small silver clasp, laid in a loop.",
+    "tags": [
+      "finery"
+    ],
+    "image": "sprites/items/lace-choker-cutout.webp"
+  },
+  {
+    "id": "river-stone",
+    "name": "강돌",
+    "description": "태양의 온기를 품은 매끄러운 회색 돌.",
+    "price": 3,
+    "icon": "stone",
+    "appearance": "A smooth flat oval gray river stone.",
+    "tags": [
+      "stones"
+    ],
+    "image": "sprites/items/river-stone-cutout.webp"
+  },
+  {
+    "id": "whetstone",
+    "name": "숫돌",
+    "description": "경쟁용 칼을 날카롭게 유지하는 고운 돌.",
+    "price": 6,
+    "icon": "blade",
+    "appearance": "A rectangular gray sharpening whetstone on a small wooden block.",
+    "tags": [
+      "weapons"
+    ],
+    "image": "sprites/items/whetstone-cutout.webp"
+  },
+  {
+    "id": "sword-belt",
+    "name": "장식용 근무 벨트",
+    "description": "칼과 무전기를 넣고 다니고 오래 쓸 수 있게 만든, 평범한 황동 버클이 달린 튼튼한 가죽.",
+    "price": 14,
+    "icon": "belt",
+    "appearance": "A coiled sturdy brown tooled leather belt with a plain brass buckle and a sword frog.",
+    "tags": [
+      "leatherwork"
+    ],
+    "image": "sprites/items/sword-belt-cutout.webp"
+  },
+  {
+    "id": "lockpicks",
+    "name": "갈고리 세트",
+    "description": "'보호막 테스트 도구'로 판매됨. 아무도 속지 않아.",
+    "price": 12,
+    "icon": "key",
+    "appearance": "A small leather roll opened to show a row of thin steel lockpicks.",
+    "tags": [
+      "lockpicks"
+    ],
+    "image": "sprites/items/lockpicks-cutout.webp"
+  },
+  {
+    "id": "glass-vials",
+    "name": "유리병",
+    "description": "정교한 포션 작업용으로, 쿠션 케이스에 담긴 마개 달린 작은 병 여섯 개.",
+    "price": 9,
+    "icon": "vial",
+    "appearance": "An open padded case holding six small empty stoppered glass vials.",
+    "tags": [
+      "potions"
+    ],
+    "image": "sprites/items/glass-vials-cutout.webp"
+  },
+  {
+    "id": "game-cartridge",
+    "name": "레트로 게임 카트리지",
+    "description": "당신보다 나이가 많은 콘솔의 고전품. 라벨은 닳았고 저장 파일은 다른 사람 것이야.",
+    "price": 9,
+    "icon": "cards",
+    "appearance": "A gray retro video game cartridge with a worn colorful label.",
+    "tags": [
+      "games"
+    ],
+    "image": "sprites/items/game-cartridge-cutout.webp"
+  },
+  {
+    "id": "hobby-kit",
+    "name": "매력 회로 키트",
+    "description": "작은 마법 부여를 할 수 있는 납땜식 보드. 상자에는 만 10세 이상이라고 적혀 있어.",
+    "price": 12,
+    "icon": "key",
+    "appearance": "A small green electronics circuit board with a soldering iron beside it, in an open cardboard box.",
+    "tags": [
+      "gadgets"
+    ],
+    "image": "sprites/items/hobby-kit-cutout.webp"
+  },
+  {
+    "id": "earbuds",
+    "name": "재생 이어버드",
+    "description": "좋은 소리, 조심스러운 주인, 흠집 난 케이스.",
+    "price": 14,
+    "icon": "gift",
+    "appearance": "A pair of white wireless earbuds in their open charging case, the case slightly scratched.",
+    "tags": [
+      "music"
+    ],
+    "image": "sprites/items/earbuds-cutout.webp"
+  },
+  {
+    "id": "charm-case",
+    "name": "보호막이 걸린 휴대폰 케이스",
+    "description": "안감에 보호막이 꿰매진 슬림한 케이스. 계단 한 층 정도 견딜 수 있어요.",
+    "price": 10,
+    "icon": "gift",
+    "appearance": "A slim dark blue phone case with a small rune stitched in silver thread.",
+    "tags": [
+      "gadgets"
+    ],
+    "image": "sprites/items/charm-case-cutout.webp"
+  },
+  {
+    "id": "instant-ramen",
+    "name": "엠버 라면 한 그릇",
+    "description": "Cauldron의 유명한 요리를 즉석으로 만든 것. 보통 탭을 당기면 스스로 열을 내요.",
+    "price": 3,
+    "icon": "salt",
+    "appearance": "A cup of instant ramen noodles with a red and orange flame design and a pull tab lid.",
+    "tags": [
+      "salt"
+    ],
+    "image": "sprites/items/instant-ramen-cutout.webp"
+  },
+  {
+    "id": "energy-drink",
+    "name": "스파크루트 캔",
+    "description": "약간 윙윙거리는 캔 형태의 에너지 드링크. 시험 기간에 인기예요.",
+    "price": 3,
+    "icon": "bottle",
+    "appearance": "A tall slim aluminum drink can, electric green with a yellow lightning root design.",
+    "tags": [
+      "coffee"
+    ],
+    "use": {
+      "effects": [
+        {
+          "type": "energy",
+          "amount": 25
+        }
+      ],
+      "on": "self"
+    },
+    "image": "sprites/items/energy-drink-cutout.webp"
+  },
+  {
+    "id": "scratchcard",
+    "name": "행운의 일곱 스크래치카드",
+    "description": "긁을 수 있는 일곱 개의 꽃잎. 확률은 뒷면에 작은 글씨로 인쇄되어 있어요.",
+    "price": 2,
+    "icon": "cards",
+    "appearance": "A lottery scratchcard printed with seven flower petals, one scratched, with a coin beside it.",
+    "tags": [
+      "cards"
+    ],
+    "image": "sprites/items/scratchcard-cutout.webp"
+  },
+  {
+    "id": "phone-charger",
+    "name": "휴대폰 충전기",
+    "description": "다들 잃어버려서 챙겨온 충전기와 케이블.",
+    "price": 6,
+    "icon": "key",
+    "appearance": "A white phone charger plug with its cable neatly coiled.",
+    "tags": [
+      "gadgets"
+    ],
+    "image": "sprites/items/phone-charger-cutout.webp"
+  },
+  {
+    "id": "bath-salts",
+    "name": "라벤더 입욕제",
+    "description": "오래 몸을 담그기 좋은 향신 소금 한 병.",
+    "price": 7,
+    "icon": "soap",
+    "appearance": "A glass jar of pale purple bath salts with a cork lid and a small wooden scoop.",
+    "tags": [
+      "soap"
+    ],
+    "image": "sprites/items/bath-salts-cutout.webp"
+  },
+  {
+    "id": "chamomile-tea",
+    "name": "캐모마일 차 상자",
+    "description": "계산대 옆 선반에 있는 진정 효과가 있는 것 스무 봉지.",
+    "price": 5,
+    "icon": "sweet",
+    "appearance": "A small cardboard box of chamomile tea bags, yellow, with a daisy flower on it.",
+    "tags": [
+      "tea"
+    ],
+    "image": "sprites/items/chamomile-tea-cutout.webp"
+  },
+  {
+    "id": "study-tonic",
+    "name": "학업 토닉",
+    "description": "갈색 병에 든 허가받은 집중력 강화제. 강의 전에 한 번, 절대 두 번은 안 돼.",
+    "price": 9,
+    "icon": "vial",
+    "appearance": "A small brown glass medicine bottle with a black screw cap and a plain white label.",
+    "tags": [
+      "potions"
+    ],
+    "use": {
+      "effects": [
+        {
+          "type": "boon",
+          "modifier": {
+            "kind": "marks",
+            "amount": 1.5
+          },
+          "hours": 6
+        }
+      ],
+      "on": "self"
+    },
+    "image": "sprites/items/study-tonic-cutout.webp"
+  },
+  {
+    "id": "pocket-speaker",
+    "name": "휴대용 스피커",
+    "description": "자두만 한 크기에 본분보다 더 큰 소리를 내는 스피커.",
+    "price": 15,
+    "icon": "gift",
+    "appearance": "A tiny round portable speaker, plum sized, dark gray with a fabric grille and a wrist strap.",
+    "tags": [
+      "music"
+    ],
+    "image": "sprites/items/pocket-speaker-cutout.webp"
+  },
+  {
+    "id": "game-controller",
+    "name": "게임 컨트롤러",
+    "description": "반투명한 보라색 무선 컨트롤러.",
+    "price": 14,
+    "icon": "cards",
+    "appearance": "A wireless game controller in translucent purple plastic.",
+    "tags": [
+      "games"
+    ],
+    "image": "sprites/items/game-controller-cutout.webp"
+  },
+  {
+    "id": "smart-lamp",
+    "name": "빛의 부적 책상 램프",
+    "description": "전구 대신 작은 빛의 부적이 달린 책상 램프. 말하면 밝기가 줄어들어.",
+    "price": 12,
+    "icon": "key",
+    "appearance": "A small modern desk lamp with a glowing warm orb of light in place of a bulb.",
+    "tags": [
+      "gadgets"
+    ],
+    "image": "sprites/items/smart-lamp-cutout.webp"
+  },
+  {
+    "id": "quartz-point",
+    "name": "쿼츠 포인트",
+    "description": "손가락 길이만 한 투명한 수정으로, 작은 마법을 집중하는 데 쓰이고 주로 예뻐서 사게 된 물건이에요.",
+    "price": 6,
+    "icon": "stone",
+    "appearance": "A clear pointed quartz crystal the length of a finger.",
+    "tags": [
+      "stones"
+    ],
+    "image": "sprites/items/quartz-point-cutout.webp"
+  },
+  {
+    "id": "component-pouch",
+    "name": "마법 재료 주머니",
+    "description": "라벨이 붙은 작은 주머니에 담긴 말린 허브, 소금, 가루들로, 포션 제작이나 실습에 사용해요.",
+    "price": 10,
+    "icon": "vial",
+    "appearance": "A small drawstring cloth pouch, open, with twists of paper and dried herbs spilling out.",
+    "tags": [
+      "potions"
+    ],
+    "image": "sprites/items/component-pouch-cutout.webp"
+  },
+  {
+    "id": "charm-bracelet",
+    "name": "부적 팔찌",
+    "description": "작은 행운 부적 하나가 달린 섬세한 은 목걸이로, 더 달 공간이 있어요.",
+    "price": 13,
+    "icon": "necklace",
+    "appearance": "A fine silver chain bracelet with a single small four-leaf charm.",
+    "tags": [
+      "finery"
+    ],
+    "image": "sprites/items/charm-bracelet-cutout.webp"
+  },
+  {
+    "id": "tarot-deck",
+    "name": "타로 덱",
+    "description": "벨벳 주머니에 든 78장의 카드. 개화는 트럼프 22번이에요.",
+    "price": 9,
+    "icon": "cards",
+    "appearance": "A deck of tarot cards half out of a purple velvet bag, the top card showing a flower.",
+    "tags": [
+      "cards"
+    ],
+    "image": "sprites/items/tarot-deck-cutout.webp"
+  },
+  {
+    "id": "grimoire",
+    "name": "복사본 마도서",
+    "description": "여백의 필기까지 포함된 400년 된 마법서의 인쇄본.",
+    "price": 14,
+    "icon": "book",
+    "appearance": "A thick old spellbook with a dark leather cover, metal corners and a clasp.",
+    "tags": [
+      "books"
+    ],
+    "image": "sprites/items/grimoire-cutout.webp"
+  },
+  {
+    "id": "heretics-history",
+    "name": "이단자의 밭에 대한 역사",
+    "description": "그 오더의 사제 중 한 명이 기록한 역사. 금지된 건 아니지만, 뭐랄까.",
+    "price": 11,
+    "icon": "book",
+    "appearance": "A hardback history book with a black dust jacket and a plowed furrow emblem in gold.",
+    "tags": [
+      "books"
+    ],
+    "image": "sprites/items/heretics-history-cutout.webp"
+  },
+  {
+    "id": "antique-atlas",
+    "name": "골동본 지도책",
+    "description": "철도 이전의 광활한 지역에 대한 채색 지도.",
+    "price": 12,
+    "icon": "map",
+    "appearance": "A large antique atlas with a worn brown leather cover and gold tooling, a compass rose on the front.",
+    "tags": [
+      "maps"
+    ],
+    "image": "sprites/items/antique-atlas-cutout.webp"
+  },
+  {
+    "id": "curio",
+    "name": "의심스러운 유물",
+    "description": "경첩이 달린, 용도를 알 수 없는 작은 황동 물건. 라벨에는 '열림'이라고만 적혀 있다.",
+    "price": 8,
+    "icon": "key",
+    "appearance": "A small odd brass mechanical object with a hinge, gears and a tiny keyhole.",
+    "tags": [
+      "lockpicks"
+    ],
+    "image": "sprites/items/curio-cutout.webp"
+  },
+  {
+    "id": "vintage-scarf",
+    "name": "빈티지 실크 스카프",
+    "description": "당신보다 오래된 인쇄 실크 스카프. 상태가 아주 좋아요.",
+    "price": 6,
+    "icon": "ribbon",
+    "appearance": "A folded silk scarf with a colorful vintage floral print.",
+    "tags": [
+      "ribbons",
+      "finery"
+    ],
+    "image": "sprites/items/vintage-scarf-cutout.webp"
+  },
+  {
+    "id": "band-tee",
+    "name": "오래된 밴드 티셔츠",
+    "description": "뒷면에 희미하게 찍힌 투어 날짜들. 당신이 태어나기 전에 해체된 밴드의 것.",
+    "price": 5,
+    "icon": "gift",
+    "appearance": "A folded faded black band T-shirt with a cracked white print of a rose.",
+    "tags": [
+      "music"
+    ],
+    "image": "sprites/items/band-tee-cutout.webp"
+  },
+  {
+    "id": "worn-leather-jacket",
+    "name": "낡은 가죽 재킷",
+    "description": "세월의 흔적으로 부드러워졌고, 어딘가 아는 사람이 팔꿈치를 수선해 줌.",
+    "price": 14,
+    "icon": "belt",
+    "appearance": "A soft worn brown leather jacket with a patched elbow.",
+    "tags": [
+      "leatherwork"
+    ],
+    "image": "sprites/items/worn-leather-jacket-cutout.webp"
+  },
+  {
+    "id": "paperback",
+    "name": "중고 페이퍼백",
+    "description": "표지가 찢어지고 책갈피로 누군가의 버스표가 끼워진 소설책.",
+    "price": 3,
+    "icon": "book",
+    "appearance": "A second-hand paperback novel with a cracked spine and a ticket sticking out as a bookmark.",
+    "tags": [
+      "books"
+    ],
+    "image": "sprites/items/paperback-cutout.webp"
+  },
+  {
+    "id": "heartsease-draught",
+    "name": "심장 진정 물약",
+    "description": "직접 우려낸 로즈골드빛 작은 병. 하루 동안 마음을 열게 해줘.",
+    "price": 0,
+    "icon": "vial",
+    "appearance": "A small round glass bottle of glowing rose-gold liquid with a cork stopper.",
+    "tags": [
+      "potions"
+    ],
+    "use": {
+      "effects": [
+        {
+          "type": "boon",
+          "modifier": {
+            "kind": "affection",
+            "amount": 2
+          },
+          "hours": 24
+        }
+      ],
+      "on": "self"
+    },
+    "image": "sprites/items/heartsease-draught-cutout.webp"
+  },
+  {
+    "id": "bloom-cordial",
+    "name": "개화 코디얼",
+    "description": "두 잔에 따라 마실, 직접 우려낸 달콤한 다크 코디얼. 하루 동안 그녀가 개화에 맞서 하는 모든 것을 잠재워줘.",
+    "price": 0,
+    "icon": "bottle",
+    "appearance": "A squat dark glass bottle of deep purple cordial with a wax-sealed cork and two tiny glasses.",
+    "tags": [
+      "potions"
+    ],
+    "use": {
+      "effects": [
+        {
+          "type": "boon",
+          "modifier": {
+            "kind": "unguarded",
+            "amount": 1
+          },
+          "hours": 24,
+          "on": "her",
+          "telling": "그가 우려낸 코디얼을 함께 마셨고, 그게 뭘 하는지 알아. 오늘만큼은, 네가 개화에 맞서 하는 건 아무것도 못 하게 될 거야. 넌 그걸 알면서 마셨어."
+        }
+      ],
+      "on": "her"
+    },
+    "image": "sprites/items/bloom-cordial-cutout.webp"
+  },
+  {
+    "id": "charmed-confection",
+    "name": "매혹적인 과자",
+    "description": "네가 만들고 스토브에서 마법을 건 작은 사탕 상자. 아무도 이걸 받고 후회한 적이 없어.",
+    "price": 0,
+    "icon": "sweet",
+    "appearance": "A small open box of round pastel sweets that faintly sparkle.",
+    "tags": [
+      "sweets"
+    ],
+    "lovedByAll": true,
+    "image": "sprites/items/charmed-confection-cutout.webp"
+  },
+  {
+    "id": "stillwater",
+    "name": "고요한 물",
+    "description": "한 번도 움직이지 않은 지하의 물병. 싸움에서 사람을 다시 일어서게 해줘.",
+    "price": 0,
+    "icon": "flask",
+    "appearance": "A round-bottomed glass flask of perfectly clear still water with a cork, faintly glowing blue.",
+    "tags": [],
+    "below": {
+      "footing": 12
+    },
+    "image": "sprites/items/stillwater-cutout.webp"
+  },
+  {
+    "id": "grounding-salt",
+    "name": "접지 소금",
+    "description": "오래된 파이프에서 나온 회색 소금. 싸움에서 임산부의 급격한 변화를 즉시 진정시켜줘.",
+    "price": 0,
+    "icon": "crystals",
+    "appearance": "A small open leather pouch of coarse gray salt crystals.",
+    "tags": [],
+    "below": {
+      "footing": 4,
+      "calms": true
+    },
+    "image": "sprites/items/grounding-salt-cutout.webp"
+  },
+  {
+    "id": "spring-tonic",
+    "name": "봄의 영약",
+    "description": "근원지에서 온 듯 따뜻하고 은은하게 쌉쌀해요. 기력을 얻고 싶을 때 마시거나, 아래에서 누군가를 진정시키는 데 사용해 보세요.",
+    "price": 0,
+    "icon": "drop",
+    "appearance": "A small clay bottle with a cord around its neck, steam rising from its open top.",
+    "tags": [],
+    "use": {
+      "effects": [
+        {
+          "type": "energy",
+          "amount": 30
+        }
+      ]
+    },
+    "below": {
+      "footing": 8
+    },
+    "image": "sprites/items/spring-tonic-cutout.webp"
+  },
+  {
+    "id": "resonance-token",
+    "name": "공명 토큰",
+    "description": "손바닥에 닿자 윙윙거리는 충전된 원반. 여성 곁에 두면 당신에 대한 그녀의 욕망을 자극해요.",
+    "price": 0,
+    "icon": "stone",
+    "appearance": "A flat round bronze disc engraved with concentric rings and a rune, glowing faintly pink.",
+    "tags": [],
+    "use": {
+      "effects": [
+        {
+          "type": "meter",
+          "meter": "desire",
+          "amount": 10
+        }
+      ],
+      "on": "her"
+    },
+    "image": "sprites/items/resonance-token-cutout.webp"
+  },
+  {
+    "id": "stamina-band",
+    "name": "기력 밴드",
+    "description": "직접 만든 손목 밴드로, 충전되어 방아쇠를 당길 준비가 되어 있어요.",
+    "price": 0,
+    "icon": "belt",
+    "appearance": "A handmade wristband of braided leather with a small copper plate and a glowing green charge light.",
+    "tags": [],
+    "use": {
+      "effects": [
+        {
+          "type": "energy",
+          "amount": 40
+        }
+      ],
+      "on": "self"
+    },
+    "image": "sprites/items/stamina-band-cutout.webp"
+  },
+  {
+    "id": "first-blossom-bouquet",
+    "name": "첫 개화 꽃다발",
+    "description": "축제 때 모두가 묶는 방식으로 묶은 흰 꽃 일곱 송이와 붉은 꽃 한 송이.",
+    "price": 9,
+    "icon": "flower",
+    "appearance": "A bouquet of seven white flowers and one red flower, tied with a cream ribbon.",
+    "tags": [
+      "flowers"
+    ],
+    "image": "sprites/items/first-blossom-bouquet-cutout.webp"
+  },
+  {
+    "id": "dawnbloom-rose",
+    "name": "새벽 개화 장미",
+    "description": "궁전 온실에서 허가받아 재배한, 왕실 품종의 금 테두리 장미 한 송이.",
+    "price": 7,
+    "icon": "flower",
+    "appearance": "A single long-stemmed rose with cream petals edged in gold.",
+    "tags": [
+      "flowers"
+    ],
+    "image": "sprites/items/dawnbloom-rose-cutout.webp"
+  },
+  {
+    "id": "beeswax-tapers",
+    "name": "밀랍 초",
+    "description": "꿀 향이 은은하게 나는 손으로 찍은 양초 다발.",
+    "price": 4,
+    "icon": "gift",
+    "appearance": "A small bundle of tall honey-colored beeswax candles tied with string.",
+    "tags": [
+      "candles"
+    ],
+    "image": "sprites/items/beeswax-tapers-cutout.webp"
+  },
+  {
+    "id": "charmed-trowel",
+    "name": "마법이 걸린 트로웰",
+    "description": "손잡이에 성장 마법이 걸린 정원용 트로웰. 묘목들이 그것에 끌려가네.",
+    "price": 8,
+    "icon": "plant",
+    "appearance": "A small garden trowel with a polished wooden handle carved with a green glowing rune.",
+    "tags": [
+      "gardening"
+    ],
+    "image": "sprites/items/charmed-trowel-cutout.webp"
+  },
+  {
+    "id": "moss-terrarium",
+    "name": "이끼 테라리움",
+    "description": "살아있는 이끼와 양치식물 한 포기가 담긴 밀봉된 유리 구슬. 안이 축축하고 푸르네.",
+    "price": 10,
+    "icon": "plant",
+    "appearance": "A round sealed glass globe containing green moss, small stones and a tiny fern.",
+    "tags": [
+      "moss",
+      "plants"
+    ],
+    "image": "sprites/items/moss-terrarium-cutout.webp"
+  },
+  {
+    "id": "kharadi-stout",
+    "name": "카라디 스타우트 병",
+    "description": "검고, 쌉쌀하며, 숟가락을 세울 만큼 진하다. 선창에서 빚었고 자랑스럽지.",
+    "price": 6,
+    "icon": "bottle",
+    "appearance": "A squat dark brown glass bottle of black stout with a red wax seal and a crossed-axes label.",
+    "tags": [
+      "ale"
+    ],
+    "image": "sprites/items/kharadi-stout-cutout.webp"
+  },
+  {
+    "id": "brown-ale",
+    "name": "씨앗 꽃 브라운 에일 주전자",
+    "description": "철도 아치 밑 양조장에서 온, 이 도시 자체의 에일이 담긴 석기 주전자.",
+    "price": 7,
+    "icon": "bottle",
+    "appearance": "A small round stoneware jug with a cork stopper and a simple stamped label.",
+    "tags": [
+      "ale"
+    ],
+    "image": "sprites/items/brown-ale-cutout.webp"
+  },
+  {
+    "id": "apple-tart",
+    "name": "과수원 사과 타르트",
+    "description": "종이 상자에 담긴 저지대 사과 타르트. 글레이즈가 되어 아직 따뜻하네.",
+    "price": 4,
+    "icon": "sweet",
+    "appearance": "A round golden apple tart with glazed apple slices in a fluted paper case.",
+    "tags": [
+      "sweets"
+    ],
+    "image": "sprites/items/apple-tart-cutout.webp"
+  },
+  {
+    "id": "starkeland-honey-drops",
+    "name": "스타클랜드 꿀 방울",
+    "description": "하스파이어의 단단한 호박색 사탕. 왁스 종이에 싸여 있어 영원하구나.",
+    "price": 3,
+    "icon": "sweet",
+    "appearance": "A small pile of round amber honey candies, some wrapped in twisted wax paper.",
+    "tags": [
+      "sweets"
+    ],
+    "image": "sprites/items/starkeland-honey-drops-cutout.webp"
+  },
+  {
+    "id": "vesperan-romance",
+    "name": "베스페란 로맨스 소설",
+    "description": "해적 선장, 도난당한 Sire, 그리고 거친 바다에서의 엄청난 파도. 매우 인기 있지만, 인정하는 사람은 아무도 없어.",
+    "price": 5,
+    "icon": "book",
+    "appearance": "A paperback romance novel with a dramatic painted cover of a tall ship on stormy seas.",
+    "tags": [
+      "books"
+    ],
+    "image": "sprites/items/vesperan-romance-cutout.webp"
+  },
+  {
+    "id": "paint-set",
+    "name": "개화 안료 물감 세트",
+    "description": "수채 물감 팔레트 12개, 그중 두 개는 마를 때 반짝이는 안료가 들어있어.",
+    "price": 12,
+    "icon": "gift",
+    "appearance": "A small open tin watercolor paint set with twelve colorful pans and a brush, two pans shimmering.",
+    "tags": [
+      "art"
+    ],
+    "image": "sprites/items/paint-set-cutout.webp"
+  },
+  {
+    "id": "practice-blade",
+    "name": "Tiltyard 연습용 칼날",
+    "description": "생도들이 훈련하는 종류의 뭉툭한 연습용 검. 보기보다 무거워.",
+    "price": 13,
+    "icon": "blade",
+    "appearance": "A plain blunted steel training sword with a leather-wrapped grip, laid diagonally.",
+    "tags": [
+      "weapons"
+    ],
+    "image": "sprites/items/practice-blade-cutout.webp"
+  },
+  {
+    "id": "banded-agate",
+    "name": "밴디드 아게이트",
+    "description": "강 자갈에서 딴, 나무 속처럼 고리가 진 아게이트 조각.",
+    "price": 5,
+    "icon": "stone",
+    "appearance": "A polished slice of agate stone with concentric blue and white bands.",
+    "tags": [
+      "stones"
+    ],
+    "image": "sprites/items/banded-agate-cutout.webp"
+  },
+  {
+    "id": "prayer-beads",
+    "name": "골짜기 기도 구슬",
+    "description": "아침 기도문을 셀 때 쓰는 나무 구슬 7개와 씨앗 진주로 만든 고리.",
+    "price": 6,
+    "icon": "necklace",
+    "appearance": "A loop of seven polished wooden beads and one pearl bead with a small tassel.",
+    "tags": [
+      "devotional"
+    ],
+    "image": "sprites/items/prayer-beads-cutout.webp"
+  },
+  {
+    "id": "match-ball",
+    "name": "경기 공",
+    "description": "아직 아무도 서명하지 않은 규격 배구공.",
+    "price": 8,
+    "icon": "gift",
+    "appearance": "A white and blue volleyball.",
+    "tags": [
+      "sport"
+    ],
+    "image": "sprites/items/match-ball-cutout.webp"
+  },
+  {
+    "id": "lantern-row-whisper",
+    "name": "랜턴 로우의 속삭임",
+    "description": "캠퍼스 가십지. 절반은 사실이고, 모두가 그걸 읽는다.",
+    "price": 1,
+    "icon": "book",
+    "appearance": "A folded cheap tabloid newspaper with the masthead \"WHISPER\" in big letters, blurry photos of women and lines of squiggles for print.",
+    "tags": [
+      "overheard gossip"
+    ],
+    "image": "sprites/items/lantern-row-whisper-cutout.webp"
+  },
+  {
+    "id": "arena-program",
+    "name": "그레이트 아레나 결승 프로그램",
+    "description": "올해 결승전, 모든 시합과 모든 전사들의 승률이 마지막 주인에 의해 적혀 있다.",
+    "price": 4,
+    "icon": "book",
+    "appearance": "A glossy event program booklet with the title \"FINALS\" on the cover above two armored women sparring.",
+    "tags": [
+      "sport"
+    ],
+    "image": "sprites/items/arena-program-cutout.webp"
+  },
+  {
+    "id": "ward-candles",
+    "name": "이스카란 보호 촛불",
+    "description": "작은 보호막이 새겨진 보라색 양초 세 개. 어떤 바람에도 흔들림 없이 타오른다.",
+    "price": 9,
+    "icon": "gift",
+    "appearance": "Three violet candles with small glowing runes pressed into the wax, standing together.",
+    "tags": [
+      "candles"
+    ],
+    "image": "sprites/items/ward-candles-cutout.webp"
+  },
+  {
+    "id": "first-rain",
+    "name": "첫 비가 담긴 병",
+    "description": "봄의 첫 폭우를 담아, 그것을 원하는 의식에 따라 병에 담아 판다.",
+    "price": 6,
+    "icon": "vial",
+    "appearance": "A small clear glass jar of rainwater with a cork lid and a raindrop label, beads of water on the glass.",
+    "tags": [
+      "rain"
+    ],
+    "image": "sprites/items/first-rain-cutout.webp"
+  },
+  {
+    "id": "veyran-mask",
+    "name": "조각된 베이런 가면",
+    "description": "베이라의 그림이 그려진 가면. 여우 같은 얼굴에 웃고 있다. 누군가의 기념품이었지만, 이제 당신의 것이다.",
+    "price": 11,
+    "icon": "gift",
+    "appearance": "A carved and painted wooden theater mask of a grinning fox face, red and gold.",
+    "tags": [
+      "art"
+    ],
+    "image": "sprites/items/veyran-mask-cutout.webp"
+  },
+  {
+    "id": "coffee-to-go",
+    "name": "Spell & Sip 하우스 로스트",
+    "description": "테이크아웃용 아메리카노, 하우스 로스트, 슬리브에 열 마법이 걸린 컵에 담겨요.",
+    "price": 3,
+    "icon": "bottle",
+    "appearance": "A tall paper takeaway coffee cup with a lid and a cardboard sleeve printed with a small rune.",
+    "tags": [
+      "coffee"
+    ],
+    "image": "sprites/items/coffee-to-go-cutout.webp"
+  },
+  {
+    "id": "almond-croissant",
+    "name": "아몬드 크루아상",
+    "description": "바삭하고 끈적해서 대부분의 날엔 정오가 되면 사라져요.",
+    "price": 3,
+    "icon": "sweet",
+    "appearance": "A golden almond croissant dusted with powdered sugar and sliced almonds.",
+    "tags": [
+      "sweets"
+    ],
+    "image": "sprites/items/almond-croissant-cutout.webp"
+  }
+]

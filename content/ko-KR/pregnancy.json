@@ -1,0 +1,60 @@
+{
+  "chance": 1,
+  "birthControlChance": 0.2,
+  "cycleDays": 28,
+  "periodDays": 4,
+  "lengthDays": 48,
+  "recoveryDays": 7,
+  "daughterChance": 0.875,
+  "birthLocationId": "health-centre",
+  "birthViewId": "maternity",
+  "birthHours": 2,
+  "birthNoticeDays": 3,
+  "names": {
+    "daughters": [
+      "Rosa",
+      "Ivy",
+      "Maeve",
+      "Juniper",
+      "Elodie",
+      "Sorrel",
+      "Thea",
+      "Willa"
+    ],
+    "sons": [
+      "Rowan",
+      "Finn",
+      "Alder",
+      "Corin"
+    ]
+  },
+  "stages": [
+    {
+      "id": "early",
+      "name": "임신 초기",
+      "from": 0,
+      "description": "아직 아무것도 보이지 않지만, 느껴져요. 배 속 깊은 곳에서부터 올라오는 온기, 당신 안에서 울리는 개화, 예전보다 훨씬 쉽게 찾아오는 마력. 당신은 더 배고프고, 더 연약해졌고, 그가 가까이 있기를 원해요."
+    },
+    {
+      "id": "showing",
+      "name": "임신 중기",
+      "from": 0.334,
+      "showing": true,
+      "description": "배가 불러오고 옷이 달라붙었어요. 사람들이 알아채고 길을 터주네요. 증폭이 분명해졌어요. 전에는 할 수 없었던 것보다 더 많은 것을 끌어낼 수 있고, 선생님들은 보호막이 쳐진 자리로 옮겨주셨고, 당신은 새로운 자부심을 가지고 걸어요."
+    },
+    {
+      "id": "heavy",
+      "name": "임신 3기",
+      "from": 0.667,
+      "showing": true,
+      "description": "배가 많이 나오고 아기가 움직이는 게 느껴지고, 때로는 아기의 기분까지 자기 것처럼 느껴져요. 금방 지치고, 앉을 수 있을 때 앉고, 생각 없이 배에 손을 얹게 돼요. 마법이 최고조에 달해서 조심해야 해요. 모험보다는 그에게서 위안, 가까움, 안심을 원해요."
+    },
+    {
+      "id": "due",
+      "name": "출산 임박",
+      "from": 0.92,
+      "showing": true,
+      "description": "출산이 임박해서 보건소에 개화실을 예약했어요. 움직임이 느리고, 잠도 잘 못 자고, 다른 생각은 잘 안 나요. 그가 가까이 있기를 원하고, 그가 거기 있어 줄 거라는 걸 알고 싶어요."
+    }
+  ]
+}

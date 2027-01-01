@@ -1,0 +1,216 @@
+{
+  "pieces": [
+    {
+      "id": "barbell",
+      "name": "바벨",
+      "iconImage": "sprites/icons/pieces-barbell-cutout.webp"
+    },
+    {
+      "id": "iron",
+      "name": "납땜 인두",
+      "iconImage": "sprites/icons/pieces-iron-cutout.webp"
+    },
+    {
+      "id": "heart",
+      "name": "심장",
+      "iconImage": "sprites/icons/pieces-heart-cutout.webp"
+    },
+    {
+      "id": "tile",
+      "name": "회로 타일",
+      "iconImage": "sprites/icons/pieces-tile-cutout.webp"
+    },
+    {
+      "id": "spark",
+      "name": "스파크",
+      "iconImage": "sprites/icons/pieces-spark-cutout.webp"
+    },
+    {
+      "id": "lamp",
+      "name": "보호막 램프",
+      "iconImage": "sprites/icons/pieces-lamp-cutout.webp"
+    },
+    {
+      "id": "candle",
+      "name": "양초",
+      "iconImage": "sprites/icons/pieces-candle-cutout.webp"
+    },
+    {
+      "id": "flame-red",
+      "name": "붉은 불꽃",
+      "iconImage": "sprites/icons/pieces-flame-red-cutout.webp"
+    },
+    {
+      "id": "flame-orange",
+      "name": "주황 불꽃",
+      "iconImage": "sprites/icons/pieces-flame-orange-cutout.webp"
+    },
+    {
+      "id": "flame-gold",
+      "name": "황금 불꽃",
+      "iconImage": "sprites/icons/pieces-flame-gold-cutout.webp"
+    },
+    {
+      "id": "flame-green",
+      "name": "녹색 불꽃",
+      "iconImage": "sprites/icons/pieces-flame-green-cutout.webp"
+    },
+    {
+      "id": "flame-blue",
+      "name": "푸른 불꽃",
+      "iconImage": "sprites/icons/pieces-flame-blue-cutout.webp"
+    },
+    {
+      "id": "flame-violet",
+      "name": "자주색 불꽃",
+      "iconImage": "sprites/icons/pieces-flame-violet-cutout.webp"
+    },
+    {
+      "id": "compliment",
+      "name": "칭찬",
+      "iconImage": "sprites/icons/pieces-compliment-cutout.webp"
+    },
+    {
+      "id": "joke",
+      "name": "농담",
+      "iconImage": "sprites/icons/pieces-joke-cutout.webp"
+    },
+    {
+      "id": "comfort",
+      "name": "안락함",
+      "iconImage": "sprites/icons/pieces-comfort-cutout.webp"
+    },
+    {
+      "id": "space",
+      "name": "거리 둬",
+      "iconImage": "sprites/icons/pieces-space-cutout.webp"
+    },
+    {
+      "id": "stopwatch",
+      "name": "스톱워치",
+      "iconImage": "sprites/icons/pieces-stopwatch-cutout.webp"
+    },
+    {
+      "id": "finish-flag",
+      "name": "결승선 깃발",
+      "iconImage": "sprites/icons/pieces-finish-flag-cutout.webp"
+    },
+    {
+      "id": "run-progress",
+      "name": "러너, 이쪽이야",
+      "iconImage": "sprites/icons/pieces-run-progress-cutout.webp"
+    },
+    {
+      "id": "run-pace",
+      "name": "러너, 속도를 유지해",
+      "iconImage": "sprites/icons/pieces-run-pace-cutout.webp"
+    },
+    {
+      "id": "run-behind",
+      "name": "러너, 뒤처지고 있어",
+      "iconImage": "sprites/icons/pieces-run-behind-cutout.webp"
+    },
+    {
+      "id": "run-fast",
+      "name": "러너, 너무 빨라",
+      "iconImage": "sprites/icons/pieces-run-fast-cutout.webp"
+    }
+  ],
+  "runners": [
+    {
+      "id": "pacer",
+      "name": "달리는 페이서",
+      "iconImage": "sprites/icons/runners-pacer-cutout.webp"
+    }
+  ],
+  "pacerId": "grushka",
+  "scenery": [
+    {
+      "id": "river-path",
+      "name": "강변 오솔길",
+      "iconImage": "generated/backgrounds/icons/scenery-river-path.webp"
+    }
+  ],
+  "listeners": [
+    {
+      "id": "bookworm",
+      "name": "책벌레",
+      "faces": {
+        "happy": "sprites/icons/faces-bookworm-happy-cutout.webp",
+        "bored": "sprites/icons/faces-bookworm-bored-cutout.webp",
+        "sad": "sprites/icons/faces-bookworm-sad-cutout.webp",
+        "annoyed": "sprites/icons/faces-bookworm-annoyed-cutout.webp"
+      }
+    },
+    {
+      "id": "athlete",
+      "name": "운동선수",
+      "faces": {
+        "happy": "sprites/icons/faces-athlete-happy-cutout.webp",
+        "bored": "sprites/icons/faces-athlete-bored-cutout.webp",
+        "sad": "sprites/icons/faces-athlete-sad-cutout.webp",
+        "annoyed": "sprites/icons/faces-athlete-annoyed-cutout.webp"
+      }
+    },
+    {
+      "id": "gossip",
+      "name": "가십가터",
+      "faces": {
+        "happy": "sprites/icons/faces-gossip-happy-cutout.webp",
+        "bored": "sprites/icons/faces-gossip-bored-cutout.webp",
+        "sad": "sprites/icons/faces-gossip-sad-cutout.webp",
+        "annoyed": "sprites/icons/faces-gossip-annoyed-cutout.webp"
+      }
+    },
+    {
+      "id": "musician",
+      "name": "음악가",
+      "faces": {
+        "happy": "sprites/icons/faces-musician-happy-cutout.webp",
+        "bored": "sprites/icons/faces-musician-bored-cutout.webp",
+        "sad": "sprites/icons/faces-musician-sad-cutout.webp",
+        "annoyed": "sprites/icons/faces-musician-annoyed-cutout.webp"
+      }
+    },
+    {
+      "id": "cook",
+      "name": "요리사",
+      "faces": {
+        "happy": "sprites/icons/faces-cook-happy-cutout.webp",
+        "bored": "sprites/icons/faces-cook-bored-cutout.webp",
+        "sad": "sprites/icons/faces-cook-sad-cutout.webp",
+        "annoyed": "sprites/icons/faces-cook-annoyed-cutout.webp"
+      }
+    },
+    {
+      "id": "witch",
+      "name": "마녀",
+      "faces": {
+        "happy": "sprites/icons/faces-witch-happy-2-cutout.webp",
+        "bored": "sprites/icons/faces-witch-bored-2-cutout.webp",
+        "sad": "sprites/icons/faces-witch-sad-2-cutout.webp",
+        "annoyed": "sprites/icons/faces-witch-annoyed-2-cutout.webp"
+      }
+    },
+    {
+      "id": "wanderer",
+      "name": "방랑자",
+      "faces": {
+        "happy": "sprites/icons/faces-wanderer-happy-cutout.webp",
+        "bored": "sprites/icons/faces-wanderer-bored-cutout.webp",
+        "sad": "sprites/icons/faces-wanderer-sad-cutout.webp",
+        "annoyed": "sprites/icons/faces-wanderer-annoyed-cutout.webp"
+      }
+    },
+    {
+      "id": "wit",
+      "name": "재치",
+      "faces": {
+        "happy": "sprites/icons/faces-wit-happy-cutout.webp",
+        "bored": "sprites/icons/faces-wit-bored-cutout.webp",
+        "sad": "sprites/icons/faces-wit-sad-cutout.webp",
+        "annoyed": "sprites/icons/faces-wit-annoyed-cutout.webp"
+      }
+    }
+  ]
+}

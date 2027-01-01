@@ -1,0 +1,411 @@
+[
+  {
+    "id": "anwen-elowen",
+    "name": "Anwen · Elowen",
+    "memberIds": [
+      "anwen",
+      "elowen"
+    ],
+    "animations": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/group-anwen-elowen/nsfw-blowjob.webp",
+        "clip": "sprites/group-anwen-elowen/nsfw-blowjob-2.mp4",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/group-anwen-elowen/nsfw-missionary-6.webp",
+        "clip": "sprites/group-anwen-elowen/minimax-h3-00117-audio.mp4",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/group-anwen-elowen/nsfw-doggy-5.webp",
+        "clip": "sprites/group-anwen-elowen/nsfw-doggy.mp4",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/group-anwen-elowen/nsfw-cowgirl.webp",
+        "clip": "sprites/group-anwen-elowen/minimax-h3-00118-audio.mp4",
+        "loop": true
+      },
+      {
+        "id": "creampie",
+        "name": "크림파이",
+        "description": "",
+        "image": "sprites/group-anwen-elowen/nsfw-creampie-4.webp",
+        "clip": "sprites/group-anwen-elowen/nsfw-creampie.mp4",
+        "loop": true
+      },
+      {
+        "id": "facial",
+        "name": "얼굴",
+        "description": "",
+        "image": "sprites/group-anwen-elowen/nsfw-facial.webp",
+        "clip": "sprites/group-anwen-elowen/nsfw-facial.mp4",
+        "loop": true
+      }
+    ],
+    "tonedAnimations": {
+      "medium": [
+        {
+          "id": "blowjob",
+          "name": "구강성교",
+          "description": "",
+          "image": "sprites/group-anwen-elowen/nsfw-medium-blowjob.webp",
+          "loop": true
+        },
+        {
+          "id": "missionary",
+          "name": "여성 상위",
+          "description": "",
+          "image": "sprites/group-anwen-elowen/nsfw-medium-missionary.webp",
+          "loop": true
+        },
+        {
+          "id": "doggy",
+          "name": "도기",
+          "description": "",
+          "image": "sprites/group-anwen-elowen/nsfw-medium-doggy.webp",
+          "loop": true
+        },
+        {
+          "id": "cowgirl",
+          "name": "카우걸",
+          "description": "",
+          "image": "sprites/group-anwen-elowen/nsfw-medium-cowgirl.webp",
+          "loop": true
+        }
+      ],
+      "dark": [
+        {
+          "id": "blowjob",
+          "name": "구강성교",
+          "description": "",
+          "image": "sprites/group-anwen-elowen/nsfw-dark-blowjob.webp",
+          "loop": true
+        },
+        {
+          "id": "missionary",
+          "name": "여성 상위",
+          "description": "",
+          "image": "sprites/group-anwen-elowen/nsfw-dark-missionary.webp",
+          "loop": true
+        },
+        {
+          "id": "doggy",
+          "name": "도기",
+          "description": "",
+          "image": "sprites/group-anwen-elowen/nsfw-dark-doggy.webp",
+          "loop": true
+        },
+        {
+          "id": "cowgirl",
+          "name": "카우걸",
+          "description": "",
+          "image": "sprites/group-anwen-elowen/nsfw-dark-cowgirl.webp",
+          "loop": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "dinah-morwenna",
+    "name": "디나-모르웬나",
+    "memberIds": [
+      "dinah",
+      "morwenna"
+    ],
+    "animations": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/group-dinah-morwenna/nsfw-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/group-dinah-morwenna/nsfw-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/group-dinah-morwenna/nsfw-doggy-2.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/group-dinah-morwenna/nsfw-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "creampie",
+        "name": "크림파이",
+        "description": "",
+        "image": "sprites/group-dinah-morwenna/nsfw-creampie.webp",
+        "loop": true
+      },
+      {
+        "id": "facial",
+        "name": "얼굴",
+        "description": "",
+        "image": "sprites/group-dinah-morwenna/nsfw-facial.webp",
+        "loop": true
+      }
+    ],
+    "tonedAnimations": {
+      "medium": [
+        {
+          "id": "blowjob",
+          "name": "구강성교",
+          "description": "",
+          "image": "sprites/group-dinah-morwenna/nsfw-medium-blowjob.webp",
+          "loop": true
+        },
+        {
+          "id": "missionary",
+          "name": "여성 상위",
+          "description": "",
+          "image": "sprites/group-dinah-morwenna/nsfw-medium-missionary.webp",
+          "loop": true
+        },
+        {
+          "id": "doggy",
+          "name": "도기",
+          "description": "",
+          "image": "sprites/group-dinah-morwenna/nsfw-medium-doggy.webp",
+          "loop": true
+        },
+        {
+          "id": "cowgirl",
+          "name": "카우걸",
+          "description": "",
+          "image": "sprites/group-dinah-morwenna/nsfw-medium-cowgirl.webp",
+          "loop": true
+        }
+      ],
+      "dark": [
+        {
+          "id": "blowjob",
+          "name": "구강성교",
+          "description": "",
+          "image": "sprites/group-dinah-morwenna/nsfw-dark-blowjob.webp",
+          "loop": true
+        },
+        {
+          "id": "missionary",
+          "name": "여성 상위",
+          "description": "",
+          "image": "sprites/group-dinah-morwenna/nsfw-dark-missionary.webp",
+          "loop": true
+        },
+        {
+          "id": "doggy",
+          "name": "도기",
+          "description": "",
+          "image": "sprites/group-dinah-morwenna/nsfw-dark-doggy.webp",
+          "loop": true
+        },
+        {
+          "id": "cowgirl",
+          "name": "카우걸",
+          "description": "",
+          "image": "sprites/group-dinah-morwenna/nsfw-dark-cowgirl.webp",
+          "loop": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "seraphine-yelena",
+    "name": "세라핀-옐레나",
+    "memberIds": [
+      "seraphine",
+      "yelena"
+    ],
+    "animations": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/group-seraphine-yelena/nsfw-blowjob-3.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/group-seraphine-yelena/nsfw-missionary-6.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/group-seraphine-yelena/nsfw-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/group-seraphine-yelena/nsfw-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "creampie",
+        "name": "크림파이",
+        "description": "",
+        "image": "sprites/group-seraphine-yelena/nsfw-creampie.webp",
+        "loop": true
+      },
+      {
+        "id": "facial",
+        "name": "얼굴",
+        "description": "",
+        "image": "sprites/group-seraphine-yelena/nsfw-facial.webp",
+        "loop": true
+      }
+    ],
+    "tonedAnimations": {
+      "medium": [
+        {
+          "id": "blowjob",
+          "name": "구강성교",
+          "description": "",
+          "image": "sprites/group-seraphine-yelena/nsfw-medium-blowjob.webp",
+          "loop": true
+        },
+        {
+          "id": "missionary",
+          "name": "여성 상위",
+          "description": "",
+          "image": "sprites/group-seraphine-yelena/nsfw-medium-missionary.webp",
+          "loop": true
+        },
+        {
+          "id": "doggy",
+          "name": "도기",
+          "description": "",
+          "image": "sprites/group-seraphine-yelena/nsfw-medium-doggy.webp",
+          "loop": true
+        },
+        {
+          "id": "cowgirl",
+          "name": "카우걸",
+          "description": "",
+          "image": "sprites/group-seraphine-yelena/nsfw-medium-cowgirl.webp",
+          "loop": true
+        }
+      ],
+      "dark": [
+        {
+          "id": "blowjob",
+          "name": "구강성교",
+          "description": "",
+          "image": "sprites/group-seraphine-yelena/nsfw-dark-blowjob.webp",
+          "loop": true
+        },
+        {
+          "id": "missionary",
+          "name": "여성 상위",
+          "description": "",
+          "image": "sprites/group-seraphine-yelena/nsfw-dark-missionary.webp",
+          "loop": true
+        },
+        {
+          "id": "doggy",
+          "name": "도기",
+          "description": "",
+          "image": "sprites/group-seraphine-yelena/nsfw-dark-doggy.webp",
+          "loop": true
+        },
+        {
+          "id": "cowgirl",
+          "name": "카우걸",
+          "description": "",
+          "image": "sprites/group-seraphine-yelena/nsfw-dark-cowgirl.webp",
+          "loop": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "debate-society",
+    "name": "토론회",
+    "memberIds": [
+      "yelena",
+      "seraphine",
+      "caelwen"
+    ],
+    "animations": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/group-debate-society/nsfw-blowjob-2.png",
+        "clip": "sprites/group-debate-society/nsfw-blowjob.mp4",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/group-debate-society/nsfw-missionary.png",
+        "clip": "sprites/group-debate-society/nsfw-missionary-2.mp4",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/group-debate-society/nsfw-cowgirl.png",
+        "clip": "sprites/group-debate-society/nsfw-cowgirl-2.mp4",
+        "loop": true
+      },
+      {
+        "id": "creampie",
+        "name": "크림파이",
+        "description": "",
+        "image": "sprites/group-debate-society/nsfw-creampie.png",
+        "clip": "sprites/group-debate-society/nsfw-creampie-3.mp4",
+        "loop": true
+      },
+      {
+        "id": "facial",
+        "name": "얼굴",
+        "description": "",
+        "image": "sprites/group-debate-society/nsfw-facial.png",
+        "clip": "sprites/group-debate-society/nsfw-facial-3.mp4",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/group-debate-society/nsfw-doggy-3.png",
+        "clip": "sprites/group-debate-society/nsfw-doggy-3.mp4",
+        "loop": true
+      }
+    ],
+    "tonedAnimations": {},
+    "positions": {}
+  }
+]

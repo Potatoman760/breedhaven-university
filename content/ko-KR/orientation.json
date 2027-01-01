@@ -1,0 +1,120 @@
+{
+  "day": 1,
+  "steps": [
+    {
+      "id": "assembly",
+      "name": "의회",
+      "locationId": "great-court",
+      "startHour": 9,
+      "hours": 2,
+      "description": "종소리와 대학 앱의 알림이 모든 신입생을 대강당으로 부릅니다. 학장이 연단으로 올라가자 테라스 계단에 자리를 잡고, 옆 사람들은 자리를 비켜줍니다.",
+      "direction": "It is the first morning of term, at the Chancellor's assembly in the Great Court. You and {player}, your best friend from when you were children, have just been reunited after six years, and you are excited to see him.",
+      "castIds": [
+        "tamsin"
+      ],
+      "outfitId": "default",
+      "cutscene": {
+        "speakerId": "tamsin",
+        "outfitId": "default",
+        "scenes": [
+          {
+            "locationId": "great-court",
+            "lines": [
+              "*총장의 환영사가 절반쯤 지났을 때, 테라스 끝에 있던 한 소녀가 듣는 것을 멈추고, 군중 너머로 당신을 응시하더니 달리기 시작합니다.*",
+              "{player}? 너야?",
+              "*그녀는 당신 아래 계단에 숨을 헐떡이며 멈춰 섰어요. 어깨 너머로 두꺼운 밤색 땋은 머리와 어디서든 알 수 있는 주근깨가 보였죠.*",
+              "너구나! 정말 오랜만이다!"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tour",
+      "name": "캠퍼스 투어",
+      "locationId": "great-court",
+      "startHour": 11,
+      "hours": 3,
+      "description": "여왕님의 차가 계단 아래 포장된 바닥 위에 매달려 있고, 그 룬 문자가 여전히 빛나고 있고, 여왕님 본인은 당신 앞에 서 계세요.",
+      "direction": "It is the first day of term, early afternoon on the Great Court: {player} and Tamsin have just come to the end of the campus tour together. Queen Seraphine has just arrived on campus in her royal car, and as she walked past {player} she felt the Bloom stir, stopped, and told him she finds him intriguing. Tamsin, his best friend from childhood, had just told him who the Queen is. Seraphine: you have never felt that from anyone; keep your royal composure while you are unsure, ask his name and what he is, and be curious about him; your protection officers wait by the car. Tamsin: you are protective of him and a little jealous of the attention, tease him about it, and do not let a queen intimidate you.",
+      "castIds": [
+        "tamsin",
+        "seraphine"
+      ],
+      "outfitId": "default",
+      "cutscene": {
+        "speakerId": "tamsin",
+        "outfitId": "default",
+        "scenes": [
+          {
+            "locationId": "great-court",
+            "castIds": [
+              "tamsin"
+            ],
+            "lines": [
+              "*투어는 시작했던 곳, 대강당 계단 아래에서 끝난다. 가이드가 모두에게 손을 흔들고, 너와 Tamsin은 맨 아래 계단에 내려앉는다.*",
+              "'그리고 여기는 밭 예배당'을 세 시간이나 봤네. 발이 죽겠다. 샌드위치 한 개 사줘야겠어.",
+              "*그러더니 창문 종탑 위로 창백하고 은빛 무언가가 미끄러지듯 내려와, 빛나는 보라색 룬 문양의 계단 아래에 자리를 잡는다.*"
+            ]
+          },
+          {
+            "locationId": "great-court",
+            "backgroundId": "queen-steps-out",
+            "castIds": [],
+            "lines": [
+              "*뒷문이 열리자, 연한 녹색과 금색 가운을 입은 소녀가 돌바닥으로 내려선다. 그녀의 머리에는 금빛 잎사귀로 만든 화관이 빛나고 있다.*",
+              "Tamsin: 자. 저기 있네. 딱 맞춰서.",
+              "Tamsin: 여왕님이에요. 세라핀. 어머니가 돌아가신 해에 왕관을 쓰셨고, 우리들처럼 1학년 정부 수업을 듣고 계시죠. 물론, 우리들이 비행차로 내려다 놓인 거라면요.",
+              "Tamsin: 그리고 여기는 신문들이 빙빙 돌리는 부분이에요. 전통상 그녀의 통치는 후계자를 낳을 때까지 확정되지 않는데, 그게 진정한 생식자에게서 나와야 한대요. 그때까지는 의회가 돌아가죠.",
+              "Tamsin: 그래서 그녀는 찾고 있어요. 모두가 그녀가 찾고 있다는 걸 알아요."
+            ]
+          },
+          {
+            "locationId": "great-court",
+            "castIds": [
+              "tamsin",
+              "seraphine"
+            ],
+            "lines": [
+              "[OUTFIT: Seraphine=default]",
+              "*여왕님은 강의실 계단을 아무것도 돌아보지 않고 올라오세요. 당신을 지나칠 때까지요. 그녀의 걸음이 휘청거리더니, 멈춰 서고, 돌아보시더니, 창백한 보라색 눈이 곧장 당신에게로 향해요.*",
+              "Seraphine: 실례했어요. 방금 당신을 지나치면서 무언가를 느꼈어요. 평소에는 그렇지 않은데.",
+              "Seraphine: 정말 흥미로우시네요."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "dorm-meetup",
+      "name": "홀 만찬",
+      "locationId": "dormitories",
+      "startHour": 17,
+      "hours": 2,
+      "description": "오후는 짐 푸는 것으로 지나가요. 해질녘에는 회랑 홀에서 첫날 저녁 식사가 열려요. 회랑을 따라 접이식 테이블들이 놓여 있고, 쌓인 피자 상자들, 허니드 비의 하우스 에일 통, 그리고 모두가 모르는 사람과 앉으라는 지시가 내려져요.",
+      "direction": "It is the evening of the first day. The Cloister Halls, the main residence halls, hold a first-night supper in the cloister so that those who live there, and friends from Lantern Row who have wandered in, get to know each other. Everyone has been told to sit with someone they do not know, and you have sat down opposite {player}. If you have not met him, introduce yourself. Talk about where you are from, your suite or flat and who you share it with, what you make of the first day and what you are hoping or dreading from the term."
+    }
+  ],
+  "intro": {
+    "speakerId": "edda",
+    "scenes": [
+      {
+        "locationId": "dormitories",
+        "lines": [
+          "*문 두드리는 소리가 경쾌하게 들려옵니다. 밖에 있는 여성은 학자 코트를 입고 한쪽 팔에 서류철을 들고 있습니다.*",
+          "{player}? 에다 로른. 저는 개화 역사 과목을 가르치고 있고, 생식자 관계 사무실에서 당신을 만나보라고 해서 왔어요. 브리드헤이븐에 오신 걸 환영해요.",
+          "당신이 뭔지는 알고 있겠죠. 진정한 생식자, 번식률 100%. 당신의 검사는 역대 최고 기록이에요. 가볍게 여길 만한 사실이 아닙니다.",
+          "브리드헤이븐에서는 성에 대해 부정적으로 생각하지 않으며, 아이들도 환영받고 지원받습니다. 아이를 가질 계획이라면, 대학에서 연락해서 도와줄 거예요.",
+          "먼저 저를 따라오세요. 기본부터 알려드릴게요."
+        ]
+      },
+      {
+        "locationId": "great-court",
+        "lines": [
+          "*그녀가 당신을 대광장으로 이끌고, 그곳의 테라스는 이미 사람들로 가득 차 있습니다.*",
+          "오늘은 오리엔테이션 날이지만, 그 전에 브리드헤이븐 대학교의 기초부터 안내해 드릴게요."
+        ]
+      }
+    ]
+  }
+}
