@@ -1,43 +1,28 @@
 {
-  "meterMax": 100,
-  "sceneChange": {
-    "much less": -8,
-    "less": -4,
-    "a little less": -1,
-    "unchanged": 0,
-    "a little more": 1,
-    "more": 4,
-    "much more": 8
-  },
   "stages": [
     {
       "id": "stranger",
       "name": "낯선 사람",
-      "minAffection": 0,
       "description": "서로 만난 지 얼마 안 됐어요."
     },
     {
       "id": "acquaintance",
       "name": "지인",
-      "minAffection": 10,
       "description": "서로 이름은 알고 가벼운 대화를 나누는 사이예요."
     },
     {
       "id": "friend",
       "name": "친구",
-      "minAffection": 30,
       "description": "서로의 시간이 즐겁고 속 깊은 이야기를 나누는 사이예요."
     },
     {
       "id": "dating",
       "name": "데이트",
-      "minAffection": 60,
       "description": "연인 관계라 아직 마음을 다잡는 중이에요."
     },
     {
       "id": "lover",
       "name": "연인",
-      "minAffection": 85,
       "description": "깊이 사랑하고 서로에게 헌신했어요."
     }
   ],
@@ -45,102 +30,49 @@
     {
       "id": "casual",
       "name": "약속 없는 연인",
-      "minStage": "friend",
-      "description": "서로 원할 때 함께 잠자고, 더 이상 아무것도 빚지지 않는 관계예요.",
-      "guidance": "Be easy and unpossessive about it. Do not speak as though you were a couple."
+      "description": "서로 원할 때 함께 잠자고, 더 이상 아무것도 빚지지 않는 관계예요."
     },
     {
       "id": "exclusive",
-      "committed": true,
       "name": "독점적",
-      "minStage": "dating",
-      "exclusive": true,
-      "description": "커플이에요. 그리고 서로만 만난다고 약속했죠. 구식 선택이지만, 당신의 선택이에요.",
-      "guidance": "You may speak of the two of you as a couple, expect to be put first, and be hurt by any sign of someone else."
+      "description": "커플이에요. 그리고 서로만 만난다고 약속했죠. 구식 선택이지만, 당신의 선택이에요."
     },
     {
       "id": "open",
-      "committed": true,
       "name": "개방 관계",
-      "minStage": "dating",
-      "description": "커플이에요. 그리고 둘 중 누구라도 다른 사람을 만날 수 있다는 것에 동의했어요.",
-      "guidance": "You may speak of the two of you as a couple. Other lovers are no betrayal; you can be curious, teasing or a little jealous about them, in character, but never wronged."
+      "description": "커플이에요. 그리고 둘 중 누구라도 다른 사람을 만날 수 있다는 것에 동의했어요."
     },
     {
       "id": "throuple",
-      "committed": true,
       "name": "쓰리플",
-      "minStage": "dating",
-      "minMembers": 2,
-      "maxMembers": 2,
-      "mutual": true,
-      "exclusive": true,
-      "minTie": 30,
-      "description": "세 사람이 함께 있어요. 각자 다른 두 사람과 함께하며, 그 외의 누구도 만나지 않아요.",
-      "guidance": "Treat both of them as your lovers. Speak of the three of you as one household of the heart, and give the other woman her due as readily as him."
+      "description": "세 사람이 함께 있어요. 각자 다른 두 사람과 함께하며, 그 외의 누구도 만나지 않아요."
     },
     {
       "id": "open-throuple",
-      "committed": true,
       "name": "개방 쓰리플",
-      "minStage": "dating",
-      "minMembers": 2,
-      "maxMembers": 2,
-      "mutual": true,
-      "minTie": 30,
-      "description": "세 사람이 함께 있어요. 각자 다른 두 사람과 함께하며, 그 누구라도 다른 사람을 만날 수 있어요.",
-      "guidance": "Treat both of them as your lovers. Other lovers outside the three of you are no betrayal; you can be curious or teasing about them, but never wronged."
+      "description": "세 사람이 함께 있어요. 각자 다른 두 사람과 함께하며, 그 누구라도 다른 사람을 만날 수 있어요."
     }
   ],
   "tieLevels": [
     {
       "id": "strangers",
       "name": "겨우 아는 사이",
-      "min": 0,
       "description": "그녀는 눈으로만 알고, 그 이상은 모릅니다."
     },
     {
       "id": "friendly",
       "name": "친근한",
-      "min": 15,
       "description": "당신은 그녀를 좋아하고 그녀와 함께 있는 것이 편해요."
     },
     {
       "id": "close",
       "name": "가까운",
-      "min": 30,
       "description": "당신은 그녀를 믿고, 그녀를 찾아 헤매며, 당신들 사이에는 우정 이상의 따뜻함이 있어요."
     },
     {
       "id": "intimate",
       "name": "친밀한",
-      "min": 60,
       "description": "당신은 그녀에게 끌리고 노골적으로 애정을 표현합니다."
     }
-  ],
-  "ties": [
-    {
-      "a": "anwen",
-      "b": "elowen",
-      "affection": 60,
-      "note": "You are identical twin sisters who came to Seedblossom together and have begun to grow apart there: one lives online, the other on her bike. You would each like to be known as more than one of the twins."
-    },
-    {
-      "a": "daphne",
-      "b": "grushka",
-      "affection": 35,
-      "note": "Coach and champion for four years. You trust each other completely on the sand and say very little about it."
-    }
-  ],
-  "intimacy": {
-    "easyTraitIds": [
-      "promiscuous",
-      "sex-addict"
-    ],
-    "minDesire": 25,
-    "reluctantTraitIds": [
-      "prude"
-    ],
-    "reluctantMinDesire": 50
-  }
+  ]
 }

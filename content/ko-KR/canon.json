@@ -6,57 +6,26 @@
       "steps": [
         {
           "id": "queen-decree",
-          "day": 45,
           "cases": [
             {
               "id": "heir",
-              "when": [
-                {
-                  "type": "pregnant",
-                  "loveInterestId": "seraphine",
-                  "value": true
-                }
-              ],
               "news": {
-                "paper": "national",
-                "brief": "오늘 여왕 세라핀 V가 왕위 계승을 확정하라는 칙령을 내릴 것으로 예상했던 회정 의회는 대신 열여덟 살의 여왕이 이미 임신했다는 사실을 발표했다. 왕실 의사들은 아버지가 검증된 진정한 생식자임을 확인했다. Dawnbloom House는 아직 그를 지명하지 않았다.",
-                "covers": [
-                  "queen-with-child"
-                ]
+                "brief": "오늘 여왕 세라핀 V가 왕위 계승을 확정하라는 칙령을 내릴 것으로 예상했던 회정 의회는 대신 열여덟 살의 여왕이 이미 임신했다는 사실을 발표했다. 왕실 의사들은 아버지가 검증된 진정한 생식자임을 확인했다. Dawnbloom House는 아직 그를 지명하지 않았다."
               },
-              "effects": [
-                {
-                  "type": "flag",
-                  "flag": "seraphine-heir",
-                  "value": true
-                }
-              ],
               "memories": [
                 {
-                  "loveInterestId": "seraphine",
-                  "summary": "회정 의회가 당신의 손을 강요하기 위해 Dawnbloom House에 왔지만, 당신은 이미 끝났다고 그들에게 말해야 했다. 당신은 {player}의 아이를 품고 있고, 어머니가 돌아가신 이후로 의회는 할 말이 없었다.",
-                  "level": "core"
+                  "summary": "회정 의회가 당신의 손을 강요하기 위해 Dawnbloom House에 왔지만, 당신은 이미 끝났다고 그들에게 말해야 했다. 당신은 {player}의 아이를 품고 있고, 어머니가 돌아가신 이후로 의회는 할 말이 없었다."
                 }
               ]
             },
             {
               "id": "ultimatum",
               "news": {
-                "paper": "national",
                 "brief": "회정 의회는 여왕 세라핀 V가 14일 이내에 검증된 진정한 생식자로부터 후계자를 잉태해야 한다고 칙령했다. 마감일까지 왕실 의사들이 임신을 확인하지 못하면, 왕위 계승은 그녀의 어머니 쪽 혈통에서 방계로 넘어간다."
               },
-              "effects": [
-                {
-                  "type": "flag",
-                  "flag": "seraphine-decree",
-                  "value": true
-                }
-              ],
               "memories": [
                 {
-                  "loveInterestId": "seraphine",
-                  "summary": "의회는 당신에게 진정한 생식자에게 후계자를 잉태하게 하거나 어머니의 왕관을 잃을 수 있는 14일을 주었다. 칙령에 서명할 때 당신의 손은 떨렸고, 당신의 머릿속을 떠나지 않은 것은 {player}가 당신이 아는 유일한 진정한 생식자라는 생각뿐이었다.",
-                  "level": "core"
+                  "summary": "의회는 당신에게 진정한 생식자에게 후계자를 잉태하게 하거나 어머니의 왕관을 잃을 수 있는 14일을 주었다. 칙령에 서명할 때 당신의 손은 떨렸고, 당신의 머릿속을 떠나지 않은 것은 {player}가 당신이 아는 유일한 진정한 생식자라는 생각뿐이었다."
                 }
               ]
             }
@@ -64,23 +33,15 @@
         },
         {
           "id": "queen-named",
-          "after": {
-            "step": "queen-decree",
-            "case": "heir",
-            "days": 1
-          },
           "cases": [
             {
               "id": "named",
               "news": {
-                "paper": "national",
                 "brief": "Dawnbloom House는 브리드헤이븐 대학교의 1학년 학생이자 새로 검증된 진정한 생식자인 {player}를 세라핀 5세 여왕의 태아 후계자이자 여왕이 인정하는 연인의 아버지로 지명했습니다. 그는 세대에 걸쳐 왕실 직계에서 아이를 낳은 최초의 평민입니다."
               },
               "memories": [
                 {
-                  "loveInterestId": "seraphine",
-                  "summary": "오늘 아침 당신의 비서가 기자들 앞에서 {player}의 이름을 읽었고, 이제 온 왕국이 당신이 누구를 선택했는지 알게 되었다. 그 이름을 알려주는 것이 두려웠지만, 소리 내어 듣는 것이 자랑스러웠다.",
-                  "level": "core"
+                  "summary": "오늘 아침 당신의 비서가 기자들 앞에서 {player}의 이름을 읽었고, 이제 온 왕국이 당신이 누구를 선택했는지 알게 되었다. 그 이름을 알려주는 것이 두려웠지만, 소리 내어 듣는 것이 자랑스러웠다."
                 }
               ]
             }
@@ -88,68 +49,26 @@
         },
         {
           "id": "queen-deadline",
-          "after": {
-            "step": "queen-decree",
-            "case": "ultimatum",
-            "days": 14
-          },
           "cases": [
             {
               "id": "met",
-              "when": [
-                {
-                  "type": "pregnant",
-                  "loveInterestId": "seraphine",
-                  "value": true
-                }
-              ],
               "news": {
-                "paper": "national",
-                "brief": "회정 평의회의 14일 마감일이 다가오기 몇 시간 전, Dawnbloom House는 Seraphine V 여왕이 임신했다고 발표했습니다. 왕실 의사들은 평의회에 아버지가 검증된 True Sire이며, 그녀의 가문으로 계승이 확정되었다고 확인했습니다. 아직 이름은 밝혀지지 않았습니다.",
-                "covers": [
-                  "queen-with-child"
-                ]
+                "brief": "회정 평의회의 14일 마감일이 다가오기 몇 시간 전, Dawnbloom House는 Seraphine V 여왕이 임신했다고 발표했습니다. 왕실 의사들은 평의회에 아버지가 검증된 True Sire이며, 그녀의 가문으로 계승이 확정되었다고 확인했습니다. 아직 이름은 밝혀지지 않았습니다."
               },
-              "effects": [
-                {
-                  "type": "flag",
-                  "flag": "seraphine-heir",
-                  "value": true
-                }
-              ],
               "memories": [
                 {
-                  "loveInterestId": "seraphine",
-                  "summary": "왕실 의사가 여왕의 인장을 여유 있게 건네주었다. 당신은 어머니의 왕관을 지니고 있고, 당신이 품고 있는 아이는 {player}의 아이입니다.",
-                  "level": "core"
+                  "summary": "왕실 의사가 여왕의 인장을 여유 있게 건네주었다. 당신은 어머니의 왕관을 지니고 있고, 당신이 품고 있는 아이는 {player}의 아이입니다."
                 }
               ]
             },
             {
               "id": "brokered",
               "news": {
-                "paper": "national",
                 "brief": "레젠시 의회의 14일 기한이 지났는데도 여왕님께서 임신하지 못하셨습니다. 의회는 학기 시작 후 왕실 후계자를 낳기 위해 Joven Stormbreaker를 Hearthspire에서 남쪽으로 데려오기로 Hearths 의회와 조약을 맺었습니다. 헤드라인은 \"스타클랜즈의 Joven Stormbreaker와 성녀 세라핀을 위한 외교적 종자화\"로 하세요."
               },
-              "effects": [
-                {
-                  "type": "flag",
-                  "flag": "seraphine-brokered",
-                  "value": true
-                }
-              ],
               "memories": [
                 {
-                  "loveInterestId": "seraphine",
-                  "summary": "당신은 흔들림 없는 손으로 의회의 조약을 서명했고, 스타크랜드의 호의를 얻기 위해 당신의 자궁을 Joven Stormbreaker에게 넘겼습니다. 당신은 Hearthspire의 낯선 사람과 묶였고, 그것이 {player}였기를 바랐습니다.",
-                  "level": "core"
-                }
-              ],
-              "changes": [
-                {
-                  "loveInterestId": "seraphine",
-                  "backstory": "When the Regency Council's fourteen-day deadline passed without an heir, the Council brokered a treaty with the Council of Hearths in the Starkelands: Joven Stormbreaker of Hearthspire, until this year the highest-assayed Sire alive, will come south to sire the Queen's heir. Seraphine signed it. She is still Queen and still a first-year Government student, waiting for a man she has never met, who is to come after the first semester.",
-                  "extraInstructions": "She hides her dread of the arranged seeding behind stiff royal formality whenever she feels exposed. Her regret over {player} slips through in private."
+                  "summary": "당신은 흔들림 없는 손으로 의회의 조약을 서명했고, 스타크랜드의 호의를 얻기 위해 당신의 자궁을 Joven Stormbreaker에게 넘겼습니다. 당신은 Hearthspire의 낯선 사람과 묶였고, 그것이 {player}였기를 바랐습니다."
                 }
               ]
             }
@@ -157,23 +76,15 @@
         },
         {
           "id": "queen-named-late",
-          "after": {
-            "step": "queen-deadline",
-            "case": "met",
-            "days": 1
-          },
           "cases": [
             {
               "id": "named",
               "news": {
-                "paper": "national",
                 "brief": "Dawnbloom House는 브리드헤이븐 대학교의 1학년 학생이자 새로 검증된 진정한 생식자인 {player}를 세라핀 5세 여왕의 태아 후계자이자 여왕이 인정하는 연인의 아버지로 지명했습니다. 그는 세대에 걸쳐 왕실 직계에서 아이를 낳은 최초의 평민입니다."
               },
               "memories": [
                 {
-                  "loveInterestId": "seraphine",
-                  "summary": "Dawnbloom House가 오늘 Herald에게 {player}의 이름을 주었어요. 마감 기한이 얼마나 촉박했는지 모두가 알 텐데, 당신은 신경도 안 쓰는군요. 당신이 원한 건 평의회 명단에 있는 어떤 생식자가 아니라, 바로 그 사람이었잖아요.",
-                  "level": "core"
+                  "summary": "Dawnbloom House가 오늘 Herald에게 {player}의 이름을 주었어요. 마감 기한이 얼마나 촉박했는지 모두가 알 텐데, 당신은 신경도 안 쓰는군요. 당신이 원한 건 평의회 명단에 있는 어떤 생식자가 아니라, 바로 그 사람이었잖아요."
                 }
               ]
             }
@@ -181,52 +92,15 @@
         },
         {
           "id": "treaty-cancelled",
-          "after": {
-            "step": "queen-deadline",
-            "case": "brokered",
-            "days": 1
-          },
           "cases": [
             {
               "id": "cancelled",
-              "when": [
-                {
-                  "type": "pregnant",
-                  "loveInterestId": "seraphine",
-                  "value": true
-                }
-              ],
               "news": {
-                "paper": "national",
-                "brief": "레전시 의회와 스타크랜드의 화덕 의회 간의 조약이 취소되었고, 화덕스파이어의 Joven Stormbreaker는 학기 후에 남쪽으로 오지 않을 거예요. 도운블룸 하우스는 오늘 아침 여왕 세라핀 V가 이미 진정한 생식자에게 임신했다고 확인했어요. 아버지는 밝히기를 거부했고, 수도는 그 신비한 진정한 생식자에 대해 추측만 하고 있어요.",
-                "covers": [
-                  "queen-with-child"
-                ]
+                "brief": "레전시 의회와 스타크랜드의 화덕 의회 간의 조약이 취소되었고, 화덕스파이어의 Joven Stormbreaker는 학기 후에 남쪽으로 오지 않을 거예요. 도운블룸 하우스는 오늘 아침 여왕 세라핀 V가 이미 진정한 생식자에게 임신했다고 확인했어요. 아버지는 밝히기를 거부했고, 수도는 그 신비한 진정한 생식자에 대해 추측만 하고 있어요."
               },
-              "effects": [
-                {
-                  "type": "flag",
-                  "flag": "seraphine-heir",
-                  "value": true
-                },
-                {
-                  "type": "flag",
-                  "flag": "seraphine-treaty-cancelled",
-                  "value": true
-                }
-              ],
               "memories": [
                 {
-                  "loveInterestId": "seraphine",
-                  "summary": "Joven Stormbreaker가 남쪽에 발을 들여놓기 전에 당신은 {player}를 통해 아이를 가졌고, 그 때문에 레전시 의회는 조약을 파기해야 했어요. 서류상으로는 그를 신비한 진정한 생식자라고 부르지만, 당신은 배에 손을 얹고 그의 이름을 비밀로 하고 있죠.",
-                  "level": "core"
-                }
-              ],
-              "changes": [
-                {
-                  "loveInterestId": "seraphine",
-                  "backstory": "That is behind her now: before the semester ended she conceived by {player}, and the Regency Council cancelled the treaty with the Starkelands. Joven Stormbreaker will not come south. Dawnbloom House has announced her pregnancy and keeps {player}'s name from the public.",
-                  "extraInstructions": "She is quietly relieved the treaty is gone, though still shy and quick to hide behind royal airs when flustered by her pregnancy or her feelings for {player}. In public she guards that he is the father; alone with him she softens."
+                  "summary": "Joven Stormbreaker가 남쪽에 발을 들여놓기 전에 당신은 {player}를 통해 아이를 가졌고, 그 때문에 레전시 의회는 조약을 파기해야 했어요. 서류상으로는 그를 신비한 진정한 생식자라고 부르지만, 당신은 배에 손을 얹고 그의 이름을 비밀로 하고 있죠."
                 }
               ]
             }
@@ -240,19 +114,15 @@
       "steps": [
         {
           "id": "assay-leak",
-          "day": 10,
           "cases": [
             {
               "id": "leak",
               "news": {
-                "paper": "national",
                 "brief": "국가 생식자 등록소에서 유출된 기록에 따르면, 브리드헤이븐 대학교 1학년 학생인 {player}가 기록된 역대 최고 생식자 검사 수치를 가지고 있으며, 이는 화덕스파이어의 Joven Stormbreaker가 11년 동안 유지해 온 수치보다 높아요. 등록소도, 대학의 생식 연구소도 아무런 언급이 없어요."
               },
               "memories": [
                 {
-                  "loveInterestId": "ottilie",
-                  "summary": "등록원사 한 명이 잉크가 마르기도 전에 당신 연구소의 수치를 전령에게 팔아넘겼어요. 당신은 수년 동안 등록소가 정치인들이 흘릴 씨수집이라고 말해왔는데, 이제 {player}가 그 대가를 치르고 있네요.",
-                  "level": "core"
+                  "summary": "등록원사 한 명이 잉크가 마르기도 전에 당신 연구소의 수치를 전령에게 팔아넘겼어요. 당신은 수년 동안 등록소가 정치인들이 흘릴 씨수집이라고 말해왔는데, 이제 {player}가 그 대가를 치르고 있네요."
                 }
               ]
             }
@@ -260,40 +130,26 @@
         },
         {
           "id": "assay-challenge",
-          "day": 12,
           "cases": [
             {
               "id": "defended",
-              "when": [
-                {
-                  "type": "stage",
-                  "loveInterestId": "ottilie",
-                  "min": "friend"
-                }
-              ],
               "news": {
-                "paper": "national",
                 "brief": "Hearthspire의 Joven Stormbreaker가 열지회(Council of Hearths)를 통해 {player}의 기록 분석을 독립적인 증인들 앞에서 재실시할 것을 요구했습니다. 오늘 발표된 서신에서, 브리드헤이븐 대학교에서 원래 분석을 진행했던 Dr. Ottilie Marrow는 자신의 수치가 정확하며, 한 남자가 북부 정치인들에게 보여줄 상품 소가 아니라고 답했습니다."
               },
               "memories": [
                 {
-                  "loveInterestId": "ottilie",
-                  "summary": "Joven Stormbreaker가 당신의 수치에 의문을 제기했기에, 당신은 당신의 전체 직함으로 인쇄하여 그에게 답했어요. 당신은 누구도 당신 연구소의 업적을 폄하하도록 내버려두지 않을 거고, {player}를 대중적인 전시품으로 만들도록 내버려두지 않을 거예요.",
-                  "level": "core"
+                  "summary": "Joven Stormbreaker가 당신의 수치에 의문을 제기했기에, 당신은 당신의 전체 직함으로 인쇄하여 그에게 답했어요. 당신은 누구도 당신 연구소의 업적을 폄하하도록 내버려두지 않을 거고, {player}를 대중적인 전시품으로 만들도록 내버려두지 않을 거예요."
                 }
               ]
             },
             {
               "id": "challenged",
               "news": {
-                "paper": "national",
                 "brief": "Hearthspire의 Joven Stormbreaker가 브리드헤이븐 대학교 1학년 {player}의 유출된 분석 결과에 의문을 제기하며, 열지회를 통해 북부 관찰자들 앞에서 공개 재분석을 요구했습니다. 대학과 Dr. Ottilie Marrow의 연구실은 논평을 거부했습니다."
               },
               "memories": [
                 {
-                  "loveInterestId": "ottilie",
-                  "summary": "Stormbreaker가 공개 재분석을 요구했고, 학장님은 답장하지 말라고 했습니다. 당신의 수치는 Hearthspire가 좋아하든 싫어하든 정확합니다.",
-                  "level": "core"
+                  "summary": "Stormbreaker가 공개 재분석을 요구했고, 학장님은 답장하지 말라고 했습니다. 당신의 수치는 Hearthspire가 좋아하든 싫어하든 정확합니다."
                 }
               ]
             }
@@ -307,20 +163,15 @@
       "steps": [
         {
           "id": "tink-fair",
-          "day": 30,
           "cases": [
             {
               "id": "wins",
               "news": {
-                "paper": "student",
-                "featuring": "tink",
                 "brief": "1학년 마법 공학 학생 Tink Lightfoot가 참나무 3인치 너머의 보호막 종소리를 찾아 잠재우는 손바닥만 한 공명 튜너로 주조소 1학년 박람회에서 우승했습니다. 심사위원들은 그 깔끔한 룬 작업에 칭찬하며 Lightfoot에게 모든 프로토타입을 캠퍼스 보안에 등록할 것을 요청했습니다."
               },
               "memories": [
                 {
-                  "loveInterestId": "tink",
-                  "summary": "당신은 시끄러운 라디에이터용이라고 맹세했던 손바닥만 한 보호막 댐퍼로 주조소 박람회에서 우승했습니다. 학장님은 당신에게 파란 리본과 아주 긴 시선을 주었고, 당신의 장학금은 유예 상태에서 벗어났습니다.",
-                  "level": "core"
+                  "summary": "당신은 시끄러운 라디에이터용이라고 맹세했던 손바닥만 한 보호막 댐퍼로 주조소 박람회에서 우승했습니다. 학장님은 당신에게 파란 리본과 아주 긴 시선을 주었고, 당신의 장학금은 유예 상태에서 벗어났습니다."
                 }
               ]
             }
@@ -328,42 +179,26 @@
         },
         {
           "id": "morwenna-column",
-          "day": 65,
           "cases": [
             {
               "id": "names-him",
-              "when": [
-                {
-                  "type": "stage",
-                  "loveInterestId": "morwenna",
-                  "min": "lover"
-                }
-              ],
               "news": {
-                "paper": "student",
-                "featuring": "morwenna",
                 "brief": "여성학 전공 3학년 Morwenna Thriceborn은 칼럼에서 이번 학기에 진정한 생식자가 등록한 이후 캠퍼스가 어떻게 변해왔는지 분석하며, 자유의지라는 이야기는 그 남자 근처 20피트만 가면 무너진다고 주장했다. 그녀는 마지막에 {player}를 자신의 연인으로 지목하며, 내부에서 권력을 연구하는 것을 선호한다고 썼다."
               },
               "memories": [
                 {
-                  "loveInterestId": "morwenna",
-                  "summary": "당신은 쿠리어 기사(Courier) 열의 마지막 줄에 {player}의 이름을 적어 넣고 발행하게 했습니다. 학과 절반은 당신과 눈을 마주치지 못할 것이고, 당신은 이렇게까지 기고문(byline)을 즐긴 적이 없습니다.",
-                  "level": "core"
+                  "summary": "당신은 쿠리어 기사(Courier) 열의 마지막 줄에 {player}의 이름을 적어 넣고 발행하게 했습니다. 학과 절반은 당신과 눈을 마주치지 못할 것이고, 당신은 이렇게까지 기고문(byline)을 즐긴 적이 없습니다."
                 }
               ]
             },
             {
               "id": "column",
               "news": {
-                "paper": "student",
-                "featuring": "morwenna",
                 "brief": "여성학 전공 3학년 Morwenna Thriceborn의 코리어 칼럼은 이번 학기에 진정한 생식자가 등록한 이후 개화가 강의 좌석 배치, 치마 길이, 교수진 사무실 운영 시간에 어떤 변화를 가져왔는지 기록하고 있으며, 그 끌림을 느끼지 않는 척하는 것은 여성들을 그 흐름에 굴복하는 데 더 서투르게 만들 뿐이라고 주장한다. 그녀는 그를 지목하지 않았다."
               },
               "memories": [
                 {
-                  "loveInterestId": "morwenna",
-                  "summary": "진정한 생식자에 대한 당신의 칼럼이 코리어에 실렸고, 당신은 세 명의 자유의지 3학년들이 커피를 마시며 그가 광장을 가로지르는지 엿보는 것을 지켜봤다. 당신은 그의 이름을 인쇄할 필요조차 없었다.",
-                  "level": "core"
+                  "summary": "진정한 생식자에 대한 당신의 칼럼이 코리어에 실렸고, 당신은 세 명의 자유의지 3학년들이 커피를 마시며 그가 광장을 가로지르는지 엿보는 것을 지켜봤다. 당신은 그의 이름을 인쇄할 필요조차 없었다."
                 }
               ]
             }
@@ -371,52 +206,32 @@
         },
         {
           "id": "arena-finals",
-          "day": 95,
           "cases": [
             {
               "id": "for-him",
-              "when": [
-                {
-                  "type": "stage",
-                  "loveInterestId": "daphne",
-                  "min": "lover"
-                }
-              ],
               "news": {
-                "paper": "student",
-                "featuring": "daphne",
                 "brief": "배구 주장 Daphne은 아레나 결승전에서 비증강 타이틀을 차지하며, 주심 Grushka Tor-Vael의 심판 아래 3라운드에서 상대방을 쓰러뜨렸다. 종이 울리자 그녀는 기자 구역을 지나 곧장 관중석으로 가서 {player}를 찾았다."
               },
               "memories": [
                 {
-                  "loveInterestId": "daphne",
-                  "summary": "당신은 3라운드에서 비증강 타이틀을 거머쥐었고, 코치의 부름을 기다린 후 땀이 채 마르지 않은 채 곧장 관중석으로 가서 {player}에게 키스했다. 당신은 단 하나의 룬도 없이 깨끗하게 이겼고, 그는 그것을 보기 위해 거기에 있었다.",
-                  "level": "core"
+                  "summary": "당신은 3라운드에서 비증강 타이틀을 거머쥐었고, 코치의 부름을 기다린 후 땀이 채 마르지 않은 채 곧장 관중석으로 가서 {player}에게 키스했다. 당신은 단 하나의 룬도 없이 깨끗하게 이겼고, 그는 그것을 보기 위해 거기에 있었다."
                 },
                 {
-                  "loveInterestId": "grushka",
-                  "summary": "Daphne은 완벽한 발놀림과 그 외 아무것도 없이 비증강 타이틀을 차지했다. 그러고는 장벽을 넘어 {player}에게 가려 했고, 당신은 그 의식을 기다리게 했다.",
-                  "level": "core"
+                  "summary": "Daphne은 완벽한 발놀림과 그 외 아무것도 없이 비증강 타이틀을 차지했다. 그러고는 장벽을 넘어 {player}에게 가려 했고, 당신은 그 의식을 기다리게 했다."
                 }
               ]
             },
             {
               "id": "wins",
               "news": {
-                "paper": "student",
-                "featuring": "daphne",
                 "brief": "배구 주장 Daphne이 아레나 파이널에서 비증강 타이틀을 차지하며 3라운드에서 상대방을 막아냈어요. 주심 Grushka Tor-Vael은 증강 반칙 없이 깔끔한 결승전을 선언했어요."
               },
               "memories": [
                 {
-                  "loveInterestId": "daphne",
-                  "summary": "당신은 3라운드에서 비증강 타이틀을 차지했고, 메달 테이블에서 코치 Grushka는 당신에게 고개를 끄덕였다. 그 끄덕임은 메달보다 더 가치 있었다.",
-                  "level": "core"
+                  "summary": "당신은 3라운드에서 비증강 타이틀을 차지했고, 메달 테이블에서 코치 Grushka는 당신에게 고개를 끄덕였다. 그 끄덕임은 메달보다 더 가치 있었다."
                 },
                 {
-                  "loveInterestId": "grushka",
-                  "summary": "Daphne이 순수한 발놀림과 폐활량으로 비증강 타이틀을 거머쥐었어요. 메달 테이블에서 그녀에게 고개를 끄덕였어요. 그녀가 자격이 충분했어요.",
-                  "level": "core"
+                  "summary": "Daphne이 순수한 발놀림과 폐활량으로 비증강 타이틀을 거머쥐었어요. 메달 테이블에서 그녀에게 고개를 끄덕였어요. 그녀가 자격이 충분했어요."
                 }
               ]
             }
@@ -424,41 +239,26 @@
         },
         {
           "id": "vespera-wards",
-          "day": 105,
           "cases": [
             {
               "id": "held",
-              "when": [
-                {
-                  "type": "depth",
-                  "min": 3
-                }
-              ],
               "news": {
-                "paper": "student",
-                "featuring": "vespera",
                 "brief": "마법 교수 Vespera Midnight는 대학의 700년 된 기초 보호막에 무허가로 원을 그린 혐의로 시 보호막 당국으로부터 지적을 받았어요. 그녀는 우편기에게 사과할 생각이 없다고 말했어요. 당국은 수년 동안 느슨해진 라인을 무시했고, 보호막이 유지된 건 척추가 있는 누군가가 어둠 속에서 힘든 일을 해왔기 때문이라고요."
               },
               "memories": [
                 {
-                  "loveInterestId": "vespera",
-                  "summary": "보호막 당국은 허가 없이 오래된 라인을 수리한 것에 대해 당신의 문에 경고문을 붙였어요. 당신은 우편기에게 보호막이 유지되는 건 아래에서 누군가 힘든 일을 하고 있기 때문이라고 말하며, {player}의 이름은 언급하지 않았어요.",
-                  "level": "core"
+                  "summary": "보호막 당국은 허가 없이 오래된 라인을 수리한 것에 대해 당신의 문에 경고문을 붙였어요. 당신은 우편기에게 보호막이 유지되는 건 아래에서 누군가 힘든 일을 하고 있기 때문이라고 말하며, {player}의 이름은 언급하지 않았어요."
                 }
               ]
             },
             {
               "id": "cited",
               "news": {
-                "paper": "student",
-                "featuring": "vespera",
                 "brief": "마법 교수 Vespera Midnight는 대학의 고대 기초 보호막에 무허가로 수리한 것에 대해 시 보호막 당국으로부터 지적을 받았어요. 그녀는 우편기에게 이 지적장을 이용해 프레임을 짜려고 한다고 말하며, 다음번에는 당국 검사관들에게 직접 분필로 그리도록 초대했어요."
               },
               "memories": [
                 {
-                  "loveInterestId": "vespera",
-                  "summary": "보호막 당국은 위원회의 도장을 기다리지 않고 오래된 라인을 수리한 것에 대해 당신을 지적했어요. 당신은 징수장을 헥스 못으로 문에 붙이고 다시 일하러 갔어요.",
-                  "level": "core"
+                  "summary": "보호막 당국은 위원회의 도장을 기다리지 않고 오래된 라인을 수리한 것에 대해 당신을 지적했어요. 당신은 징수장을 헥스 못으로 문에 붙이고 다시 일하러 갔어요."
                 }
               ]
             }

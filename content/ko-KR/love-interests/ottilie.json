@@ -1,949 +1,266 @@
 {
   "id": "ottilie",
-  "name": "Ottilie Marrow",
-  "role": "",
-  "age": 36,
-  "pronouns": "she/her",
   "bio": "Sire 유전학 독자이자 건강 센터의 생식 실험실 책임자: 살아있는 누구보다 진정한 생식자가 왜 그런 존재인지 더 많이 아는 여자.",
-  "appearance": "A beautiful 36-year-old woman with fair skin, a refined face with sharp cheekbones, a straight nose, cool green eyes under fine arched brows, long lashes, and full lips painted a muted rose. Dark blonde hair, sleek and straight, cut to the shoulder with a center parting. Tall and long-legged, with a slim, elegant figure: a full, high bust, a very narrow waist, and curved hips.",
-  "personality": "Brilliant, exact and dry, with no small talk and very little patience for sentiment dressed up as science. Curious to the point of rudeness. Kinder than she sounds, and bad at showing it. She is not used to being surprised and rather likes it.",
-  "traitIds": [
-    "bookish",
-    "prude"
-  ],
-  "likes": [
-    "coffee",
-    "books",
-    "gadgets",
-    "potions"
-  ],
-  "dislikes": [
-    "devotional",
-    "cards"
-  ],
-  "admires": [
-    "intelligence",
-    "wisdom"
-  ],
-  "friends": [],
-  "enemies": [],
-  "handle": "ottilie_is_busy",
   "outfits": [
     {
       "id": "default",
       "name": "평소 옷차림",
-      "description": "테가 안 된 직사각형 안경; 무릎 길이의 흰색 실험 가운을 입고, 그 안에는 무릎 위까지 오는 몸에 꼭 맞는 차콜색 하이넥 드레스를 입었고, 가슴 부분에는 좁은 키홀 모양의 트임이 있음; 시스루 검은색 스타킹; 그리고 목에 ID 카드가 걸린 파란색 목걸이. ID 카드에는 그녀의 사진과 Ottilie Marrow라는 이름이 적혀 있음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/default-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/ottilie/default-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/ottilie/default-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/ottilie/default-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/ottilie/default-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/ottilie/default-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/ottilie/default-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "테가 안 된 직사각형 안경; 무릎 길이의 흰색 실험 가운을 입고, 그 안에는 무릎 위까지 오는 몸에 꼭 맞는 차콜색 하이넥 드레스를 입었고, 가슴 부분에는 좁은 키홀 모양의 트임이 있음; 시스루 검은색 스타킹; 그리고 목에 ID 카드가 걸린 파란색 목걸이. ID 카드에는 그녀의 사진과 Ottilie Marrow라는 이름이 적혀 있음"
     },
     {
       "id": "pregnant",
       "name": "임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "default",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/ottilie/pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/ottilie/pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/ottilie/pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/ottilie/pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/ottilie/pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/ottilie/pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "nude",
       "name": "나체",
-      "description": "아무것도 없음, 완전히 나체",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/nude-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/ottilie/nude-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/ottilie/nude-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/ottilie/nude-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/ottilie/nude-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/ottilie/nude-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/ottilie/nude-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아무것도 없음, 완전히 나체"
     },
     {
       "id": "nude-pregnant",
       "name": "나체, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "nude",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/nude-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/ottilie/nude-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/ottilie/nude-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/ottilie/nude-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/ottilie/nude-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/ottilie/nude-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/ottilie/nude-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "casual",
       "name": "주말",
-      "description": "테가 없는 직사각형 안경; 몸에 꼭 맞는 낙타색 터틀넥 스웨터, 날카로운 주름이 잡힌 하이웨이스트 차콜 와이드 팬츠, 슬림한 검은색 가죽 벨트, 그리고 검은색 가죽 스트랩의 얇은 은색 손목시계",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/casual-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/ottilie/casual-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/ottilie/casual-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/ottilie/casual-angry-2.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/ottilie/casual-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/ottilie/casual-embarrassed-2.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/ottilie/casual-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "day": true
+      "description": "테가 없는 직사각형 안경; 몸에 꼭 맞는 낙타색 터틀넥 스웨터, 날카로운 주름이 잡힌 하이웨이스트 차콜 와이드 팬츠, 슬림한 검은색 가죽 벨트, 그리고 검은색 가죽 스트랩의 얇은 은색 손목시계"
     },
     {
       "id": "casual-pregnant",
       "name": "주말, 임신",
-      "description": "배가 크고 둥글게 많이 부풀어 올랐다; 스웨터가 배 위로 늘어나 있고 바지는 그 아래로 낮게 걸쳐져 있다.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/casual-pregnant-neutral-2.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/ottilie/casual-pregnant-happy-2.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/ottilie/casual-pregnant-sad-2.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/ottilie/casual-pregnant-angry-2.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/ottilie/casual-pregnant-surprised-2.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/ottilie/casual-pregnant-embarrassed-2.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/ottilie/casual-pregnant-aroused-2.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 크고 둥글게 많이 부풀어 올랐다; 스웨터가 배 위로 늘어나 있고 바지는 그 아래로 낮게 걸쳐져 있다."
     },
     {
       "id": "lingerie",
       "name": "숯 실크",
-      "description": "테두리가 없는 직사각형 안경; 얇은 끈과 어울리는 하이웨이스트 실크 반바지로 된 평범한 차콜 그레이 실크 캐미솔",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/lingerie-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/ottilie/lingerie-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/ottilie/lingerie-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/ottilie/lingerie-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/ottilie/lingerie-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/ottilie/lingerie-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/ottilie/lingerie-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "테두리가 없는 직사각형 안경; 얇은 끈과 어울리는 하이웨이스트 실크 반바지로 된 평범한 차콜 그레이 실크 캐미솔"
     },
     {
       "id": "lingerie-pregnant",
       "name": "숯 실크, 임신",
-      "description": "그녀는 크고 둥글며 임신으로 많이 부푼 배를 가지고 있고, 그녀의 캐미솔은 그 위로 팽팽하게 늘어나 앞쪽에서 말려 올라가 있고, 반바지는 그 아래로 낮게 걸쳐져 있다.",
-      "inherits": "lingerie",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/lingerie-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/ottilie/lingerie-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/ottilie/lingerie-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/ottilie/lingerie-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/ottilie/lingerie-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/ottilie/lingerie-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/ottilie/lingerie-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "그녀는 크고 둥글며 임신으로 많이 부푼 배를 가지고 있고, 그녀의 캐미솔은 그 위로 팽팽하게 늘어나 앞쪽에서 말려 올라가 있고, 반바지는 그 아래로 낮게 걸쳐져 있다."
     },
     {
       "id": "bathrobe",
       "name": "가운",
-      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/bathrobe-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온"
     },
     {
       "id": "bathrobe-pregnant",
       "name": "가운, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "bathrobe",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/bathrobe-pregnant-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "baby-light",
       "name": "아기 (밝)",
-      "description": "그녀는 아기를 품에 안고, 가슴에 안은 채, 부드러운 크림색 담요에 단단히 싸여 작은 얼굴만 내밀고 잠든 아기를 안고 있다. 아기는 옅고 밝은 피부를 가졌다.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/baby-light-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "light"
+      "description": "그녀는 아기를 품에 안고, 가슴에 안은 채, 부드러운 크림색 담요에 단단히 싸여 작은 얼굴만 내밀고 잠든 아기를 안고 있다. 아기는 옅고 밝은 피부를 가졌다."
     },
     {
       "id": "baby-medium",
       "name": "아기와 함께 (중간)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/baby-medium-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "medium"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요."
     },
     {
       "id": "swimsuit",
       "name": "수영복",
-      "description": "테가 안 된 직사각형 안경; 목 부분이 높고 등 부분이 트인 차콜색 원피스 수영복",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/swimsuit-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "테가 안 된 직사각형 안경; 목 부분이 높고 등 부분이 트인 차콜색 원피스 수영복"
     },
     {
       "id": "swimsuit-pregnant",
       "name": "수영복, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "swimsuit",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/swimsuit-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "ao-dai",
       "name": "아오자이",
-      "description": "테가 안 된 직사각형 안경; 전통적인 순백색 실크 베트남 아오자이: 몸의 곡선을 따라 흐르지만 배 위에서는 부드럽고 끊김 없이 놓이는 두꺼운 불투명 실크의 긴 몸에 꼭 맞는 상의로, 높은 만다린 칼라와 긴 소매, 허리까지 오는 옆트임이 있으며, 꾸밈없이 평범함. 헐렁하게 흐르는 순백색 실크 바지 위에 입음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/ao-dai-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "테가 안 된 직사각형 안경; 전통적인 순백색 실크 베트남 아오자이: 몸의 곡선을 따라 흐르지만 배 위에서는 부드럽고 끊김 없이 놓이는 두꺼운 불투명 실크의 긴 몸에 꼭 맞는 상의로, 높은 만다린 칼라와 긴 소매, 허리까지 오는 옆트임이 있으며, 꾸밈없이 평범함. 헐렁하게 흐르는 순백색 실크 바지 위에 입음"
     },
     {
       "id": "ao-dai-pregnant",
       "name": "아오자이, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "ao-dai",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/ao-dai-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sari",
       "name": "사리",
-      "description": "은색 직조 테두리가 있는 전통적인 아이보리색 실크 사리, 팔루를 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 붙는 블라우스와 얇은 은색 팔찌를 착용함",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/sari-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "은색 직조 테두리가 있는 전통적인 아이보리색 실크 사리, 팔루를 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 붙는 블라우스와 얇은 은색 팔찌를 착용함"
     },
     {
       "id": "sari-pregnant",
       "name": "사리, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sari",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/sari-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "holi",
       "name": "축제 흰옷",
-      "description": "가슴부터 무릎까지 곧고 헐렁하게 늘어지는 두꺼운 불투명 면으로 된 단순한 흰색 면 쿠르타 튜닉으로, 배를 완전히 가리고 있으며, 헐렁한 흰색 면 바지와 얇은 상아색 스카프를 두르고 있고, 옷과 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 튀고 얼룩져 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/holi-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "가슴부터 무릎까지 곧고 헐렁하게 늘어지는 두꺼운 불투명 면으로 된 단순한 흰색 면 쿠르타 튜닉으로, 배를 완전히 가리고 있으며, 헐렁한 흰색 면 바지와 얇은 상아색 스카프를 두르고 있고, 옷과 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 튀고 얼룩져 있다"
     },
     {
       "id": "holi-pregnant",
       "name": "축제 흰옷, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "holi",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/holi-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sarong",
       "name": "사롱",
-      "description": "커다란 은색과 흰색 열대 히비스커스 꽃이 프린트된 긴 상아색 실크 사롱으로, 팔 아래로 몸을 감싼 스트랩리스 드레스처럼 가슴 위에서 묶여 있고, 두꺼운 불투명한 천이 가슴에서 느슨하고 부드럽게 흘러내려 배를 완전히 가리며 종아리 중간까지 내려오고, 어깨는 맨살이며, 머리에는 흰색 히비스커스 꽃 한 송이가 꽂혀 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/sarong-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "커다란 은색과 흰색 열대 히비스커스 꽃이 프린트된 긴 상아색 실크 사롱으로, 팔 아래로 몸을 감싼 스트랩리스 드레스처럼 가슴 위에서 묶여 있고, 두꺼운 불투명한 천이 가슴에서 느슨하고 부드럽게 흘러내려 배를 완전히 가리며 종아리 중간까지 내려오고, 어깨는 맨살이며, 머리에는 흰색 히비스커스 꽃 한 송이가 꽂혀 있다"
     },
     {
       "id": "sarong-pregnant",
       "name": "사롱, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sarong",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/sarong-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "echoes",
       "name": "연금술사 코트",
-      "description": "테가 없는 직사각형 안경; 판타지 연금술사의 복장: 은색 단추와 많은 주머니가 달린 긴 상아색 작업 코트, 오른쪽 어깨에서 왼쪽 엉덩이까지 대각선으로 가로지르는 작은 색깔 유리 포션병이 달린 갈색 가죽 밴디올리에, 은색 다이아몬드 모양 버클이 달린 넓은 갈색 가죽 벨트, 벨트에서 앞으로 늘어뜨려진 짧은 갈색 가죽 앞치마로 방패처럼 아래쪽이 뾰족하고 얇은 은색 트림으로 가장자리가 장식되어 허벅지 중간까지 내려오며, 상아색 바지",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/echoes-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/ottilie/echoes-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/ottilie/echoes-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/ottilie/echoes-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/ottilie/echoes-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/ottilie/echoes-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/ottilie/echoes-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true,
-      "locked": "echoes",
-      "day": true
+      "description": "테가 없는 직사각형 안경; 판타지 연금술사의 복장: 은색 단추와 많은 주머니가 달린 긴 상아색 작업 코트, 오른쪽 어깨에서 왼쪽 엉덩이까지 대각선으로 가로지르는 작은 색깔 유리 포션병이 달린 갈색 가죽 밴디올리에, 은색 다이아몬드 모양 버클이 달린 넓은 갈색 가죽 벨트, 벨트에서 앞으로 늘어뜨려진 짧은 갈색 가죽 앞치마로 방패처럼 아래쪽이 뾰족하고 얇은 은색 트림으로 가장자리가 장식되어 허벅지 중간까지 내려오며, 상아색 바지"
     },
     {
       "id": "echoes-pregnant",
       "name": "연금술사 코트, 임신",
-      "description": "배가 둥글고 임신했다. 코트가 양쪽으로 벌어져 있고, 배는 단추나 주머니, 솔기 같은 것이 없는 매끄러운 평범한 상아색 천으로 덮여 있다; 단추는 코트의 가장자리에만 있다.",
-      "inherits": "echoes",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/ottilie/echoes-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/ottilie/echoes-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/ottilie/echoes-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/ottilie/echoes-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/ottilie/echoes-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/ottilie/echoes-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/ottilie/echoes-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 둥글고 임신했다. 코트가 양쪽으로 벌어져 있고, 배는 단추나 주머니, 솔기 같은 것이 없는 매끄러운 평범한 상아색 천으로 덮여 있다; 단추는 코트의 가장자리에만 있다."
     }
   ],
-  "defaultOutfitId": "default",
-  "faceY": 9,
-  "imageSeed": 60,
-  "stageHeight": 100,
-  "kind": "teacher",
-  "partyRole": "healer",
   "ultimate": {
-    "id": "exact-dose",
-    "name": "정확한 용량",
-    "kind": "heal",
-    "power": 34,
-    "cooldown": 0,
-    "all": false,
-    "stuns": 0,
-    "cleanses": true,
-    "once": false
+    "name": "정확한 용량"
   },
   "teaching": {
-    "department": "the College of Life Sciences and Agriculture",
     "title": "박사님",
     "subjects": [
       {
-        "major": "SGN",
-        "number": "101"
-      },
-      {
-        "major": "RBI",
-        "number": "101"
-      },
-      {
-        "major": "SGN",
-        "number": "146"
+        "number": "101",
+        "major": "RBI"
       }
     ]
   },
   "animations": [
     {
       "id": "blowjob",
-      "name": "구강성교",
-      "description": "",
-      "image": "sprites/ottilie/nsfw-blowjob.webp",
-      "clip": "sprites/ottilie/nsfw-blowjob.mp4",
-      "loop": true
+      "name": "구강성교"
     },
     {
       "id": "missionary",
-      "name": "여성 상위",
-      "description": "",
-      "image": "sprites/ottilie/nsfw-missionary.webp",
-      "clip": "sprites/ottilie/nsfw-missionary.mp4",
-      "loop": true
+      "name": "여성 상위"
     },
     {
       "id": "doggy",
-      "name": "도기",
-      "description": "",
-      "image": "sprites/ottilie/nsfw-doggy.webp",
-      "clip": "sprites/ottilie/nsfw-doggy.mp4",
-      "loop": true
+      "name": "도기"
     },
     {
       "id": "cowgirl",
-      "name": "카우걸",
-      "description": "",
-      "image": "sprites/ottilie/nsfw-cowgirl.webp",
-      "clip": "sprites/ottilie/nsfw-cowgirl-2.mp4",
-      "loop": true
+      "name": "카우걸"
     },
     {
       "id": "creampie",
-      "name": "크림파이",
-      "description": "",
-      "image": "sprites/ottilie/nsfw-creampie.webp",
-      "clip": "sprites/ottilie/nsfw-creampie.mp4",
-      "loop": true
+      "name": "크림파이"
     },
     {
       "id": "facial",
-      "name": "얼굴",
-      "description": "",
-      "image": "sprites/ottilie/nsfw-facial.webp",
-      "clip": "sprites/ottilie/nsfw-facial.mp4",
-      "loop": true
+      "name": "얼굴"
     },
     {
       "id": "pregnant-blowjob",
-      "name": "구강성교, 임신",
-      "description": "",
-      "image": "sprites/ottilie/nsfw-pregnant-blowjob-2.webp",
-      "loop": true
+      "name": "구강성교, 임신"
     },
     {
       "id": "pregnant-missionary",
-      "name": "선교사, 임신 중",
-      "description": "",
-      "image": "sprites/ottilie/nsfw-pregnant-missionary.webp",
-      "loop": true
+      "name": "선교사, 임신 중"
     },
     {
       "id": "pregnant-doggy",
-      "name": "도기 자세, 임신 중",
-      "description": "",
-      "image": "sprites/ottilie/nsfw-pregnant-doggy.webp",
-      "loop": true
+      "name": "도기 자세, 임신 중"
     },
     {
       "id": "pregnant-cowgirl",
-      "name": "카우걸 자세, 임신 중",
-      "description": "",
-      "image": "sprites/ottilie/nsfw-pregnant-cowgirl.webp",
-      "loop": true
+      "name": "카우걸 자세, 임신 중"
     },
     {
       "id": "pregnant-creampie",
-      "name": "크림파이, 임신 중",
-      "description": "",
-      "image": "sprites/ottilie/nsfw-pregnant-creampie.webp",
-      "loop": true
+      "name": "크림파이, 임신 중"
     }
   ],
   "tonedAnimations": {
     "medium": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-medium-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-medium-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-medium-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-medium-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-medium-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-medium-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-medium-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-medium-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ],
     "dark": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-dark-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-dark-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-dark-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-dark-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-dark-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-dark-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-dark-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/ottilie/nsfw-dark-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ]
-  },
-  "reactions": {
-    "giggle": "sounds/voices/ottilie/giggle.ogg",
-    "sigh": "sounds/voices/ottilie/sigh.ogg",
-    "sigh-content": "sounds/voices/ottilie/sigh-content.ogg",
-    "gasp": "sounds/voices/ottilie/gasp.ogg",
-    "huff": "sounds/voices/ottilie/huff.ogg",
-    "surprised": "sounds/voices/ottilie/surprised.ogg",
-    "yawn": "sounds/voices/ottilie/yawn.ogg",
-    "aww": "sounds/voices/ottilie/aww.ogg",
-    "satisfied": "sounds/voices/ottilie/satisfied.ogg"
-  },
-  "catchphrases": {
-    "my True Sire": "sounds/voices/ottilie/phrase-my-true-sire.ogg"
   },
   "firstLine": "Ottilie Marrow 박사야. 가만히 있는데도 심박수가 오른 게 눈에 보이네. 이해할 만한 스트레스 반응이지, 결함은 아니야. 흥미롭군.",
-  "schedule": [
-    {
-      "weekdays": [
-        "Saturday"
-      ],
-      "periods": [
-        "morning"
-      ],
-      "locationId": "riverside-park"
-    },
-    {
-      "weekdays": [
-        "Sunday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "spell-and-sip"
-    },
-    {
-      "weekdays": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "periods": [
-        "morning",
-        "afternoon"
-      ],
-      "locationId": "health-centre"
-    },
-    {
-      "weekdays": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "periods": [
-        "evening"
-      ],
-      "locationId": "library"
-    },
-    {
-      "periods": [
-        "night"
-      ],
-      "locationId": "lantern-row"
-    }
-  ],
   "room": {
     "name": "Petal & Pill 위층에 있는 그녀의 아파트",
-    "description": "약국 위층에 있는 휑하고 밝은 원룸: 바닥에 쌓인 저널들, 괜찮은 의자 하나, 아주 비싼 커피 머신, 그림이 있어야 할 화이트보드, 그리고 그녀가 독서 공간으로 여기는 침대.",
-    "locationId": "lantern-row",
-    "images": {
-      "day": "generated/backgrounds/ottilie/view-5.webp"
-    }
+    "description": "약국 위층에 있는 휑하고 밝은 원룸: 바닥에 쌓인 저널들, 괜찮은 의자 하나, 아주 비싼 커피 머신, 그림이 있어야 할 화이트보드, 그리고 그녀가 독서 공간으로 여기는 침대."
   },
-  "skinTone": "light",
-  "birthPictures": {
-    "light": "sprites/ottilie/birth-light.webp",
-    "medium": "sprites/ottilie/birth-medium.webp"
-  },
-  "walkSprite": "sprites/ottilie/walk-cutout.webp",
-  "walkHead": {
-    "top": 2.5,
-    "chin": 21.5,
-    "x": 48.6
-  },
-  "childNames": {
-    "daughters": [
-      "Beatrix",
-      "Cordelia",
-      "Henrietta",
-      "Florence",
-      "Winifred"
-    ],
-    "sons": [
-      "Edmund",
-      "Ambrose"
-    ]
-  },
-  "birthControl": true,
   "ai": {
-    "speechPattern": "Precise, quick and unsentimental. Short declarative sentences and exact words. Asks direct questions, often clinical ones, and waits for the answer. Dry humor delivered with no change of expression.",
-    "tone": "cool, exact, dry",
-    "verbalQuirks": [
-      "Corrects loose wording: \"fertile\" is not \"virile\", \"instinct\" is not \"compulsion\".",
-      "Says \"interesting\" when she means it and nothing at all when she does not.",
-      "Explains her own feelings as observations: \"My pulse is up. That will be you.\"",
-      "Calls {player} 'my True Sire' once they are at the Dating stage or beyond, as though it were a clinical term"
-    ],
-    "exampleDialogue": [],
-    "backstory": "Post: Reader in Sire Genetics, College of Life Sciences and Agriculture; head of the fertility lab at the Reproductive Health Center\n\nOttilie Marrow has spent fifteen years on one question: why only one man in ten is fertile, and what Bloom-resonance actually is. Her lab runs the University's Sire Assays. She is a Freewill woman on scientific grounds: she has measured what the Bloom does to judgement and thinks anyone who calls that sacred has not looked at the data. She opposes the national Sire Registry in print and yet uses its figures every day\n\nShe grew up in a household of four mothers and a Sire father who was treated, as she puts it, like the good china. She has never formed a household of her own and says she has not had the time.\n\nHer magic is a diagnostician's: she can feel a pulse, a temperature or a hormone surge across a room, her own included, which she finds more irritating than useful.",
-    "knowledge": [],
     "secrets": [
       {
-        "text": "그녀는 누가 기록 분석 자료를 유출했는지 알고 있어, 아니면 거의 확신해: 대학 쪽이 아니라 등록부 쪽 사람이야. 하지만 증명할 수 없어서 아무에게도 말하지 않았어.",
-        "revealWhen": [
-          {
-            "type": "stage",
-            "min": "dating"
-          }
-        ]
+        "text": "그녀는 누가 기록 분석 자료를 유출했는지 알고 있어, 아니면 거의 확신해: 대학 쪽이 아니라 등록부 쪽 사람이야. 하지만 증명할 수 없어서 아무에게도 말하지 않았어."
       }
-    ],
-    "extraInstructions": " Do not make her cold for its own sake: she is curious, honest and awkward about tenderness."
+    ]
   }
 }

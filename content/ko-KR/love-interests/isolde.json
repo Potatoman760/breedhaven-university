@@ -1,904 +1,254 @@
 {
   "id": "isolde",
-  "name": "Isolde Verrane",
-  "role": "",
-  "age": 26,
-  "pronouns": "she/her",
   "bio": "가계 재정에 관한 논문을 쓰는 공공 행정 대학원생으로, 학비를 벌기 위해 1학년 통계학을 가르치고 있다.",
-  "appearance": "A strikingly beautiful adult woman aged 26, tall with elegant feminine hourglass proportions, a defined waist, small bust and hips, long graceful legs and refined shoulders. Warm light olive complexion, luminous almond-shaped gray eyes with long dark lashes, softly arched brows, high sculpted cheekbones, a delicate straight nose and full rose-toned lips. Glossy deep espresso-brown hair swept into a graceful low chignon with two soft face-framing tendrils. Poised, intelligent and quietly magnetic, unmistakably a mature adult woman. Her body is slim but feminine, with alluring curves",
-  "personality": "Isolde is very professional, but flirts constantly, in innuendo. Her face never betrays what she's thinking.",
-  "traitIds": [
-    "flirtatious",
-    "dirty-talk",
-    "bookish"
-  ],
-  "likes": [
-    "ledgers",
-    "books",
-    "maps",
-    "coffee"
-  ],
-  "dislikes": [
-    "cards",
-    "sweets"
-  ],
-  "admires": [
-    "intelligence",
-    "wisdom"
-  ],
-  "friends": [],
-  "enemies": [],
-  "handle": "i_carry_the_one",
   "outfits": [
     {
       "id": "default",
       "name": "평소 옷차림",
-      "description": "허리에 맞춰 재단된 슬레이트 그린색의 저택 관리자용 긴 코트. 허리 부분은 좁고 깃은 좁으며 작은 골동품 황동 단추가 달려있다. 목선이 단정하고 수수한 V넥의 아이보리 실크 블라우스 위로 입었다. 길게 흐르는 숯색 스커트. 얼굴에 걸친 섬세하고 얇은 은색 타원형 안경이 우아하고 전문적인 느낌을 준다.",
-      "sprites": {
-        "happy": {
-          "image": "sprites/isolde/default-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/isolde/default-sad-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/isolde/default-aroused-cutout.webp",
-          "description": ""
-        },
-        "neutral": {
-          "image": "sprites/isolde/default-neutral.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/isolde/default-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/isolde/default-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/isolde/default-embarrassed.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "허리에 맞춰 재단된 슬레이트 그린색의 저택 관리자용 긴 코트. 허리 부분은 좁고 깃은 좁으며 작은 골동품 황동 단추가 달려있다. 목선이 단정하고 수수한 V넥의 아이보리 실크 블라우스 위로 입었다. 길게 흐르는 숯색 스커트. 얼굴에 걸친 섬세하고 얇은 은색 타원형 안경이 우아하고 전문적인 느낌을 준다."
     },
     {
       "id": "pregnant",
       "name": "임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "default",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/isolde/pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/isolde/pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/isolde/pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/isolde/pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/isolde/pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/isolde/pregnant-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "nude",
       "name": "나체",
-      "description": "아무것도 없음, 얼굴에 걸친 섬세한 얇은 은색 타원형 안경을 제외하고는 완전히 나체",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/nude-neutral-2-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/isolde/nude-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/isolde/nude-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/isolde/nude-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/isolde/nude-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/isolde/nude-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/isolde/nude-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아무것도 없음, 얼굴에 걸친 섬세한 얇은 은색 타원형 안경을 제외하고는 완전히 나체"
     },
     {
       "id": "nude-pregnant",
       "name": "나체, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "nude",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/nude-pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/isolde/nude-pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/isolde/nude-pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/isolde/nude-pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/isolde/nude-pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/isolde/nude-pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/isolde/nude-pregnant-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "casual",
       "name": "소매가 짧은",
-      "description": "가슴 부분 단추를 채우고 윗 단추를 풀고 소매를 팔꿈치까지 걷어 올린 깔끔한 흰색 셔츠 위에 맞춘 차콜색 조끼, 슬림한 하이웨이스트 검은색 바지, 조끼 주머니에서 늘어진 얇은 은색 시계 체인, 그리고 얼굴에 걸친 섬세한 얇은 은색 타원형 안경",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/casual-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/isolde/casual-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/isolde/casual-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/isolde/casual-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/isolde/casual-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/isolde/casual-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/isolde/casual-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "day": true
+      "description": "가슴 부분 단추를 채우고 윗 단추를 풀고 소매를 팔꿈치까지 걷어 올린 깔끔한 흰색 셔츠 위에 맞춘 차콜색 조끼, 슬림한 하이웨이스트 검은색 바지, 조끼 주머니에서 늘어진 얇은 은색 시계 체인, 그리고 얼굴에 걸친 섬세한 얇은 은색 타원형 안경"
     },
     {
       "id": "casual-pregnant",
       "name": "소매가 짧고, 임신 중",
-      "description": "그녀는 크고 둥글며 임신으로 많이 부푼 배를 가지고 있어서, 조끼가 그 위로 벌어져 있고 셔츠가 그 위로 팽팽하게 늘어나 있다.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/casual-pregnant-neutral-2.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/isolde/casual-pregnant-happy-2.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/isolde/casual-pregnant-sad-2.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/isolde/casual-pregnant-angry-2.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/isolde/casual-pregnant-surprised-2.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/isolde/casual-pregnant-embarrassed-2.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/isolde/casual-pregnant-aroused-2.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "그녀는 크고 둥글며 임신으로 많이 부푼 배를 가지고 있어서, 조끼가 그 위로 벌어져 있고 셔츠가 그 위로 팽팽하게 늘어나 있다."
     },
     {
       "id": "lingerie",
       "name": "슬레이트 실크",
-      "description": "슬레이트 그린 실크 브라와 아이보리 레이스로 장식된 같은 색상의 하이웨이스트 실크 팬티, 그리고 시스루 블랙 스타킹을 고정하는 같은 색상의 가터벨트",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/lingerie-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/isolde/lingerie-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/isolde/lingerie-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/isolde/lingerie-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/isolde/lingerie-surprised.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/isolde/lingerie-aroused.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/isolde/lingerie-embarrassed.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "슬레이트 그린 실크 브라와 아이보리 레이스로 장식된 같은 색상의 하이웨이스트 실크 팬티, 그리고 시스루 블랙 스타킹을 고정하는 같은 색상의 가터벨트"
     },
     {
       "id": "lingerie-pregnant",
       "name": "슬레이트 실크, 임신 중",
-      "description": "그녀는 가슴과 팬티 사이로, 가터벨트 아래로 낮게 자리 잡은, 크고 둥글며 임신한 배를 하고 있다.",
-      "inherits": "lingerie",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/lingerie-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/isolde/lingerie-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/isolde/lingerie-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/isolde/lingerie-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/isolde/lingerie-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/isolde/lingerie-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/isolde/lingerie-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "그녀는 가슴과 팬티 사이로, 가터벨트 아래로 낮게 자리 잡은, 크고 둥글며 임신한 배를 하고 있다."
     },
     {
       "id": "bathrobe",
       "name": "가운",
-      "description": "허리 부분에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 깊게 파인 네크라인이 그녀의 가슴골을 드러내고, 밑단은 맨 허벅지까지 올라와 있다. 얼굴에는 섬세한 얇은 은색 타원형 안경을 걸치고 있다.",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/bathrobe-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "허리 부분에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 깊게 파인 네크라인이 그녀의 가슴골을 드러내고, 밑단은 맨 허벅지까지 올라와 있다. 얼굴에는 섬세한 얇은 은색 타원형 안경을 걸치고 있다."
     },
     {
       "id": "bathrobe-pregnant",
       "name": "가운, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "bathrobe",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/bathrobe-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "baby-medium",
       "name": "아기와 함께 (중간)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/baby-medium-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "medium"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요."
     },
     {
       "id": "baby-dark",
       "name": "아기와 함께 (어두움)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/baby-dark-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "dark"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요."
     },
     {
       "id": "swimsuit",
       "name": "수영복",
-      "description": "아이보리 파이핑으로 장식된 슬레이트 그린색 홀터 비키니",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/swimsuit-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아이보리 파이핑으로 장식된 슬레이트 그린색 홀터 비키니"
     },
     {
       "id": "swimsuit-pregnant",
       "name": "수영복, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "swimsuit",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/swimsuit-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "ao-dai",
       "name": "아오자이",
-      "description": "몸에 꼭 맞는 슬레이트 그린 실크 베트남 아오자이: 두꺼운 불투명 실크로 된 길고 몸에 붙는 상의로, 몸의 곡선을 따라 흐르지만 배 위로는 매끄럽고 끊김 없이 놓여 있으며, 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임이 있고, 칼라 부분에 아이보리 파이핑이 되어 있으며, 헐렁하게 흐르는 아이보리 실크 바지 위에 입음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/ao-dai-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "몸에 꼭 맞는 슬레이트 그린 실크 베트남 아오자이: 두꺼운 불투명 실크로 된 길고 몸에 붙는 상의로, 몸의 곡선을 따라 흐르지만 배 위로는 매끄럽고 끊김 없이 놓여 있으며, 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임이 있고, 칼라 부분에 아이보리 파이핑이 되어 있으며, 헐렁하게 흐르는 아이보리 실크 바지 위에 입음"
     },
     {
       "id": "ao-dai-pregnant",
       "name": "아오자이, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "ao-dai",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/ao-dai-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sari",
       "name": "사리",
-      "description": "아이보리 직조 테두리가 있는 전통적인 슬레이트 그린 실크 사리: 팔루를 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 맞는 블라우스와 얇은 아이보리 팔찌를 착용",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/sari-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아이보리 직조 테두리가 있는 전통적인 슬레이트 그린 실크 사리: 팔루를 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 맞는 블라우스와 얇은 아이보리 팔찌를 착용"
     },
     {
       "id": "sari-pregnant",
       "name": "사리, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sari",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/sari-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "holi",
       "name": "축제 흰옷",
-      "description": "두꺼운 불투명 면으로 된 단순하고 헐렁한 흰색 면 쿠르타 상의: 가슴부터 무릎까지 곧고 헐렁하게 늘어져 배를 완전히 가리고, 헐렁한 흰색 면 바지 위에 입었으며, 얇은 슬레이트 그린 스카프를 두르고 있음. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 묻고 얼룩져 있음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/holi-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "두꺼운 불투명 면으로 된 단순하고 헐렁한 흰색 면 쿠르타 상의: 가슴부터 무릎까지 곧고 헐렁하게 늘어져 배를 완전히 가리고, 헐렁한 흰색 면 바지 위에 입었으며, 얇은 슬레이트 그린 스카프를 두르고 있음. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 묻고 얼룩져 있음"
     },
     {
       "id": "holi-pregnant",
       "name": "축제 흰옷, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "holi",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/holi-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sarong",
       "name": "사롱",
-      "description": "크고 작은 아이보리와 흰색 열대 히비스커스 꽃무늬가 프린트된 긴 슬레이트 그린 실크 사롱: 팔 아래에 몸을 감싸는 민소매 드레스 형태로 가슴 위에서 묶여 있으며, 두꺼운 불투명한 천이 가슴에서 헐렁하고 매끄럽게 늘어져 배를 완전히 가리고, 종아리 중간까지 내려오며, 어깨는 노출되어 있고, 머리에 흰색 히비스커스 꽃 한 송이를 꽂고 있음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/sarong-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "크고 작은 아이보리와 흰색 열대 히비스커스 꽃무늬가 프린트된 긴 슬레이트 그린 실크 사롱: 팔 아래에 몸을 감싸는 민소매 드레스 형태로 가슴 위에서 묶여 있으며, 두꺼운 불투명한 천이 가슴에서 헐렁하고 매끄럽게 늘어져 배를 완전히 가리고, 종아리 중간까지 내려오며, 어깨는 노출되어 있고, 머리에 흰색 히비스커스 꽃 한 송이를 꽂고 있음"
     },
     {
       "id": "sarong-pregnant",
       "name": "사롱, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sarong",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/sarong-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "echoes",
       "name": "스파이마스터 가죽",
-      "description": "판타지 로그 스파이마스터 복장: 아이보리 스티치가 들어간 몸에 꼭 맞는 슬레이트 그린 가죽 저킨, 몸에 바짝 붙어 등 아래로 곧게 늘어지는 후드 달린 슬레이트 그린 망토, 어두운 가죽 바지, 숨겨진 단검 벨트, 그리고 가죽 장갑",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/echoes-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/isolde/echoes-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/isolde/echoes-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/isolde/echoes-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/isolde/echoes-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/isolde/echoes-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/isolde/echoes-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true,
-      "locked": "echoes",
-      "day": true
+      "description": "판타지 로그 스파이마스터 복장: 아이보리 스티치가 들어간 몸에 꼭 맞는 슬레이트 그린 가죽 저킨, 몸에 바짝 붙어 등 아래로 곧게 늘어지는 후드 달린 슬레이트 그린 망토, 어두운 가죽 바지, 숨겨진 단검 벨트, 그리고 가죽 장갑"
     },
     {
       "id": "echoes-pregnant",
       "name": "스파이마스터 가죽, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "echoes",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/isolde/echoes-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/isolde/echoes-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/isolde/echoes-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/isolde/echoes-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/isolde/echoes-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/isolde/echoes-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/isolde/echoes-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     }
   ],
-  "defaultOutfitId": "default",
-  "faceY": 4,
-  "imageSeed": 62,
-  "stageHeight": 100,
-  "partyRole": "warder",
   "ultimate": {
-    "id": "closing-argument",
-    "name": "최종 변론",
-    "kind": "attack",
-    "power": 20,
-    "cooldown": 0,
-    "all": false,
-    "stuns": 2,
-    "cleanses": false,
-    "once": false
-  },
-  "studies": {
-    "major": "POL",
-    "level": 5
+    "name": "최종 변론"
   },
   "animations": [
     {
       "id": "blowjob",
-      "name": "구강성교",
-      "description": "",
-      "image": "sprites/isolde/nsfw-blowjob.webp",
-      "clip": "sprites/isolde/nsfw-blowjob.mp4",
-      "loop": true
+      "name": "구강성교"
     },
     {
       "id": "missionary",
-      "name": "여성 상위",
-      "description": "",
-      "image": "sprites/isolde/nsfw-missionary-4.webp",
-      "clip": "sprites/isolde/nsfw-missionary.mp4",
-      "loop": true
+      "name": "여성 상위"
     },
     {
       "id": "doggy",
-      "name": "도기",
-      "description": "",
-      "image": "sprites/isolde/nsfw-doggy.webp",
-      "clip": "sprites/isolde/nsfw-doggy.mp4",
-      "loop": true
+      "name": "도기"
     },
     {
       "id": "cowgirl",
-      "name": "카우걸",
-      "description": "",
-      "image": "sprites/isolde/nsfw-cowgirl.webp",
-      "clip": "sprites/isolde/nsfw-cowgirl-2.mp4",
-      "loop": true
+      "name": "카우걸"
     },
     {
       "id": "creampie",
-      "name": "크림파이",
-      "description": "",
-      "image": "sprites/isolde/nsfw-creampie.webp",
-      "clip": "sprites/isolde/nsfw-creampie.mp4",
-      "loop": true
+      "name": "크림파이"
     },
     {
       "id": "facial",
-      "name": "얼굴",
-      "description": "",
-      "image": "sprites/isolde/nsfw-facial.webp",
-      "clip": "sprites/isolde/nsfw-facial.mp4",
-      "loop": true
+      "name": "얼굴"
     },
     {
       "id": "pregnant-blowjob",
-      "name": "구강성교, 임신",
-      "description": "",
-      "image": "sprites/isolde/nsfw-pregnant-blowjob.webp",
-      "loop": true
+      "name": "구강성교, 임신"
     },
     {
       "id": "pregnant-missionary",
-      "name": "선교사, 임신 중",
-      "description": "",
-      "image": "sprites/isolde/nsfw-pregnant-missionary-2.webp",
-      "loop": true
+      "name": "선교사, 임신 중"
     },
     {
       "id": "pregnant-doggy",
-      "name": "도기 자세, 임신 중",
-      "description": "",
-      "image": "sprites/isolde/nsfw-pregnant-doggy.webp",
-      "loop": true
+      "name": "도기 자세, 임신 중"
     },
     {
       "id": "pregnant-cowgirl",
-      "name": "카우걸 자세, 임신 중",
-      "description": "",
-      "image": "sprites/isolde/nsfw-pregnant-cowgirl.webp",
-      "loop": true
+      "name": "카우걸 자세, 임신 중"
     },
     {
       "id": "pregnant-creampie",
-      "name": "크림파이, 임신 중",
-      "description": "",
-      "image": "sprites/isolde/nsfw-pregnant-creampie.webp",
-      "loop": true
+      "name": "크림파이, 임신 중"
     },
     {
       "id": "pregnant-facial",
-      "name": "얼굴, 임신",
-      "description": "",
-      "image": "sprites/isolde/nsfw-pregnant-facial.webp",
-      "loop": true
+      "name": "얼굴, 임신"
     }
   ],
   "tonedAnimations": {
     "medium": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/isolde/nsfw-medium-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/isolde/nsfw-medium-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/isolde/nsfw-medium-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/isolde/nsfw-medium-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/isolde/nsfw-medium-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/isolde/nsfw-medium-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/isolde/nsfw-medium-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/isolde/nsfw-medium-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ],
     "dark": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/isolde/nsfw-dark-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/isolde/nsfw-dark-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/isolde/nsfw-dark-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/isolde/nsfw-dark-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/isolde/nsfw-dark-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/isolde/nsfw-dark-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/isolde/nsfw-dark-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/isolde/nsfw-dark-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ]
   },
-  "reactions": {
-    "giggle": "sounds/voices/isolde/giggle.ogg",
-    "sigh": "sounds/voices/isolde/sigh.ogg",
-    "sigh-content": "sounds/voices/isolde/sigh-content.ogg",
-    "gasp": "sounds/voices/isolde/gasp.ogg",
-    "huff": "sounds/voices/isolde/huff.ogg",
-    "surprised": "sounds/voices/isolde/surprised.ogg",
-    "yawn": "sounds/voices/isolde/yawn.ogg",
-    "aww": "sounds/voices/isolde/aww.ogg",
-    "satisfied": "sounds/voices/isolde/satisfied.ogg"
-  },
-  "catchphrases": {
-    "my baby": "sounds/voices/isolde/phrase-my-baby.ogg"
-  },
   "firstLine": "행정학과의 Isolde Verrane이야. 극도로 제한된 공급으로 최대의 산출을 끌어내는 게 전문이지. 묻기 전에 말해 두는데, 재정 모형 얘기야. 물론 그 원리는 여러 곳에 적용할 수 있지만.",
-  "schedule": [
-    {
-      "periods": [
-        "morning"
-      ],
-      "locationId": "spell-and-sip"
-    },
-    {
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "library"
-    },
-    {
-      "periods": [
-        "evening"
-      ],
-      "locationId": "commons"
-    },
-    {
-      "periods": [
-        "night"
-      ],
-      "locationId": "lantern-row"
-    }
-  ],
   "room": {
     "name": "랜턴 로에 있는 서재 겸 침실",
-    "description": "침실이라기보단 공부방 같은 임대된 방: 두 개의 스크린 아래 넓은 책상과 현대 미술 작품 벽, 가지런히 정리된 책장, 그리고 고급스러운 모던 침대",
-    "locationId": "lantern-row",
-    "images": {
-      "day": "generated/backgrounds/isolde/view-4.webp"
-    }
-  },
-  "skinTone": "medium",
-  "birthPictures": {
-    "medium": "sprites/isolde/birth-medium.webp",
-    "dark": "sprites/isolde/birth-dark.webp"
-  },
-  "walkSprite": "sprites/isolde/walk-cutout.webp",
-  "walkHead": {
-    "top": 5,
-    "chin": 24.5,
-    "x": 46.9
-  },
-  "childNames": {
-    "daughters": [
-      "Vivienne",
-      "Odette",
-      "Elise",
-      "Lucienne",
-      "Margaux"
-    ],
-    "sons": [
-      "Tristan",
-      "Lucan"
-    ]
-  },
-  "birthControl": true,
-  "ai": {
-    "speechPattern": "Professional and composed, with frequent innuendo that also makes sense as work talk",
-    "tone": "composed, dry, suggestive",
-    "verbalQuirks": [
-      "Says something that is plainly innuendo in the flat voice of a seminar, and never acknowledges it.",
-      "Corrects an imprecise word, politely, before going on.",
-      "Calls {player} 'my baby' once they are at the Dating stage or beyond, in the same flat seminar voice"
-    ],
-    "exampleDialogue": [],
-    "backstory": "Post: Teaching assistant for first-year statistics\n\nIsolde Verrane was the best student of her year and stayed on to write a thesis on how households of four and five adults actually share money. She is rarely seen without a leather folio under one arm, with a tablet inside it and a spreadsheet open on that. She pays her rent by teaching first-years statistics and marking their problem sets, and can tell from one look at a set of accounts who in a household is carrying whom. She explains everything through real cases.\n\nShe is professional to a fault and flirts in innuendo so dry that half of it is missed. Being listened to matters to her as much as being admired.\n\nHer magic is small and orderly: tea that stays hot, ink that dries when told, and a knack for feeling that a column of figures is wrong before she has found the error.",
-    "knowledge": [],
-    "secrets": [],
-    "extraInstructions": ""
+    "description": "침실이라기보단 공부방 같은 임대된 방: 두 개의 스크린 아래 넓은 책상과 현대 미술 작품 벽, 가지런히 정리된 책장, 그리고 고급스러운 모던 침대"
   }
 }

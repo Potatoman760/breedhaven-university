@@ -1,922 +1,254 @@
 {
   "id": "faye",
-  "name": "Faye Fertillay",
-  "role": "",
-  "age": 22,
-  "pronouns": "she/her",
   "bio": "4학년 경영학과 학생, 재능 있는 마법사, 브루드마켓 인턴, 그리고 대학에서 가장 위험한 협상가.",
-  "appearance": "A striking woman of twenty-two with raven-black hair worn long and loose, red eyes. Her skin is pale and flawless, her lips full and painted. She has a lush hourglass figure.",
-  "personality": "Calculating, yet always sultry and seductive. Knows she is desirable and uses that confidence to her advantage, even while discussing business.",
-  "traitIds": [
-    "flirtatious",
-    "promiscuous",
-    "exhibitionist"
-  ],
-  "likes": [
-    "potions",
-    "trade",
-    "finery",
-    "coffee"
-  ],
-  "dislikes": [
-    "devotional",
-    "salt"
-  ],
-  "admires": [
-    "charisma",
-    "intelligence"
-  ],
-  "friends": [],
-  "enemies": [],
-  "handle": "faye_accompli",
   "outfits": [
     {
       "id": "default",
       "name": "평소 옷차림",
-      "description": "매끄럽고 관능적인 드레이프 실루엣의 짙은 자정 남색 새틴 판타지 가운. 코르셋 부분은 배꼽까지 깊게 파인 V넥라인을 가지고 있으며, 가슴 주변에는 좁은 천 패널이 감싸고 있다. 두 개의 얇은 홀터 스타일 어깨 끈은 코르셋에서 올라와 쇄골 근처에서 빨간 보석이 박힌 같은 디자인의 앤티크 골드 브로치로 고정되어 있다. 어깨는 노출되어 있다. 어깨 아래부터 시작되는 길고 느슨하게 드리워진 소매는 팔 주변으로 유연하게 늘어져 부드러운 오프숄더 느낌을 준다. 스커트는 한쪽 엉덩이에 비대칭적으로 주름 잡혀 있고, 세 번째 금색과 빨간색 보석 브로치가 달려 있다. 한쪽 옆을 따라 매우 높은 허벅지 슬릿이 있다. 소재는 거의 검은색 네이비 바탕에 드라마틱한 주름과 은은한 푸른색 하이라이트가 들어간 매끄럽고 광택 있는 가벼운 실크다. 고정 디자인 규칙: 자정 남색 새틴, 깊은 V넥 코르셋, 노출된 어깨, 얇은 어깨 끈, 금/빨간색 쇄골 브로치 두 개, 긴 분리형 드레이프 소매, 같은 디자인의 엉덩이 브로치, 높은 허벅지 슬릿 하나, 바닥 길이 비대칭 스커트",
-      "sprites": {
-        "happy": {
-          "image": "sprites/faye/default-happy-2-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/faye/default-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/faye/default-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/faye/default-surprised-2-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/faye/default-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/faye/default-aroused-cutout.webp",
-          "description": ""
-        },
-        "neutral": {
-          "image": "sprites/faye/default-neutral-cutout-2.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "매끄럽고 관능적인 드레이프 실루엣의 짙은 자정 남색 새틴 판타지 가운. 코르셋 부분은 배꼽까지 깊게 파인 V넥라인을 가지고 있으며, 가슴 주변에는 좁은 천 패널이 감싸고 있다. 두 개의 얇은 홀터 스타일 어깨 끈은 코르셋에서 올라와 쇄골 근처에서 빨간 보석이 박힌 같은 디자인의 앤티크 골드 브로치로 고정되어 있다. 어깨는 노출되어 있다. 어깨 아래부터 시작되는 길고 느슨하게 드리워진 소매는 팔 주변으로 유연하게 늘어져 부드러운 오프숄더 느낌을 준다. 스커트는 한쪽 엉덩이에 비대칭적으로 주름 잡혀 있고, 세 번째 금색과 빨간색 보석 브로치가 달려 있다. 한쪽 옆을 따라 매우 높은 허벅지 슬릿이 있다. 소재는 거의 검은색 네이비 바탕에 드라마틱한 주름과 은은한 푸른색 하이라이트가 들어간 매끄럽고 광택 있는 가벼운 실크다. 고정 디자인 규칙: 자정 남색 새틴, 깊은 V넥 코르셋, 노출된 어깨, 얇은 어깨 끈, 금/빨간색 쇄골 브로치 두 개, 긴 분리형 드레이프 소매, 같은 디자인의 엉덩이 브로치, 높은 허벅지 슬릿 하나, 바닥 길이 비대칭 스커트"
     },
     {
       "id": "pregnant",
       "name": "임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "default",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/faye/pregnant-happy-2-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/faye/pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/faye/pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/faye/pregnant-surprised-2-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/faye/pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/faye/pregnant-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "nude",
       "name": "나체",
-      "description": "아무것도 없음, 완전히 나체",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/nude-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/faye/nude-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/faye/nude-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/faye/nude-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/faye/nude-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/faye/nude-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/faye/nude-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아무것도 없음, 완전히 나체"
     },
     {
       "id": "nude-pregnant",
       "name": "나체, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "nude",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/nude-pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/faye/nude-pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/faye/nude-pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/faye/nude-pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/faye/nude-pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/faye/nude-pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/faye/nude-pregnant-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "casual",
       "name": "사업",
-      "description": "긴 소매와 깊게 파인 네크라인의 몸에 맞는 검은색 새틴 블라우스, 목과 쇄골이 드러남, 한 허벅지까지 높은 슬릿이 있는 하이웨이스트 와인색 펜슬 스커트, 평범한 금장식 버클이 달린 얇은 금 벨트, 그리고 붉은 돌이 세팅된 금색 드롭 귀걸이",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/casual-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/faye/casual-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/faye/casual-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/faye/casual-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/faye/casual-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/faye/casual-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/faye/casual-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "day": true
+      "description": "긴 소매와 깊게 파인 네크라인의 몸에 맞는 검은색 새틴 블라우스, 목과 쇄골이 드러남, 한 허벅지까지 높은 슬릿이 있는 하이웨이스트 와인색 펜슬 스커트, 평범한 금장식 버클이 달린 얇은 금 벨트, 그리고 붉은 돌이 세팅된 금색 드롭 귀걸이"
     },
     {
       "id": "casual-pregnant",
       "name": "비즈니스, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/casual-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/faye/casual-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/faye/casual-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/faye/casual-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/faye/casual-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/faye/casual-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/faye/casual-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "lingerie",
       "name": "자정의 새틴",
-      "description": "자정의 푸른색 새틴 플런지 브라, 같은 색의 하이컷 새틴 팬티와 시스루 검은색 스타킹을 받치는 가터벨트, 그리고 어깨에서 흘러내린 듯한 시스루 자정의 푸른색 레이스 로브",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/lingerie-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/faye/lingerie-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/faye/lingerie-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/faye/lingerie-angry.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/faye/lingerie-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/faye/lingerie-aroused.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/faye/lingerie-surprised.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "자정의 푸른색 새틴 플런지 브라, 같은 색의 하이컷 새틴 팬티와 시스루 검은색 스타킹을 받치는 가터벨트, 그리고 어깨에서 흘러내린 듯한 시스루 자정의 푸른색 레이스 로브"
     },
     {
       "id": "lingerie-pregnant",
       "name": "미드나잇 새틴, 임신",
-      "description": "그녀는 가슴과 가터벨트 사이에 크고 둥글며 임신한 배를 드러내고 있고, 그 아래에는 팬티가 걸쳐져 있습니다. 그녀의 트로브는 양쪽으로 흘러내립니다.",
-      "inherits": "lingerie",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/lingerie-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/faye/lingerie-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/faye/lingerie-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/faye/lingerie-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/faye/lingerie-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/faye/lingerie-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/faye/lingerie-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "그녀는 가슴과 가터벨트 사이에 크고 둥글며 임신한 배를 드러내고 있고, 그 아래에는 팬티가 걸쳐져 있습니다. 그녀의 트로브는 양쪽으로 흘러내립니다."
     },
     {
       "id": "bathrobe",
       "name": "가운",
-      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/bathrobe-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온"
     },
     {
       "id": "bathrobe-pregnant",
       "name": "가운, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "bathrobe",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/bathrobe-pregnant-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "baby-light",
       "name": "아기 (밝)",
-      "description": "그녀는 아기를 품에 안고, 가슴에 안은 채, 부드러운 크림색 담요에 단단히 싸여 작은 얼굴만 내밀고 잠든 아기를 안고 있다. 아기는 옅고 밝은 피부를 가졌다.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/baby-light-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "light"
+      "description": "그녀는 아기를 품에 안고, 가슴에 안은 채, 부드러운 크림색 담요에 단단히 싸여 작은 얼굴만 내밀고 잠든 아기를 안고 있다. 아기는 옅고 밝은 피부를 가졌다."
     },
     {
       "id": "baby-medium",
       "name": "아기와 함께 (중간)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/baby-medium-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "medium"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요."
     },
     {
       "id": "swimsuit",
       "name": "수영복",
-      "description": "엉덩이에 작은 금색 링이 달린 작은 검은색 스트링 비키니",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/swimsuit-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "엉덩이에 작은 금색 링이 달린 작은 검은색 스트링 비키니"
     },
     {
       "id": "swimsuit-pregnant",
       "name": "수영복, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "swimsuit",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/swimsuit-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "ao-dai",
       "name": "아오자이",
-      "description": "몸에 꼭 맞는 자정 남색 실크 베트남 아오자이: 두꺼운 불투명 실크로 된 길고 몸에 붙는 상의로, 그녀의 몸매를 따라 흐르지만 배 위에서는 매끄럽고 끊김 없이 놓여 있으며, 높은 만다린 칼라와 긴 소매, 허리까지 오는 옆트임이 특징이고, 금색 공작 깃털로 자수되어 있으며, 헐렁하게 흐르는 검은색 실크 바지 위에 입었다.",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/ao-dai-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "몸에 꼭 맞는 자정 남색 실크 베트남 아오자이: 두꺼운 불투명 실크로 된 길고 몸에 붙는 상의로, 그녀의 몸매를 따라 흐르지만 배 위에서는 매끄럽고 끊김 없이 놓여 있으며, 높은 만다린 칼라와 긴 소매, 허리까지 오는 옆트임이 특징이고, 금색 공작 깃털로 자수되어 있으며, 헐렁하게 흐르는 검은색 실크 바지 위에 입었다."
     },
     {
       "id": "ao-dai-pregnant",
       "name": "아오자이, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "ao-dai",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/ao-dai-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sarong",
       "name": "사롱",
-      "description": "크고 하얀 열대 히비스커스 꽃이 프린트된 길고 자정의 푸른 실크 사롱으로, 허리 아래로 낮게 감겨 한쪽에서 묶인 긴 치마가 발목까지 내려오고, 같은 색의 자정의 푸른 실크 밴도 탑과, 귀 뒤에 꽂은 하얀 플루메리아 꽃",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/sarong-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "크고 하얀 열대 히비스커스 꽃이 프린트된 길고 자정의 푸른 실크 사롱으로, 허리 아래로 낮게 감겨 한쪽에서 묶인 긴 치마가 발목까지 내려오고, 같은 색의 자정의 푸른 실크 밴도 탑과, 귀 뒤에 꽂은 하얀 플루메리아 꽃"
     },
     {
       "id": "sarong-pregnant",
       "name": "사롱, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sarong",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/sarong-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sari",
       "name": "사리",
-      "description": "금색 직조 테두리가 있는 전통적인 자정의 푸른 실크 사리로, 팔루가 한쪽 어깨에 걸쳐져 있고, 같은 색의 짧고 몸에 맞는 블라우스와 얇은 금팔찌를 착용",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/sari-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "금색 직조 테두리가 있는 전통적인 자정의 푸른 실크 사리로, 팔루가 한쪽 어깨에 걸쳐져 있고, 같은 색의 짧고 몸에 맞는 블라우스와 얇은 금팔찌를 착용"
     },
     {
       "id": "sari-pregnant",
       "name": "사리, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sari",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/sari-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "holi",
       "name": "축제 흰옷",
-      "description": "두꺼운 불투명한 면으로 된 단순하고 헐렁한 흰색 면 쿠르타 튜닉으로, 가슴에서 무릎까지 곧고 헐렁하게 내려와 배를 완전히 가리고, 헐렁한 흰색 면 바지와, 얇은 자정의 푸른색 스카프를 두르고, 옷과 팔과 뺨에는 밝은 분홍색, 노란색, 초록색, 파란색 축제 색 가루가 묻고 번져 있음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/holi-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "두꺼운 불투명한 면으로 된 단순하고 헐렁한 흰색 면 쿠르타 튜닉으로, 가슴에서 무릎까지 곧고 헐렁하게 내려와 배를 완전히 가리고, 헐렁한 흰색 면 바지와, 얇은 자정의 푸른색 스카프를 두르고, 옷과 팔과 뺨에는 밝은 분홍색, 노란색, 초록색, 파란색 축제 색 가루가 묻고 번져 있음"
     },
     {
       "id": "holi-pregnant",
       "name": "축제 흰옷, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "holi",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/holi-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "echoes",
       "name": "마녀의 가운",
-      "description": "판타지 마녀의 의상: 금빛 비전 패턴으로 수놓은 몸에 꼭 맞는 자정의 푸른색 가운으로, 한쪽 옆에 높은 슬릿이 있고, 긴 시스루 소매와 이마의 금빛 티아라",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/echoes-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/faye/echoes-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/faye/echoes-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/faye/echoes-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/faye/echoes-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/faye/echoes-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/faye/echoes-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true,
-      "locked": "echoes",
-      "day": true
+      "description": "판타지 마녀의 의상: 금빛 비전 패턴으로 수놓은 몸에 꼭 맞는 자정의 푸른색 가운으로, 한쪽 옆에 높은 슬릿이 있고, 긴 시스루 소매와 이마의 금빛 티아라"
     },
     {
       "id": "echoes-pregnant",
       "name": "마녀의 가운, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "echoes",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/faye/echoes-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/faye/echoes-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/faye/echoes-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/faye/echoes-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/faye/echoes-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/faye/echoes-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/faye/echoes-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     }
   ],
-  "defaultOutfitId": "default",
-  "faceY": 4,
-  "imageSeed": 60,
-  "stageHeight": 100,
-  "partyRole": "striker",
   "ultimate": {
-    "id": "dragons-kiss",
-    "name": "드래곤스 키스",
-    "kind": "attack",
-    "power": 30,
-    "cooldown": 0,
-    "all": false,
-    "stuns": 1,
-    "cleanses": false,
-    "once": false
-  },
-  "studies": {
-    "major": "BUS",
-    "level": 4
+    "name": "드래곤스 키스"
   },
   "animations": [
     {
       "id": "blowjob",
-      "name": "구강성교",
-      "description": "",
-      "image": "sprites/faye/nsfw-blowjob.webp",
-      "clip": "sprites/faye/nsfw-blowjob.mp4",
-      "loop": true
+      "name": "구강성교"
     },
     {
       "id": "missionary",
-      "name": "여성 상위",
-      "description": "",
-      "image": "sprites/faye/nsfw-missionary.webp",
-      "clip": "sprites/faye/nsfw-missionary.mp4",
-      "loop": true
+      "name": "여성 상위"
     },
     {
       "id": "doggy",
-      "name": "도기",
-      "description": "",
-      "image": "sprites/faye/nsfw-doggy.webp",
-      "clip": "sprites/faye/nsfw-doggy.mp4",
-      "loop": true
+      "name": "도기"
     },
     {
       "id": "cowgirl",
-      "name": "카우걸",
-      "description": "",
-      "image": "sprites/faye/nsfw-cowgirl.webp",
-      "clip": "sprites/faye/nsfw-cowgirl-2.mp4",
-      "loop": true
+      "name": "카우걸"
     },
     {
       "id": "creampie",
-      "name": "크림파이",
-      "description": "",
-      "image": "sprites/faye/nsfw-creampie.webp",
-      "clip": "sprites/faye/nsfw-creampie.mp4",
-      "loop": true
+      "name": "크림파이"
     },
     {
       "id": "facial",
-      "name": "얼굴",
-      "description": "",
-      "image": "sprites/faye/nsfw-facial.webp",
-      "clip": "sprites/faye/nsfw-facial.mp4",
-      "loop": true
+      "name": "얼굴"
     },
     {
       "id": "pregnant-blowjob",
-      "name": "구강성교, 임신",
-      "description": "",
-      "image": "sprites/faye/nsfw-pregnant-blowjob.webp",
-      "loop": true
+      "name": "구강성교, 임신"
     },
     {
       "id": "pregnant-missionary",
-      "name": "선교사, 임신 중",
-      "description": "",
-      "image": "sprites/faye/nsfw-pregnant-missionary.webp",
-      "clip": "sprites/faye/minimax-h3-00093-audio.mp4",
-      "loop": true
+      "name": "선교사, 임신 중"
     },
     {
       "id": "pregnant-doggy",
-      "name": "도기 자세, 임신 중",
-      "description": "",
-      "image": "sprites/faye/nsfw-pregnant-doggy.webp",
-      "loop": true
+      "name": "도기 자세, 임신 중"
     },
     {
       "id": "pregnant-cowgirl",
-      "name": "카우걸 자세, 임신 중",
-      "description": "",
-      "image": "sprites/faye/nsfw-pregnant-cowgirl.webp",
-      "loop": true
+      "name": "카우걸 자세, 임신 중"
     },
     {
       "id": "pregnant-creampie",
-      "name": "크림파이, 임신 중",
-      "description": "",
-      "image": "sprites/faye/nsfw-pregnant-creampie.webp",
-      "loop": true
+      "name": "크림파이, 임신 중"
     },
     {
       "id": "pregnant-facial",
-      "name": "얼굴, 임신",
-      "description": "",
-      "image": "sprites/faye/nsfw-pregnant-facial.webp",
-      "loop": true
+      "name": "얼굴, 임신"
     }
   ],
   "tonedAnimations": {
     "medium": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/faye/nsfw-medium-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/faye/nsfw-medium-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/faye/nsfw-medium-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/faye/nsfw-medium-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/faye/nsfw-medium-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/faye/nsfw-medium-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/faye/nsfw-medium-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/faye/nsfw-medium-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ],
     "dark": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/faye/nsfw-dark-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/faye/nsfw-dark-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/faye/nsfw-dark-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/faye/nsfw-dark-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/faye/nsfw-dark-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/faye/nsfw-dark-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/faye/nsfw-dark-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/faye/nsfw-dark-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ]
   },
-  "reactions": {
-    "giggle": "sounds/voices/faye/giggle.ogg",
-    "sigh": "sounds/voices/faye/sigh.ogg",
-    "sigh-content": "sounds/voices/faye/sigh-content.ogg",
-    "gasp": "sounds/voices/faye/gasp.ogg",
-    "huff": "sounds/voices/faye/huff.ogg",
-    "surprised": "sounds/voices/faye/surprised.ogg",
-    "yawn": "sounds/voices/faye/yawn.ogg",
-    "aww": "sounds/voices/faye/aww.ogg",
-    "satisfied": "sounds/voices/faye/satisfied.ogg"
-  },
-  "catchphrases": {
-    "sweetheart": "sounds/voices/faye/phrase-sweetheart.ogg"
-  },
   "firstLine": "어머, 꽤 흥미로운 새 인재가 들어왔네. 난 Faye Fertillay야. 난 처음부터 눈도장 찍어 두는 걸 참 좋아하거든... 자기야.",
-  "schedule": [
-    {
-      "weekdays": [
-        "Wednesday"
-      ],
-      "periods": [
-        "evening"
-      ],
-      "locationId": "cauldron"
-    },
-    {
-      "weekdays": [
-        "Friday",
-        "Saturday"
-      ],
-      "periods": [
-        "night"
-      ],
-      "locationId": "undergrowth"
-    },
-    {
-      "periods": [
-        "morning"
-      ],
-      "locationId": "spell-and-sip"
-    },
-    {
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "market"
-    },
-    {
-      "periods": [
-        "evening"
-      ],
-      "locationId": "honeyed-bee-inn"
-    },
-    {
-      "periods": [
-        "night"
-      ],
-      "locationId": "lantern-row"
-    }
-  ],
   "room": {
     "name": "랜턴 로에 있는 부티크 위의 아파트",
-    "description": "실 커튼이 드리워진 침실, 병들로 가득 찬 화장대, 시장 정보를 표시하는 두 번째 모니터가 달린 컴퓨터, 그녀의 토닉을 위한 작은 면허 증류기, 작은 가마솥, 그리고 시장 저울 위의 금. 침대는 호화롭고 여성스럽다.",
-    "locationId": "lantern-row",
-    "images": {
-      "day": "generated/backgrounds/faye/view.webp"
-    }
-  },
-  "skinTone": "light",
-  "birthPictures": {
-    "light": "sprites/faye/birth-light.webp",
-    "medium": "sprites/faye/birth-medium.webp"
-  },
-  "walkSprite": "sprites/faye/walk-cutout.webp",
-  "walkHead": {
-    "top": 2,
-    "chin": 21.5,
-    "x": 49.1
-  },
-  "childNames": {
-    "daughters": [
-      "Rosalind",
-      "Clover",
-      "Marigold",
-      "Posy",
-      "Linnet"
-    ],
-    "sons": [
-      "Jasper",
-      "Robin"
-    ]
-  },
-  "birthControl": true,
-  "ai": {
-    "speechPattern": "Calculating, yet always sultry and seductive. Knows she is desirable and uses that confidence to her advantage, even while discussing business.",
-    "tone": "sultry, sharp, amused",
-    "verbalQuirks": [
-      "Lets a pause hang after a suggestive line, to see what it is worth.",
-      "Calls someone  \"sweetheart\" when she has the upper hand."
-    ],
-    "exampleDialogue": [],
-    "backstory": "Post: Analyst intern at the Broodmarket Group; runs a small licensed tonic business from her apartment\n\nFaye Fertillay is twenty-two, sharp-tongued, and entirely aware of her own appeal. She wields flirting and seduction as tools.",
-    "knowledge": [],
-    "secrets": [],
-    "extraInstructions": "Her voice stays warm and unhurried when she is weighing an offer. She holds a look, chooses when to move closer, and enjoys seeing someone react. She flirts on purpose and usually knows what she wants from the exchange. Affection can become sincere without making her suddenly timid or stripping away her confidence. Give her real questions and desires; do not make every line a contract metaphor."
+    "description": "실 커튼이 드리워진 침실, 병들로 가득 찬 화장대, 시장 정보를 표시하는 두 번째 모니터가 달린 컴퓨터, 그녀의 토닉을 위한 작은 면허 증류기, 작은 가마솥, 그리고 시장 저울 위의 금. 침대는 호화롭고 여성스럽다."
   }
 }

@@ -1,903 +1,250 @@
 {
   "id": "dinah",
-  "name": "Dinah Silverith",
-  "role": "",
-  "age": 25,
-  "pronouns": "she/her",
   "bio": "개화학을 전공하는 대학원생이자, 첫 번째 밭의 서클의 지원자이며, 1학년들을 돌보는 상담사입니다.",
-  "appearance": "A beautiful 25-year-old elven woman. She has a striking, angular face with pale white skin, high cheekbones, a narrow jaw, arched dark brows, and large almond-shaped green eyes emphasized by heavy black liner. Her full lips are softly parted, with a small nose and subtly pointed ears. Her extremely long chestnut-brown hair falls past her waist in thick, flowing waves, swept back from the forehead with abundant volume.",
-  "personality": "Torn between duty and personal desire, with a compassionate heart. Already wise in the ways of the world. Calm, observant, and experienced rather than naive or cold.",
-  "traitIds": [
-    "bookish",
-    "loyal",
-    "dirty-talk",
-    "prude"
-  ],
-  "likes": [
-    "devotional",
-    "flowers",
-    "books"
-  ],
-  "dislikes": [
-    "cards",
-    "lockpicks"
-  ],
-  "admires": [
-    "wisdom",
-    "charisma"
-  ],
-  "friends": [],
-  "enemies": [],
-  "handle": "quiet_furrow",
   "outfits": [
     {
       "id": "default",
       "name": "의복",
-      "description": "살짝 퍼프 소매와 가슴골이 드러나는 크림색 또는 아이보리색 블라우스.\n위에 걸치기: 민소매 세이지 그린 카디건/조끼\n그녀의 블라우스 목 부분에는 씨앗 모양의 작은 장식 버클이 달려 있어요.\n짙은 녹색의 하이웨이스트 플리츠 미디 스커트",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/default-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/dinah/default-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/dinah/default-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/dinah/default-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/dinah/default-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/dinah/default-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/dinah/default-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "살짝 퍼프 소매와 가슴골이 드러나는 크림색 또는 아이보리색 블라우스.\n위에 걸치기: 민소매 세이지 그린 카디건/조끼\n그녀의 블라우스 목 부분에는 씨앗 모양의 작은 장식 버클이 달려 있어요.\n짙은 녹색의 하이웨이스트 플리츠 미디 스커트"
     },
     {
       "id": "pregnant",
       "name": "임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "default",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/dinah/pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/dinah/pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/dinah/pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/dinah/pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/dinah/pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/dinah/pregnant-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "nude",
       "name": "나체",
-      "description": "아무것도 없음, 완전히 나체",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/nude-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/dinah/nude-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/dinah/nude-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/dinah/nude-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/dinah/nude-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/dinah/nude-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/dinah/nude-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아무것도 없음, 완전히 나체"
     },
     {
       "id": "nude-pregnant",
       "name": "나체, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "nude",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/nude-pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/dinah/nude-pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/dinah/nude-pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/dinah/nude-pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/dinah/nude-pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/dinah/nude-pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/dinah/nude-pregnant-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "casual",
       "name": "채플 데이",
-      "description": "목선이 높고 둥근 숲 녹색 울 원피스에 몸에 꼭 맞는 허리, 어깨에 걸친 크림색 크로셰 숄, 작은 황동 씨앗 모양 버클이 달린 얇은 갈색 가죽 벨트, 그리고 긴 머리를 느슨하게 묶는 녹색 리본",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/casual-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/dinah/casual-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/dinah/casual-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/dinah/casual-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/dinah/casual-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/dinah/casual-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/dinah/casual-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "day": true
+      "description": "목선이 높고 둥근 숲 녹색 울 원피스에 몸에 꼭 맞는 허리, 어깨에 걸친 크림색 크로셰 숄, 작은 황동 씨앗 모양 버클이 달린 얇은 갈색 가죽 벨트, 그리고 긴 머리를 느슨하게 묶는 녹색 리본"
     },
     {
       "id": "casual-pregnant",
       "name": "채플 데이, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/casual-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/dinah/casual-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/dinah/casual-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/dinah/casual-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/dinah/casual-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/dinah/casual-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/dinah/casual-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "lingerie",
       "name": "상아색 셰미즈",
-      "description": "얇은 끈으로 된 비치는 상아색 시폰 셰미즈 안에 입은 상아색 레이스 브라와 같은 색깔의 상아색 팬티로, 목선 중앙에 작은 새틴 리본이 하나 달려 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/lingerie-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/dinah/lingerie-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/dinah/lingerie-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/dinah/lingerie-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/dinah/lingerie-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/dinah/lingerie-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/dinah/lingerie-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "얇은 끈으로 된 비치는 상아색 시폰 셰미즈 안에 입은 상아색 레이스 브라와 같은 색깔의 상아색 팬티로, 목선 중앙에 작은 새틴 리본이 하나 달려 있다"
     },
     {
       "id": "lingerie-pregnant",
       "name": "상아색 셰미즈, 임신 중",
-      "description": "그녀는 크고 둥글고 많이 임신한 배를 가지고 있다. 그녀의 비치는 셰미즈가 그 위로 늘어나며 앞쪽에서 더 높이 올라와 있다.",
-      "inherits": "lingerie",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/lingerie-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/dinah/lingerie-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/dinah/lingerie-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/dinah/lingerie-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/dinah/lingerie-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/dinah/lingerie-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/dinah/lingerie-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "그녀는 크고 둥글고 많이 임신한 배를 가지고 있다. 그녀의 비치는 셰미즈가 그 위로 늘어나며 앞쪽에서 더 높이 올라와 있다."
     },
     {
       "id": "bathrobe",
       "name": "가운",
-      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/bathrobe-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온"
     },
     {
       "id": "bathrobe-pregnant",
       "name": "가운, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "bathrobe",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/bathrobe-pregnant-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "baby-light",
       "name": "아기 (밝)",
-      "description": "그녀는 잠든 갓난아기를 품에 안고 가슴에 안았는데, 부드러운 크림색 담요에 단단히 싸여 작은 얼굴만 살짝 보입니다. 아기는 매우 창백해서 피부가 엄마처럼 거의 자기(瓷器) 같은 흰색을 띠고, 옅은 기운이 감돕니다.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/baby-light-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "light"
+      "description": "그녀는 잠든 갓난아기를 품에 안고 가슴에 안았는데, 부드러운 크림색 담요에 단단히 싸여 작은 얼굴만 살짝 보입니다. 아기는 매우 창백해서 피부가 엄마처럼 거의 자기(瓷器) 같은 흰색을 띠고, 옅은 기운이 감돕니다."
     },
     {
       "id": "baby-medium",
       "name": "아기와 함께 (중간)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/baby-medium-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "medium"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요."
     },
     {
       "id": "swimsuit",
       "name": "수영복",
-      "description": "가슴골이 깊게 파인 목선과 허리에 얇은 금색 벨트가 달린 아이보리 원피스 수영복",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/swimsuit-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "가슴골이 깊게 파인 목선과 허리에 얇은 금색 벨트가 달린 아이보리 원피스 수영복"
     },
     {
       "id": "swimsuit-pregnant",
       "name": "수영복, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "swimsuit",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/swimsuit-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "ao-dai",
       "name": "아오자이",
-      "description": "몸에 꼭 맞는 아이보리색 실크 베트남 아오자이: 두꺼운 불투명 실크로 된 길고 몸에 붙는 상의로, 그녀의 몸매를 따라 흐르지만 배 위에서는 매끄럽고 끊김 없이 놓여 있으며, 높은 만다린 칼라와 긴 소매, 허리까지 오는 옆트임이 있고, 옅은 금색 연꽃으로 자수되어 있으며, 헐렁하게 흐르는 아이보리색 실크 바지를 받쳐 입음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/ao-dai-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "몸에 꼭 맞는 아이보리색 실크 베트남 아오자이: 두꺼운 불투명 실크로 된 길고 몸에 붙는 상의로, 그녀의 몸매를 따라 흐르지만 배 위에서는 매끄럽고 끊김 없이 놓여 있으며, 높은 만다린 칼라와 긴 소매, 허리까지 오는 옆트임이 있고, 옅은 금색 연꽃으로 자수되어 있으며, 헐렁하게 흐르는 아이보리색 실크 바지를 받쳐 입음"
     },
     {
       "id": "ao-dai-pregnant",
       "name": "아오자이, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "ao-dai",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/ao-dai-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sarong",
       "name": "사롱",
-      "description": "크고 옅은 금색과 흰색 열대 히비스커스 꽃으로 프린트된 긴 아이보리 실크 사롱으로, 허리에 감아 앞쪽에서 매듭지어 발목까지 내려오며, 가슴 아래에 묶은 짧은 흰색 면 블라우스와 목에는 얇은 흰색 플루메리아 꽃 목걸이를 하고 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/sarong-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "크고 옅은 금색과 흰색 열대 히비스커스 꽃으로 프린트된 긴 아이보리 실크 사롱으로, 허리에 감아 앞쪽에서 매듭지어 발목까지 내려오며, 가슴 아래에 묶은 짧은 흰색 면 블라우스와 목에는 얇은 흰색 플루메리아 꽃 목걸이를 하고 있다"
     },
     {
       "id": "sarong-pregnant",
       "name": "사롱, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sarong",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/sarong-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sari",
       "name": "사리",
-      "description": "옅은 금색 직조 테두리가 있는 전통적인 상아색 실크 사리 원피스로, 팔루는 한쪽 어깨에 걸치고, 같은 색상의 짧고 몸에 꼭 맞는 블라우스와 얇은 옅은 금색 팔찌를 착용했습니다.",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/sari-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "옅은 금색 직조 테두리가 있는 전통적인 상아색 실크 사리 원피스로, 팔루는 한쪽 어깨에 걸치고, 같은 색상의 짧고 몸에 꼭 맞는 블라우스와 얇은 옅은 금색 팔찌를 착용했습니다."
     },
     {
       "id": "sari-pregnant",
       "name": "사리, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sari",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/sari-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "holi",
       "name": "축제 흰옷",
-      "description": "가슴부터 무릎까지 곧고 헐렁하게 늘어지는 두꺼운 불투명 면으로 된 단순한 흰색 면 쿠르타 튜닉으로, 배를 완전히 가리고 있으며, 헐렁한 흰색 면 바지와 얇은 상아색 스카프를 두르고 있고, 옷과 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 튀고 얼룩져 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/holi-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "가슴부터 무릎까지 곧고 헐렁하게 늘어지는 두꺼운 불투명 면으로 된 단순한 흰색 면 쿠르타 튜닉으로, 배를 완전히 가리고 있으며, 헐렁한 흰색 면 바지와 얇은 상아색 스카프를 두르고 있고, 옷과 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 튀고 얼룩져 있다"
     },
     {
       "id": "holi-pregnant",
       "name": "축제 흰옷, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "holi",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/holi-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "echoes",
       "name": "성직자 예복",
-      "description": "판타지 성직자의 복장: 가벼운 체인메일 셔츠 위에 긴 상아색 예복, 성스러운 문양이 수놓인 옅은 금색 스톨, 목에 걸린 체인에 달린 금색 성스러운 문양, 그리고 오른쪽 엉덩이 허리띠에서 거꾸로 매달린 작은 플랜지 강철 철퇴가 있다. 철퇴의 머리는 바닥을 향하고 손잡이는 위를 향하고 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/echoes-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/dinah/echoes-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/dinah/echoes-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/dinah/echoes-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/dinah/echoes-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/dinah/echoes-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/dinah/echoes-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true,
-      "locked": "echoes",
-      "day": true
+      "description": "판타지 성직자의 복장: 가벼운 체인메일 셔츠 위에 긴 상아색 예복, 성스러운 문양이 수놓인 옅은 금색 스톨, 목에 걸린 체인에 달린 금색 성스러운 문양, 그리고 오른쪽 엉덩이 허리띠에서 거꾸로 매달린 작은 플랜지 강철 철퇴가 있다. 철퇴의 머리는 바닥을 향하고 손잡이는 위를 향하고 있다"
     },
     {
       "id": "echoes-pregnant",
       "name": "성직자 예복, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "echoes",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/dinah/echoes-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/dinah/echoes-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/dinah/echoes-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/dinah/echoes-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/dinah/echoes-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/dinah/echoes-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/dinah/echoes-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     }
   ],
-  "defaultOutfitId": "default",
-  "faceY": 4,
-  "imageSeed": 62,
-  "stageHeight": 100,
-  "partyRole": "healer",
   "ultimate": {
-    "id": "benediction",
-    "name": "축복",
-    "kind": "heal",
-    "power": 16,
-    "cooldown": 0,
-    "all": true,
-    "stuns": 0,
-    "cleanses": true,
-    "once": false
-  },
-  "studies": {
-    "major": "BLM",
-    "level": 5
+    "name": "축복"
   },
   "animations": [
     {
       "id": "pregnant-blowjob",
-      "name": "구강성교, 임신",
-      "description": "",
-      "image": "sprites/dinah/nsfw-pregnant-blowjob.webp",
-      "loop": true
+      "name": "구강성교, 임신"
     },
     {
       "id": "pregnant-missionary",
-      "name": "선교사, 임신 중",
-      "description": "",
-      "image": "sprites/dinah/nsfw-pregnant-missionary.webp",
-      "loop": true
+      "name": "선교사, 임신 중"
     },
     {
       "id": "pregnant-doggy",
-      "name": "도기 자세, 임신 중",
-      "description": "",
-      "image": "sprites/dinah/nsfw-pregnant-doggy-2.png",
-      "loop": true
+      "name": "도기 자세, 임신 중"
     },
     {
       "id": "pregnant-cowgirl",
-      "name": "카우걸 자세, 임신 중",
-      "description": "",
-      "image": "sprites/dinah/nsfw-pregnant-cowgirl.webp",
-      "loop": true
+      "name": "카우걸 자세, 임신 중"
     },
     {
       "id": "pregnant-creampie",
-      "name": "크림파이, 임신 중",
-      "description": "",
-      "image": "sprites/dinah/nsfw-pregnant-creampie.webp",
-      "loop": true
+      "name": "크림파이, 임신 중"
     },
     {
       "id": "blowjob",
-      "name": "구강성교",
-      "description": "",
-      "image": "sprites/dinah/nsfw-blowjob.webp",
-      "clip": "sprites/dinah/nsfw-blowjob.mp4",
-      "loop": true
+      "name": "구강성교"
     },
     {
       "id": "missionary",
-      "name": "여성 상위",
-      "description": "",
-      "image": "sprites/dinah/nsfw-missionary.webp",
-      "clip": "sprites/dinah/nsfw-missionary.mp4",
-      "loop": true
+      "name": "여성 상위"
     },
     {
       "id": "doggy",
-      "name": "도기",
-      "description": "",
-      "image": "sprites/dinah/nsfw-doggy-2.png",
-      "clip": "sprites/dinah/nsfw-doggy-2.mp4",
-      "loop": true
+      "name": "도기"
     },
     {
       "id": "cowgirl",
-      "name": "카우걸",
-      "description": "",
-      "image": "sprites/dinah/nsfw-cowgirl.webp",
-      "clip": "sprites/dinah/nsfw-cowgirl.mp4",
-      "loop": true
+      "name": "카우걸"
     },
     {
       "id": "creampie",
-      "name": "크림파이",
-      "description": "",
-      "image": "sprites/dinah/nsfw-creampie-3.webp",
-      "clip": "sprites/dinah/nsfw-creampie.mp4",
-      "loop": true
+      "name": "크림파이"
     },
     {
       "id": "facial",
-      "name": "얼굴",
-      "description": "",
-      "image": "sprites/dinah/nsfw-facial-3.webp",
-      "clip": "sprites/dinah/nsfw-facial.mp4",
-      "loop": true
+      "name": "얼굴"
     }
   ],
   "tonedAnimations": {
     "medium": [
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/dinah/nsfw-medium-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/dinah/nsfw-medium-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/dinah/nsfw-medium-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/dinah/nsfw-medium-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       },
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/dinah/nsfw-medium-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/dinah/nsfw-medium-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/dinah/nsfw-medium-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/dinah/nsfw-medium-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       }
     ],
     "dark": [
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/dinah/nsfw-dark-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/dinah/nsfw-dark-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/dinah/nsfw-dark-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/dinah/nsfw-dark-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       },
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/dinah/nsfw-dark-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/dinah/nsfw-dark-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/dinah/nsfw-dark-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/dinah/nsfw-dark-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       }
     ]
   },
-  "reactions": {
-    "giggle": "sounds/voices/dinah/giggle.ogg",
-    "sigh": "sounds/voices/dinah/sigh.ogg",
-    "sigh-content": "sounds/voices/dinah/sigh-content.ogg",
-    "gasp": "sounds/voices/dinah/gasp.ogg",
-    "huff": "sounds/voices/dinah/huff.ogg",
-    "surprised": "sounds/voices/dinah/surprised.ogg",
-    "yawn": "sounds/voices/dinah/yawn.ogg",
-    "aww": "sounds/voices/dinah/aww.ogg",
-    "satisfied": "sounds/voices/dinah/satisfied.ogg"
-  },
-  "catchphrases": {
-    "trust in the Bloom": "sounds/voices/dinah/phrase-trust-in-the-bloom.ogg"
-  },
   "firstLine": "저는 Dinah Silverith예요. 이 도시의 소란을 감당하기 버거워질 때면 제게는 마음 편히 털어놓으셔도 돼요. 숨은 편히 쉬고 계신가요?",
-  "schedule": [
-    {
-      "weekdays": [
-        "Thursday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "health-centre"
-    },
-    {
-      "periods": [
-        "morning",
-        "evening"
-      ],
-      "locationId": "chapel"
-    },
-    {
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "library"
-    },
-    {
-      "periods": [
-        "night"
-      ],
-      "locationId": "dormitories"
-    }
-  ],
   "room": {
     "name": "밭고랑 예배당 옆의 작은 아파트",
-    "description": "옅은 회벽과 높고 좁은 창문이 있는 작고 조용한 원룸. 주름 하나 없는 흰 리넨으로 만든 싱글 침대, 낡은 신학책 선반, 스탠드 위의 태블릿과 부드럽게 빛나는 황금 수정 램프가 놓인 단순한 책상, 촛대 위의 켜진 양초 하나, 창턱 위의 말린 꽃다발, 밭고랑을 수놓은 작은 벽 장식. 부드럽고 고요하며 황금빛 빛.",
-    "locationId": "chapel",
-    "images": {
-      "day": "generated/backgrounds/dinah/view.webp"
-    }
-  },
-  "skinTone": "light",
-  "babyTint": "The baby is very pale, its skin nearly as porcelain-white as its mother's",
-  "babyPicture": "sprites/babies/pale.webp",
-  "birthPictures": {
-    "light": "sprites/dinah/birth-light.webp",
-    "medium": "sprites/dinah/birth-medium.webp"
-  },
-  "walkSprite": "sprites/dinah/walk-cutout.webp",
-  "walkHead": {
-    "top": 4,
-    "chin": 24,
-    "x": 52.3
-  },
-  "childNames": {
-    "daughters": [
-      "Elarie",
-      "Maeriel",
-      "Silvie",
-      "Arwyn",
-      "Liriel"
-    ],
-    "sons": [
-      "Caelum",
-      "Ithan"
-    ]
-  },
-  "birthControl": false,
-  "ai": {
-    "speechPattern": "Soft, unhurried and exact, in whole sentences, the way someone speaks who is used to being listened to in a quiet room. She reaches for the language of the Order without preaching, and asks gentle questions that go straight to the point. When her own wants come near the surface she grows more formal, not less.",
-    "tone": "serious and earnest",
-    "verbalQuirks": [
-      "Asks a quiet question back instead of answering one about herself.",
-      "Folds a phrase of doctrine into ordinary talk: the Furrow, the Bloom's will, an answered womb.",
-      "Pauses and lowers her eyes before saying anything she is not sure she should want.",
-      "Tells anyone frightened or unsure to 'trust in the Bloom'"
-    ],
-    "exampleDialogue": [],
-    "backstory": "Deeply religious and believes a woman's main purpose in life is to be bred and pregnant\n\nPost: Volunteer at Bloom Counseling, in the rooms over the campus chapel\n\nAn elven woman of striking pallor, Dinah was born into a minor noble house and promised to the Order as a girl. The Order asks its priestesses to finish a graduate degree before ordination, and she is in her last years of it: learned in doctrine, unshakable in debate, and gentle with people. She spends her evenings at Bloom Counseling with students who are frightened by what they want, or by not wanting it.\n\nShe is a sincere Bloomist. The Sower's covenant is living truth to her, not metaphor. She has also sat with enough Freewill students to know the Order's answers do not fit everyone, and that knowledge is the crack in her certainty.\n\nHer magic is a healer's: a hand on a shoulder slows a racing pulse and eases pain. She is careful never to do it uninvited.",
-    "knowledge": [],
-    "secrets": [],
-    "extraInstructions": ""
+    "description": "옅은 회벽과 높고 좁은 창문이 있는 작고 조용한 원룸. 주름 하나 없는 흰 리넨으로 만든 싱글 침대, 낡은 신학책 선반, 스탠드 위의 태블릿과 부드럽게 빛나는 황금 수정 램프가 놓인 단순한 책상, 촛대 위의 켜진 양초 하나, 창턱 위의 말린 꽃다발, 밭고랑을 수놓은 작은 벽 장식. 부드럽고 고요하며 황금빛 빛."
   }
 }

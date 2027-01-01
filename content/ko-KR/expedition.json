@@ -1,26 +1,11 @@
 {
   "name": "지하 저장고",
-  "moneyImage": "sprites/items/gold-pouch-cutout.webp",
-  "restImage": "sprites/items/campfire-cutout.webp",
-  "endingImages": {
-    "saved": "generated/backgrounds/epilogue/saved.webp",
-    "overrun": "generated/backgrounds/epilogue/overrun.webp"
-  },
-  "entryLocationId": "bathhouse",
-  "opensOnDay": 8,
-  "guideId": "vespera",
   "intro": {
-    "hours": 1,
     "text": "어떻게 아는지 묻지 말고, 글로 남기지도 마. {place} 아래에 네가 봐야 할 게 있어. 거기 서 있어야만 이해할 수 있을 거야. 거기서 만나자, {date}. 혼자 와. 한 시간 후에.",
     "missedText": "{place}에 없었잖아. 나 혼자 거기 계속 내려갈 수 없고, 여기선 설명도 못 해. 다시 말하지만: {date}, 같은 장소야. 거기 있어.",
     "cutscene": {
-      "speakerId": "vespera",
       "scenes": [
         {
-          "locationId": "bathhouse",
-          "castIds": [
-            "vespera"
-          ],
           "lines": [
             "*Vespera는 긴 검은 코트를 입고 뜨거운 풀장 옆에서 기다리고 있다. 그녀는 모자를 깊게 눌러쓰고 있다. 그녀는 당신 뒤쪽 출입구를 두 번 확인한 후에 미소를 짓는다.*",
             "Vespera: 왔구나. 다행이다. 그렇게 걱정할 필요 없어, 아가. 목욕한다고 퇴학당하는 사람 아무도 없어.",
@@ -42,419 +27,191 @@
       ]
     }
   },
-  "hours": 3,
-  "partySize": 2,
-  "trustNeeded": 30,
-  "playerFooting": 20,
-  "footingPerEndurance": 3,
-  "anchorEnergy": 8,
-  "groundEnergy": 6,
-  "anchorPower": 1.5,
-  "checkpointRest": 0.4,
-  "critAffection": 100,
-  "critChance": 0.25,
-  "pregnancyPower": {
-    "early": 1.2,
-    "showing": 1.6,
-    "heavy": 2.2
-  },
-  "surgePerAction": 1,
-  "surgeLimit": 4,
-  "misfire": 4,
-  "grounds": 2,
-  "trustWon": 2,
-  "trustLost": 2,
   "roles": [
     {
       "id": "guard",
       "name": "지맥술사",
-      "footing": 34,
       "actions": [
         {
           "id": "bash",
-          "name": "돌 가시",
-          "kind": "attack",
-          "power": 4
+          "name": "돌 가시"
         },
         {
           "id": "hold",
-          "name": "중력 우물",
-          "kind": "taunt",
-          "cooldown": 1
+          "name": "중력 우물"
         },
         {
           "id": "guard",
-          "name": "돌가죽",
-          "kind": "guard"
+          "name": "돌가죽"
         }
       ],
       "friendAction": {
-        "id": "quake",
-        "name": "지진",
-        "kind": "attack",
-        "power": 4,
-        "cooldown": 2,
-        "all": true
+        "name": "지진"
       }
     },
     {
       "id": "striker",
       "name": "화염술사",
-      "footing": 22,
       "actions": [
         {
           "id": "strike",
-          "name": "화염탄",
-          "kind": "attack",
-          "power": 6
+          "name": "화염탄"
         },
         {
           "id": "all-in",
-          "name": "화구탄",
-          "kind": "attack",
-          "power": 12,
-          "cooldown": 2
+          "name": "화구탄"
         },
         {
           "id": "guard",
-          "name": "화염 방패",
-          "kind": "guard"
+          "name": "화염 방패"
         }
       ],
       "friendAction": {
-        "id": "flame-wave",
-        "name": "화염파",
-        "kind": "attack",
-        "power": 5,
-        "cooldown": 3,
-        "all": true
+        "name": "화염파"
       }
     },
     {
       "id": "hexer",
       "name": "저주술사",
-      "footing": 20,
       "actions": [
         {
           "id": "hex",
-          "name": "저주",
-          "kind": "weaken",
-          "power": 5
+          "name": "저주"
         },
         {
           "id": "unravel",
-          "name": "그림자탄",
-          "kind": "attack",
-          "power": 10,
-          "cooldown": 2
+          "name": "그림자탄"
         },
         {
           "id": "guard",
-          "name": "그림자 장막",
-          "kind": "guard"
+          "name": "그림자 장막"
         }
       ],
       "friendAction": {
-        "id": "wither",
-        "name": "시들게 하는 저주",
-        "kind": "weaken",
-        "power": 3,
-        "cooldown": 2,
-        "all": true
+        "name": "시들게 하는 저주"
       }
     },
     {
       "id": "warder",
       "name": "보호자",
-      "footing": 22,
       "actions": [
         {
           "id": "ward",
-          "name": "보호막",
-          "kind": "shield",
-          "power": 6
+          "name": "보호막"
         },
         {
           "id": "push",
-          "name": "강력한 볼트",
-          "kind": "attack",
-          "power": 4
+          "name": "강력한 볼트"
         },
         {
           "id": "great-ward",
-          "name": "강화된 보호막",
-          "kind": "shield",
-          "power": 14,
-          "cooldown": 3
+          "name": "강화된 보호막"
         }
       ],
       "friendAction": {
-        "id": "dispel",
-        "name": "해제",
-        "kind": "shield",
-        "power": 6,
-        "cooldown": 2,
-        "cleanses": true
+        "name": "해제"
       }
     },
     {
       "id": "healer",
       "name": "힐러",
-      "footing": 20,
       "actions": [
         {
           "id": "mend",
-          "name": "치유",
-          "kind": "heal",
-          "power": 7
+          "name": "치유"
         },
         {
           "id": "jolt",
-          "name": "스마이트",
-          "kind": "attack",
-          "power": 4
+          "name": "스마이트"
         },
         {
           "id": "deep-mend",
-          "name": "대형 치유",
-          "kind": "heal",
-          "power": 15,
-          "cooldown": 3
+          "name": "대형 치유"
         }
       ],
       "friendAction": {
-        "id": "renewal",
-        "name": "갱신",
-        "kind": "heal",
-        "power": 5,
-        "cooldown": 3,
-        "all": true
+        "name": "갱신"
       }
     }
   ],
   "enemies": [
     {
-      "id": "wild-slime",
-      "name": "Wild slime",
-      "appearance": "A waist-high shapeless blob of translucent green living water, glistening, with a brighter glowing core and no face or limbs. It drips and leaves a wet trail.",
-      "footing": 14,
-      "attack": 3,
-      "weakTo": "striker",
-      "image": "sprites/undercroft/wild-slime-cutout.webp"
-    },
-    {
-      "id": "root-tangle",
-      "name": "Root tangle",
-      "appearance": "A walking knot of pale writhing tree roots, hunched on four thick root legs, thorny, with small glowing violet buds along its limbs and no face.",
-      "footing": 18,
-      "attack": 4,
-      "hexes": true,
-      "weakTo": "hexer",
-      "image": "sprites/undercroft/root-tangle-cutout.webp"
-    },
-    {
-      "id": "pipe-wight",
-      "name": "Pipe wight",
-      "appearance": "A hunched humanoid shape assembled from rusted copper pipes, elbows and valve wheels, steam venting from its joints, furnace-orange light glowing from inside its ribcage of pipes. No face, only a round pressure gauge for a head.",
-      "footing": 24,
-      "attack": 5,
-      "weakTo": "warder",
-      "image": "sprites/undercroft/pipe-wight-cutout.webp"
-    },
-    {
-      "id": "loose-ward",
-      "name": "Loose ward",
-      "appearance": "A floating construct of magic with no body: broken concentric rings of glowing blue runes turning inside one another, with jagged shards of blue light orbiting and trailing sparks.",
-      "footing": 20,
-      "attack": 4,
-      "sweeps": true,
-      "weakTo": "hexer",
-      "image": "sprites/undercroft/loose-ward-cutout.webp",
-      "armor": 2
-    },
-    {
-      "id": "steam-shade",
-      "name": "Steam shade",
-      "appearance": "A tall thin wisp of white steam in the vague shape of a hooded robed figure, its lower half trailing away into vapor, with two small ember-orange points for eyes.",
-      "footing": 16,
-      "attack": 7,
-      "weakTo": "guard",
-      "image": "sprites/undercroft/steam-shade-cutout.webp",
-      "charges": 3
-    },
-    {
       "id": "drowned-valve",
-      "name": "The Drowned Valve",
-      "appearance": "A huge corroded iron valve wheel, crusted with limescale and river weed, risen on a thick twisting column of dark water. Two arms of bent lead pipe hang from it, pouring water. Green light glows behind the spokes of the wheel.",
-      "footing": 42,
-      "attack": 5,
-      "weakTo": "striker",
-      "image": "sprites/undercroft/drowned-valve-cutout.webp",
       "phases": [
         {
           "id": "at-50",
-          "at": 0.5,
-          "text": "몸을 떨며 내부에 압력을 쌓기 시작한다.",
-          "charges": 2
+          "text": "몸을 떨며 내부에 압력을 쌓기 시작한다."
         }
       ]
     },
     {
       "id": "root-mother",
-      "name": "The Root Mother",
-      "appearance": "A massive bulb of roots like an upturned tree stump as tall as a doorway, with many heavy root limbs spread wide, a hollow in its center holding a glowing violet heart, and seed pods hanging from it like lanterns.",
-      "footing": 58,
-      "attack": 6,
-      "hexes": true,
-      "weakTo": "hexer",
-      "image": "sprites/undercroft/root-mother-cutout.webp",
-      "summons": {
-        "enemyId": "root-tangle",
-        "every": 3
-      },
       "phases": [
         {
           "id": "at-50",
-          "at": 0.5,
-          "text": "몸이 찢어져 열리며 새 뿌리를 더 빠르게 뻗어 낸다.",
-          "summons": {
-            "enemyId": "root-tangle",
-            "every": 2
-          }
+          "text": "몸이 찢어져 열리며 새 뿌리를 더 빠르게 뻗어 낸다."
         }
       ]
     },
     {
       "id": "broken-lattice",
-      "name": "The Broken Lattice",
-      "appearance": "A large fractured lattice of glowing blue ward-lines, like a shattered stained-glass window hanging upright in the air, its panes missing, jagged shards circling it and crackling with light.",
-      "footing": 70,
-      "attack": 6,
-      "sweeps": true,
-      "weakTo": "warder",
-      "image": "sprites/undercroft/broken-lattice-cutout.webp",
-      "armor": 4,
       "phases": [
         {
           "id": "at-50",
-          "at": 0.5,
-          "text": "갑주를 벗어 던지고 사납게 날뛴다.",
-          "armor": 0,
-          "attack": 8
+          "text": "갑주를 벗어 던지고 사납게 날뛴다."
         }
       ]
     },
     {
       "id": "boiler-saint",
-      "name": "The Boiler Saint",
-      "appearance": "A towering figure formed by an upright copper boiler, its riveted plates hanging like a robe, a furnace door for a chest blazing orange, short heavy pipe arms, and a halo of brass pipes fanned behind where a head would be.",
-      "footing": 88,
-      "attack": 8,
-      "weakTo": "guard",
-      "image": "sprites/undercroft/boiler-saint-cutout.webp",
-      "charges": 2,
       "phases": [
         {
           "id": "at-50",
-          "at": 0.5,
-          "text": "분노로 백열하며 빛난다.",
-          "attack": 11
+          "text": "분노로 백열하며 빛난다."
         }
       ]
     },
     {
       "id": "chained-stack",
-      "name": "The Chained Stack",
-      "appearance": "An animated toppled bookcase reared upright, bound round and round with iron chains, its books flapping open like wings and loose pages swirling about it, violet light glowing between the shelves.",
-      "footing": 92,
-      "attack": 7,
-      "hexes": true,
-      "weakTo": "hexer",
-      "image": "sprites/undercroft/chained-stack-cutout.webp",
-      "silences": true,
       "phases": [
         {
           "id": "at-50",
-          "at": 0.5,
-          "text": "사슬을 덜컹거리며 흩어진 결계들을 제 쪽으로 불러 모은다.",
-          "summons": {
-            "enemyId": "loose-ward",
-            "every": 3
-          }
+          "text": "사슬을 덜컹거리며 흩어진 결계들을 제 쪽으로 불러 모은다."
         }
       ]
     },
     {
       "id": "stillwater",
-      "name": "The Stillwater",
-      "appearance": "A tall smooth faceless figure made of perfectly still black water with a mirror surface, standing on a disc of the same water, edged in pale blue light, featureless and symmetrical.",
-      "footing": 100,
-      "attack": 8,
-      "sweeps": true,
-      "weakTo": "striker",
-      "image": "sprites/undercroft/stillwater-cutout.webp",
-      "mends": 8,
       "phases": [
         {
           "id": "at-50",
-          "at": 0.5,
-          "text": "표면이 얼어붙어 단단한 껍질을 이룬다.",
-          "armor": 3
+          "text": "표면이 얼어붙어 단단한 껍질을 이룬다."
         }
       ]
     },
     {
       "id": "first-ward",
-      "name": "The First Ward",
-      "appearance": "A giant ancient stone ring standing upright like a wheel, carved all round with deep runes, golden light filling its center, with broken blocks of masonry orbiting slowly around it.",
-      "footing": 120,
-      "attack": 9,
-      "weakTo": "warder",
-      "image": "sprites/undercroft/first-ward-cutout.webp",
-      "armor": 3,
-      "charges": 3,
       "phases": [
         {
           "id": "at-66",
-          "at": 0.66,
-          "text": "크게 갈라지며 빛이 모두에게 쏟아진다.",
-          "sweeps": true
+          "text": "크게 갈라지며 빛이 모두에게 쏟아진다."
         },
         {
           "id": "at-33",
-          "at": 0.33,
-          "text": "마지막 힘을 다해 빛을 뿜는다.",
-          "attack": 12
+          "text": "마지막 힘을 다해 빛을 뿜는다."
         }
       ]
     },
     {
       "id": "wellspring",
-      "name": "The Wellspring",
-      "appearance": "A colossal fountain of luminous green-gold water rising into a crowned, vaguely feminine shape woven from water, roots and light, with no face, arms spread wide, mist pouring from it.",
-      "footing": 140,
-      "attack": 9,
-      "sweeps": true,
-      "hexes": true,
-      "image": "sprites/undercroft/wellspring-cutout.webp",
-      "mends": 10,
-      "summons": {
-        "enemyId": "steam-shade",
-        "every": 3
-      },
       "phases": [
         {
           "id": "at-66",
-          "at": 0.66,
-          "text": "기세가 치솟으며 공격이 점점 묵직해진다.",
-          "charges": 2
+          "text": "기세가 치솟으며 공격이 점점 묵직해진다."
         },
         {
           "id": "at-33",
-          "at": 0.33,
-          "text": "기운이 끓어 넘쳐 주변의 모든 주문을 짓누른다.",
-          "silences": true,
-          "attack": 11
+          "text": "기운이 끓어 넘쳐 주변의 모든 주문을 짓누른다."
         }
       ]
     }
@@ -463,508 +220,181 @@
     {
       "id": "old-drains",
       "name": "오래된 배수구",
-      "appearance": "A vaulted brick storm drain under an old bathhouse. Ankle-deep warm water steams along the floor between mossy stone walkways. Rusted iron grates, dripping copper pipes along the walls, limescale. A pale green glow pools in the water and lights the brick arches from below.",
       "nodes": [
         {
           "id": "a-flooded-culvert",
-          "kind": "fight",
-          "name": "물이 찬 암거",
-          "enemyIds": [
-            "wild-slime",
-            "wild-slime"
-          ],
-          "finds": {
-            "money": 15
-          }
+          "name": "물이 찬 암거"
         },
         {
           "id": "a-dropped-satchel",
-          "kind": "find",
-          "name": "떨어진 작은 가방",
-          "finds": {
-            "money": 10,
-            "items": {
-              "stillwater": 1
-            }
-          }
-        },
-        {
-          "id": "checkpoint",
-          "kind": "checkpoint"
+          "name": "떨어진 작은 가방"
         },
         {
           "id": "valve-room",
-          "kind": "guardian",
-          "name": "밸브실",
-          "enemyIds": [
-            "drowned-valve"
-          ],
-          "finds": {
-            "money": 30
-          }
+          "name": "밸브실"
         }
       ],
       "relic": {
-        "id": "silver-tongue",
         "name": "은사",
-        "icon": "necklace",
-        "description": "여자의 혀를 느슨하게 만드는 아름다운 체인의 장신구. 이것을 착용하고 있는 동안, 그들은 모두 음담패설을 한다.",
-        "appearance": "A small silver charm shaped like a curled tongue, hanging from a fine silver chain, polished and gleaming.",
-        "traitIds": [
-          "dirty-talk"
-        ],
-        "image": "sprites/undercroft/relic-silver-tongue-cutout.webp"
-      },
-      "image": "generated/backgrounds/undercroft/the-old-drains.webp",
-      "power": 1.0
+        "description": "여자의 혀를 느슨하게 만드는 아름다운 체인의 장신구. 이것을 착용하고 있는 동안, 그들은 모두 음담패설을 한다."
+      }
     },
     {
       "id": "root-cellars",
       "name": "지하 저장고",
-      "appearance": "Low stone cellars broken through by enormous pale tree roots that hang from the ceiling and coil across an earth floor. Sagging shelves of forgotten dusty jars. The roots glow faintly violet where they have split the masonry. Dark, close, damp.",
       "nodes": [
         {
           "id": "roots-through-the-brick",
-          "kind": "fight",
-          "name": "벽돌 틈의 뿌리",
-          "enemyIds": [
-            "root-tangle",
-            "wild-slime"
-          ],
-          "finds": {
-            "money": 20
-          }
+          "name": "벽돌 틈의 뿌리"
         },
         {
           "id": "a-gardener-s-cache",
-          "kind": "find",
-          "name": "정원사의 은닉처",
-          "finds": {
-            "money": 10,
-            "items": {
-              "grounding-salt": 1
-            }
-          }
-        },
-        {
-          "id": "checkpoint",
-          "kind": "checkpoint"
+          "name": "정원사의 은닉처"
         },
         {
           "id": "mother-root",
-          "kind": "guardian",
-          "name": "어머니의 뿌리",
-          "enemyIds": [
-            "root-mother",
-            "root-tangle"
-          ],
-          "finds": {
-            "money": 40
-          }
+          "name": "어머니의 뿌리"
         }
       ],
       "relic": {
-        "id": "exhibitionists-lantern",
         "name": "과시욕의 등불",
-        "icon": "lantern",
-        "description": "보여지는 것이 멋지게 느껴지게 하는 장미빛 등불. 이것을 켜고 있는 동안, 모든 여자는 주목받는 것을 좋아한다.",
-        "appearance": "A small ornate brass lantern with panes of rose-tinted glass, a warm pink flame glowing inside.",
-        "traitIds": [
-          "exhibitionist"
-        ],
-        "image": "sprites/undercroft/relic-exhibitionists-lantern-cutout.webp"
-      },
-      "image": "generated/backgrounds/undercroft/the-root-cellars.webp",
-      "power": 1.0
+        "description": "보여지는 것이 멋지게 느껴지게 하는 장미빛 등불. 이것을 켜고 있는 동안, 모든 여자는 주목받는 것을 좋아한다."
+      }
     },
     {
       "id": "ward-gallery",
       "name": "보호막 갤러리",
-      "appearance": "A long underground stone gallery with a barrel vault and heavy pillars. The walls are carved with great concentric circles and bands of runes that glow blue; some are cracked and flicker, leaking light like mist. Loose flagstones, drifting motes of blue light.",
       "nodes": [
         {
           "id": "a-corridor-of-slipped-wards",
-          "kind": "fight",
-          "name": "사라진 보호막의 복도",
-          "enemyIds": [
-            "loose-ward",
-            "pipe-wight"
-          ],
-          "finds": {
-            "money": 25
-          }
+          "name": "사라진 보호막의 복도"
         },
         {
           "id": "wards-still-walking",
-          "kind": "fight",
-          "name": "걸어 다니는 보호막",
-          "enemyIds": [
-            "loose-ward",
-            "loose-ward"
-          ],
-          "finds": {
-            "money": 25,
-            "items": {
-              "stillwater": 1
-            }
-          }
-        },
-        {
-          "id": "checkpoint",
-          "kind": "checkpoint"
+          "name": "걸어 다니는 보호막"
         },
         {
           "id": "lattice",
-          "kind": "guardian",
-          "name": "격자",
-          "enemyIds": [
-            "broken-lattice"
-          ],
-          "finds": {
-            "money": 50
-          }
+          "name": "격자"
         }
       ],
       "relic": {
-        "id": "apple-of-discord",
         "name": "불화의 사과",
-        "icon": "stone",
-        "description": "한 입 베어 문 황금 사과. 이 사과가 활성화된 동안 질투심이 뜨겁게 타오른다: 두 배의 드라마, 두 배의 방해.",
-        "appearance": "A shining golden apple with a single bite taken out of it, the bitten flesh glowing faintly.",
-        "modifier": {
-          "kind": "drama",
-          "amount": 2
-        },
-        "image": "sprites/undercroft/relic-apple-of-discord-cutout.webp"
-      },
-      "image": "generated/backgrounds/undercroft/the-ward-gallery.webp",
-      "power": 1.12
+        "description": "한 입 베어 문 황금 사과. 이 사과가 활성화된 동안 질투심이 뜨겁게 타오른다: 두 배의 드라마, 두 배의 방해."
+      }
     },
     {
       "id": "boiler-vaults",
       "name": "보일러 금고",
-      "appearance": "A vast vaulted chamber around a colossal riveted copper boiler, green with age. Brass pipes as thick as tree trunks, valve wheels, gauges, catwalks of iron grating. Steam hangs in the air, lit orange by a furnace glow from the boiler seams.",
       "nodes": [
         {
           "id": "steam-in-the-dark",
-          "kind": "fight",
-          "name": "어둠 속의 증기",
-          "enemyIds": [
-            "steam-shade",
-            "pipe-wight"
-          ],
-          "finds": {
-            "money": 30
-          }
+          "name": "어둠 속의 증기"
         },
         {
           "id": "a-sealed-locker",
-          "kind": "find",
-          "name": "봉인된 사물함",
-          "finds": {
-            "money": 30,
-            "items": {
-              "spring-tonic": 1
-            }
-          }
-        },
-        {
-          "id": "checkpoint",
-          "kind": "checkpoint"
+          "name": "봉인된 사물함"
         },
         {
           "id": "great-boiler",
-          "kind": "guardian",
-          "name": "거대한 보일러",
-          "enemyIds": [
-            "boiler-saint",
-            "steam-shade"
-          ],
-          "finds": {
-            "money": 60
-          }
+          "name": "거대한 보일러"
         }
       ],
       "relic": {
-        "id": "unraveling",
         "name": "풀림",
-        "icon": "stone",
-        "description": "반짝이는 실타래. 한 장면에서 사용되면, 그곳의 모든 사람들의 옷이 한순간에 사라진다.",
-        "appearance": "A small wooden spool of shimmering silver thread, the loose end unwinding itself into the air in glittering coils.",
-        "use": "unravel",
-        "image": "sprites/undercroft/relic-unraveling-cutout.webp"
-      },
-      "image": "generated/backgrounds/undercroft/the-boiler-vaults.webp",
-      "power": 1.15
+        "description": "반짝이는 실타래. 한 장면에서 사용되면, 그곳의 모든 사람들의 옷이 한순간에 사라진다."
+      }
     },
     {
       "id": "chained-stacks",
       "name": "사슬에 묶인 적층물",
-      "appearance": "A buried library hall far underground. Towering dark bookshelves lean into the gloom, every book bound shut with small chains, longer chains hanging slack from the ceiling. Thick dust, fallen ladders, a single cold violet lantern glow between the stacks.",
       "nodes": [
         {
           "id": "shelves-that-should-not-be-here",
-          "kind": "fight",
-          "name": "여기에 있으면 안 될 선반들",
-          "enemyIds": [
-            "root-tangle",
-            "loose-ward",
-            "steam-shade"
-          ],
-          "finds": {
-            "money": 35
-          }
+          "name": "여기에 있으면 안 될 선반들"
         },
         {
           "id": "what-the-books-were-chained-for",
-          "kind": "fight",
-          "name": "책들이 쇠사슬에 묶여 있던 이유",
-          "enemyIds": [
-            "pipe-wight",
-            "pipe-wight"
-          ],
-          "finds": {
-            "money": 35,
-            "items": {
-              "grounding-salt": 1
-            }
-          }
-        },
-        {
-          "id": "checkpoint",
-          "kind": "checkpoint"
+          "name": "책들이 쇠사슬에 묶여 있던 이유"
         },
         {
           "id": "stack",
-          "kind": "guardian",
-          "name": "책 더미",
-          "enemyIds": [
-            "chained-stack",
-            "loose-ward"
-          ],
-          "finds": {
-            "money": 70
-          }
+          "name": "책 더미"
         }
       ],
       "relic": {
-        "id": "hourglass-of-stillness",
         "name": "고요의 모래시계",
-        "icon": "stone",
-        "description": "모래가 멈춘 모래시계. 이 장면에서, 당신과 당신과 함께 있는 사람들을 제외한 모든 사람의 시간이 멈춥니다.",
-        "appearance": "A small brass hourglass whose golden sand hangs motionless in the middle of its fall, frozen in the glass.",
-        "use": "stillness",
-        "image": "sprites/undercroft/relic-hourglass-of-stillness-cutout.webp"
-      },
-      "image": "generated/backgrounds/undercroft/the-chained-stacks.webp",
-      "power": 1.2
+        "description": "모래가 멈춘 모래시계. 이 장면에서, 당신과 당신과 함께 있는 사람들을 제외한 모든 사람의 시간이 멈춥니다."
+      }
     },
     {
       "id": "still-pools",
       "name": "고요한 웅덩이들",
-      "appearance": "A natural limestone cavern of perfectly still black pools like mirrors, joined by worn stepping stones. Stalactites and their exact reflections. Pale blue bioluminescence along the waterline. Utterly calm, no ripples, deep shadows.",
       "nodes": [
         {
           "id": "water-that-watches",
-          "kind": "fight",
-          "name": "지켜보는 물",
-          "enemyIds": [
-            "wild-slime",
-            "wild-slime",
-            "steam-shade"
-          ],
-          "finds": {
-            "money": 40
-          }
+          "name": "지켜보는 물"
         },
         {
           "id": "an-offering-left-on-a-ledge",
-          "kind": "find",
-          "name": "난간에 남겨진 제물",
-          "finds": {
-            "money": 40,
-            "items": {
-              "stillwater": 2
-            }
-          }
-        },
-        {
-          "id": "checkpoint",
-          "kind": "checkpoint"
+          "name": "난간에 남겨진 제물"
         },
         {
           "id": "stillwater",
-          "kind": "guardian",
-          "name": "고요한 물",
-          "enemyIds": [
-            "stillwater",
-            "wild-slime"
-          ],
-          "finds": {
-            "money": 80
-          }
+          "name": "고요한 물"
         }
       ],
       "relic": {
-        "id": "sapphic-charm",
         "name": "레즈비아 매력",
-        "icon": "necklace",
-        "description": "서로 얽힌 두 개의 초승달. 이 장면에서, 그곳의 여성들은 서로에게 끌리고 키스하고 싶어 합니다.",
-        "appearance": "A pendant of two interlocking crescent moons carved from pale rose quartz, on a thin gold chain.",
-        "use": "sapphic",
-        "image": "sprites/undercroft/relic-sapphic-charm-cutout.webp"
-      },
-      "image": "generated/backgrounds/undercroft/the-still-pools.webp",
-      "power": 1.38
+        "description": "서로 얽힌 두 개의 초승달. 이 장면에서, 그곳의 여성들은 서로에게 끌리고 키스하고 싶어 합니다."
+      }
     },
     {
       "id": "first-foundations",
       "name": "태초의 기반",
-      "appearance": "The oldest masonry under the University: cyclopean rough-hewn stone blocks fitted without mortar, carved with masons marks. A great ward-ring is cut into the floor of a round chamber and filled with dim gold light. Broken tools, stone dust, immense weight overhead.",
       "nodes": [
         {
           "id": "oldest-stone",
-          "kind": "fight",
-          "name": "가장 오래된 돌",
-          "enemyIds": [
-            "pipe-wight",
-            "loose-ward",
-            "root-tangle"
-          ],
-          "finds": {
-            "money": 45
-          }
+          "name": "가장 오래된 돌"
         },
         {
           "id": "masons-own-wards",
-          "kind": "fight",
-          "name": "석공들의 보호막",
-          "enemyIds": [
-            "loose-ward",
-            "loose-ward",
-            "steam-shade"
-          ],
-          "finds": {
-            "money": 45,
-            "items": {
-              "spring-tonic": 1
-            }
-          }
-        },
-        {
-          "id": "checkpoint",
-          "kind": "checkpoint"
+          "name": "석공들의 보호막"
         },
         {
           "id": "first-ward",
-          "kind": "guardian",
-          "name": "첫 번째 보호막",
-          "enemyIds": [
-            "first-ward",
-            "pipe-wight"
-          ],
-          "finds": {
-            "money": 90
-          }
+          "name": "첫 번째 보호막"
         }
       ],
       "relic": {
-        "id": "minds-eye",
         "name": "마음의 눈",
-        "icon": "stone",
-        "description": "보라색 수정 눈. 이 장면에 사용하면, 그곳의 여성들이 정말로 무슨 생각을 하는지 들을 수 있다.",
-        "appearance": "A glass eye of deep violet crystal with a golden iris, glowing softly from within.",
-        "use": "minds-eye",
-        "image": "sprites/undercroft/relic-minds-eye-cutout.webp"
-      },
-      "image": "generated/backgrounds/undercroft/the-first-foundations.webp",
-      "power": 1.05,
-      "partyStage": "lover"
+        "description": "보라색 수정 눈. 이 장면에 사용하면, 그곳의 여성들이 정말로 무슨 생각을 하는지 들을 수 있다."
+      }
     },
     {
       "id": "wellspring",
       "name": "샘",
-      "appearance": "A cathedral-sized cavern at the bottom of everything. A hot spring wells up in a wide stone basin, glowing green-gold and throwing light up through rising mist. Giant roots and ancient copper pipes converge on it from every side. At its center stands a weathered stone anchor pillar carved with runes.",
       "nodes": [
         {
           "id": "last-stair",
-          "kind": "fight",
-          "name": "마지막 계단",
-          "enemyIds": [
-            "steam-shade",
-            "steam-shade",
-            "root-tangle"
-          ],
-          "finds": {
-            "money": 50
-          }
+          "name": "마지막 계단"
         },
         {
           "id": "water-s-edge",
-          "kind": "find",
-          "name": "물의 가장자리",
-          "finds": {
-            "money": 60,
-            "items": {
-              "stillwater": 1,
-              "grounding-salt": 1
-            }
-          }
-        },
-        {
-          "id": "checkpoint",
-          "kind": "checkpoint"
+          "name": "물의 가장자리"
         },
         {
           "id": "wellspring",
-          "kind": "guardian",
-          "name": "샘",
-          "enemyIds": [
-            "wellspring",
-            "loose-ward"
-          ],
-          "finds": {
-            "money": 100
-          }
+          "name": "샘"
         }
       ],
       "relic": {
-        "id": "seed-of-the-first-bloom",
         "name": "첫 번째 개화의 씨앗",
-        "icon": "seed",
-        "description": "대학교가 지키기 위해 세워진 씨앗. 이 장면에 사용하면, 그곳의 여성들이 개화에 대해 아무리 적대적으로 행동해도 아무 효과가 없다.",
-        "appearance": "A large golden seed glowing warmly from within, with a single green sprout curling from its tip.",
-        "use": "first-seed",
-        "image": "sprites/undercroft/relic-seed-of-the-first-bloom-cutout.webp"
-      },
-      "image": "generated/backgrounds/undercroft/the-wellspring.webp",
-      "power": 1.18,
-      "partyStage": "lover"
+        "description": "대학교가 지키기 위해 세워진 씨앗. 이 장면에 사용하면, 그곳의 여성들이 개화에 대해 아무리 적대적으로 행동해도 아무 효과가 없다."
+      }
     }
   ],
-  "effects": {
-    "firebolt": "sprites/fx/firebolt.webp",
-    "explosion": "sprites/fx/explosion.webp",
-    "shadow-orb": "sprites/fx/shadow-orb.webp",
-    "hex-sigil": "sprites/fx/hex-sigil.webp",
-    "force-orb": "sprites/fx/force-orb.webp",
-    "smite": "sprites/fx/smite.webp",
-    "heal": "sprites/fx/heal.webp",
-    "ward": "sprites/fx/ward.webp",
-    "stone-spikes": "sprites/fx/stone-spikes.webp"
-  },
-  "stopImages": {
-    "fight": "sprites/icons/stops-fight-cutout.webp",
-    "find": "sprites/icons/stops-find-cutout.webp",
-    "checkpoint": "sprites/icons/stops-checkpoint-cutout.webp",
-    "guardian": "sprites/icons/stops-guardian-cutout.webp"
-  },
   "echoes": {
-    "name": "메아리",
-    "power": 1.45,
-    "fights": 2,
-    "foes": 3,
-    "money": 60,
-    "outfitId": "echoes"
+    "name": "메아리"
   }
 }

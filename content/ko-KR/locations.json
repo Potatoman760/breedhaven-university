@@ -2,600 +2,301 @@
   {
     "id": "great-court",
     "name": "대광장",
-    "icon": "columns",
     "description": "대학 중앙에 있는 계단식 안뜰로, 모든 길이 교차하고 결국 모두가 지나가게 되는 곳입니다. 오래된 종은 여전히 강의 시간을 알리지만, 모두의 휴대폰보다 한 박자 빠릅니다. 사교 클럽들은 게시판에 전단지를 붙이고 이곳에서 박람회를 열고; 학생들은 수업 사이에 계단에 앉아 식사하고, 수다 떨고, 누가 누구와 지나가는지 구경합니다. 순간이동 장치가 달린 전기 버스인 캠퍼스 셔틀이 계단 아래에 멈춥니다. 낮에는 사람들이 붐비고 밤에는 조용한 공공장소로, 보여지고, 사람들을 마주치고, 다른 곳으로 가기 전에 만나는 장소입니다.",
-    "appearance": "A wide terraced courtyard of pale golden stone at the center of an old university, with broad flights of steps climbing between three levels of lawn and paving. A tall stone bell tower with a bronze bell stands at the top terrace, a large glowing digital noticeboard mounted on its base above a board layered with colorful paper flyers. Stone arcades with pointed arches run along both sides, lit from inside by floating amber ward-lights. At the foot of the steps a sleek white electric shuttle bus waits at a stop, a ring of blue runes glowing along its underside. Old trees in stone planters, iron lamp posts topped with glowing crystals, bicycles in a rack.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/great-court/default-day.webp",
-          "night": "generated/backgrounds/great-court/default-night.webp"
-        }
+        "name": "기본값"
       },
       {
         "id": "first-frost",
         "name": "첫 서리 축제",
-        "images": {
-          "day": "generated/backgrounds/great-court/first-frost-day.webp",
-          "night": "generated/backgrounds/great-court/first-frost-night.webp"
-        },
         "description": "대강당은 첫 서리 축제를 맞아 장식되었어. 아케이드를 따라 상록수 화환과 호랑가시나무가 걸려 있고, 종탑에는 화환이, 테라스 위로는 서리빛 보호막 조명이 걸려 있고, 중앙 테라스에는 유리 장식품과 작은 등불이 걸린 키 큰 상록수가 있어. 잔디밭에는 서리가 내렸네."
       },
       {
         "id": "queen-steps-out",
         "name": "여왕님이 내리신다",
-        "images": {
-          "day": "generated/backgrounds/great-court/queen-steps-out.webp"
-        },
         "description": "여왕님의 차가 계단 아래에 도착했습니다. 보라색 룬으로 둘러싸인 포장 위를 떠다니는 길고 진주빛 흰색 리무진과, 그 차에서 내리시는 여왕님."
       },
       {
         "id": "societies-fair",
         "name": "사교 클럽 박람회",
-        "images": {
-          "day": "generated/backgrounds/great-court/societies-fair.webp"
-        },
         "description": "궁정은 사교 클럽 박람회로 변했습니다. 현수막과 장식으로 둘러싸인 임시 테이블들이 각 사교 클럽마다 하나씩 놓여 있고, 그 위에는 전단지, 신청서, 그리고 무료 물품들이 가득합니다. 개화주의 테이블과 자유의지 테이블은 양 끝에 배치되어 있습니다."
       }
     ],
-    "indoors": false,
-    "private": false,
     "drills": [
       {
         "id": "work-the-crowd-on-the-steps",
-        "stat": "charisma",
         "title": "계단에 모인 사람들 사이를 돌아다니다",
         "description": "테라스 계단에 자리를 잡자, 낯선 사람들이 한 명씩 옆에 앉기 시작합니다."
       }
-    ],
-    "iconImage": "sprites/icons/places-great-court-cutout.webp"
+    ]
   },
   {
     "id": "lecture-halls",
     "name": "강의실",
-    "icon": "cap",
     "description": "대학들이 가르치는 곳: 7세기 역사의 돌 회랑들로, 곳곳에 전선이 연결되어 있고, 계단식 벤치와 프로젝터, 그리고 실습이 잘못될 경우를 대비한 벽 속의 실험실급 보호막이 갖춰져 있다. 모든 강좌가 이곳에서 열리며, 강의는 시간 단위로, 실험은 아침 8시부터 6시까지 3시간 단위로 진행된다. 수업 사이에는 종소리에 따라 복도가 사람들로 북적였다가 텅 비기도 한다. 이곳에서의 대화는 방금 끝난 강의, 교수님, 아무도 안 읽은 교재, 그리고 누가 누구 옆에 앉았는지에 관한 것이다. 학생들은 강의 중에 속삭이지만 조용히 할 것이 기대된다.",
-    "appearance": "A lecture hall of pale old stone with tall pointed-arch windows and a high ribbed ceiling, fitted with modern equipment. Curved tiers of dark wooden benches with power sockets and small reading lights step down to a lectern and a long demonstration bench. A ceiling projector throws a bright diagram of a magic circle onto a wide screen, beside a chalkboard covered in equations and runes. Thin lines of blue warding runes glow along the walls and around the door frame. Cables run neatly along the floor, a laptop sits open on the lectern.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/lecture-halls/pavilion-day.webp",
-          "night": "generated/backgrounds/lecture-halls/pavilion-night.webp"
-        }
+        "name": "기본값"
       }
-    ],
-    "open": {
-      "fromHour": 7,
-      "toHour": 17
-    },
-    "indoors": true,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-lecture-halls-cutout.webp"
+    ]
   },
   {
     "id": "library",
     "name": "쇠사슬에 묶인 도서관",
-    "icon": "book",
     "description": "사슬로 묶인 도서관, 브리드헤이븐에서 가장 오래된 곳. 귀중한 책들은 여전히 선반에 사슬로 묶여 있고, 모든 단말기에 목록이 있습니다. 돌로 된 독서실에는 책상, 램프, 콘센트, 그리고 잡신한 와이파이가 있으며, 시험 기간에는 이곳을 차지하기 위해 치열하게 경쟁합니다. 대화는 속삭이듯 이루어지며 사서들이 이를 강제합니다. 사람들은 공부하거나, 숨거나, 제한 구역의 자료를 찾아보거나, 아니면 공부한다는 핑계로 누군가 옆에 앉기 위해 이곳에 옵니다. 지능을 기르기에 좋은 장소입니다.",
-    "appearance": "The interior of a very old library with a high vaulted stone ceiling and tall dark oak bookcases in long rows. Thick leather-bound books are fastened to the shelves by short iron chains. Between the bookcases, small stone reading alcoves each hold a wooden desk with a green-shaded brass lamp, a power socket and an open book. A slim touchscreen catalog terminal glows on a stand at the end of each row. Narrow stained-glass windows throw colored light across a worn flagstone floor, and motes of soft golden light drift near the ceiling.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/library/cell-day.webp",
-          "night": "generated/backgrounds/library/cell-night.webp"
-        },
-        "indoors": true
+        "name": "기본값"
       }
-    ],
-    "open": {
-      "fromHour": 8,
-      "toHour": 21
-    },
-    "indoors": true,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-library-cutout.webp"
+    ]
   },
   {
     "id": "commons",
-    "icon": "cloche",
-    "iconImage": "sprites/icons/places-commons-cutout.webp",
     "name": "학생 공용 공간",
     "description": "학생 공용 공간: 대학의 식당 겸 공용실. 긴 테이블, 겨울에는 불이 켜진 큰 벽난로, 하루 세 번의 트레이에 담긴 저렴한 식사, 자판기, 그리고 강의가 끝난 후에도 사람들이 노트북을 펴고 앉아 있는 소파들. 시끄럽고 따뜻하며 공적인 공간입니다. 모두가 이곳에서 식사를 하기에, 이곳은 소식이 전해지고 사람들이 함께 모이는 장소입니다. 저녁에는 구석에서 동아리 모임이 열립니다. 누군가의 테이블에 앉는 것은 일상적이며 아무도 초대받을 필요가 없습니다.",
-    "appearance": "A large university dining hall and common room with a high timber roof and whitewashed stone walls. Long wooden tables and benches run the length of the room, set with trays, mugs and open laptops. A great stone fireplace burns at one end beneath a wall screen showing the day's menu (labeled MENU), with visible words that say Entree, Dessert, Sides. Along one wall a stainless-steel serving counter with heat lamps and steaming dishes, a row of brightly lit vending machines that are labeled SNACKS, and a drinks machine with glowing blue runes labeled DRINKS. Worn sofas and low tables fill a corner by tall windows, with strings of small ward-lights hung across the beams.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/commons/default-day-3.webp"
-        }
+        "name": "기본값"
       },
       {
         "id": "first-frost",
         "name": "첫 서리 축제",
-        "images": {
-          "day": "generated/backgrounds/commons/the-feast-of-first-frost-day-2.webp",
-          "night": "generated/backgrounds/commons/first-frost-night.webp"
-        },
         "description": "공터는 첫 서리 축제를 맞아 꾸며져 있네요. 들보를 따라 상록 장식과 호랑가시나무가 걸려 있고, 긴 테이블들은 흰 천으로 덮여 음식과 촛불, 그리고 서리빛 보호막 조명들이 머리 위로 늘어져 있고, 구석에는 유리 장식품이 걸린 키 큰 나무가 있고, 커다란 난로에서는 불길이 활활 타오르고 있어요."
       }
-    ],
-    "open": {
-      "fromHour": 6,
-      "toHour": 23
-    },
-    "indoors": true,
-    "private": false,
-    "eventOnly": false,
-    "drills": []
+    ]
   },
   {
     "id": "chapel",
     "name": "제1구역 예배당",
-    "icon": "chapel",
     "description": "제1구역의 캠퍼스 예배당으로, 개화를 신성시하는 곳입니다. 믿는 사람이나 아닌 사람이나 조용한 시간을 보내고 싶은 학생이라면 누구나 들어올 수 있습니다. 예배는 짧고 노래로 진행되며, 수련생들이 녹색 옷을 입고 양초를 관리합니다. 개화 상담실은 위층에 있습니다. 개화의 영향으로 괴로워하는 누구에게나 무료로, 비밀이 보장되며, 이미 모든 것을 들어본 사람들에 의해 운영됩니다. 목소리는 낮게 유지됩니다. 사람들은 이곳에 와서 생각하고, 슬퍼하고, 아이를 위해 기도하거나, 다른 곳에서는 말할 수 없는 것들에 대해 이야기합니다.",
-    "appearance": "The interior of a small campus chapel of pale stone, calm and plain. Rows of simple wooden pews face a low altar draped in green cloth, with a carved stone relief of a plowed field and a single sprouting seed above it. Tall narrow windows of green and gold stained glass cast soft colored light across the floor. Clusters of lit candles in brass stands, vases of fresh wildflowers, sheaves of wheat tied with ribbon. A spiral stone staircase in one corner leads up to a wooden door with a small softly glowing sign.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/chapel/view.webp"
-        }
+        "name": "기본값"
       }
     ],
-    "indoors": true,
-    "private": false,
     "drills": [
       {
         "id": "light-the-chapel-candles",
-        "stat": "wisdom",
         "title": "예배당 양초 켜기",
         "description": "성구 담당자가 양초에 불을 붙여 순서대로 켜고 다 타도록 둡니다. 이제 당신이 같은 방식으로 켜야 할 차례입니다."
       }
-    ],
-    "iconImage": "sprites/icons/places-chapel-cutout.webp"
+    ]
   },
   {
     "id": "tiltyard",
     "name": "티틀야드",
-    "icon": "sword",
     "description": "대학의 운동장으로, 여전히 옛 이름으로 불립니다. 세 부문(증강되지 않은, 증강된, 자유)의 시합을 위한 관중석이 있는 모래 바닥 원형 경기장, 달리기 트랙, 관중석 아래의 역기실, 그리고 새벽에 캠퍼스 보안대들이 훈련하는 마당이 있습니다. 아레나 파이널은 학기 말에 이곳에서 열립니다. 사람들은 훈련하고, 스파링하고, 구경하고, 무언가에 능숙한 모습을 보여주기 위해 옵니다. 땀, 멍, 그리고 솔직함이 일상입니다. 힘과 지구력을 기르기에 좋은 장소입니다.",
-    "appearance": "An old university sports ground enclosed by stone walls. At its center a round arena of raked pale sand ringed by a low wooden barrier, with empty tiered wooden spectator stands rising on two sides under canvas awnings in green and gold. A red rubber running track loops around the outside. Tall modern floodlights stand at the corners beside an electronic scoreboard, and faint lines of blue warding runes glow along the arena barrier. Racks of wooden practice swords, weight benches and water coolers stand under the stands. Banners with a crest hang from poles.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/tiltyard/default-day-2.webp",
-          "night": "generated/backgrounds/tiltyard/default-night-2.webp"
-        }
+        "name": "기본값"
       }
-    ],
-    "open": {
-      "fromHour": 6,
-      "toHour": 20
-    },
-    "indoors": false,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-tiltyard-cutout.webp"
+    ]
   },
   {
     "id": "physic-garden",
     "name": "물리 정원",
-    "icon": "leaf",
     "description": "생명과학농업대학의 담장으로 둘러싸인 교육 정원: 성장 마법이 걸린 허브, 채소, 약초의 높은 화단, 흙 속의 센서 말뚝, 온실, 그리고 저 끝의 고요한 연못. 농업, 양조, 포션 제작 전공 학생들이 이곳에서 구역을 가꾸고; 야외에서 녹색 마법이 수련된다. 조용하고 보호받는 느낌이며 흙냄새가 나고, 연못 옆 벤치는 사적인 대화를 나누기 좋은 장소로 알려져 있다. 해 질 녘이나 달빛 아래면 특히 아름답다. 지혜를 기르기에 좋은 장소다.",
-    "appearance": "A walled teaching garden with old red-brick walls covered in climbing roses and espaliered fruit trees. Neat raised beds of herbs, vegetables and flowering medicinal plants are laid out in a grid between gravel paths, each bed marked with a small label and a slim sensor stake tipped with a glowing green light. Faint shimmering domes of pale green magic hover over some of the beds. Tall bean poles, a wheelbarrow, watering cans, a potting bench. A long Victorian-style glasshouse of white iron and glass stands along one wall, and a still pond with water lilies and a stone bench lies at the far end.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/physic-garden/beds-afternoon.webp",
-          "night": "generated/backgrounds/physic-garden/beds-night.webp"
-        }
+        "name": "기본값"
       },
       {
         "id": "lantern-festival",
-        "name": "등불 축제",
-        "images": {
-          "day": "generated/backgrounds/physic-garden/lantern-festival.webp",
-          "night": "generated/backgrounds/physic-garden/lantern-festival.webp"
-        }
+        "name": "등불 축제"
       }
-    ],
-    "indoors": false,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-physic-garden-cutout.webp"
+    ]
   },
   {
     "id": "bathhouse",
     "name": "목욕탕",
-    "icon": "droplet",
     "description": "캠퍼스 목욕탕: 대학이 세워진 곳의 온천수가 공급되는 아치형 지붕 아래의 따뜻한 타일 풀장으로, 현대적인 탈의실과 사물함이 갖춰져 있다. 목욕은 혼성으로 여유롭게 이루어지며, 관습상 수영복이나 수건을 이용하고, 아무도 쳐다보지 않는다. 훈련이 끝난 저녁에 가장 붐빈다. 증기와 따뜻한 물이 혀를 풀리게 하여; 이곳에서의 대화는 다른 곳보다 느리고 솔직하며, 어느 정도의 시선 교환은 용서받는다. 풀장 뒤쪽의 벽감들이 좀 더 사적이다.",
-    "appearance": "The interior of a grand bathhouse with a high vaulted ceiling of pale stone and blue-and-white patterned tiles on every wall. A large rectangular pool of steaming turquoise water fills the center, lit from beneath, with wide tiled steps leading down into it and stone columns along both sides. Water pours into the pool from carved stone spouts in the shape of flowers. Thick steam drifts in the air. Wooden benches, stacks of folded white towels, potted ferns, and a row of modern lockers with glowing keypads in an alcove. Soft light from round frosted lamps and a skylight.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/bathhouse/the-pool-morning.webp"
-        },
-        "indoors": true
+        "name": "기본값"
       }
-    ],
-    "open": {
-      "fromHour": 6,
-      "toHour": 23
-    },
-    "indoors": true,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-bathhouse-cutout.webp"
+    ]
   },
   {
     "id": "foundry",
     "name": "주조소",
-    "icon": "flask",
     "description": "공과대학의 마법 공학 실험실이자 캠퍼스의 최신 건물: 유리와 강철, 그리고 반쯤 만들어진 장치들의 벤치들로 가득하며, 주조 원형 옆에는 3D 프린터가 있고, 보호막이 쳐진 테스트 셀과 마지막 대피일 수를 세는 간판이 있는데, 이 숫자는 거의 두 자릿수를 넘지 않는다. 학생들은 회로와 주문을 섞는 물건들을 만들고 그것들이 작동하지 않는 이유에 대해 논쟁한다. 안전 고글은 필수인데 아무도 신경 쓰지 않는다. 프로젝트가 있는 사람이라면 언제든 늦게까지 문을 연다. 지능과 손재주를 기르기에 좋은 장소다.",
-    "appearance": "The interior of a modern magical engineering laboratory, a bright double-height hall of glass, steel beams and polished concrete. Long workbenches are crowded with half-built devices, circuit boards, coils of wire, soldering stations and glowing crystals held in brass clamps. A row of 3D printers stands beside chalk casting circles drawn on the floor, their runes glowing orange. At the back a test chamber with thick glass walls is ringed by pulsing blue warding runes. Tool walls, robotic arms, monitors showing waveforms, cables in overhead trays, and an electronic sign on the wall showing a large number.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/foundry/default-day.webp",
-          "night": "generated/backgrounds/foundry/default-night.webp"
-        }
+        "name": "기본값"
       }
     ],
-    "indoors": true,
-    "private": false,
     "drills": [
       {
         "id": "fine-soldering-at-the-benches",
-        "stat": "dexterity",
         "title": "벤치에서 납땜을 잘했네",
         "description": "돋보기, 안정된 손, 그리고 손가락 마디 크기의 판."
       },
       {
         "id": "mend-a-ward-circuit",
-        "stat": "intelligence",
         "title": "보호막 회로 수리하기",
         "description": "보호막이 빛나야 할 벤치, 그런데 빛나지 않고, 스파크가 램프에 닿을 때까지 돌려야 하는 룬들이 있어."
       }
-    ],
-    "iconImage": "sprites/icons/places-foundry-cutout.webp"
+    ]
   },
   {
     "id": "health-centre",
     "name": "건강 센터",
-    "icon": "cross",
     "description": "생식 건강 센터예요. 밝고 현대적인 클리닉이죠. 억제제(\"댐퍼\")랑 피임약은 접수대에서 무료로 받을 수 있고, 질문 같은 건 안 해요. 난임 상담, 임신 전 진료, 그리고 감독 하에 임신을 위한 보호막이 쳐진 개화실을 제공해요. 여기 실험실에서는 대학의 생식자 검사를 진행해요. 등록된 생식자 몇 명을 관리하는 생식자 관계 사무실은 1층에 간판 없는 문 뒤에 있어요. 직원들은 신중하고 분주해요. 대기실에 있는 사람들은 서로 왜 여기에 왔는지 묻지 않아요.",
-    "appearance": "The reception of a bright modern health clinic with white walls, pale wood and soft green accents. A curved reception desk with a computer and a tray of small boxed prescriptions stands in front of a wall of frosted glass. Rows of comfortable waiting chairs, low tables with leaflets, potted plants, and posters showing a blooming flower emblem. A corridor of numbered consulting-room doors leads off to one side, and at its end a round door ringed with softly glowing pink runes. A staircase with a glass balustrade leads to an upper floor. Clean daylight from large windows.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/health-centre/default-day.webp",
-          "night": "generated/backgrounds/health-centre/default-night.webp"
-        }
+        "name": "기본값"
       },
       {
         "id": "maternity",
         "name": "산부인과",
-        "images": {},
-        "indoors": true,
-        "description": "여기는 위층에 있는 산부인과 중 하나예요. 개화실 옆이라 사적이고, 보호막이 쳐져 있고 조용해요. 침대랑, 아기 침대랑, 그녀가 앉아 있을 의자가 있어요.",
-        "appearance": "A private maternity room in a bright modern clinic: a hospital bed with crisp white sheets and raised pillows, a clear-sided newborn cot on a wheeled stand beside it, an armchair, a window with pale green curtains, white walls and pale wood, soft pink protective runes glowing faintly round the door frame, a vase of flowers on the bedside table."
+        "description": "여기는 위층에 있는 산부인과 중 하나예요. 개화실 옆이라 사적이고, 보호막이 쳐져 있고 조용해요. 침대랑, 아기 침대랑, 그녀가 앉아 있을 의자가 있어요."
       }
-    ],
-    "open": {
-      "fromHour": 8,
-      "toHour": 20
-    },
-    "indoors": true,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-health-centre-cutout.webp"
+    ]
   },
   {
     "id": "dormitories",
     "name": "클로이스터 홀",
-    "icon": "bed",
     "description": "클로이스터 홀은 주요 기숙사이다: 안뜰을 둘러싼 오래된 돌 건물들로, 안쪽은 소박한 현대식 방들로 개조되었고, 각 방은 8명에서 12명의 학생들이 주방과 공용 공간을 공유하는 스위트로 나뉘어 있다. 1학년과 2학년들이 이곳에 산다. 문은 학생증과 보호막으로 열린다. 대학이 등록된 생식자들을 수용하는 생식자 별관은 자체 출입구와 보안 데스크를 가지고 있는데, 다른 홀들은 이 점에 대해 의견이 분분하다. 이곳은 사적이다: 이곳에 살지 않거나 초대받지 않은 사람은 아무도 없고, 닫힌 침실 문은 존중받는다.",
-    "appearance": "A corridor in a university residence hall: an old stone building refitted inside with plain modern finishes. Smooth white walls, a pale wood floor and a flat ceiling with a continuous strip of warm ward-light. A row of numbered bedroom doors, each with a small glowing card reader beside it. At the end the corridor opens into a shared common room with a sofa, a kitchen counter with a kettle and a fridge, and a noticeboard of pinned notes. Through a tall arched window a stone cloister and a green courtyard can be seen.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/dormitories/default-day-2.webp",
-          "night": "generated/backgrounds/dormitories/default-night-2.webp"
-        },
-        "indoors": true
+        "name": "기본값"
       }
-    ],
-    "indoors": true,
-    "private": true,
-    "drills": [],
-    "iconImage": "sprites/icons/places-dormitories-cutout.webp"
+    ]
   },
   {
     "id": "lantern-row",
-    "icon": "lantern",
-    "iconImage": "sprites/icons/places-lantern-row-cutout.webp",
     "name": "등불 거리",
     "description": "대학교 정문 앞 거리와 학생 지구의 메인 거리: 가게 위로 아파트가 있고, 트램 정류장과, 시에서 마법으로 밝히는 등불들이 줄지어 있다. 가게들은 이 나라가 어떤 곳인지 말해주는 듯한 쌍을 이루고 있다. Byte & Bloom은 Arcana 옆에 휴대폰을 팔고, Arcana는 지팡이를 판다. 북 눅(Book Nook)에는 교과서가 있고, 옆에 있는 금지된 선반(Forbidden Shelf)에는 마도서가 있다. 꽃잎과 가시(Petal & Thorn) 꽃집은 벽을 공유하며, 대부분의 손님을 출산복을 파는 크래들(Cradle)과 함께 한다. 벨벳(Velvet)은 머리를 자르고, 글래머(Glamour)는 그것에 마법을 건다. 꽃잎과 알약(Petal & Pill)은 약국이다. 모퉁이에 있는 편의점 세븐 페탈(Seven Petals)은 문을 닫는 법이 없다. 나이 많은 학생들과 교직원들이 위층 아파트를 임대한다. 아침부터 술집들이 문을 닫을 때까지 바쁘다.",
-    "appearance": "A lively main street of narrow old townhouses with shops at street level and apartments above, just outside a stone university gate. Strings of paper lanterns glowing by magic are hung back and forth across the street. Shopfronts stand in pairs with painted signs and bright window displays: a phone shop beside a wand shop, a bookshop beside a shop of chained grimoires, a florist beside a maternity boutique, a hair salon beside a glamour parlour with shimmering mirrors, and a convenience store on the corner with a glowing seven-petalled flower sign. A sleek tram waits at a stop on tracks set into the cobbles. Bicycles, cafe tables, hanging flower baskets.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/lantern-row/default-day.webp",
-          "night": "generated/backgrounds/lantern-row/default-night.webp"
-        }
+        "name": "기본값"
       },
       {
         "id": "first-frost",
         "name": "첫 서리 축제",
-        "images": {
-          "day": "generated/backgrounds/lantern-row/first-frost-day.webp",
-          "night": "generated/backgrounds/lantern-row/first-frost-night.webp"
-        },
         "description": "랜턴 로는 첫 서리 축제 분위기로 꾸며져 있다: 주택가 사이의 종이 등불들 사이로 상록수 화환과 호랑가시나무가 걸려 있고, 서리빛 보호막 조명이 그 사이를 감싸고 있으며, 모든 가게 문에는 화환이 걸려 있고, 보도 양쪽으로는 따뜻한 사이다와 군밤을 파는 작은 노점들이 즐비하다."
       }
-    ],
-    "indoors": false,
-    "private": false,
-    "eventOnly": false,
-    "drills": []
+    ]
   },
   {
     "id": "honeyed-bee-inn",
     "name": "더 허니드 비",
-    "icon": "glass",
     "description": "랜턴 로우에 있는 학생 술집, 더 허니드 비(The Honeyed Bee)는 대부분의 대학보다 더 오래된 건물에 있다. 안쪽 테이블에서는 카드 게임을 하고, 퀴즈 나이트도 열리며, 자체 양조장의 에일과, 전화로 요청하는 주크박스, 그리고 위층 방들이 있다. 싸고, 시끄럽고, 친근하다. 토요일 밤이면 모두가 이곳으로 모인다. 사람들은 술을 마시고, 추파를 던지고, 적은 돈을 걸고, 하고 싶지 않은 말을 하게 된다.",
-    "appearance": "The interior of an old student pub with low dark ceiling beams, uneven plaster walls and a worn wooden floor. A long polished bar with brass beer taps and shelves of bottles lit from behind, a chalkboard listing ales, and a hanging wooden sign carved with a golden bee. Round tables with mismatched chairs, a card game laid out on one, a dartboard, a glowing jukebox with a touchscreen in the corner, and a small stage with a quiz-night banner. Warm amber light from hanging lamps and a fireplace, strings of fairy lights along the beams, a wooden staircase leading up.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/honeyed-bee-inn/default-day.webp",
-          "night": "generated/backgrounds/honeyed-bee-inn/default-night.webp"
-        },
-        "indoors": true
+        "name": "기본값"
       }
-    ],
-    "open": {
-      "fromHour": 12,
-      "toHour": 2
-    },
-    "indoors": false,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-honeyed-bee-inn-cutout.webp"
+    ]
   },
   {
     "id": "market",
     "name": "시장 광장",
-    "icon": "crate",
     "description": "시드블라섬의 오래된 야외 시장은 남문에서 걸어서 갈 수 있는 곳이에요. 꽃, 음식, 책, 중고 기술 장비, 그리고 의심스러운 라이선스의 부적들로 가득한 바다 같죠. 상점들보다 저렴하고 더 재미있어요. 좌판 주인들은 흥정하고 수다를 떨고, 학생들은 용품, 잡일, 선물 때문에 찾아와요. 대학의 절반이 모이는 토요일이 가장 붐벼요. 누군가에게 선물을 사주거나, 인파에 밀려 몸이 부딪히거나, 마을 사람들이 무슨 이야기를 하는지 엿듣기 좋은 곳이에요.",
-    "appearance": "A large open-air market in an old cobbled town square, crowded with stalls under striped canvas awnings in many colors. Stalls piled with flowers, fruit, bread, stacks of second-hand books, tables of used phones and laptops, and trays of glowing charms, crystals and small bottled potions. Hand-painted signs and price tags, strings of bunting and small floating lights overhead. Tall timber-framed townhouses surround the square, and a stone gateway with a clock stands at one end. Crates, handcarts and a food stall with rising steam.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/market/default-day.webp",
-          "night": "generated/backgrounds/market/default-night.webp"
-        }
+        "name": "기본값"
       },
       {
         "id": "first-frost",
         "name": "첫 서리 축제",
-        "images": {
-          "day": "generated/backgrounds/market/first-frost-day.webp",
-          "night": "generated/backgrounds/market/first-frost-night.webp"
-        },
         "description": "시장 광장은 첫 서리 축제(Feast of First Frost)를 위한 겨울 축제장이다: 상점들은 상록수와 호랑가시나무로 장식되어 있고, 따뜻한 와인, 구운 밤, 그리고 차가운 공기 속에서 김이 나는 뜨거운 파이가 있고, 카운터 위에는 빛나는 얼음 등불들이 놓여 있고, 흰색과 서리빛 파란색의 깃발 장식과, 광장 중앙의 철제 화로에 타오르는 모닥불이 있다."
       }
-    ],
-    "open": {
-      "fromHour": 7,
-      "toHour": 19
-    },
-    "indoors": false,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-market-cutout.webp"
+    ]
   },
   {
     "id": "bloom-and-co",
     "name": "블룸 & 컴퍼니",
-    "icon": "bag",
     "description": "트램 종점의 대형 상점인 Bloom & Co.는 전국 모든 마을에 있는 체인점 중 하나입니다. 의류, 가정용품, 식료품, 엄마와 아기를 위한 별도 층, 그리고 뒤쪽에 약국 카운터가 있습니다. 문 위의 슬로건은 \"삶을 위한 모든 것\"입니다. 학생들이 짐 싸는 것을 잊은 물건을 사러 오고, 사람들이 함께 쇼핑하러 오는 곳이죠. 항상 계산대 직원 학생들을 뽑습니다. 아기 층은 누가 훔쳐보는 건지 모를 수가 없어요.",
-    "appearance": "The ground floor of a large bright modern department store. Wide aisles of polished white floor between displays of clothing on rails and mannequins, shelves of homeware, and a grocery section with fresh produce. An escalator rises to an upper floor under a hanging sign with a pink blossom logo. A  maternity section with strollers and cribs for sale, and a pharmacy counter with a green cross at the back. A row of checkout tills near the glass entrance doors, promotional banners overhead, and soft even lighting from panels in the ceiling.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/bloom-and-co/default-day-3.webp",
-          "night": "generated/backgrounds/bloom-and-co/default-night-2.webp"
-        }
+        "name": "기본값"
       }
-    ],
-    "open": {
-      "fromHour": 8,
-      "toHour": 22
-    },
-    "indoors": true,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-bloom-and-co-cutout.webp"
+    ]
   },
   {
     "id": "dawnbloom-house",
     "name": "새벽개화의 집",
-    "icon": "house",
     "description": "부지 북동쪽 구석에 있는 담장 안의 왕실의 흰 대리석 저택으로, 왕실에서 보호하고 지키고 있습니다. 학장님께서 이곳에서 손님을 맞이하시고, 관례적으로 왕위 계승자가 학기 중 이곳에 머무릅니다. 올해는 어린 여왕 세라핀 V가 직원들과 함께 이곳에 머물고 있습니다. 초대장과 경비원의 허락 없이는 아무도 들어올 수 없습니다. 내부는 격식 있고 조용하며 감시받고 있습니다. 하인들이 나타났다 사라지고, 이곳에서 나오는 모든 말은 궁정에 전달되는 것으로 여겨집니다.",
-    "appearance": "The entrance hall of an elegant white marble mansion. A sweeping double staircase with gilded balustrades rises beneath a large crystal chandelier, over a floor of polished white and gold marble inlaid with a blossom emblem. Tall arched windows look onto a walled garden of clipped hedges and white roses. Portraits in gilded frames, marble columns, large vases of fresh flowers, and pale silk curtains. A discreet glowing security panel is set beside the tall carved doors, and thin lines of golden warding runes run along the door frames.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/dawnbloom-house/default-day.webp",
-          "night": "generated/backgrounds/dawnbloom-house/default-night.webp"
-        },
-        "indoors": true
+        "name": "기본값"
       }
-    ],
-    "indoors": true,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-dawnbloom-house-cutout.webp"
+    ]
   },
   {
     "id": "spell-and-sip",
     "name": "마법 & 한 모금",
-    "icon": "coffee",
     "description": "모두가 공부하는 랜턴 로에 있는 카페, 반은 카페고 반은 마법 공부 라운지 같은 곳: 어울리지 않는 안락의자, 작은 마법을 연습할 수 있는 보호막이 쳐진 부스, 옆집 슈가블룸 베이커리의 페이스트리, 그리고 늘 부족한 콘센트. 창문에 걸린 간판에는 '커피, 차, 마법, 와이파이'라고 쓰여 있다. 밤 9시 이후에는 헥싱 금지. 사람들은 한 잔의 음료를 마시며 몇 시간씩 머무른다. 이곳은 누군가와 첫 커피를 마시거나, 공부 데이트를 하거나, 안락의자에서 긴 대화를 나누는 전형적인 장소다.",
-    "appearance": "The interior of a cosy coffee shop that is also a magical study lounge. Mismatched armchairs and small wooden tables crowded with laptops, notebooks and coffee cups, exposed brick walls and shelves of books and potted plants. A wooden counter with an espresso machine, a glass case of pastries and a chalkboard menu. Along one wall, a row of small glass-walled booths, each ringed with softly glowing blue warding runes, a small light spell hovering inside one. hanging filament bulbs, fairy lights in the front window, and a neon sign shaped like a steaming cup with a star.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/spell-and-sip/default-day-5.webp",
-          "night": "generated/backgrounds/spell-and-sip/default-night-3.webp"
-        }
+        "name": "기본값"
       }
-    ],
-    "open": {
-      "fromHour": 7,
-      "toHour": 22
-    },
-    "indoors": true,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-spell-and-sip-cutout.webp"
+    ]
   },
   {
     "id": "pixel-and-rune",
-    "icon": "gamepad",
-    "iconImage": "sprites/icons/places-pixel-and-rune-cutout.webp",
     "name": "픽셀과 룬",
     "description": "랜턴 로에 있는 낡은 인쇄소에 자리 잡은 아케이드, Pixel and Rune: 캐비닛들이 줄지어 있고, 리듬 게임에 라인이 있고, 에어 하키랑 모두가 마법에 걸렸다고 인정하는 클로 진공기가 있다. 위층에는 마나 바가 있는데, 여기는 게임 라운지이자 바이기도 하다: PC, 콘솔, VR 부스, 토너먼트 밤, 그리고 빛나는 칵테일들이 있다. 옆에 있는 게임 가게 Critical Hit은 이 두 곳 덕분에 잘나간다. 시끄럽고, 경쟁적이고, 저렴하며, 말하는 것보다 노는 걸 더 좋아하는 사람과 데이트하기에 좋다. 우아하게 지는 건 선택 사항이다.",
-    "appearance": "The interior of a video arcade in a converted old industrial building with brick walls and iron columns. Rows of arcade cabinets with glowing screens, a large dance rhythm game with a lit floor pad, air hockey tables, racing seats and a claw machine labeled \"UFO Catch\" full of plush toys with a faint purple shimmer around it. The neon sign on the wall says \"Pixel and Rune\", a carpet with a bright geometric pattern, and glowing runes worked into the neon. An iron staircase leads up to a mezzanine bar with gaming computers, VR booths and shelves of bottles lit from below, glasses of luminous cocktails on the counter.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/pixel-and-rune/default-day-2.webp",
-          "night": "generated/backgrounds/pixel-and-rune/default-night-2.webp"
-        }
+        "name": "기본값"
       }
-    ],
-    "open": {
-      "fromHour": 12,
-      "toHour": 1
-    },
-    "indoors": true,
-    "private": false,
-    "eventOnly": false,
-    "drills": []
+    ]
   },
   {
     "id": "boba-blossom",
-    "icon": "boba",
-    "iconImage": "sprites/icons/places-boba-blossom-cutout.webp",
     "name": "보바 블라썸",
     "description": "랜턴 로에 있는 분홍색과 연한 녹색의 버블티 가게, 바바 블라썸. 블룸웰 여성 건강 클리닉 바로 옆이라, 절반은 검사 결과를 기다리고 있고 나머지 절반은 그냥 타로 밀크티를 마시고 싶은데, 아무도 뭘 원하는지 묻지 않는다. 창가 좌석이 있고, 멤버십 카드가 있으며, 마실수록 색이 변하는 시즌 한정 메뉴가 있다. 달콤하고, 밝고, 소녀 같아서 친구들이 커플로 와서 수다 떨다 가는 곳.",
-    "appearance": "The interior of a small bubble tea shop decorated in pastel pink and pale green. A white counter with a row of metal tea containers, jars of colored tapioca pearls and a sealing machine, under a pink neon sign shaped like a blossom. A wall menu labeled BOBA with pictures of drinks, shelves of plush toys and potted succulents, and a window bench with high stools looking onto the street. Round white tables, pastel chairs, a flower wall for photographs, and tall plastic cups of tea that glow softly in shifting colors.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/boba-blossom/default-day.webp",
-          "night": "generated/backgrounds/boba-blossom/default-night-2.webp"
-        }
+        "name": "기본값"
       }
-    ],
-    "open": {
-      "fromHour": 11,
-      "toHour": 22
-    },
-    "indoors": true,
-    "private": false,
-    "eventOnly": false,
-    "drills": []
+    ]
   },
   {
     "id": "cauldron",
     "name": "가마솥",
-    "icon": "pot",
     "description": "학생들이 돈을 모아가는 식당으로, 주방장들이 오픈 키친에서 제어된 마법으로 요리하는 곳이에요. 메뉴에는 아직 불이 붙어 있는 육수의 엠버 라멘, 영하의 프로스트베리 티, 그리고 접시를 만지지 말라는 경고가 붙은 썬더케이크가 있어요. 학생들 기준으로는 비싼 편이라 예약이 필요하고요. 이곳에 누군가를 데려온다는 건 뭔가 의미가 있다는 뜻이죠. 옆에 있는 Mama's Table은 양이 푸짐한 평범한 음식을 팔고 남는 손님들을 받아요.",
-    "appearance": "The interior of an upmarket restaurant with dark wood, copper and deep red walls. An open kitchen runs along the back behind a copper-topped counter, with large black cauldrons over rings of blue and orange magical flame, hanging copper pans and shelves of spice jars. Tables set with white cloths, dark plates and candles; on one, a bowl of ramen with small flames dancing on the broth, and a glass of pale blue tea covered in frost. Glowing runes circle the rims of the cauldrons. Low warm lighting from copper pendant lamps, and wisps of colored steam drifting toward a vent hood.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/cauldron/default-day.webp",
-          "night": "generated/backgrounds/cauldron/default-night.webp"
-        }
+        "name": "기본값"
       }
-    ],
-    "open": {
-      "fromHour": 12,
-      "toHour": 23
-    },
-    "indoors": true,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-cauldron-cutout.webp"
+    ]
   },
   {
     "id": "ironroot",
-    "icon": "dumbbell",
-    "iconImage": "sprites/icons/places-ironroot-cutout.webp",
     "name": "아이언루트 피트니스",
     "description": "아이언루트 피트니스. 랙, 트레드밀, 그리고 시끄러운 음악이 가득한 체육관. 이곳은 옆에 있는 마법 훈련 센터인 에테르와 벽을 공유하고 학생 회원권을 함께 사용한다. 에테르는 주문실, 원소 아레나, 장애물 코스, 그리고 격리실로 이루어져 있다. 남자들과 비마법사 운동선수들은 한쪽에서 근력을 키우고, 마법사들은 다른 쪽에서 훈련을 한다. 그리고 두 공간 사이에는 창문이 있는데, 양쪽 모두 서로 쳐다보지 않는 척한다. 사람들은 서로를 발견하고, 진척도를 비교하며, 약간씩 과시한다. 근력과 지구력을 기르기에 좋은 장소다.",
-    "appearance": "The interior of a modern gym with black rubber flooring, exposed ducts and bright overhead lights. Rows of squat racks, barbells, weight plates, benches, dumbbell racks and a line of treadmills facing mirrored walls. A large window in one wall looks through into a second hall: a magical training arena with a floor of scorched stone, targets, and a domed barrier of shimmering blue energy. Motivational banners that read \"Ironfoot fitness\", wall-mounted screens, water fountains and a front desk with towels.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/ironroot/default-day-2.webp",
-          "night": "generated/backgrounds/ironroot/default-night-3.webp"
-        }
+        "name": "기본값"
       }
     ],
-    "indoors": true,
-    "private": false,
-    "eventOnly": false,
     "drills": [
       {
         "id": "a-workout-on-the-racks",
-        "stat": "strength",
         "title": "랙에서의 운동",
         "description": "바벨을 싣고, 손에 초크를 뿌린 뒤 첫 세트부터 시작한다."
       }
@@ -604,539 +305,260 @@
   {
     "id": "lumen",
     "name": "루멘",
-    "icon": "ticket",
     "description": "루멘은 개조된 음악당에 있는 3면 스크린 영화관이에요. 빨간 벨벳 좌석, 발코니, 금요일에는 환상 효과가 더해진 상영이 있고, 토요일 밤에는 학생 할인 티켓이 있어요. 영화가 상영될 때는 어둡고, 밀폐되어 있고, 조용해서 전형적인 데이트 장소죠. 속삭임, 나눠 먹는 간식, 팔걸이에 기대는 팔뚝 같은 분위기요. 발코니 맨 뒷줄은 소문이 자자해요.",
-    "appearance": "The auditorium of an old music hall converted into a cinema. Rows of red velvet seats slope down toward a large screen framed by an ornate gilded proscenium arch and heavy red curtains. A curved balcony with a gilded front runs around the back, under a ceiling of painted plaster and a glass chandelier. Small floating lights mark the aisles, and a faint shimmer of illusion magic spills out from the edges of the glowing screen. Brass railings, patterned carpet, wall sconces with warm amber lamps.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/lumen/default-day.webp",
-          "night": "generated/backgrounds/lumen/default-night.webp"
-        }
+        "name": "기본값"
       }
-    ],
-    "open": {
-      "fromHour": 13,
-      "toHour": 1
-    },
-    "indoors": true,
-    "private": false,
-    "drills": [],
-    "iconImage": "sprites/icons/places-lumen-cutout.webp"
+    ]
   },
   {
     "id": "undergrowth",
-    "icon": "music",
-    "iconImage": "sprites/icons/places-undergrowth-cutout.webp",
     "name": "덤불 속",
     "description": "언더그로스(The Undergrowth). 대학생들이 춤추는 기차 아치 밑의 지하 클럽이야. 낮은 천장에는 베이스에 맞춰 맥동하는 매력적인 덩굴들이 걸려 있고, 스프링이 깔린 바닥과, 개화(the Bloom)가 너무 시끄러워진 사람들을 위한 조용한 방이 있어. 문을 여는 시간이 늦고, 덥고, 붐비고, 어두워. 대화는 귀에 대고 속삭이거나 아예 안 하거나 둘 중 하나지; 가까이 붙어 춤추는 게 당연하고, 억제제는 밤이 끝날 무렵이면 효과가 떨어져.",
-    "appearance": "The interior of a basement nightclub under brick railway arches. Low vaulted brick ceilings are hung with thick living vines and leaves that glow in pulsing green, violet and blue. A wooden dance floor lit by moving colored beams and haze, a DJ booth with decks and screens, and tall speaker stacks. A bar along one arch with glowing bottles and luminous drinks. Booths with dark velvet seats, neon signs in the shape of leaves and flowers, and an archway at the back leading to a dimmer, quieter room with soft amber light and cushions.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/undergrowth/default-day-2.webp",
-          "night": "generated/backgrounds/undergrowth/default-night.webp"
-        }
+        "name": "기본값"
       }
-    ],
-    "open": {
-      "fromHour": 20,
-      "toHour": 4
-    },
-    "indoors": true,
-    "private": false,
-    "eventOnly": false,
-    "drills": []
+    ]
   },
   {
     "id": "riverside-park",
     "name": "리버사이드 공원",
-    "icon": "tree",
     "description": "강 북쪽 둑을 따라 길게 이어진 공원: 과수원 나무들, 달리기 코스, 물과 그 너머 도시의 탑을 바라보는 벤치들, 그리고 10분마다 오래된 돌다리를 건너는 트램. 사람들은 아침에 여기서 달리기를 하고, 주말에는 피크닉을 즐기며, 남들에게 들키지 않고 이야기하고 싶을 때 저녁에 산책을 한다. 가장자리를 따라 늘어선 크고 오래된 집들은 교수들과 오래된 가문들의 소유다. 누군가와 함께 산책하기에 늘 가는 장소다.",
-    "appearance": "A long riverside park on a calm wide river. A paved path runs along the bank beside rows of blossoming orchard trees, with wooden benches facing the water and old iron lamp posts topped with glowing crystals. Across the river, a city skyline of old stone towers and spires mixed with modern glass buildings, some with softly glowing runes. An old stone bridge of several arches crosses the river, with a sleek tram passing over it. Grass, wildflowers, a few rowing boats moored at a small jetty.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/riverside-park/default-day.webp",
-          "night": "generated/backgrounds/riverside-park/default-night.webp"
-        }
+        "name": "기본값"
       },
       {
         "id": "first-frost",
         "name": "첫 서리 축제",
-        "images": {
-          "day": "generated/backgrounds/riverside-park/first-frost-day.webp",
-          "night": "generated/backgrounds/riverside-park/first-frost-night.webp"
-        },
         "description": "리버사이드 공원이 첫 서리 축제를 맞아 꾸며졌어요. 앙상한 과수나무에는 서리빛 아이스 조명이 걸려 있고, 길을 따라 빛나는 아이스 등불과 가로등에는 화환이 걸려 있으며, 강가 얕은 물은 작은 스케이트장으로 얼었네요. 벤치와 잔디에도 서리가 덮여 있어요."
       }
     ],
-    "indoors": false,
-    "private": false,
     "drills": [
       {
         "id": "a-run-along-the-river",
-        "stat": "endurance",
         "title": "강변 산책로",
         "description": "당신은 이 속도를 유지할 작정으로 강변 길을 따라 나아갔습니다."
       }
-    ],
-    "iconImage": "sprites/icons/places-riverside-park-cutout.webp"
+    ]
   },
   {
     "id": "sire-house",
-    "icon": "house",
     "name": "헤이븐 하우스",
     "description": "씨드블라썸의 퀸스 로에 있는 한 가족 주택, 헤이븐 하우스. 생식자 관계 사무소에서 임대하여 등록된 생식자에게 빌려주고 있습니다: 대문과 모든 창틀에는 보호막이 걸려 있고, 정문은 기록을 남기며, 집 사람이나 동행한 사람 외에는 아무도 들어올 수 없습니다. 소박하고 따뜻하며 반쯤 가구가 갖춰진 집으로, 무언가를 더하기 위해 만들어진 집입니다. 사무소에서 고용한 보모가 살고 있습니다. 사적인 집입니다.",
-    "appearance": "A warm open-plan kitchen and living room in a modest modern family house: a long scrubbed wooden table with mismatched chairs, a cast-iron stove, open shelves of crockery, a worn sofa under a window, a front door with a small glowing brass ward-plate beside it, pale plaster walls, wooden floor.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/sire-house/default-day.webp",
-          "night": "generated/backgrounds/sire-house/default-night.webp"
-        },
-        "appearance": "A warm open-plan kitchen and living room in a modest modern family house: a long scrubbed wooden table with mismatched chairs, a cast-iron stove, open shelves of crockery, a worn sofa under a window, a front door with a small glowing brass ward-plate beside it, pale plaster walls, wooden floor."
+        "name": "기본값"
       },
       {
         "id": "family",
-        "name": "가족실",
-        "images": {
-          "day": "generated/backgrounds/sire-house/family-day.webp",
-          "night": "generated/backgrounds/sire-house/family-night.webp"
-        },
-        "appearance": "A comfortable family sitting room: two deep sofas facing each other over a thick rug, a low table, shelves of board games and picture books, a basket of soft toys, a fireplace with a guard, lamps with warm shades, tall windows with heavy curtains."
+        "name": "가족실"
       },
       {
         "id": "study",
-        "name": "서재",
-        "images": {
-          "day": "generated/backgrounds/sire-house/study-day.webp",
-          "night": "generated/backgrounds/sire-house/study-night.webp"
-        },
-        "appearance": "A small tidy study: a wooden desk under a window with a green-shaded lamp and a laptop, a comfortable chair, a wall of half-filled bookshelves, a corkboard with pinned notes, a rug, a closed panelled door."
+        "name": "서재"
       },
       {
         "id": "nanny",
-        "name": "보모의 방",
-        "images": {
-          "day": "generated/backgrounds/sire-house/nanny-day.webp",
-          "night": "generated/backgrounds/sire-house/nanny-night.webp"
-        },
-        "appearance": "A neat small bedroom on the ground floor: a narrow bed made up crisply with white linen, a dressing table with an oval mirror hung with small colored ribbons and a row of perfume bottles, a black dress with a white collar on a hanger behind the door, a softly glowing crystal on the windowsill, a vase of fresh flowers, a small framed print of a harbor."
+        "name": "보모의 방"
       },
       {
         "id": "nursery",
-        "name": "아기방",
-        "images": {
-          "day": "generated/backgrounds/sire-house/nursery-day.webp",
-          "night": "generated/backgrounds/sire-house/nursery-night.webp"
-        },
-        "appearance": "A bright nursery: three white wooden cots along one wall, a changing table, a rocking chair with a folded blanket, a mobile of paper birds, shelves of folded cloths and small clothes, pale yellow walls, a window with faintly glowing runes on its frame."
+        "name": "아기방"
       },
       {
         "id": "garden",
-        "name": "정원",
-        "images": {
-          "day": "generated/backgrounds/sire-house/garden-day.webp",
-          "night": "generated/backgrounds/sire-house/garden-night.webp"
-        },
-        "indoors": false,
-        "appearance": "A small walled garden behind a town house: a neat lawn, an old quince tree heavy with yellow fruit, flower and herb beds along a brick wall, a wooden bench, a washing line, a gravel path to a back door."
+        "name": "정원"
       },
       {
         "id": "master",
-        "name": "안방",
-        "images": {
-          "day": "generated/backgrounds/sire-house/master-day.webp",
-          "night": "generated/backgrounds/sire-house/master-night.webp"
-        },
-        "appearance": "A large bedroom on the first floor of a modest family house: a wide bed with a plain wooden headboard and cream linen, a wardrobe, a chest of drawers, a wicker bassinet in the corner, a window overlooking a garden, a rug on a wooden floor, a lamp on each bedside table."
+        "name": "안방"
       },
       {
         "id": "bathroom",
-        "name": "욕실",
-        "images": {
-          "day": "generated/backgrounds/sire-house/the-bathroom-day.webp",
-          "night": "generated/backgrounds/sire-house/bathroom-night.webp"
-        },
-        "appearance": "A plain clean bathroom: a deep white enamel bathtub, a basin under a mirror, white tiles to shoulder height, a wooden stool with folded towels, a frosted window."
+        "name": "욕실"
       },
       {
         "id": "suite-west",
-        "name": "서쪽 침실",
-        "images": {
-          "day": "generated/backgrounds/sire-house/suite-west-day.webp",
-          "night": "generated/backgrounds/sire-house/suite-west-night.webp"
-        },
-        "appearance": "A pleasant bedroom at the back of a town house: a double bed with a quilt, a window seat with cushions, a dressing table with a mirror, an empty bookshelf waiting to be filled, soft afternoon light."
+        "name": "서쪽 침실"
       },
       {
         "id": "suite-east",
-        "name": "동쪽 침실",
-        "images": {
-          "day": "generated/backgrounds/sire-house/suite-east-day.webp",
-          "night": "generated/backgrounds/sire-house/suite-east-night.webp"
-        },
-        "appearance": "A bright bedroom that gets the morning sun: a double bed with pale blue linen, a wardrobe, a small writing desk, a rag rug, sunlight through thin curtains."
+        "name": "동쪽 침실"
       },
       {
         "id": "suite-attic",
-        "name": "다락방",
-        "images": {
-          "day": "generated/backgrounds/sire-house/suite-attic-day.webp",
-          "night": "generated/backgrounds/sire-house/suite-attic-night.webp"
-        },
-        "appearance": "A long attic bedroom under a sloping roof: exposed beams, a low double bed under a round window, a reading chair, a trunk, a string of small warm lights along a beam, a skylight showing sky."
+        "name": "다락방"
       }
-    ],
-    "indoors": true,
-    "private": true,
-    "drills": [],
-    "iconImage": "sprites/icons/places-sire-house-cutout.webp"
+    ]
   },
   {
     "id": "saltmere",
     "name": "솔트미어 온천",
-    "icon": "leaf",
     "description": "숲이 우거진 언덕으로 몇 시간 거리에 있는 온천 마을: 오래된 목재와 돌로 된 목욕탕 여관, 김이 모락모락 나는 수영장, 폭포, 호수, 그리고 왕국 최고의 가을 단풍을 자랑합니다.",
-    "appearance": "A hot-spring spa town in wooded hills: old timber-and-stone bathhouse inns, steaming stone pools, red and gold autumn maples, a lake below the town.",
     "backgrounds": [
       {
         "id": "outdoor-bath",
-        "name": "야외 목욕탕",
-        "images": {
-          "day": "generated/backgrounds/saltmere/outdoor-bath.webp",
-          "night": "generated/backgrounds/saltmere/outdoor-bath.webp"
-        },
-        "clip": "sprites/saltmere/outdoor-bath.mp4"
+        "name": "야외 목욕탕"
       },
       {
         "id": "cascade",
-        "name": "폭포",
-        "images": {
-          "day": "generated/backgrounds/saltmere/cascade.webp",
-          "night": "generated/backgrounds/saltmere/cascade.webp"
-        },
-        "clip": "sprites/saltmere/cascade.mp4"
+        "name": "폭포"
       },
       {
         "id": "night-market",
-        "name": "밤시장",
-        "images": {
-          "day": "generated/backgrounds/saltmere/night-market.webp",
-          "night": "generated/backgrounds/saltmere/night-market.webp"
-        },
-        "clip": "sprites/saltmere/night-market.mp4"
+        "name": "밤시장"
       },
       {
         "id": "private-bath",
-        "name": "개인 목욕탕",
-        "images": {
-          "day": "generated/backgrounds/saltmere/private-bath.webp",
-          "night": "generated/backgrounds/saltmere/private-bath.webp"
-        },
-        "clip": "sprites/saltmere/private-bath.mp4"
+        "name": "개인 목욕탕"
       },
       {
         "id": "lake",
-        "name": "호수",
-        "images": {
-          "day": "generated/backgrounds/saltmere/lake.webp",
-          "night": "generated/backgrounds/saltmere/lake.webp"
-        },
-        "clip": "sprites/saltmere/lake.mp4"
+        "name": "호수"
       },
       {
         "id": "balcony",
-        "name": "발코니",
-        "images": {
-          "day": "generated/backgrounds/saltmere/balcony.webp",
-          "night": "generated/backgrounds/saltmere/balcony.webp"
-        },
-        "clip": "sprites/saltmere/balcony.mp4"
+        "name": "발코니"
       }
-    ],
-    "indoors": false,
-    "private": false,
-    "eventOnly": true,
-    "drills": []
+    ]
   },
   {
     "id": "ballroom",
     "name": "대연회장",
-    "icon": "music",
     "description": "대학교 옛 집회실의 그랜드 볼룸. 매년 가면무도회 때 열립니다: 광택 나는 나무 바닥이 깔린 거대한 홀, 마법 같은 빛을 내뿜는 크리스털 샹들리에, 빨간색과 금색 실크 장식, 갤러리에 있는 현악 사중주, 그리고 정원 위 달빛 아래 돌 테라스로 통하는 높은 유리문.",
-    "appearance": "A vast university ballroom at night: a polished parquet dance floor, tall arched windows, golden pilasters, three great crystal chandeliers, swags of deep red and gold silk, a gallery for musicians, and tall glass doors open onto a moonlit terrace.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/ballroom/ballroom.webp",
-          "night": "generated/backgrounds/ballroom/ballroom.webp"
-        }
+        "name": "기본값"
       },
       {
         "id": "terrace",
         "name": "테라스",
-        "images": {
-          "day": "generated/backgrounds/ballroom/terrace.webp",
-          "night": "generated/backgrounds/ballroom/terrace.webp"
-        },
-        "indoors": false,
         "description": "무도회장 밖에 있는 달빛 아래 돌 테라스: 어두운 가을 정원을 가로지르는 긴 조각 난 난간, 잘 다듬은 울타리 안쪽의 돌 벤치, 등불, 그리고 유리문 너머로 희미하게 들려오는 음악. 여기에는 아무도 없습니다."
       }
-    ],
-    "indoors": true,
-    "eventOnly": true,
-    "private": false,
-    "drills": []
+    ]
   },
   {
     "id": "aether",
     "name": "에테르",
-    "icon": "lantern",
     "description": "랜턴 로우에서 떨어진 작은 개인 훈련장으로, 마법을 가진 사람이라면 누구나 비용만 내면 대학의 눈을 피해 연습할 수 있는 곳이에요. 매트 위에는 분필 원이 그려져 있고, 문 밖에는 기다리는 사람들을 위한 벤치가 놓여 있죠.",
-    "appearance": "A small bare practice hall: pale wooden floor with a worn chalk circle, padded mats, high windows letting in morning light, a rack of practice wands on one wall, a single bench, a faint haze of chalk dust in the sunbeams.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/aether/default.webp",
-          "night": "generated/backgrounds/aether/default.webp"
-        }
+        "name": "기본값"
       }
-    ],
-    "indoors": true,
-    "eventOnly": true,
-    "private": false,
-    "drills": []
+    ]
   },
   {
     "id": "ridge-road",
     "name": "릿지 로드",
-    "icon": "tree",
     "description": "마을을 벗어나 능선을 따라 올라가는 길, 정상에는 자갈 주차장이 있고 그 아래로 씨드블라썸 전체가 불빛으로 펼쳐져 있다.",
-    "appearance": "A gravel lay-by on a dark ridge road at night, a low stone wall, pines on the slope, and the lights of a town spread out far below in the valley under a sky full of stars; a motorbike parked by the wall.",
     "backgrounds": [
       {
         "id": "default",
-        "name": "기본값",
-        "images": {
-          "day": "generated/backgrounds/ridge-road/default.webp",
-          "night": "generated/backgrounds/ridge-road/default.webp"
-        }
+        "name": "기본값"
       }
-    ],
-    "indoors": false,
-    "eventOnly": true,
-    "private": false,
-    "drills": []
+    ]
   },
   {
     "id": "brightshore",
     "name": "브라이트쇼어",
-    "icon": "droplet",
     "description": "하얀 해변, 절벽 위의 오두막, 활기 넘치는 나무 부두로 유명한 햇살 가득한 해안 휴양 마을.",
-    "appearance": "A bright coastal resort town with whitewashed cottages on rocky cliffs overlooking a white-sand beach, clear turquoise ocean water, and a wooden pier with a Ferris wheel under a clear sky.",
     "backgrounds": [
       {
         "id": "beach",
-        "name": "해변",
-        "images": {
-          "day": "generated/backgrounds/brightshore/beach.webp",
-          "night": "generated/backgrounds/brightshore/beach.webp"
-        },
-        "clip": "sprites/brightshore/beach.mp4"
+        "name": "해변"
       },
       {
         "id": "boardwalk",
-        "name": "산책로",
-        "images": {
-          "day": "generated/backgrounds/brightshore/boardwalk.webp",
-          "night": "generated/backgrounds/brightshore/boardwalk.webp"
-        },
-        "clip": "sprites/brightshore/boardwalk.mp4"
+        "name": "산책로"
       },
       {
         "id": "cove",
-        "name": "작은 만",
-        "images": {
-          "day": "generated/backgrounds/brightshore/cove.webp",
-          "night": "generated/backgrounds/brightshore/cove.webp"
-        },
-        "clip": "sprites/brightshore/cove.mp4"
+        "name": "작은 만"
       }
-    ],
-    "indoors": false,
-    "private": false,
-    "eventOnly": true,
-    "drills": []
+    ]
   },
   {
     "id": "fernhollow",
-    "name": "Fernhollow",
-    "icon": "tree",
     "description": "맑은 산호수 가장자리에 자리한 오래된 침엽수림 속 조용한 캠핑장.",
-    "appearance": "A peaceful campground in an old pine forest beside a glassy lake with a wooden dock, tall evergreens, dirt trails, and a canvas tent beside a stone fire ring.",
     "backgrounds": [
       {
         "id": "trail",
-        "name": "흔적",
-        "images": {
-          "day": "generated/backgrounds/fernhollow/trail.webp",
-          "night": "generated/backgrounds/fernhollow/trail.webp"
-        }
+        "name": "흔적"
       },
       {
         "id": "campfire",
-        "name": "캠핑장",
-        "images": {
-          "day": "generated/backgrounds/fernhollow/campfire.webp",
-          "night": "generated/backgrounds/fernhollow/campfire.webp"
-        },
-        "clip": "sprites/fernhollow/campfire.mp4"
+        "name": "캠핑장"
       },
       {
         "id": "lake",
-        "name": "호수",
-        "images": {
-          "day": "generated/backgrounds/fernhollow/lake.webp",
-          "night": "generated/backgrounds/fernhollow/lake.webp"
-        }
+        "name": "호수"
       }
-    ],
-    "indoors": false,
-    "private": false,
-    "eventOnly": true,
-    "drills": []
+    ]
   },
   {
     "id": "jadewater",
     "name": "재드워터 베이",
-    "icon": "droplet",
     "description": "재드워터 베이는 구름을 향해 솟아오른 수천 개의 정글로 덮인 석회암 섬들이 있는 잔잔한 에메랄드빛 물의 보호된 만입니다.",
-    "appearance": "A vast bay of calm emerald water among thousands of towering jungle-covered limestone karst islands, with a luxury wooden cruise junk with red sails gliding between them.",
     "backgrounds": [
       {
         "id": "deck",
-        "name": "덱",
-        "images": {
-          "day": "generated/backgrounds/jadewater/deck.webp",
-          "night": "generated/backgrounds/jadewater/deck.webp"
-        },
-        "clip": "sprites/jadewater/deck.mp4"
+        "name": "덱"
       },
       {
         "id": "cabin",
-        "name": "오두막",
-        "images": {
-          "day": "generated/backgrounds/jadewater/cabin.webp",
-          "night": "generated/backgrounds/jadewater/cabin.webp"
-        },
-        "clip": "sprites/jadewater/cabin.mp4"
+        "name": "오두막"
       },
       {
         "id": "cave",
-        "name": "바닷속 동굴",
-        "images": {
-          "day": "generated/backgrounds/jadewater/cave.webp",
-          "night": "generated/backgrounds/jadewater/cave.webp"
-        }
+        "name": "바닷속 동굴"
       }
-    ],
-    "indoors": false,
-    "private": false,
-    "eventOnly": true,
-    "drills": []
+    ]
   },
   {
     "id": "coralmere",
     "name": "코럴미어 환초",
-    "icon": "droplet",
     "description": "코랄미어 아톨은 외해에 자리한 얕고 수정처럼 맑은 라군을 둘러싼 야자수 숲의 외딴 작은 섬들입니다.",
-    "appearance": "A ring of tiny palm islets around a crystal-clear turquoise lagoon in the open ocean, with thatched overwater bungalows on stilts and white sandbars.",
     "backgrounds": [
       {
         "id": "reef",
-        "name": "산호초",
-        "images": {
-          "day": "generated/backgrounds/coralmere/reef.webp",
-          "night": "generated/backgrounds/coralmere/reef.webp"
-        },
-        "clip": "sprites/coralmere/reef.mp4"
+        "name": "산호초"
       },
       {
         "id": "bungalow",
-        "name": "방갈로",
-        "images": {
-          "day": "generated/backgrounds/coralmere/bungalow.webp",
-          "night": "generated/backgrounds/coralmere/bungalow.webp"
-        },
-        "clip": "sprites/coralmere/bungalow.mp4"
+        "name": "방갈로"
       },
       {
         "id": "sandbar",
-        "name": "모래톱",
-        "images": {
-          "day": "generated/backgrounds/coralmere/sandbar.webp",
-          "night": "generated/backgrounds/coralmere/sandbar.webp"
-        },
-        "clip": "sprites/coralmere/sandbar.mp4"
+        "name": "모래톱"
       }
-    ],
-    "indoors": false,
-    "private": false,
-    "eventOnly": true,
-    "drills": []
+    ]
   },
   {
     "id": "saffron-lake",
     "name": "사프란 호수",
-    "icon": "droplet",
     "description": "사프란 호수는 흰 대리석 궁전, 호숫가 가트, 그리고 화려하게 채색된 안뜰 저택으로 유명한 유서 깊은 사막 오아시스 도시입니다.",
-    "appearance": "An old desert lake city of white marble palaces with domed pavilions, carved stone ghats and painted havelis reflected in a calm lake.",
     "backgrounds": [
       {
         "id": "lake",
-        "name": "호수",
-        "images": {
-          "day": "generated/backgrounds/saffron-lake/lake.webp",
-          "night": "generated/backgrounds/saffron-lake/lake.webp"
-        },
-        "clip": "sprites/saffron-lake/lake.mp4"
+        "name": "호수"
       },
       {
         "id": "rooftop",
-        "name": "옥상",
-        "images": {
-          "day": "generated/backgrounds/saffron-lake/rooftop.webp",
-          "night": "generated/backgrounds/saffron-lake/rooftop.webp"
-        },
-        "clip": "sprites/saffron-lake/rooftop.mp4"
+        "name": "옥상"
       },
       {
         "id": "colors",
-        "name": "축제",
-        "images": {
-          "day": "generated/backgrounds/saffron-lake/colors.webp",
-          "night": "generated/backgrounds/saffron-lake/colors.webp"
-        },
-        "clip": "sprites/saffron-lake/colors.mp4"
+        "name": "축제"
       }
-    ],
-    "indoors": false,
-    "private": false,
-    "eventOnly": true,
-    "drills": []
+    ]
   }
 ]

@@ -180,9 +180,13 @@ export interface Summary {
 /** What she feels when there was no LLM to ask: a little fonder for the time, and nothing else. */
 export const PLAIN_FEELINGS: Feelings = { affection: 1, trust: 0, desire: 0, reason: '' }
 
-// Some models leave a comma after the last field or list entry. Skip quoted text,
-// including escaped quotes, so a literal ",}" inside a memory survives intact.
-function withoutTrailingCommas(source: string): string {
+// Line breaks and tabs a model writes as they are inside a string, which JSON does not allow, and how they are written.
+const UNESCAPED: Record<string, string> = { '\n': '\\n', '\r': '\\r', '\t': '\\t' }
+
+// Some models leave a comma after the last field or list entry, or break a memory of several sentences over lines
+// inside its quotes. Skip quoted text, including escaped quotes, so a literal ",}" inside a memory survives intact,
+// and write out the line breaks inside it as JSON has them.
+function repaired(source: string): string {
   let quoted = false
   let result = ''
   for (let i = 0; i < source.length; i++) {
@@ -190,6 +194,10 @@ function withoutTrailingCommas(source: string): string {
     if (quoted && ch === '\\') {
       result += source.slice(i, i + 2)
       i++
+      continue
+    }
+    if (quoted && ch in UNESCAPED) {
+      result += UNESCAPED[ch]
       continue
     }
     if (ch === '"') quoted = !quoted
@@ -214,7 +222,7 @@ export function parseSummary(content: ContentPack, reply: string): Summary {
     read = JSON.parse(source)
   } catch {
     try {
-      read = JSON.parse(withoutTrailingCommas(source))
+      read = JSON.parse(repaired(source))
     } catch {
       return fallback()
     }

@@ -2,698 +2,131 @@
   {
     "id": "study",
     "name": "도서관에서 공부하기",
-    "description": "독서실 자리 하나, 소켓 하나, 그리고 조용한 두 시간을 차지하세요.",
-    "durationHours": 2,
-    "locationId": "library",
-    "tags": [
-      "study"
-    ],
-    "requirements": [
-      {
-        "type": "energy",
-        "min": 10
-      }
-    ],
-    "effects": [
-      {
-        "type": "stat",
-        "stat": "intelligence",
-        "amount": 1
-      },
-      {
-        "type": "energy",
-        "amount": -10
-      }
-    ]
+    "description": "독서실 자리 하나, 소켓 하나, 그리고 조용한 두 시간을 차지하세요."
   },
   {
     "id": "train",
     "name": "운동장에서 훈련하기",
-    "description": "덤벨, 랩, 그리고 모래 위 누구와 스파링하기.",
-    "durationHours": 2,
-    "locationId": "tiltyard",
-    "tags": [
-      "sport"
-    ],
-    "requirements": [
-      {
-        "type": "energy",
-        "min": 25
-      }
-    ],
-    "effects": [
-      {
-        "type": "stat",
-        "stat": "endurance",
-        "amount": 1
-      },
-      {
-        "type": "energy",
-        "amount": -25
-      }
-    ]
+    "description": "덤벨, 랩, 그리고 모래 위 누구와 스파링하기."
   },
   {
     "id": "eat",
     "name": "커먼스에서 식사하기",
-    "description": "따뜻한 무언가가 담긴 쟁반과 벽난로 옆 자리.",
-    "durationHours": 1,
-    "locationId": "commons",
-    "tags": [
-      "rest"
-    ],
-    "requirements": [
-      {
-        "type": "money",
-        "min": 2
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -2
-      },
-      {
-        "type": "energy",
-        "amount": 15
-      }
-    ]
+    "description": "따뜻한 무언가가 담긴 쟁반과 벽난로 옆 자리."
   },
   {
     "id": "bathe",
     "name": "목욕하기",
-    "description": "따뜻한 수영장에서 한 시간.",
-    "durationHours": 1,
-    "locationId": "bathhouse",
-    "tags": [
-      "rest"
-    ],
-    "effects": [
-      {
-        "type": "energy",
-        "amount": 10
-      },
-      {
-        "type": "stat",
-        "stat": "charisma",
-        "amount": 1
-      }
-    ]
+    "description": "따뜻한 수영장에서 한 시간."
   },
   {
     "id": "sleep",
     "name": "자렴",
-    "description": "스위트룸에서 오늘 밤을 보내세요.",
-    "durationHours": 8,
-    "locationId": "dormitories",
-    "tags": [
-      "rest"
-    ],
-    "availability": {
-      "periods": [
-        "evening",
-        "night"
-      ]
-    },
-    "effects": [
-      {
-        "type": "energy",
-        "amount": 100
-      }
-    ]
+    "description": "스위트룸에서 오늘 밤을 보내세요."
   },
   {
     "id": "talk",
     "name": "대화",
-    "description": "조용히 이야기 나눌 시간을 가지세요.",
-    "durationHours": 1,
-    "tags": [
-      "social"
-    ],
-    "withLoveInterest": "required",
-    "effects": []
+    "description": "조용히 이야기 나눌 시간을 가지세요."
   },
   {
     "id": "study-together",
     "name": "같이 공부하기",
-    "description": "독서실과 책상 스탠드를 함께 사용해요.",
-    "durationHours": 2,
-    "locationId": "library",
-    "tags": [
-      "social",
-      "study"
-    ],
-    "withLoveInterest": "required",
-    "requirements": [
-      {
-        "type": "energy",
-        "min": 10
-      }
-    ],
-    "effects": [
-      {
-        "type": "stat",
-        "stat": "intelligence",
-        "amount": 1
-      },
-      {
-        "type": "energy",
-        "amount": -10
-      }
-    ]
+    "description": "독서실과 책상 스탠드를 함께 사용해요."
   },
   {
     "id": "meal-together",
     "name": "함께 식사하기",
-    "description": "쟁반 두 개, 벤치 하나, 그리고 이야기 나눌 시간.",
-    "durationHours": 1,
-    "locationId": "commons",
-    "tags": [
-      "social"
-    ],
-    "withLoveInterest": "required",
-    "requirements": [
-      {
-        "type": "money",
-        "min": 4
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -4
-      },
-      {
-        "type": "energy",
-        "amount": 15
-      }
-    ]
+    "description": "쟁반 두 개, 벤치 하나, 그리고 이야기 나눌 시간."
   },
   {
     "id": "spar-together",
     "name": "같이 연습하기",
-    "description": "모래사장에서 즐거운 시합.",
-    "durationHours": 1,
-    "locationId": "tiltyard",
-    "tags": [
-      "social",
-      "sport"
-    ],
-    "withLoveInterest": "required",
-    "requirements": [
-      {
-        "type": "energy",
-        "min": 15
-      }
-    ],
-    "effects": [
-      {
-        "type": "stat",
-        "stat": "endurance",
-        "amount": 1
-      },
-      {
-        "type": "energy",
-        "amount": -15
-      }
-    ]
+    "description": "모래사장에서 즐거운 시합."
   },
   {
     "id": "court-stroll",
     "name": "대강당 산책",
-    "description": "테라스 사이를 천천히 거닐며, 서두를 것 없이.",
-    "durationHours": 1,
-    "locationId": "great-court",
-    "tags": [
-      "social",
-      "date"
-    ],
-    "withLoveInterest": "required",
-    "requirements": [
-      {
-        "type": "stage",
-        "min": "acquaintance"
-      }
-    ],
-    "effects": []
+    "description": "테라스 사이를 천천히 거닐며, 서두를 것 없이."
   },
   {
     "id": "drinks",
     "name": "음료를 나눠 마시기",
-    "description": "허니드 비에서 라운드를 사주고 이야기해 봐.",
-    "durationHours": 2,
-    "locationId": "honeyed-bee-inn",
-    "tags": [
-      "social"
-    ],
-    "withLoveInterest": "required",
-    "requirements": [
-      {
-        "type": "money",
-        "min": 5
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -5
-      }
-    ]
+    "description": "허니드 비에서 라운드를 사주고 이야기해 봐."
   },
   {
     "id": "revise-cafe",
     "name": "Spell & Sip에서 공부하기",
-    "description": "플랫 화이트 한 잔, 안락의자 하나, 그리고 당신의 노트.",
-    "durationHours": 2,
-    "locationId": "spell-and-sip",
-    "tags": [
-      "study"
-    ],
-    "requirements": [
-      {
-        "type": "money",
-        "min": 3
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -3
-      },
-      {
-        "type": "stat",
-        "stat": "intelligence",
-        "amount": 1
-      },
-      {
-        "type": "energy",
-        "amount": -5
-      }
-    ]
+    "description": "플랫 화이트 한 잔, 안락의자 하나, 그리고 당신의 노트."
   },
   {
     "id": "tinker",
     "name": "주조소에서 만지작거리기",
-    "description": "벤치를 빌려서 대부분 작동하는 작은 것을 만들어 봐.",
-    "durationHours": 2,
-    "locationId": "foundry",
-    "tags": [
-      "study"
-    ],
-    "requirements": [
-      {
-        "type": "energy",
-        "min": 10
-      }
-    ],
-    "effects": [
-      {
-        "type": "stat",
-        "stat": "dexterity",
-        "amount": 1
-      },
-      {
-        "type": "energy",
-        "amount": -10
-      }
-    ]
+    "description": "벤치를 빌려서 대부분 작동하는 작은 것을 만들어 봐."
   },
   {
     "id": "arcade",
     "name": "게임기 돌리기",
-    "description": "토큰, 최고 점수, 그리고 인형 뽑기 기계 한 시간.",
-    "durationHours": 1,
-    "locationId": "pixel-and-rune",
-    "tags": [
-      "play"
-    ],
-    "requirements": [
-      {
-        "type": "money",
-        "min": 3
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -3
-      },
-      {
-        "type": "stat",
-        "stat": "dexterity",
-        "amount": 1
-      },
-      {
-        "type": "energy",
-        "amount": -5
-      }
-    ]
+    "description": "토큰, 최고 점수, 그리고 인형 뽑기 기계 한 시간."
   },
   {
     "id": "river-run",
     "name": "강변 길 따라 달리기",
-    "description": "돌다리까지 갔다가 돌아오기.",
-    "durationHours": 1,
-    "locationId": "riverside-park",
-    "tags": [
-      "sport"
-    ],
-    "requirements": [
-      {
-        "type": "energy",
-        "min": 20
-      }
-    ],
-    "effects": [
-      {
-        "type": "stat",
-        "stat": "endurance",
-        "amount": 1
-      },
-      {
-        "type": "energy",
-        "amount": -20
-      }
-    ]
+    "description": "돌다리까지 갔다가 돌아오기."
   },
   {
     "id": "coffee-together",
     "name": "커피 마시기",
-    "description": "커피 두 잔, 좋은 안락의자, 그리고 갈 곳 없는 기분.",
-    "durationHours": 1,
-    "locationId": "spell-and-sip",
-    "tags": [
-      "social",
-      "date"
-    ],
-    "requirements": [
-      {
-        "type": "money",
-        "min": 6
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -6
-      }
-    ],
-    "withLoveInterest": "required"
+    "description": "커피 두 잔, 좋은 안락의자, 그리고 갈 곳 없는 기분."
   },
   {
     "id": "arcade-together",
     "name": "아케이드에서 같이 놀자",
-    "description": "에어 하키, 리듬 게임, 그리고 누가 다음 토큰을 살지 건 내기.",
-    "durationHours": 2,
-    "locationId": "pixel-and-rune",
-    "tags": [
-      "social",
-      "date",
-      "play"
-    ],
-    "requirements": [
-      {
-        "type": "money",
-        "min": 6
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -6
-      },
-      {
-        "type": "stat",
-        "stat": "dexterity",
-        "amount": 1
-      }
-    ],
-    "withLoveInterest": "required"
+    "description": "에어 하키, 리듬 게임, 그리고 누가 다음 토큰을 살지 건 내기."
   },
   {
     "id": "film-together",
     "name": "영화 보기",
-    "description": "루멘 발코니 좌석 두 개.",
-    "durationHours": 3,
-    "locationId": "lumen",
-    "tags": [
-      "social",
-      "date"
-    ],
-    "requirements": [
-      {
-        "type": "stage",
-        "min": "acquaintance"
-      },
-      {
-        "type": "money",
-        "min": 8
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -8
-      }
-    ],
-    "withLoveInterest": "required"
+    "description": "루멘 발코니 좌석 두 개."
   },
   {
     "id": "river-walk",
     "name": "강변을 거닐다",
-    "description": "공원 한 바퀴 돌아, 과수원 나무 아래로.",
-    "durationHours": 1,
-    "locationId": "riverside-park",
-    "tags": [
-      "social",
-      "date"
-    ],
-    "effects": [],
-    "withLoveInterest": "required"
+    "description": "공원 한 바퀴 돌아, 과수원 나무 아래로."
   },
   {
     "id": "dance-together",
     "name": "춤추러 가기",
-    "description": "언더그로스에서 스프링 플로어에서 밤 보내기.",
-    "durationHours": 3,
-    "locationId": "undergrowth",
-    "tags": [
-      "social",
-      "date"
-    ],
-    "requirements": [
-      {
-        "type": "stage",
-        "min": "friend"
-      },
-      {
-        "type": "money",
-        "min": 6
-      },
-      {
-        "type": "energy",
-        "min": 20
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -6
-      },
-      {
-        "type": "energy",
-        "amount": -20
-      }
-    ],
-    "withLoveInterest": "required"
+    "description": "언더그로스에서 스프링 플로어에서 밤 보내기."
   },
   {
     "id": "lift",
     "name": "아이언루트에서 근력 운동하기",
-    "description": "유리 너머에서 마법사들이 연습하는 곳에서 한 시간 보내기.",
-    "durationHours": 1,
-    "locationId": "ironroot",
-    "tags": [
-      "sport"
-    ],
-    "requirements": [
-      {
-        "type": "money",
-        "min": 3
-      },
-      {
-        "type": "energy",
-        "min": 25
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -3
-      },
-      {
-        "type": "stat",
-        "stat": "strength",
-        "amount": 1
-      },
-      {
-        "type": "energy",
-        "amount": -25
-      }
-    ]
+    "description": "유리 너머에서 마법사들이 연습하는 곳에서 한 시간 보내기."
   },
   {
     "id": "bubble-tea",
     "name": "버블티 한 잔",
-    "description": "창가 자리에서 차갑고 달콤하며 쫄깃한 무언가.",
-    "durationHours": 1,
-    "locationId": "boba-blossom",
-    "tags": [
-      "rest"
-    ],
-    "requirements": [
-      {
-        "type": "money",
-        "min": 4
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -4
-      },
-      {
-        "type": "energy",
-        "amount": 10
-      }
-    ]
+    "description": "창가 자리에서 차갑고 달콤하며 쫄깃한 무언가."
   },
   {
     "id": "bubble-tea-together",
     "name": "같이 버블티 마시기",
-    "description": "버블티 두 잔, 창가 자리 하나, 그리고 토핑에 대한 말다툼.",
-    "durationHours": 1,
-    "locationId": "boba-blossom",
-    "tags": [
-      "social",
-      "date"
-    ],
-    "requirements": [
-      {
-        "type": "money",
-        "min": 8
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -8
-      }
-    ],
-    "withLoveInterest": "required"
+    "description": "버블티 두 잔, 창가 자리 하나, 그리고 토핑에 대한 말다툼."
   },
   {
     "id": "workout-together",
     "name": "같이 운동하기",
-    "description": "Ironroot에서 서로를 발견하거나, 옆집 Aether에서 그녀가 드릴 하는 걸 구경하기.",
-    "durationHours": 1,
-    "locationId": "ironroot",
-    "tags": [
-      "social",
-      "sport"
-    ],
-    "requirements": [
-      {
-        "type": "money",
-        "min": 3
-      },
-      {
-        "type": "energy",
-        "min": 15
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -3
-      },
-      {
-        "type": "stat",
-        "stat": "strength",
-        "amount": 1
-      },
-      {
-        "type": "energy",
-        "amount": -15
-      }
-    ],
-    "withLoveInterest": "required"
+    "description": "Ironroot에서 서로를 발견하거나, 옆집 Aether에서 그녀가 드릴 하는 걸 구경하기."
   },
   {
     "id": "dinner-together",
     "name": "Cauldron에서 저녁 식사",
-    "description": "오픈 키친 옆 테이블에서, 함께 먹을 쓰나케이크.",
-    "durationHours": 2,
-    "locationId": "cauldron",
-    "tags": [
-      "social",
-      "date"
-    ],
-    "availability": {
-      "periods": [
-        "evening"
-      ]
-    },
-    "requirements": [
-      {
-        "type": "stage",
-        "min": "friend"
-      },
-      {
-        "type": "money",
-        "min": 14
-      }
-    ],
-    "effects": [
-      {
-        "type": "money",
-        "amount": -14
-      },
-      {
-        "type": "energy",
-        "amount": 15
-      }
-    ],
-    "withLoveInterest": "required"
+    "description": "오픈 키친 옆 테이블에서, 함께 먹을 쓰나케이크."
   },
   {
     "id": "night-together",
     "name": "밤을 함께 보내기",
-    "description": "그들을 당신의 스위트로 초대하기.",
-    "durationHours": 8,
-    "locationId": "dormitories",
-    "tags": [
-      "date"
-    ],
-    "withLoveInterest": "required",
-    "nsfw": true,
-    "availability": {
-      "periods": [
-        "evening",
-        "night"
-      ]
-    },
-    "requirements": [
-      {
-        "type": "stage",
-        "min": "dating"
-      }
-    ],
-    "effects": [
-      {
-        "type": "energy",
-        "amount": 60
-      }
-    ]
+    "description": "그들을 당신의 스위트로 초대하기."
   }
 ]

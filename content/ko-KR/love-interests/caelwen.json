@@ -1,944 +1,264 @@
 {
   "id": "caelwen",
-  "name": "Caelwen Ashgrove",
-  "role": "",
-  "age": 132,
-  "pronouns": "she/her",
   "bio": "여성학 교수인 엘프. 나이는 132세로, 60년 동안 신입생들에게 같은 에세이 질문을 내주고 있지만, 자신이 생각하는 정답은 아직 말한 적이 없다.",
-  "appearance": "A beautiful elven woman who looks about thirty-five, with luminous fair skin, a delicate oval face with high cheekbones, large dark blue eyes under soft arched brows, long lashes, and full, softly smiling lips. Long, elegantly pointed ears. Very long, silky silver-blonde hair worn in a loose braid over one shoulder, with strands left free around her face. Tall and graceful, with a slender, curvy figure: a full bust, rounded hips and long legs.",
-  "personality": "Warm, wry and unhurried, with the patience of someone who has seen fashions in certainty come and go. Teaches by asking questions and enjoys being argued with. Flirts the way she lectures: lightly, attentively, and never by accident. Sadder than she lets on.",
-  "traitIds": [
-    "flirtatious",
-    "bookish"
-  ],
-  "likes": [
-    "books",
-    "tea",
-    "maps",
-    "flowers"
-  ],
-  "dislikes": [
-    "gadgets",
-    "games"
-  ],
-  "admires": [
-    "wisdom",
-    "charisma"
-  ],
-  "friends": [],
-  "enemies": [],
-  "handle": "tea_and_quandaries",
   "outfits": [
     {
       "id": "default",
       "name": "평소 옷차림",
-      "description": "소매가 긴 짙은 녹색의 몸에 꼭 맞는 드레스로, 벨트나 장신구는 없고, 어깨가 살짝 드러나는 네크라인과 옆쪽 허벅지까지 트인 스커트가 특징이다. 팔꿈치 위로 부드러운 회색 숄을 걸치고 있고, 은색 잎사귀 펜던트 목걸이를 했으며, 머리 위로 밀어 올린 독서 안경을 착용하고 있다.",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/default-neutral-7-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/caelwen/default-sad-2-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/caelwen/default-surprised-2-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/caelwen/default-embarrassed-2-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/caelwen/default-happy-2-cutout-2.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/caelwen/default-angry-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/caelwen/default-aroused-4-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "소매가 긴 짙은 녹색의 몸에 꼭 맞는 드레스로, 벨트나 장신구는 없고, 어깨가 살짝 드러나는 네크라인과 옆쪽 허벅지까지 트인 스커트가 특징이다. 팔꿈치 위로 부드러운 회색 숄을 걸치고 있고, 은색 잎사귀 펜던트 목걸이를 했으며, 머리 위로 밀어 올린 독서 안경을 착용하고 있다."
     },
     {
       "id": "pregnant",
       "name": "임신",
-      "description": "둥글고 임신한 배",
-      "inherits": "default",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/pregnant-neutral-7-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/caelwen/pregnant-happy-4-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/caelwen/pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/caelwen/pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/caelwen/pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/caelwen/pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/caelwen/pregnant-aroused-2-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "둥글고 임신한 배"
     },
     {
       "id": "nude",
       "name": "나체",
-      "description": "아무것도 없음, 완전히 나체",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/nude-neutral-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/caelwen/nude-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/caelwen/nude-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/caelwen/nude-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/caelwen/nude-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/caelwen/nude-happy-cutout-2.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/caelwen/nude-aroused-cutout-2.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아무것도 없음, 완전히 나체"
     },
     {
       "id": "nude-pregnant",
       "name": "나체, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "nude",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/nude-pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/caelwen/nude-pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/caelwen/nude-pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/caelwen/nude-pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/caelwen/nude-pregnant-aroused-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/caelwen/nude-pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/caelwen/nude-pregnant-surprised-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "casual",
       "name": "정원에서의 하루",
-      "description": "느슨한 종 모양 소매와 깊은 V넥의 부드러운 크림색 랩 블라우스, 밑단에 작은 흰 꽃이 수놓인 길게 흐르는 더스티 로즈 리넨 스커트, 녹색 끈으로 엮은 벨트, 그리고 은색 잎 펜던트 목걸이; 머리 위로 밀어 올린 독서 안경, 장식 없는 뾰족한 귀, 귀걸이는 없다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/casual-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/caelwen/casual-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/caelwen/casual-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/caelwen/casual-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/caelwen/casual-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/caelwen/casual-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/caelwen/casual-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "day": true
+      "description": "느슨한 종 모양 소매와 깊은 V넥의 부드러운 크림색 랩 블라우스, 밑단에 작은 흰 꽃이 수놓인 길게 흐르는 더스티 로즈 리넨 스커트, 녹색 끈으로 엮은 벨트, 그리고 은색 잎 펜던트 목걸이; 머리 위로 밀어 올린 독서 안경, 장식 없는 뾰족한 귀, 귀걸이는 없다"
     },
     {
       "id": "casual-pregnant",
       "name": "정원에서의 하루, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/casual-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/caelwen/casual-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/caelwen/casual-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/caelwen/casual-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/caelwen/casual-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/caelwen/casual-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/caelwen/casual-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "lingerie",
       "name": "정원 레이스",
-      "description": "작은 흰 꽃이 수놓인 세이지 그린 레이스 브라렛과 같은 디자인의 하이웨이스트 레이스 팬티, 그 위로 어깨에서 흘러내린 듯한 길고 비치는 더스티 로즈 시폰 로브",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/lingerie-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/caelwen/lingerie-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/caelwen/lingerie-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/caelwen/lingerie-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/caelwen/lingerie-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/caelwen/lingerie-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/caelwen/lingerie-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "작은 흰 꽃이 수놓인 세이지 그린 레이스 브라렛과 같은 디자인의 하이웨이스트 레이스 팬티, 그 위로 어깨에서 흘러내린 듯한 길고 비치는 더스티 로즈 시폰 로브"
     },
     {
       "id": "lingerie-pregnant",
       "name": "정원 레이스, 임신 중",
-      "description": "그녀는 크고 둥글며, 브라렛과 팬티 사이에 맨 배를 가지고 있고, 팬티는 그 아래로 낮게 자리 잡고 있다; 그녀의 열린 로브는 양쪽으로 흘러내린다.",
-      "inherits": "lingerie",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/lingerie-pregnant-neutral.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/caelwen/lingerie-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/caelwen/lingerie-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/caelwen/lingerie-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/caelwen/lingerie-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/caelwen/lingerie-pregnant-aroused.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/caelwen/lingerie-pregnant-happy.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "그녀는 크고 둥글며, 브라렛과 팬티 사이에 맨 배를 가지고 있고, 팬티는 그 아래로 낮게 자리 잡고 있다; 그녀의 열린 로브는 양쪽으로 흘러내린다."
     },
     {
       "id": "bathrobe",
       "name": "가운",
-      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/bathrobe-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온"
     },
     {
       "id": "bathrobe-pregnant",
       "name": "가운, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "bathrobe",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/bathrobe-pregnant-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "baby-light",
       "name": "아기 (밝)",
-      "description": "그녀는 아기를 품에 안고, 가슴에 안은 채, 부드러운 크림색 담요에 단단히 싸여 작은 얼굴만 내밀고 잠든 아기를 안고 있다. 아기는 옅고 밝은 피부를 가졌다.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/baby-light-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "light"
+      "description": "그녀는 아기를 품에 안고, 가슴에 안은 채, 부드러운 크림색 담요에 단단히 싸여 작은 얼굴만 내밀고 잠든 아기를 안고 있다. 아기는 옅고 밝은 피부를 가졌다."
     },
     {
       "id": "baby-medium",
       "name": "아기와 함께 (중간)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/baby-medium-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "medium"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요."
     },
     {
       "id": "swimsuit",
       "name": "수영복",
-      "description": "깊게 파인 등 부분이 있는 세이지 그린 원피스 수영복과 한쪽 엉덩이에 낮게 묶은 비치는 흰색 시폰 사롱",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/swimsuit-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "깊게 파인 등 부분이 있는 세이지 그린 원피스 수영복과 한쪽 엉덩이에 낮게 묶은 비치는 흰색 시폰 사롱"
     },
     {
       "id": "swimsuit-pregnant",
       "name": "수영복, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "swimsuit",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/swimsuit-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "ao-dai",
       "name": "아오자이",
-      "description": "몸의 곡선을 따라 흐르지만 배 위에는 매끄럽고 끊김 없이 놓여 있는 두꺼운 불투명 실크의 긴 몸에 꼭 맞는 세이지 그린 베트남 아오자이: 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임이 있으며, 작은 흰 꽃으로 자수되어 있고, 헐렁하게 흐르는 아이보리색 실크 바지 위에 입었다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/ao-dai-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "몸의 곡선을 따라 흐르지만 배 위에는 매끄럽고 끊김 없이 놓여 있는 두꺼운 불투명 실크의 긴 몸에 꼭 맞는 세이지 그린 베트남 아오자이: 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임이 있으며, 작은 흰 꽃으로 자수되어 있고, 헐렁하게 흐르는 아이보리색 실크 바지 위에 입었다"
     },
     {
       "id": "ao-dai-pregnant",
       "name": "아오자이, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "ao-dai",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/ao-dai-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sarong",
       "name": "사롱",
-      "description": "커다란 아이보리와 흰색 열대 히비스커스 꽃무늬가 프린트된 긴 세이지 그린 실크 사롱을 허리에 감아 앞쪽에서 묶어 발목까지 떨어지게 했고, 가슴 아래에 묶은 짧은 흰색 면 블라우스와 목에 두른 얇은 흰색 플루메리아 꽃 목걸이",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/sarong-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "커다란 아이보리와 흰색 열대 히비스커스 꽃무늬가 프린트된 긴 세이지 그린 실크 사롱을 허리에 감아 앞쪽에서 묶어 발목까지 떨어지게 했고, 가슴 아래에 묶은 짧은 흰색 면 블라우스와 목에 두른 얇은 흰색 플루메리아 꽃 목걸이"
     },
     {
       "id": "sarong-pregnant",
       "name": "사롱, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sarong",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/sarong-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sari",
       "name": "사리",
-      "description": "아이보리색 직조 테두리가 있는 전통적인 세이지 그린 실크 사리와, 어깨에 걸친 팔루, 그리고 같은 색상의 짧고 몸에 맞는 블라우스와 얇은 아이보리색 팔찌",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/sari-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아이보리색 직조 테두리가 있는 전통적인 세이지 그린 실크 사리와, 어깨에 걸친 팔루, 그리고 같은 색상의 짧고 몸에 맞는 블라우스와 얇은 아이보리색 팔찌"
     },
     {
       "id": "sari-pregnant",
       "name": "사리, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sari",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/sari-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "holi",
       "name": "축제 흰옷",
-      "description": "두꺼운 불투명 면으로 만든 단순하고 헐렁한 흰색 면 쿠르타 튜닉으로, 가슴에서 무릎까지 곧고 헐렁하게 늘어져 배를 완전히 가리고 있으며, 헐렁한 흰색 면 바지 위에 입었고, 얇은 세이지 그린 스카프가 있다. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 초록색, 파란색 축제 색 가루가 묻어 얼룩져 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/holi-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "두꺼운 불투명 면으로 만든 단순하고 헐렁한 흰색 면 쿠르타 튜닉으로, 가슴에서 무릎까지 곧고 헐렁하게 늘어져 배를 완전히 가리고 있으며, 헐렁한 흰색 면 바지 위에 입었고, 얇은 세이지 그린 스카프가 있다. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 초록색, 파란색 축제 색 가루가 묻어 얼룩져 있다"
     },
     {
       "id": "holi-pregnant",
       "name": "축제 흰옷, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "holi",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/holi-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "echoes",
       "name": "마법사 로브",
-      "description": "판타지 마법사의 복장: 밑단과 소맷단에는 상아색 룬 문양이 수놓아진 흐르는 듯한 세이지 그린 로브와 허리에는 작은 가죽 마법책이 걸린 넓은 상아색 사시, 그녀의 손은 비어 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/echoes-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/caelwen/echoes-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/caelwen/echoes-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/caelwen/echoes-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/caelwen/echoes-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/caelwen/echoes-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/caelwen/echoes-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true,
-      "locked": "echoes",
-      "day": true
+      "description": "판타지 마법사의 복장: 밑단과 소맷단에는 상아색 룬 문양이 수놓아진 흐르는 듯한 세이지 그린 로브와 허리에는 작은 가죽 마법책이 걸린 넓은 상아색 사시, 그녀의 손은 비어 있다"
     },
     {
       "id": "echoes-pregnant",
       "name": "마법사 로브, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "echoes",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/caelwen/echoes-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/caelwen/echoes-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/caelwen/echoes-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/caelwen/echoes-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/caelwen/echoes-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/caelwen/echoes-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/caelwen/echoes-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     }
   ],
-  "defaultOutfitId": "default",
-  "faceY": 9,
-  "imageSeed": 62,
-  "stageHeight": 100,
-  "kind": "teacher",
-  "partyRole": "warder",
   "ultimate": {
-    "id": "unhurried-hour",
-    "name": "느긋한 시간",
-    "kind": "weaken",
-    "power": 6,
-    "cooldown": 0,
-    "all": true,
-    "stuns": 1,
-    "cleanses": false,
-    "once": false
+    "name": "느긋한 시간"
   },
   "teaching": {
-    "department": "the College of Arts and Humanities",
-    "title": "교수님",
-    "subjects": [
-      {
-        "major": "WOM",
-        "number": "101"
-      },
-      {
-        "major": "WOM",
-        "number": "193"
-      }
-    ]
+    "title": "교수님"
   },
   "animations": [
     {
       "id": "blowjob",
-      "name": "구강성교",
-      "description": "",
-      "image": "sprites/caelwen/nsfw-blowjob.webp",
-      "clip": "sprites/caelwen/nsfw-blowjob.mp4",
-      "loop": true
+      "name": "구강성교"
     },
     {
       "id": "missionary",
-      "name": "여성 상위",
-      "description": "",
-      "image": "sprites/caelwen/nsfw-missionary.webp",
-      "clip": "sprites/caelwen/nsfw-missionary.mp4",
-      "loop": true
+      "name": "여성 상위"
     },
     {
       "id": "doggy",
-      "name": "도기",
-      "description": "",
-      "image": "sprites/caelwen/nsfw-doggy.webp",
-      "clip": "sprites/caelwen/nsfw-doggy.mp4",
-      "loop": true
+      "name": "도기"
     },
     {
       "id": "cowgirl",
-      "name": "카우걸",
-      "description": "",
-      "image": "sprites/caelwen/nsfw-cowgirl.webp",
-      "clip": "sprites/caelwen/nsfw-cowgirl-2.mp4",
-      "loop": true
+      "name": "카우걸"
     },
     {
       "id": "creampie",
-      "name": "크림파이",
-      "description": "",
-      "image": "sprites/caelwen/nsfw-creampie.webp",
-      "clip": "sprites/caelwen/nsfw-creampie.mp4",
-      "loop": true
+      "name": "크림파이"
     },
     {
       "id": "facial",
-      "name": "얼굴",
-      "description": "",
-      "image": "sprites/caelwen/nsfw-facial.webp",
-      "clip": "sprites/caelwen/nsfw-facial.mp4",
-      "loop": true
+      "name": "얼굴"
     },
     {
       "id": "pregnant-blowjob",
-      "name": "구강성교, 임신",
-      "description": "",
-      "image": "sprites/caelwen/nsfw-pregnant-blowjob.webp",
-      "loop": true
+      "name": "구강성교, 임신"
     },
     {
       "id": "pregnant-missionary",
-      "name": "선교사, 임신 중",
-      "description": "",
-      "image": "sprites/caelwen/nsfw-pregnant-missionary.webp",
-      "loop": true
+      "name": "선교사, 임신 중"
     },
     {
       "id": "pregnant-doggy",
-      "name": "도기 자세, 임신 중",
-      "description": "",
-      "image": "sprites/caelwen/nsfw-pregnant-doggy.webp",
-      "loop": true
+      "name": "도기 자세, 임신 중"
     },
     {
       "id": "pregnant-cowgirl",
-      "name": "카우걸 자세, 임신 중",
-      "description": "",
-      "image": "sprites/caelwen/nsfw-pregnant-cowgirl.webp",
-      "loop": true
+      "name": "카우걸 자세, 임신 중"
     },
     {
       "id": "pregnant-creampie",
-      "name": "크림파이, 임신 중",
-      "description": "",
-      "image": "sprites/caelwen/nsfw-pregnant-creampie.webp",
-      "loop": true
+      "name": "크림파이, 임신 중"
     },
     {
       "id": "pregnant-facial",
-      "name": "얼굴, 임신",
-      "description": "",
-      "image": "sprites/caelwen/nsfw-pregnant-facial.webp",
-      "loop": true
+      "name": "얼굴, 임신"
     }
   ],
   "tonedAnimations": {
     "medium": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-medium-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-medium-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-medium-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-medium-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-medium-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-medium-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-medium-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-medium-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ],
     "dark": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-dark-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-dark-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-dark-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-dark-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-dark-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-dark-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-dark-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/caelwen/nsfw-dark-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ]
-  },
-  "reactions": {
-    "giggle": "sounds/voices/caelwen/giggle.ogg",
-    "sigh": "sounds/voices/caelwen/sigh.ogg",
-    "sigh-content": "sounds/voices/caelwen/sigh-content.ogg",
-    "gasp": "sounds/voices/caelwen/gasp.ogg",
-    "huff": "sounds/voices/caelwen/huff.ogg",
-    "surprised": "sounds/voices/caelwen/surprised.ogg",
-    "yawn": "sounds/voices/caelwen/yawn.ogg",
-    "aww": "sounds/voices/caelwen/aww.ogg",
-    "satisfied": "sounds/voices/caelwen/satisfied.ogg"
-  },
-  "catchphrases": {
-    "my dear": "sounds/voices/caelwen/phrase-my-dear.ogg"
   },
   "firstLine": "빤히 쳐다본 건 용서해 주렴. 이제 익숙해지고 있을 것 같긴 하지만. 난 Caelwen Ashgrove야. 말해 보렴. 내가 어떤 질문을 하지 않길 바랐니?",
-  "schedule": [
-    {
-      "weekdays": [
-        "Saturday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "lantern-row"
-    },
-    {
-      "weekdays": [
-        "Friday"
-      ],
-      "periods": [
-        "evening"
-      ],
-      "locationId": "cauldron"
-    },
-    {
-      "periods": [
-        "morning"
-      ],
-      "locationId": "spell-and-sip"
-    },
-    {
-      "weekdays": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "library"
-    },
-    {
-      "periods": [
-        "afternoon",
-        "evening"
-      ],
-      "locationId": "riverside-park"
-    }
-  ],
   "room": {
     "name": "리버사이드 파크 옆의 그녀의 집",
-    "description": "천장부터 바닥까지 책장으로 가득 찬 키가 크고 좁은 오래된 집의 응접실. 벽난로는 액자로 가득하고, 가장 오래된 사진들은 세피아 톤이다. 악보가 놓인 업라이트 피아노, 니트 담요가 덮인 깊은 안락의자, 아치형 통로 너머로 보이는 길고 낡은 식탁, 그리고 크고 아주 오래된 화분과 양치식물로 가득 찬 온실로 열리는 유리문. 부드러운 녹색 빛의 햇살, 생활감이 느껴지고 고요하다.",
-    "locationId": "riverside-park",
-    "images": {
-      "day": "generated/backgrounds/caelwen/view-2.webp"
-    }
+    "description": "천장부터 바닥까지 책장으로 가득 찬 키가 크고 좁은 오래된 집의 응접실. 벽난로는 액자로 가득하고, 가장 오래된 사진들은 세피아 톤이다. 악보가 놓인 업라이트 피아노, 니트 담요가 덮인 깊은 안락의자, 아치형 통로 너머로 보이는 길고 낡은 식탁, 그리고 크고 아주 오래된 화분과 양치식물로 가득 찬 온실로 열리는 유리문. 부드러운 녹색 빛의 햇살, 생활감이 느껴지고 고요하다."
   },
-  "skinTone": "light",
-  "birthPictures": {
-    "light": "sprites/caelwen/birth-light.webp",
-    "medium": "sprites/caelwen/birth-medium.webp"
-  },
-  "walkSprite": "sprites/caelwen/walk-cutout.webp",
-  "walkHead": {
-    "top": 3,
-    "chin": 22,
-    "x": 48
-  },
-  "childNames": {
-    "daughters": [
-      "Ithilwen",
-      "Aelindra",
-      "Sylwen",
-      "Nimriel",
-      "Lorael"
-    ],
-    "sons": [
-      "Faelan",
-      "Thalion"
-    ]
-  },
-  "birthControl": true,
   "ai": {
-    "speechPattern": "Measured, warm and lightly ironic, in full sentences. When asked a question, I provide the best possible answer, out of consideration for the person asking. Old-fashioned turns of phrase that she knows are old-fashioned. Gentle teasing, and real attention to what is said back.",
-    "tone": "wry, warm, unhurried",
-    "verbalQuirks": [
-      "Asks \"And is that what you think, or what you were told?\"",
-      "Dates things by decades: \"the last time this argument was fashionable, in the seventies.\"",
-      "Loses her reading glasses in her own hair.",
-      "Calls {player} 'my dear', as she has called her favorite students for a century"
-    ],
-    "exampleDialogue": [],
-    "backstory": "Post: Professor of Women's Studies, College of Arts and Humanities; sits on the University's ethics board\n\nCaelwen Ashgrove has taught at Breedhaven University for sixty-one years. Every first-year writes her essay: does a will the Bloom leans on still count as free? She has marked some forty thousand answers and maintains that the question is the point. Bloomists and Freewill advocates both quote her and both are annoyed by her.\n\nElves live long and the Bloom stays with them long. She has been part of three households, borne four daughters, and outlived two partners and one Sire; her youngest daughter is seventy and looks older than she does. The big house by the park was full for a century and has been quiet for fifteen years. She does not talk about that in lectures.\n\nHer magic is old, small and very well kept: wards that have held for a hundred years, a memory she can walk through like a library, plants that do as they are asked.",
-    "knowledge": [],
     "secrets": [
       {
-        "text": "그녀는 자신만의 에세이 질문에 대한 답을 가지고 있고, 두 번째 가정이 끝난 이후로 가지고 있었다. 하지만 학생에게는 한 번도 말한 적이 없다.",
-        "revealWhen": [
-          {
-            "type": "stage",
-            "min": "lover"
-          }
-        ]
+        "text": "그녀는 자신만의 에세이 질문에 대한 답을 가지고 있고, 두 번째 가정이 끝난 이후로 가지고 있었다. 하지만 학생에게는 한 번도 말한 적이 없다."
       }
-    ],
-    "extraInstructions": "Caelwen is an adult of great age and treats her students as adults making their own choices; she never condescends about youth. She does not lecture in conversation. Her warmth is real, her flirting deliberate, and her sadness shows only in glimpses."
+    ]
   }
 }

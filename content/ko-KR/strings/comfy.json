@@ -1,4 +1,6 @@
 {
+  "setup.lowVram": "저사양 VRAM 워크플로",
+  "setup.lowVramHint": "같은 모델을 타일 단위로 디코딩합니다. Krea 2는 텍스트 인코딩을 CPU에서 하고 최대 0.52 MP까지 그립니다. MiniMax H3는 업스케일 없이 512 x 288로 렌더링합니다. 시간과 시스템 RAM이 더 필요합니다. 클립이 짧을수록 메모리를 덜 씁니다.",
   "artKind.sprite": "스프라이트",
   "artKind.background": "배경",
   "artKind.photo": "사진",
@@ -58,7 +60,6 @@
   "studio.clipNotSaved": "클립은 생성되었지만 저장할 수 없습니다: {reason}",
   "client.timedOut": "{url}가 제시간에 응답하지 않았습니다.",
   "client.notAnswering": "{url}에서 아무것도 응답하지 않습니다. ComfyUI가 실행 중인가요?",
-  "client.vram": "{size} GB",
   "client.answered": "ComfyUI가 응답했습니다.",
   "client.node": "노드",
   "client.wasRefused": "거부되었습니다",
@@ -219,8 +220,6 @@
   "editor.discard": "저장하지 않은 변경 사항을 버리시겠습니까?",
   "editor.saved": "저장되었습니다.",
   "editor.hint": "아트 툴의 작동 방식: 서버, 각 종류의 그림, 클립 프롬프트 및 워크플로우.",
-  "bundlePanel.gigabytes": "{size} GB",
-  "bundlePanel.megabytes": "{size} MB",
   "bundlePanel.keyKept": "귀하의 Civitai 키는 이 컴퓨터에 보관되며, 이 파일 다운로드에만 사용됩니다.",
   "bundlePanel.keyForgotten": "Civitai 키를 잊어버렸습니다.",
   "bundlePanel.downloaded": "{count, plural, one {다운로드됨. ComfyUI가 다음에 요청하면 찾을 것입니다.} other {# 파일들이 다운로드되었습니다. ComfyUI가 다음에 요청하면 찾을 것입니다.}}",

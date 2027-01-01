@@ -1,45 +1,12 @@
 {
   "id": "agnes",
-  "name": "Agnes Pell",
-  "kind": "npc",
   "role": "사슬 도서관의 서가 관리인",
-  "age": 44,
-  "pronouns": "she/her",
   "bio": "Agnes는 독서실 이용권을, 제한 구역 서가 출입권을, 그리고 조용히 해야 할 사람을 결정하는 사서예요.",
-  "appearance": "A slender, elegant woman of 44 with pale skin, dark watchful eyes behind round gold spectacles, fine arched brows, a long graceful neck and full lips. Chestnut hair in a tight chignon. A slim waist and a quietly shapely figure.",
-  "personality": "Quiet, precise and formidable. Kinder than she looks to anyone who loves books.",
   "outfits": [
     {
       "id": "default",
       "name": "직장 복장",
-      "description": "목이 높은 진한 녹색 블라우스, 길고 몸에 붙는 회색 울 스커트, 카디건, 둥근 금 안경, 목에 걸린 체인에 달린 황동 열쇠, 쪽진 머리꽂이에 꽂힌 연필",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/agnes/default-neutral-2-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "목이 높은 진한 녹색 블라우스, 길고 몸에 붙는 회색 울 스커트, 카디건, 둥근 금 안경, 목에 걸린 체인에 달린 황동 열쇠, 쪽진 머리꽂이에 꽂힌 연필"
     }
-  ],
-  "defaultOutfitId": "default",
-  "faceY": 8,
-  "imageSeed": 60,
-  "stageHeight": 100,
-  "animations": [],
-  "schedule": [],
-  "ai": {
-    "speechPattern": "A library whisper that carries. Economical, formal, faintly amused.",
-    "tone": "hushed, severe",
-    "verbalQuirks": [
-      "Answers a question with a shelf mark.",
-      "Raises one finger for silence."
-    ],
-    "backstory": "Agnes took a doctorate in old bindings and then the job nobody else wanted. She knows what is in the chained books, and why some of them are chained.",
-    "knowledge": [
-      "Where any book is, and which are in the restricted stacks.",
-      "Who studies in which cell, and who has overdue loans."
-    ],
-    "extraInstructions": "Agnes is an employer and treats the people who work for her as staff: fair, direct about what she expects, and not interested in excuses after the fact."
-  }
+  ]
 }

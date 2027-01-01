@@ -2,215 +2,141 @@
   "pieces": [
     {
       "id": "barbell",
-      "name": "바벨",
-      "iconImage": "sprites/icons/pieces-barbell-cutout.webp"
+      "name": "바벨"
     },
     {
       "id": "iron",
-      "name": "납땜 인두",
-      "iconImage": "sprites/icons/pieces-iron-cutout.webp"
+      "name": "납땜 인두"
     },
     {
       "id": "heart",
-      "name": "심장",
-      "iconImage": "sprites/icons/pieces-heart-cutout.webp"
+      "name": "심장"
     },
     {
       "id": "tile",
-      "name": "회로 타일",
-      "iconImage": "sprites/icons/pieces-tile-cutout.webp"
+      "name": "회로 타일"
     },
     {
       "id": "spark",
-      "name": "스파크",
-      "iconImage": "sprites/icons/pieces-spark-cutout.webp"
+      "name": "스파크"
     },
     {
       "id": "lamp",
-      "name": "보호막 램프",
-      "iconImage": "sprites/icons/pieces-lamp-cutout.webp"
+      "name": "보호막 램프"
     },
     {
       "id": "candle",
-      "name": "양초",
-      "iconImage": "sprites/icons/pieces-candle-cutout.webp"
+      "name": "양초"
     },
     {
       "id": "flame-red",
-      "name": "붉은 불꽃",
-      "iconImage": "sprites/icons/pieces-flame-red-cutout.webp"
+      "name": "붉은 불꽃"
     },
     {
       "id": "flame-orange",
-      "name": "주황 불꽃",
-      "iconImage": "sprites/icons/pieces-flame-orange-cutout.webp"
+      "name": "주황 불꽃"
     },
     {
       "id": "flame-gold",
-      "name": "황금 불꽃",
-      "iconImage": "sprites/icons/pieces-flame-gold-cutout.webp"
+      "name": "황금 불꽃"
     },
     {
       "id": "flame-green",
-      "name": "녹색 불꽃",
-      "iconImage": "sprites/icons/pieces-flame-green-cutout.webp"
+      "name": "녹색 불꽃"
     },
     {
       "id": "flame-blue",
-      "name": "푸른 불꽃",
-      "iconImage": "sprites/icons/pieces-flame-blue-cutout.webp"
+      "name": "푸른 불꽃"
     },
     {
       "id": "flame-violet",
-      "name": "자주색 불꽃",
-      "iconImage": "sprites/icons/pieces-flame-violet-cutout.webp"
+      "name": "자주색 불꽃"
     },
     {
       "id": "compliment",
-      "name": "칭찬",
-      "iconImage": "sprites/icons/pieces-compliment-cutout.webp"
+      "name": "칭찬"
     },
     {
       "id": "joke",
-      "name": "농담",
-      "iconImage": "sprites/icons/pieces-joke-cutout.webp"
+      "name": "농담"
     },
     {
       "id": "comfort",
-      "name": "안락함",
-      "iconImage": "sprites/icons/pieces-comfort-cutout.webp"
+      "name": "안락함"
     },
     {
       "id": "space",
-      "name": "거리 둬",
-      "iconImage": "sprites/icons/pieces-space-cutout.webp"
+      "name": "거리 둬"
     },
     {
       "id": "stopwatch",
-      "name": "스톱워치",
-      "iconImage": "sprites/icons/pieces-stopwatch-cutout.webp"
+      "name": "스톱워치"
     },
     {
       "id": "finish-flag",
-      "name": "결승선 깃발",
-      "iconImage": "sprites/icons/pieces-finish-flag-cutout.webp"
+      "name": "결승선 깃발"
     },
     {
       "id": "run-progress",
-      "name": "러너, 이쪽이야",
-      "iconImage": "sprites/icons/pieces-run-progress-cutout.webp"
+      "name": "러너, 이쪽이야"
     },
     {
       "id": "run-pace",
-      "name": "러너, 속도를 유지해",
-      "iconImage": "sprites/icons/pieces-run-pace-cutout.webp"
+      "name": "러너, 속도를 유지해"
     },
     {
       "id": "run-behind",
-      "name": "러너, 뒤처지고 있어",
-      "iconImage": "sprites/icons/pieces-run-behind-cutout.webp"
+      "name": "러너, 뒤처지고 있어"
     },
     {
       "id": "run-fast",
-      "name": "러너, 너무 빨라",
-      "iconImage": "sprites/icons/pieces-run-fast-cutout.webp"
+      "name": "러너, 너무 빨라"
     }
   ],
   "runners": [
     {
       "id": "pacer",
-      "name": "달리는 페이서",
-      "iconImage": "sprites/icons/runners-pacer-cutout.webp"
+      "name": "달리는 페이서"
     }
   ],
-  "pacerId": "grushka",
   "scenery": [
     {
       "id": "river-path",
-      "name": "강변 오솔길",
-      "iconImage": "generated/backgrounds/icons/scenery-river-path.webp"
+      "name": "강변 오솔길"
     }
   ],
   "listeners": [
     {
       "id": "bookworm",
-      "name": "책벌레",
-      "faces": {
-        "happy": "sprites/icons/faces-bookworm-happy-cutout.webp",
-        "bored": "sprites/icons/faces-bookworm-bored-cutout.webp",
-        "sad": "sprites/icons/faces-bookworm-sad-cutout.webp",
-        "annoyed": "sprites/icons/faces-bookworm-annoyed-cutout.webp"
-      }
+      "name": "책벌레"
     },
     {
       "id": "athlete",
-      "name": "운동선수",
-      "faces": {
-        "happy": "sprites/icons/faces-athlete-happy-cutout.webp",
-        "bored": "sprites/icons/faces-athlete-bored-cutout.webp",
-        "sad": "sprites/icons/faces-athlete-sad-cutout.webp",
-        "annoyed": "sprites/icons/faces-athlete-annoyed-cutout.webp"
-      }
+      "name": "운동선수"
     },
     {
       "id": "gossip",
-      "name": "가십가터",
-      "faces": {
-        "happy": "sprites/icons/faces-gossip-happy-cutout.webp",
-        "bored": "sprites/icons/faces-gossip-bored-cutout.webp",
-        "sad": "sprites/icons/faces-gossip-sad-cutout.webp",
-        "annoyed": "sprites/icons/faces-gossip-annoyed-cutout.webp"
-      }
+      "name": "가십가터"
     },
     {
       "id": "musician",
-      "name": "음악가",
-      "faces": {
-        "happy": "sprites/icons/faces-musician-happy-cutout.webp",
-        "bored": "sprites/icons/faces-musician-bored-cutout.webp",
-        "sad": "sprites/icons/faces-musician-sad-cutout.webp",
-        "annoyed": "sprites/icons/faces-musician-annoyed-cutout.webp"
-      }
+      "name": "음악가"
     },
     {
       "id": "cook",
-      "name": "요리사",
-      "faces": {
-        "happy": "sprites/icons/faces-cook-happy-cutout.webp",
-        "bored": "sprites/icons/faces-cook-bored-cutout.webp",
-        "sad": "sprites/icons/faces-cook-sad-cutout.webp",
-        "annoyed": "sprites/icons/faces-cook-annoyed-cutout.webp"
-      }
+      "name": "요리사"
     },
     {
       "id": "witch",
-      "name": "마녀",
-      "faces": {
-        "happy": "sprites/icons/faces-witch-happy-2-cutout.webp",
-        "bored": "sprites/icons/faces-witch-bored-2-cutout.webp",
-        "sad": "sprites/icons/faces-witch-sad-2-cutout.webp",
-        "annoyed": "sprites/icons/faces-witch-annoyed-2-cutout.webp"
-      }
+      "name": "마녀"
     },
     {
       "id": "wanderer",
-      "name": "방랑자",
-      "faces": {
-        "happy": "sprites/icons/faces-wanderer-happy-cutout.webp",
-        "bored": "sprites/icons/faces-wanderer-bored-cutout.webp",
-        "sad": "sprites/icons/faces-wanderer-sad-cutout.webp",
-        "annoyed": "sprites/icons/faces-wanderer-annoyed-cutout.webp"
-      }
+      "name": "방랑자"
     },
     {
       "id": "wit",
-      "name": "재치",
-      "faces": {
-        "happy": "sprites/icons/faces-wit-happy-cutout.webp",
-        "bored": "sprites/icons/faces-wit-bored-cutout.webp",
-        "sad": "sprites/icons/faces-wit-sad-cutout.webp",
-        "annoyed": "sprites/icons/faces-wit-annoyed-cutout.webp"
-      }
+      "name": "재치"
     }
   ]
 }

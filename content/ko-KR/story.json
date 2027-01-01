@@ -2,18 +2,10 @@
   "anwen": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "주조소로 내려와, 예쁜 남자. 떨리지 않는 두 손이 필요하고, 네가 유일하게 깨어있으니까.",
-      "locationId": "foundry",
-      "outfitId": "casual",
-      "startHour": 20,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "anwen",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "foundry",
             "lines": [
               "*제련소는 오존과 뜨거운 기름 냄새가 나고, Anwen은 검은 터틀넥과 가죽 바지를 입고 자신의 부서진 자전거 옆에 웅크리고 있다.*",
               "그냥 서 있지 말고, 잘생긴 친구. 드롭 라이트를 가져와서 하우징 위에 비춰봐.",
@@ -26,30 +18,14 @@
             ]
           }
         ]
-      },
-      "direction": "The Foundry at night, the charm-core out of her bike: she needs a second pair of hands and let {player} hold the core, which nobody touches. She talks about the bike as a person and him as \"pretty boy\". Being let into the shed is the point; she will not say so.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "서쪽 문에서 만나. 입을 만한 재킷이 있다면 입고 와.",
-      "locationId": "ridge-road",
-      "outfitId": "casual",
-      "startHour": 21,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "anwen",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "ridge-road",
             "lines": [
               "*엔진이 어두운 주차장에서 식으면서 똑딱거리고, 마을은 능선 아래에 흩뿌려진 불꽃처럼 펼쳐져 있다.*",
               "내 갈비뼈 잡지 마, 예쁜 남자, 이제 움직이지 않아. 넌 밀가루 포대 같아.",
@@ -62,34 +38,14 @@
             ]
           }
         ]
-      },
-      "direction": "A lay-by on the ridge road above the town, at night, the bike ticking as it cools: she brought him up pillion, which nobody has ridden. She says the cruel thing first, then the real one: Elowen was the one people liked and Anwen the one they obeyed, and she wants to know which he came for.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "내 방이야. 겁쟁이처럼 노크하지 말고, 그냥 들어와.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "anwen",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "*붉은 네온의 'VACANCY' 간판이 그녀의 책상 위에 놓인 신문지 위의 반쯤 분해된 카뷰레터와 오토바이 포스터들에 길게 그림자를 드리운다.*",
               "*Anwen은 검은 퀼트 가장자리에 앉아 무거운 황동 열쇠 하나를 당신과 그녀 사이의 매트리스 위로 던진다.*",
@@ -103,13 +59,10 @@
           }
         ]
       },
-      "direction": "Her room, the bike key on the quilt: nobody drives it, he can. She and Elowen share everything and she is not sharing this; she has stopped her suppressant and says so as a fact. Once said, she has nothing cool left, and knows it.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "anwen",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*어둠 속, 검은 이불과 그녀 책상 위의 반쯤 분해된 엔진 부품 위로 빨간 네온 '빈자리' 간판이 윙윙거린다.*",
                 "*Anwen이 침대에 앉아 당신 무릎 바로 옆 담요 위에 무거운 황동 열쇠 하나를 떨어뜨린다.*",
@@ -122,15 +75,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the bike key on the quilt. They have slept together, Elowen perhaps there too; tonight she wants one thing that is hers alone and not shared, demanded, not asked. She has stopped her suppressant. The key is the proof."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "anwen",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*창밖의 빨간 '빈자리' 간판이 블라인드를 통해 새어 나와 당신들 사이의 검은 이불에 줄무늬를 만든다.*",
                 "*Anwen이 손을 뻗어 매트리스 위에 무거운 황동 열쇠 하나를 내려놓는다.*",
@@ -144,33 +94,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the bike key on the quilt: nobody drives it, he can. She and Elowen share everything and she is not sharing this: he is hers or he leaves. Said as a demand with the edge gone out of it; nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "보육실로 와, 예쁜 아가씨. 두 번 말 안 할 거야.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "anwen",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*Anwen은 침대 난간에 기대어 서서, 한 손은 나무에 기대고 {child}가 잠든 모습을 지켜본다.*",
               "네가 정말 왔네. 기적은 끝이 없구나.",
@@ -183,39 +115,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "elowen": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "지금 당장 내 기숙사로 와. 나 라이브 중이고 고블린들이 네가 존재한다는 증거를 요구하고 있어. 간식 안 가져오면 밴함(banhammer)을 각오해.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "outfitId": "casual",
-      "startHour": 21,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "elowen",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "* 그녀의 방은 분홍색과 보라색 LED 조명으로 가득하고, 링 라이트가 그녀의 두 모니터를 감싸고 있으며, 두 번째 화면에서는 텍스트가 눈부신 속도로 스크롤된다.*",
               "* 그녀는 분홍색 게이밍 의자에서 몸을 돌리며, 분홍빛이 도는 고양이 귀 헤드폰을 비뚤게 한 채 당신의 손목을 잡아 웹캠 프레임 안으로 휙 끌어당긴다.*",
@@ -229,30 +138,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her stream room, mid-stream: she pulled {player} into frame for the goblins, muted the mic to admit she was scared he would think it dumb, and unmuted as if she had not. Half of her is on-air and the chat is a third person in the room.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "Pixel & Rune에 있는 주인님 옛날 캐비닛의 매력 보드 고쳤어. 그래서 마감 후에 열쇠 얻었지. 2인용으로 지는 거나 해봐.",
-      "locationId": "pixel-and-rune",
-      "outfitId": "casual",
-      "startHour": 20,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "elowen",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "pixel-and-rune",
             "lines": [
               "*아케이드가 칠흑같이 어둡고 조용하다. 저 멀리 구석에 있는 캐비닛 하나만이 카펫 위에 얼룩진 네온 불빛을 드리우고 있다.*",
               "*Elowen은 분홍빛이 도는 고양이 귀 헤드폰을 목에 건 채 측면 장식에 기대어 있다. 그녀는 손가락 마디로 유리창을 두드리자, 죽은 듯한 최고 점수 화면이 깜빡이며 다시 살아난다.*",
@@ -266,34 +159,14 @@
             ]
           }
         ]
-      },
-      "direction": "The Pixel & Rune arcade after close, one cabinet lit that she revived with her magic, two-player. She just said \"no shot I'm catching feelings, chat\" to a room with no mic in it and heard herself. Bets and boba; sudden earnestness under the slang.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "desire",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "내 방으로 와. 오늘 방송 안 해, 그냥 너 보고 싶어서.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "startHour": 23,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "elowen",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "*네가 그녀를 알게 된 이후 처음으로, 듀얼 모니터는 검은색이고 링 라이트는 차갑다. 책상 뒤쪽의 희미한 보라색 LED 스트립만이 남아있다.*",
               "*그녀의 분홍빛 고양이 귀 헤드폰은 빈 버블티 잔 옆에 뽑힌 채 놓여 있고, Elowen은 접힌 인형들 더미 사이에 옆으로 웅크리고 있다.*",
@@ -308,13 +181,10 @@
           }
         ]
       },
-      "direction": "Her room with the stream off for the first time he has seen: dark ring light, sleeping monitors. The goblins do not get this. She and Anwen share everything; for once she wants to be picked, not shared. She is still on her suppressant and says what the Bloom is doing to her anyway, laughing.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "elowen",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*당신이 그녀를 알게 된 이후로 처음으로, 듀얼 모니터는 검은색이고 링 라이트는 차가운데, 그녀의 PC 타워는 여전히 책상 밑에서 따뜻하게 웅웅거리고 있어요. *",
                 "*그녀의 분홍빛으로 빛나는 고양이 귀 헤드폰이 반쯤 비어있는 버블티 옆 키보드 위에 엉켜 있고, Elowen은 자신의 봉제인형들 사이에 있는 정리되지 않은 침대 위에 무릎을 꿇고 있습니다. *",
@@ -328,15 +198,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the stream ended mid-broadcast for him, the goblins left hanging. Every other time she went live after, buzzing; tonight nothing is shared with chat or with Anwen. She wants to be wanted greedy, and says so."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "elowen",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*그녀의 두 모니터는 새까맣고, 책상 위 링 라이트는 차가워. 그녀는 봉제인형 더미 사이에 무릎을 끌어당기고 있다.*",
                 "elowen.exe가 안 돌아갈 때 여기 얼마나 조용해지는지 이상하지 않아?",
@@ -350,37 +217,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her room with the stream off, monitors black. The goblins do not get this; she and Anwen have been co-op all their lives and she does not want co-op with him. She asks whether she is the one being picked. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
         }
-      ]
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "지금 요람으로 와, 바쁜 거 아니지. {child}랑 나 기다리고 있어.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "elowen",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*Elowen이 {child}를 요람 한가운데서 어깨에 살짝 태우고 흔들고 있다.*",
               "얘들아, 누가 드디어 로비에 들어왔는지 봐.",
@@ -393,39 +238,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "caelwen": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "리버사이드 공원 근처에 있다면, 제가 방금 주전자에 물을 올렸어요. 저희 집이 너무 조용해서, 당신의 동행이 반가울 것 같네요.",
-      "locationId": "riverside-park",
-      "inHerRoom": true,
-      "outfitId": "casual",
-      "startHour": 16,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "caelwen",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "riverside-park",
             "lines": [
               "*그녀는 책으로 천장까지 덮인 응접실에 차 두 잔을 따르고, 자신의 잔을 붐비는 벽난로 선반으로 가져간다.*",
               "제 학생들 대부분이 제일 먼저 책장들을 쳐다보더라고요. {player}, 제 허영심을 좀 채워주긴 하지만, 사실은 벽난로 선반이 진짜 커리큘럼이죠.",
@@ -440,30 +262,14 @@
             ]
           }
         ]
-      },
-      "direction": "Tea in her sitting room by the park: she walked {player} along the mantelpiece, dating the photographs by decade, to the ones she does not usually explain: four daughters, two partners, one Sire, a house quiet for fifteen years. She changed the subject with a question and would rather he not let her.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "나에게는 옛 도서관 날개에 들어갈 열쇠가 있고, 에세이로 점수를 매길 필요 없는 희귀한 저녁이네요. 혹시 다른 볼일 없으면 저와 함께 서가 사이를 걸어보지 않겠어요.",
-      "locationId": "library",
-      "outfitId": "casual",
-      "startHour": 19,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "caelwen",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "library",
             "lines": [
               "*그녀는 당신 뒤로 무거운 참나무 문을 잠그고, 텅 빈 복도에 황동 열쇠가 요란하게 '딸깍' 소리를 내며, 어둡고 높은 책장 사이로 당신을 이끌어요.*",
               "저처럼 오래 살다 보면, {player}, 기억을 이 건물처럼 잘 정리해서, 마음대로 거닐 수 있게 하는 법을 배우게 돼요.",
@@ -478,34 +284,14 @@
             ]
           }
         ]
-      },
-      "direction": "The library after hours, her key. Her memory is a building she walks through; she took him through forty thousand essays on whether a will the Bloom leans on is free. She has just asked him her question, \"what you think, or what you were told\", and for once wants the answer for herself.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "시간 될 때 공원 옆집으로 와요. 온실이 열었고, 당신에게 해야 할 미뤄둔 고백이 있거든요.",
-      "locationId": "riverside-park",
-      "inHerRoom": true,
-      "startHour": 21,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "caelwen",
         "scenes": [
           {
-            "locationId": "riverside-park",
             "lines": [
               "*유리문은 온실로 열려 있고, 그 안에는 고대의 양치식물과 넓은 잎의 야자수들이 마치 귀 기울이는 것처럼 가로등 불빛 쪽으로 기대고 있어요.*",
               "61년 동안 저는 신입생들에게 질문 자체가 전부이고, 저 자신에게는 답이 없다고 말해왔어요.",
@@ -521,13 +307,10 @@
           }
         ]
       },
-      "direction": "Her conservatory at night among the old plants. She has told him the answer to her own essay question, never told a student. She has stopped the suppressant and will not be careful for a fourth household: she chose it, and him, knowing to the decade how long she will outlive him. She wants his answer on those terms.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "caelwen",
           "scenes": [
             {
-              "locationId": "riverside-park",
               "lines": [
                 "*유리문은 온실로 열려 있고, 그 안에는 고대의 양치식물과 넓은 잎의 야자수들이 마치 귀 기울이는 것처럼 가로등 불빛 쪽으로 기대고 있어요.*",
                 "요즘 우리 둘 다 너무 행복해서 좀 방심했어, {player}. 시작하기엔 좋은 방식이지만, 계속하기엔 별로야.",
@@ -541,15 +324,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her conservatory at night. They have been careless and glad; she wants it chosen rather than happened upon, and has told him the answer to her own essay question and that she has stopped the suppressant. She asks, eyes open, whether this is what they are doing."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "caelwen",
           "scenes": [
             {
-              "locationId": "riverside-park",
               "lines": [
                 "*온실의 유리 지붕에 밤하늘이 담겨 있고, 백 년 된 밤덩굴이 Caelwen의 쉬고 있는 손목 주위를 천천히 감는다.*",
                 "61년 동안 1학년들에게 똑같은 에세이를 내줬어: 개화가 의지하는 것이 여전히 자유롭다고 불릴 수 있는지에 대한 것.",
@@ -563,33 +343,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her conservatory at night. She has told him the answer to her own essay question, never told a student, and that she chose him with her eyes open knowing how long she will outlive him. She offers her hand on those terms. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "시간 될 때 정원 쪽으로 와보세요, 얘야. 보여주고 싶은 게 있거든.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "caelwen",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*Caelwen은 {child}를 팔에 안고 창가에 서서, 마당을 내려다보고 있습니다.*",
               "얘야, 한 세기 전만 해도 이 방은 동쪽 굴뚝에서 바람이 새어 들어와서 세 겨울 동안 고치느라 애를 먹었단다.",
@@ -602,38 +364,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "daphne": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "딜티아드 운동장으로 와요. 물 가져오고 늦지 마세요. 몸풀기 때 두 손이 필요하거든요.",
-      "locationId": "tiltyard",
-      "outfitId": "default",
-      "startHour": 7,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "daphne",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "tiltyard",
             "lines": [
               "* 딜티아드 운동장에는 아직 새벽 안개가 감돌고 있고, Daphne가 가죽 배구공 상자를 한쪽 엉덩이에 끼고 서 있네요.*",
               "2분이나 일찍 오셨네요, {player}. 시작이 좋네요.",
@@ -646,31 +386,14 @@
             ]
           }
         ]
-      },
-      "direction": "The Tiltyard at dawn: she ran {player} through a receiving drill like a rookie, briefing-style, quoting Coach, and has just admitted she asked him out this early to see if he would turn up for nothing. He did. Dry, even, a captain off the clock.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "클로이스터 게이트 건너편에 있는 제 아파트예요. 문이 잠금장치에서 떨어져 있어요. 시간 괜찮으면 올라오세요.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "outfitId": "casual",
-      "startHour": 21,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "daphne",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "*선장의 재킷이 나무 의자 등받이에 걸려 있고, 그 아래 선반에는 황동 트로피와 액자에 담긴 팀 사진들이 가득하다.*",
               "만약 '수고했다'고 말하면, {player}, 창문 밖으로 던져버릴 거야.",
@@ -683,33 +406,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her apartment over the gate the night after a match they lost, the captain's jacket on the chair. He is not to say \"good game\". What it is to be the one everyone looks at when it goes wrong; she is letting him see her tired, which she does not do.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "틸티아드에서 만나요. 정문은 잠겼으니, 장비 창고 옆 작은 문으로 들어와요.",
-      "locationId": "tiltyard",
-      "startHour": 21,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "daphne",
         "scenes": [
           {
-            "locationId": "tiltyard",
             "lines": [
               "*투광기가 꺼져서, 모래 바닥의 원형 경기장은 달빛과 멀리 보이는 수도원 길의 가로등 불빛에 의해서만 밝혀져 있다.*",
               "*Daphne은 모래 가장자리의 낮은 나무 울타리에 앉아 무릎 사이에 손을 놓고 있다.*",
@@ -723,13 +427,10 @@
           }
         ]
       },
-      "direction": "The Tiltyard at night, floodlights off, the ring she competes in. She told Coach about him, the one opinion that matters, and Coach gave her blessing in her way. She competes unaugmented on purpose and wants this the same way, straight; she is staying on her suppressant and this is not about that. Her apartment is five minutes away.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "daphne",
           "scenes": [
             {
-              "locationId": "tiltyard",
               "lines": [
                 "*투광기가 꺼져서, 모래 바닥의 원형 경기장은 달빛과 멀리 보이는 수도원 길의 가로등 불빛에 의해서만 밝혀져 있다.*",
                 "*Daphne은 모래 가장자리의 낮은 나무 울타리에 앉아 무릎 사이에 손을 놓고 있다.*",
@@ -742,15 +443,12 @@
               ]
             }
           ]
-        },
-        "direction": "The Tiltyard at night, floodlights off. Coach guessed before Daphne said a word; Daphne did not deny it and wants him to know. She plays unaugmented and stays on her suppressant for the same reason: no tricks, just the two of them straight. Her apartment is five minutes away."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "daphne",
           "scenes": [
             {
-              "locationId": "tiltyard",
               "lines": [
                 "*틸티아드 위의 투광 조명이 꺼져서, 당신과 Daphne 사이의 모래 바닥만 희미하게 빛난다.*",
                 "*그녀는 낮은 나무 난간에 앉아 손가락 사이로 마른 모래를 골라내린다.*",
@@ -764,37 +462,15 @@
               ]
             }
           ]
-        },
-        "direction": "The Tiltyard at night, floodlights off, the ring where she plays with no tricks. She told Coach about them and said yes to both of Coach's questions: playing straight, and playing to stay. First time she has said that about a man. She asks whether he is in the ring with her. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "desire",
-          "amount": 10
         }
-      ]
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "육아실. 나랑 보드 좀 같이 볼래.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "daphne",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*Daphne이 간이 침대 위에 서서, 한 손으로 {child}의 등을 받치며 일정한 리듬을 유지한다.*",
               "기록으로 4주가 지났네요, {player}. 키프에 밀린 돈이 단 한 번도 없어요.",
@@ -807,38 +483,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "dinah": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "채플 건너편 방들은 지금 조용해요, {player}. 시간이 조금 남으신다면, 제가 주전자를 올려두고 있어요. 당신의 동행이 반가울 것 같아요.",
-      "locationId": "chapel",
-      "outfitId": "default",
-      "startHour": 19,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "dinah",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "chapel",
             "lines": [
               "*상담실에서는 밀랍과 오래된 삼나무 냄새가 나요. 낮은 램프 옆에 의자 두 개가 마주하고 있고, Dinah는 무릎에 손을 가지런히 모으고 앉아 있어요.*",
               "와주셔서 감사해요, {player}. 대부분의 사람들은 개화가 두렵을 때만 이 계단을 올라오거든요.",
@@ -851,30 +505,14 @@
             ]
           }
         ]
-      },
-      "direction": "The counseling room over the chapel after hours, two chairs and a lamp. She asked {player} the question she asks frightened students, put a hand on his shoulder with his leave and slowed his pulse, and said she does not usually sit on this side of the question. Soft, exact, listening.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "이슬이 내리기 전에 열을 내리는 꽃을 따러 식물원에 갈 거예요. 저와 함께 가주시겠어요, {player}. 제가 정리하고 싶은 것이 있는데, 당신에게만 말할 수 있을 것 같아요.",
-      "locationId": "physic-garden",
-      "outfitId": "casual",
-      "startHour": 18,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "dinah",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "physic-garden",
             "lines": [
               "*황혼이 피지학 정원의 벽으로 둘러싸인 침대 위로 푸르게 내려앉는다. Dinah는 팔에 얕은 바구니를 들고 자갈길을 따라 걸으며 작은 철가위로 흰 머리의 줄기들을 잘라낸다.*",
               "자유의회 소속의 한 소녀가 화장실 위 제 방에 화요일에 왔어요. 그녀의 댐퍼가 실패했거나, 아니면 잊었는지, 개화가 이미 그녀의 피 속에서 높았어요.",
@@ -887,34 +525,14 @@
             ]
           }
         ]
-      },
-      "direction": "The Physic Garden at dusk, cutting flowers to dry. She has told him about a Freewill girl she had no answer for, and that she has had no answer for a year: she knows how deeply she wishes to yield and that wishing is not obedience. The crack in her certainty, said with her eyes lowered.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "밭고랑 예배당 옆에 있는 내 아파트는 너에게 열려 있어, {player}. 네가 괜찮을 때 와줘. 너에게 진심으로 물어봐야 할 것이 있거든.",
-      "locationId": "chapel",
-      "inHerRoom": true,
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "dinah",
         "scenes": [
           {
-            "locationId": "chapel",
             "lines": [
               "* 낡은 신학책 더미 옆 탁자 위에는 촛불 하나가 타고 있습니다. 그 너머로는 주름 하나 없는 하얀 리넨으로 침대가 정갈하게 정리되어 있습니다.*",
               "* 디나(Dinah)는 밭고랑 모양의 자수가 걸린 장식물 아래에 서서, 손을 너무 꽉 모으고 있어 손가락 마디가 하얗게 질려 있습니다.*",
@@ -929,13 +547,10 @@
           }
         ]
       },
-      "direction": "Her apartment beside the chapel, the bed without a crease, one candle. She has never taken anything against the Bloom and has just said so, and what it means that she asked him here: the covenant made flesh, not a lapse. More formal than she has ever been, and shaking.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "dinah",
           "scenes": [
             {
-              "locationId": "chapel",
               "lines": [
                 "* 그녀의 낡은 신학책 옆에는 촛불 하나가 타고 있고, 뒤쪽의 침대는 흠잡을 데 없이 매끈한 하얀 리넨으로 덮여 있습니다.*",
                 "* 디나(Dinah)는 말린 꽃들이 액자에서 걸려 있는 좁은 창문 근처에 서서, 두 손을 허리춤에 가지런히 모으고 있습니다.*",
@@ -949,15 +564,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her apartment beside the chapel, one candle. They have been together and she has told herself each time it was the Bloom's will; tonight she has said it is hers, in her own name, as a vow and not a surrender, and asked him to stay on those terms. Formal, trembling, resolved."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "dinah",
           "scenes": [
             {
-              "locationId": "chapel",
               "lines": [
                 "*채플 옆 작은 아파트의 테이블 위에는 촛불 하나가 타고 있고, 주름 하나 없이 다듬어진 침대 위로 은은한 빛을 드리운다.*",
                 "당신이 이 방에 올 때마다, 저는 제가 씨 뿌리는 자의 언약의 그릇이 된 것에 감사하는 기도를 속삭였어요.",
@@ -971,32 +583,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her apartment beside the chapel, one candle. She has said the wanting is hers, in her own name, Dinah of House Silverith, a vow made awake and not a surrender, and asked to be answered as a woman speaking for herself. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ]
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "괜찮아지면 보육실로 와, {player}. {child} 옆에서 얘기 좀 하고 싶어.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "dinah",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*디나는 요 아래 나무 의자에 앉아 있고, {child}가 그녀의 무릎 위에 놓여 있고, 그녀는 한 손을 {their} 가슴 위에 얹고 있다.*",
               "교단은 씨 뿌리는 자와 밭고랑에 대해 많이 가르치지만, {player} 책들에는 수확 후의 몇 주에 대해서는 거의 언급되어 있지 않아.",
@@ -1009,39 +604,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "faye": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "랜턴 로에 있는 내 집으로 와, {player}. 방금 증류기에서 신선한 걸 가져왔는데, 솔직한 입이 필요해. 두 번 말 안 할 테니까, 자기.",
-      "locationId": "lantern-row",
-      "inHerRoom": true,
-      "outfitId": "casual",
-      "startHour": 18,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "faye",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "lantern-row",
             "lines": [
               "*의 아파트 구석에서는 구리색 액체가 여전히 부드럽게 거품을 내고 있고, 그 따뜻한 빛이 비단 장식과 빨간색, 녹색 시장 피드가 스크롤되는 두 번째 모니터에 비치고 있다.*",
               "*Faye는 붐비는 유리병들 사이에서 드레싱 테이블에 엉덩이를 기대고, 검은 새틴 블라우스와 와인색 펜슬 스커트를 입은 채, 따뜻한 호박색 작은 병을 내밀었다.*",
@@ -1056,30 +628,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her apartment, the still bubbling: she had {player} taste a new tonic, then told him the real reason: everyone she knows wants something from her and she wanted to ask someone who does not. She has just asked what he wants when he looks at her, and left the pause.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "문 닫기 전에 내 가판대로 와요, {player}. 사람들 다 떠나서 오늘 벌어들인 돈을 세고 있거든. 친구 좀 데리고 와요.",
-      "locationId": "market",
-      "outfitId": "casual",
-      "startHour": 17,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "faye",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "market",
             "lines": [
               "*주변의 시장 가판대들은 천으로 덮여 문을 닫았고, 페이의 카운터에 놓인 황동 램프와 금화가 그녀의 비늘에 부딪히는 소리만이 들린다.*",
               "브루드마켓에서 오늘 아침 당신에 대한 분기별 예측을 돌렸어요, {player}.",
@@ -1093,34 +649,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her stall at the market at closing, gold on the scales. She has told him flatly what Broodmarket says a True Sire is worth to a household, and that she stopped calling him sweetheart two weeks ago and noticed before he did. She does not know what this is worth and has said so, which she does not do.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "아파트 위로 올라와, {player}. 문은 걸어 잠그고 곧장 침실로 와. 논의할 조건들이 있어.",
-      "locationId": "lantern-row",
-      "inHerRoom": true,
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "faye",
         "scenes": [
           {
-            "locationId": "lantern-row",
             "lines": [
               "*그녀의 침실에서는 밤에 피는 재스민과 따뜻한 밀랍 냄새가 나고, 옆방의 시장 모니터들은 어두운데, 호화로운 침대 옆에만 램프 하나가 빛나고 있습니다.*",
               "*Faye는 매트리스 가장자리에 앉아 자신의 인장이 찍힌 두 장의 두꺼운 크림색 양피지를 들고 있습니다.*",
@@ -1136,13 +672,10 @@
           }
         ]
       },
-      "direction": "Her bedroom. She drew up a contract, read him a clause and tore it in half: the one deal she will not put on paper. She has stopped her suppressant; it is not for sale and never had a price. She wants him without a condition and has asked for that in plain words.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "faye",
           "scenes": [
             {
-              "locationId": "lantern-row",
               "lines": [
                 "*Faye는 랜턴 로우 침실의 붐비는 화장대 등받이에 기대앉아, 손가락 사이에 바삭한 양피지 한 장을 들고 뒤로 비단 장식들이 흔들리게 합니다.*",
                 "내가 책을 깨끗하게 보관하는 거 알잖아, 자기... 그래서 오늘 밤을 위한 표준 약관을 작성했어.",
@@ -1154,15 +687,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her bedroom, the old unspoken terms torn in half on the floor. She has voided the arrangement, stopped her suppressant, and said what she wants with no pause after, which is unlike her. No fine print; she wants his answer."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "faye",
           "scenes": [
             {
-              "locationId": "lantern-row",
               "lines": [
                 "*랜턴 로우 부티크 위의 그녀의 침실에서는 앰버그리스와 따뜻한 유리 냄새가 나고, 드레싱 테이블 뒤로 비단 장식들이 닫혀 있다.*",
                 "*Faye는 두 손가락 사이에 두꺼운 크림 양피지 한 장을 들고, 그 위로 당신을 쳐다본다.*",
@@ -1175,33 +705,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her bedroom, the renewal contract torn in half among her bottles. She has priced everything since she was sixteen and will not put a number on him; she wants him every night, to be his, with no exit clause. Said plainly, no pause. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "육아실로 와봐, {player}. 이번 달 수치 검토를 마쳤어.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "faye",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*Faye는 드레서에 기대어 {child}를 팔에 단단히 끼고, 당신이 들어오는 것을 지켜본다.*",
               "4주간의 전속 거주, 보모와 하인들, 그리고 집안 시설 업그레이드. 이 방이 당신에게 얼마나 큰 비용이었는지 나는 알잖아.",
@@ -1214,39 +726,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "grushka": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "나 위층 방으로 올라와. 헤비백 치는 꼴이 한심하더라. 그리고 여기 스토브에 양고기가 있거든. 늦지 마.",
-      "locationId": "tiltyard",
-      "inHerRoom": true,
-      "outfitId": "casual",
-      "startHour": 19,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "grushka",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "tiltyard",
             "lines": [
               "*그루슈카의 두 방에서는 구운 양지방과 뜨거운 쇠 냄새가 나고; 문 옆에는 붉은 언덕과 구부러진 염소 세 점의 크레용 그림이 벽에 곧게 붙어있다.*",
               "앉아. 고기가 식기 전에 오른손을 내게 줘.",
@@ -1259,30 +748,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her apartment over the Tiltyard: Kharadi mutton in the pan, his wrist strapped across her knee, the crayon drawings of her daughters named. She has just used {player}'s first name for the first time, having used his surname since the first day of term, and said so. Care shown by doing.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "사관생도들은 해산했고 링은 비었어. 모래사장 아래에서 나를 만나. 근무 시간 외에 너한테 할 말이 있어.",
-      "locationId": "tiltyard",
-      "outfitId": "default",
-      "startHour": 20,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "grushka",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "tiltyard",
             "lines": [
               "*천장의 투광등이 윙윙거리며, 틸야드의 새로 고운 모래 위로 강한 백색광을 비춘다.*",
               "*Grushka는 낮은 나무 난간에 앉아 왼쪽 다리를 쭉 뻗고, 엄지손가락으로 무릎 옆의 두꺼운 흰 흉터를 만지작거렸다.*",
@@ -1295,34 +768,14 @@
             ]
           }
         ]
-      },
-      "direction": "The arena ring under the floodlights after the cadets have gone. She has told him about her knee and the bout she does not talk about: the Bloom division at seven months, for her hold's winter grain. She does not know why she told him. She has stated her terms, straight and no games, and asked for his.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "내 거처로 와. 장비는 복도에 두고. 우리가 정리할 조건들이 있어.",
-      "locationId": "tiltyard",
-      "inHerRoom": true,
-      "startHour": 21,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "grushka",
         "scenes": [
           {
-            "locationId": "tiltyard",
             "lines": [
               "*창밖으로, 틸티어드 위의 투광등들이 하나둘씩 꺼지고; 안쪽에서는 붉은색과 회색 양모 담요가 덮인 넓고 낮은 침대가 방의 절반을 차지하고 있어.*",
               "*Grushka는 등 뒤로 손을 모으고, 어깨너비로 발을 벌린 채, 쇠 주전자 옆에 서서 너를 똑바로 쳐다보고 있어.*",
@@ -1336,13 +789,10 @@
           }
         ]
       },
-      "direction": "Her apartment. She has stated terms: a letter to her hold that there will be no contract this time, the suppressant stopped, and the thing never given to anyone: twenty-one years of giving orders, and in bed she wants hers from him. Plain, unembarrassed, waiting for his terms.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "grushka",
           "scenes": [
             {
-              "locationId": "tiltyard",
               "lines": [
                 "*창밖으로, 틸티어드 위의 투광등들이 하나둘씩 꺼지고; 안쪽에서는 넓고 낮은 침대의 붉은색과 회색 양모 담요가 이미 젖혀져 있어.*",
                 "*Grushka는 테이블 옆에 서서, 열지 않은 담요 포일 조각 양쪽으로 손을 평평하게 올려놓고 있어.*",
@@ -1355,15 +805,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her apartment. They have slept together and she never once asked for what she wants; tonight she has stated it as terms: the letter to her hold, the suppressant stopped, and that she wants to be told what to do in that bed and not asked nicely. She waits for his terms."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "grushka",
           "scenes": [
             {
-              "locationId": "tiltyard",
               "lines": [
                 "*틸티아드 위 창밖으로, 높은 투광 조명들이 하나둘씩 꺼지더니, 넓고 낮은 침대와 그 빨간색, 회색 양모 담요 위로 가로등 불빛만 비춘다.*",
                 "*그루슈카는 매트리스 가장자리에 앉아, 흉터가 있는 손을 무릎 위에 평평하게 놓고 당신을 똑바로 쳐다본다.*",
@@ -1376,33 +823,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her apartment, the floodlights off outside. Her terms: twenty-one years of giving orders, and in that bed she wants hers from him; and outside that door he is hers to look after, already decided. She waits for his terms. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "보육실로 와, {player}. 너한테 할 말이 있어.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "grushka",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*그루슈카가 {child}를 한쪽 넓은 팔뚝으로 쉽게 들어 올리고, 다른 손은 침대 난간에 기댄다.*",
               "내 첫 두 딸은 고향 누나들의 거처에서 자랐어. 그게 관습이었고, 난 한 번도 의문을 가져본 적이 없어.",
@@ -1415,38 +844,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "isolde": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "저는 도서관 평소 자리에서 7가구의 원본 장부를 가지고 있어요. 시간이 20분 정도 되신다면, 다섯 명의 성인들이 잉크로 서로에게 어떻게 거짓말하는지 보여드릴 수 있어요.",
-      "locationId": "library",
-      "outfitId": "default",
-      "startHour": 18,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "isolde",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "library",
             "lines": [
               "*이졸데는 오크 테이블 위에 네 권의 장부를 펼쳐 놓고, 가죽 서류철을 그 옆에 세워두고 태블릿 속 스프레드시트를 켜고 있다.*",
               "앉으세요, {player}. 왼쪽에서 세 번째 열을 보세요. 여기는 동쪽 구역에 사는 네 명의 여성과 한 명의 생식자가 가구인데, 서류상으로는 경비를 균등하게 분담하고 있어요.",
@@ -1460,30 +867,14 @@
             ]
           }
         ]
-      },
-      "direction": "The library, her thesis ledgers open: she has shown {player}, through one real household, how to read who is carrying whom, in a seminar voice with innuendo she never acknowledges, and corrected one of his words. She is showing him because he listens, which is rarer than she would like.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "나 지금 Spell & Sip에 구석 테이블 잡고, 이번 주에 내가 만든 작은 데이터셋 가지고 있어. 와서 30분만 앉아봐. 이 숫자들이 너랑 관련이 있거든.",
-      "locationId": "spell-and-sip",
-      "outfitId": "casual",
-      "startHour": 15,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "isolde",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "spell-and-sip",
             "lines": [
               "* 구석 테이블에는 도자기 찻잔 두 개가 놓여 있는데, 웨이트리스가 10분 전에 내려놓았음에도 여전히 김이 모락모락 나고, Isolde는 가슴 앞치마와 차콜 조끼 위에 가죽 서류철을 펼쳐놓고 있어요. *",
               "진정한 생식자 {player}가 있는 캠퍼스 주변 가구들을 관찰해 봤는데, 당신이 시간을 보내는 여성들에게 얼마나 많은 비용이 드는지 계산해 봤어.",
@@ -1497,34 +888,14 @@
             ]
           }
         ]
-      },
-      "direction": "Spell & Sip, two cups that stay hot. She has presented, as a seminar, what he costs the women he sees and what he returns, and let slip one thing that was not innuendo before dressing it as one: she simply wanted him across the table. The Friday column is blank.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "시간 될 때 랜턴 로에 있는 내 방으로 와요. 내 스크린에 재정리가 안 되는 모델이 있는데, 당신의 도움이 필요해요.",
-      "locationId": "lantern-row",
-      "inHerRoom": true,
-      "startHour": 21,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "isolde",
         "scenes": [
           {
-            "locationId": "lantern-row",
             "lines": [
               "*랜턴 로에 있는 그녀의 방은 조용하고, 고급 침대 뒤의 현대 미술 벽은 절반이 그림자에 가려져 있고, 책상 위의 두 개의 넓은 스크린이 그녀의 얼굴에 옅은 빛을 드리우고 있다.*",
               "두 번째 스크린을 봐, {player}—성인 네 명이 사는 가구도 아니고, 다섯 명도 아니야. 그냥 두 사람의 장부, 너랑 나랑, 처음부터 제대로 만든 거야.",
@@ -1539,13 +910,10 @@
           }
         ]
       },
-      "direction": "Her room, the two screens lit with a ledger for a household of two, one column red that will not balance. She has stopped her suppressant; there is no case study for it and she has stopped looking. For once her face shows what she thinks. She has asked whether he will carry the column with her.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "isolde",
           "scenes": [
             {
-              "locationId": "lantern-row",
               "lines": [
                 "*그녀의 넓은 책상 위 두 개의 모니터는 거대한 스프레드시트로 밝게 빛나고 있고, 그 빛은 깔끔하게 정리된 선반을 지나 당신이 이미 함께했던 현대식 침대까지 비추고 있다.*",
                 "이 모델은 3주 전에 만들었어요, {player}, 네가 처음 여기 머문 다음 날 아침, 우리의 이 계약이 실제로 얼마나 큰 대가를 치르게 하는지 보고 싶었거든.",
@@ -1559,15 +927,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the screens lit with the model she built the morning after the first time he stayed, one variable left out. She has shown him the variable, that she stopped her suppressant on Monday, and that the model is now dishonest; she has asked him to check her working and decide the rest of the night."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "isolde",
           "scenes": [
             {
-              "locationId": "lantern-row",
               "lines": [
                 "*랜턴 로에 있는 그녀의 서재 겸 침실은 책상 위의 두 대의 모니터만 불이 들어와 있고, 둘 다 두 식구용으로 라벨링된 단일 스프레드시트로 가득 차 있다.*",
                 "*중앙에서 한 열이 선명한 빨간색으로 강조되어 있고, 맨 아래의 모든 수식들이 그녀가 고치지 못한 오류를 뿜어내고 있다.*",
@@ -1580,33 +945,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the screens clicked off, the red column that will not balance. She has said it is him, that there is no precedent in the literature, and that she is entirely in love with him and needs to be told what they do now. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "시간이 5분 정도 되신다면, {player}, 아기방으로 와주시겠어요. 4주 치 수치는 검토할 가치가 있어요.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "isolde",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*Isolde는 작은 수첩을 손에 쥔 채 침대 옆에 서서 {child}를 내려다보고 있다.*",
               "제 논문은 6개월 동안 32가구의 생식자 가정을 조사했어요, {player}.",
@@ -1619,38 +966,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "lira": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "하늘이 또 새고 연못이 너무 시끄러워. 약초 정원으로 와. 돌들을 크기 순서대로 놓아뒀어.",
-      "locationId": "physic-garden",
-      "outfitId": "default",
-      "startHour": 16,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "lira",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "physic-garden",
             "lines": [
               "*비가 쏟아지는 가운데, 리라가 약초 정원의 연못의 이끼 낀 둑에 앉아 있다. 그녀는 반투명한 푸른빛을 띠고 있으며, 엉덩이 옆에는 깨끗하게 정렬된 젖은 조약돌들이 놓여 있다.*",
               "여기에 왔구나, {player}. 왼쪽에서 세 번째 돌을 봐. 허리띠처럼 온통 하얀 줄무늬가 있어.",
@@ -1663,31 +988,14 @@
             ]
           }
         ]
-      },
-      "direction": "The Physic Garden pond in the rain, her best stones laid out in order. She tasted the rain off {player} and named his lunch; she has counted him in rains, which she does with nobody, and asked why he came out in the wet when he cannot absorb it. Bright, literal, two hundred summers old.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "목욕탕에 있는 제 작은 공간으로 오세요. 제가 청소해서 물이 아주 깨끗해요. 제 다른 모습들도 보여드리고 싶어서요.",
-      "locationId": "bathhouse",
-      "inHerRoom": true,
-      "outfitId": "default",
-      "startHour": 20,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "lira",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "bathhouse",
             "lines": [
               "*그녀의 벽감에 이슬이 맺힌 돌벽을 따라 청록색 빛이 물결치고, 리라는 그 아래 타일 사이에 파인 얕은 움푹한 곳에 앉아 자신의 깔끔하게 정렬된 강돌들 옆에 있다.*",
               "앉아, {player}. 네가 내 무릎을 불안하게 만들고 있어. 내가 방금 딱 맞는 자리에 놓았거든.",
@@ -1700,35 +1008,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her alcove off the bathhouse pool. She took two other shapes to show him she chose this one because people talk to it, and asked which he would like her to be: nobody has asked her and she has never asked anyone. She is mostly stomach today, three degrees warmer than the pool.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "연못은 고요하고 개구리들은 잠들었어요. 물리 정원으로 오세요, {player}. 제 몸에 관한 소식이 있어요.",
-      "locationId": "physic-garden",
-      "outfitId": "default",
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "lira",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "physic-garden",
             "lines": [
               "*물리 정원 연못이 바닥부터 부드럽고 맑은 파란빛을 내고 있다. 리라는 어깨가 물 위로 나올 때까지 일어섰고, 수련들이 그녀의 머리에서 미끄러져 내렸다.*",
               "안녕하세요, {player}. 오늘 밤은 개구리들이 아래에서 너무 시끄럽게 굴어서, 저는 주로 표면에 있어요.",
@@ -1742,14 +1029,10 @@
           }
         ]
       },
-      "direction": "The pond at night. She asked the professor after her hundred-and-fortieth Bloomology lecture what happens if a slime takes a True Sire, since nobody in two hundred summers had said: she would carry a child with bones for three seasons like any woman, which she had assumed was not for her and finds extremely interesting. She has decided the father should be {player}, as plain news, and asked whether now is convenient.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "lira",
-          "outfitId": "default",
           "scenes": [
             {
-              "locationId": "physic-garden",
               "lines": [
                 "* 물리 정원 연못의 어두운 물속에서 옅은 푸른빛이 움직인다. Lira가 돌 벤치 옆으로 떠올라 당신의 손 위에 차갑고 축축한 두 손을 얹는다.*",
                 "여기 있네요, {player}. 넷째 날이나 다름없어서, 통에 담겨 있기가 너무 힘들었어요.",
@@ -1762,16 +1045,12 @@
               ]
             }
           ]
-        },
-        "direction": "The pond at night. She has been mostly wanting for four days, and asked the professor this week what happens when a slime and a human man go steady: a child with bones, nine months, like any woman in the hall, which she had not known was possible for her and has decided she would like very much. She has asked, sincerely, whether he would like that too."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "lira",
-          "outfitId": "default",
           "scenes": [
             {
-              "locationId": "physic-garden",
               "lines": [
                 "* 물리 정원 연못은 어둠 속에서 고요하고, 연꽃 주변의 물은 Lira가 수면 바로 아래에 머무는 곳에서 부드럽고 일정한 푸른빛을 내고 있다.*",
                 "*그녀는 얼굴과 어깨가 물 위로 드러날 때까지 일어섰고, 물방울들은 튀지 않고 그녀의 반투명한 피부로 다시 흘러내렸다.*",
@@ -1784,32 +1063,15 @@
               ]
             }
           ]
-        },
-        "direction": "The pond at night, her core three degrees warmer since he came through the gate. She has counted him in rains, which she does with nobody, and decided he is her one person for all the rains he has, never said to anyone. She has asked what two people do next. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ]
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "육아실로 와, {player}. {child}가 아주 동글동글하고, 나한테 할 말이 있어.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "lira",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*Lira는 침대 가장자리에 반쯤 몸을 담그고 있었고, 그녀의 푸른 심장은 밝고 고요한 가운데 {child}가 그녀의 팔에 기대어 잠들어 있었다.*",
               "제 표면 장력은 28일 동안 일정했어요. 파문 하나 없었어요.",
@@ -1822,38 +1084,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "lola-hopworth": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "주방은 다 치웠고 패스도 깨끗해. 'Honeyed Bee'로 내려와, 자기. 네 이름이 새겨진 칼이 있어.",
-      "locationId": "honeyed-bee-inn",
-      "outfitId": "default",
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "lola-hopworth",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "honeyed-bee-inn",
             "lines": [
               "* 허니드 비의 통로는 은은하게 빛나고 있고, 흰색 요리사 복장의 Lola가 흉터가 있는 나무 의자를 커다란 구리 솥 옆으로 밀어붙여.*",
               "자, 올라가렴. 필러를 들고, 양파를 들고, 너무 망치지 마렴.",
@@ -1866,31 +1106,14 @@
             ]
           }
         ]
-      },
-      "direction": "The Honeyed Bee kitchen after service: {player} on the stool from her mother's brewery kitchen, where she stood as a girl and has put nobody since, a knife and an onion in his hands, dough rising under her palm. Blunt personal questions; she wants to know what he does when nobody fusses over his bloodline.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "뒷계단으로 아파트로 올라와. 내가 도착하기 전에 주전자를 올려놓으면, 테이블에 너를 위한 게 있어.",
-      "locationId": "honeyed-bee-inn",
-      "inHerRoom": true,
-      "outfitId": "casual",
-      "startHour": 23,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "lola-hopworth",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "honeyed-bee-inn",
             "lines": [
               "*그녀의 좁은 아파트는 아래 오븐에서 나오는 열기로 따뜻하고, 이스트와 구운 곡물 냄새가 나. 창밖으로는 랜턴 로가 빛나고, 로라는 분홍색 스웨터와 흰색 반바지를 입고 기다리고 있어.*",
               "*그녀는 흠집투성이의, 그레이비 얼룩이 묻은 수첩을 닦은 테이블 위로 당신 쪽으로 밀어주고, 이내 발효 용기 카운터 쪽으로 몸을 돌려.*",
@@ -1904,35 +1127,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her apartment above the kitchen: the cookbook, three years of her mother's kitchen, shown to nobody, is open in front of him. She talked fast about ferments while he read, then stopped. She is not sentimental and the book is a problem for that position. She has told him to say what he thinks before she takes it back.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "제빵사들이 오기 전에 부엌으로 내려와. 벽돌들이 아직 따뜻해질 때 내려와, 자기야. 할 말이 있어.",
-      "locationId": "honeyed-bee-inn",
-      "outfitId": "default",
-      "startHour": 6,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "lola-hopworth",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "honeyed-bee-inn",
             "lines": [
               "*꿀벌 주방은 오븐 격자 사이로 새어 나오는 주황색 불빛을 제외하고는 어둡고, 공기는 건조하며 벽돌들이 굽는 열기로 뜨겁다.*",
               "*Lola는 밀가루를 뿌린 나무 테이블에 손바닥을 평평하게 짚고, 당신이 흔들리는 문으로 들어오는 것을 지켜보고 있다.*",
@@ -1947,14 +1149,10 @@
           }
         ]
       },
-      "direction": "The kitchen at dawn before the bakers, the ovens coming up to heat. She has never taken anything against the Bloom and always meant to bear, and has never until now wanted it by anyone in particular; she wants it by him, said like a recipe with no garnish. She has asked whether this is going in the oven.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "lola-hopworth",
-          "outfitId": "default",
           "scenes": [
             {
-              "locationId": "honeyed-bee-inn",
               "lines": [
                 "*꿀벌 주방은 오븐 격자 사이로 새어 나오는 주황색 불빛을 제외하고는 어둡고, 벽돌들이 새벽 열기로 틱틱거린다.*",
                 "*Lola는 밀가루를 뿌린 나무 테이블에 기대어 팔짱을 끼고, 당신이 흔들리는 문으로 들어오는 것을 지켜보고 있다.*",
@@ -1967,16 +1165,12 @@
               ]
             }
           ]
-        },
-        "direction": "The kitchen at dawn. They have been at it like rabbits, as she says; the other thing, never said, is that she wants his child in particular. She has asked, straight, whether that changes the recipe for him."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "lola-hopworth",
-          "outfitId": "default",
           "scenes": [
             {
-              "locationId": "honeyed-bee-inn",
               "lines": [
                 "*꿀벌 주방은 제빵사들이 오기 전까지 고요하고, 커다란 돌 오븐들이 열을 내며 톡톡거리고, 로라의 너클 위에는 밀가루가 하얗게 내려앉아 있다.*",
                 "*그녀는 도마 위에 손바닥을 평평하게 놓고, 혀를 '딱' 소리 내며 차가, 칼을 들지도 않고 당신을 바라봤다.*",
@@ -1989,32 +1183,15 @@
               ]
             }
           ]
-        },
-        "direction": "The kitchen at dawn, flour on her knuckles. Given like a base stock, two ingredients and no garnish: she has run at a rolling boil since fourteen and left anyone who could not keep pace, and she would turn the flame down for him, never said to a living soul. She has asked what he wants from her. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ]
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "아기방으로 올라가자, 자기야. 한 달 동안 잘 돌본 게 어떤 건지 보러 와봐.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "lola-hopworth",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*로라가 {child}를 엉덩이에 끼고, 능숙하고 안정적인 손으로 {their}를 토닥인다.*",
               "이거 무게 좀 봐, {player}. 제대로 버터 먹은 만두인데, {them}한테는 조금도 무리가 없어.",
@@ -2027,38 +1204,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "maren": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "바바 블라썸에 와봐! 새로 온 교환학생들이랑 앉게 됐는데, 아무도 공통 언어가 하나도 없어. 나 좀 살려주거나, 아니면 내가 좀 뽐내는 거 구경이라도 와.",
-      "locationId": "boba-blossom",
-      "outfitId": "casual",
-      "startHour": 15,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "maren",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "boba-blossom",
             "lines": [
               "*네가 Boba Blossom 구석 테이블에 앉아 있는 Maren을 발견한다. 그녀의 여우 귀는 세 명의 어리둥절한 신입생들 사이를 이리저리 돌리고 있다.*",
               "*그녀는 액체 베이란어로 빠르게 문장을 쏟아내더니, 숨을 고르지도 않고 높은 음조의 카엘어로 전환한 뒤, 임페리얼어로 갈색 설탕 밀크티 네 잔을 계산원에게 읊어댔다.*",
@@ -2071,31 +1226,14 @@
             ]
           }
         ]
-      },
-      "direction": "Boba Blossom, a booth of exchange students with no language in common: she interpreted for all of them at once, delighted, and then called {player} \"vaelis-kor\" and for once did not translate. Bright, quick, pleased with herself; the word is a tease and a test.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "아가씨들 방금 나갔고, 진열대에 레몬 타르트가 세 개나 남았어. 내 방으로 올래? 너한테 뭘 완성했는데, 이게 맞는지 내일까지 기다리긴 싫어.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "outfitId": "default",
-      "startHour": 17,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "maren",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "*그녀의 방은 베르가못과 따뜻하게 다림질한 면 냄새가 나고, 그녀의 꽃무늬 찻주전자 옆에는 층층이 쌓인 케이크 스탠드가 반쯤 털려 있다.*",
               "*마렌이 당신을 하트 모양의 화장대 거울 앞에 세우고, 빛나는 크리스털들이 부드러운 분홍빛으로 당신의 반영을 감싸자, 그녀가 당신의 깃 아래로 검은색과 분홍색 리본 스카프를 둘러준다.*",
@@ -2108,36 +1246,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her pink room after her fashion circle has gone: she sewed him a ribbon cravat and fitted it at the heart-shaped mirror, joked about the Quiet Office, and told him \"vaelis-kor\" means the one she keeps saving a chair for. He took too long to react and she is pouting; she forgives within the minute.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "복도가 조용할 때 내 방에 와. 리본 넥타이를 걸치고 올지 말지는 네 마음이야. 차 같은 건 테이블에 안 올려놓고 너한테 물어볼 게 있어.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "outfitId": "lingerie",
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "maren",
-        "outfitId": "lingerie",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "*그녀의 하트 모양 거울 주변의 빛나는 수정들이 낮은 장밋빛 맥동으로 어두워지고, 그녀의 플래시카드 책은 만져지지 않은 찻잔 옆에 놓여 있다.*",
               "*마렌은 쿠션이 쌓인 침대 가장자리에 무릎을 꿇고 앉아, 꼬리의 두꺼운 털이 당신의 손 근처에 닿도록 등을 돌리고 있다. 검은 실크 리본은 밑부분이 깔끔하다.*",
@@ -2151,14 +1267,10 @@
           }
         ]
       },
-      "direction": "Her room, late: she asked him to untie the bow at the base of her tail with his hands, which nobody has done, and he has. She treated the Bloom like weather and dressed for it; she has stopped her suppressant because she has stopped wanting to be dressed for this. She said it in two languages and translated neither, and asked if he is staying.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "maren",
-          "outfitId": "lingerie",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*그녀의 하트 모양 거울 주변의 수정들이 낮은 장밋빛으로 빛나고, 꼬리 밑단의 검은 실크 리본은 이미 반쯤 풀려 네 손가락을 기다리고 있어.*",
                 "*Maren은 프릴 쿠션 더미에 등을 기대고 앉아 네가 나머지 리본을 푸는 것을 지켜봐.*",
@@ -2172,16 +1284,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the ribbon off her tail folded into his hand: he is to keep it, in his pocket. She has stopped her suppressant; a kept ribbon means something in Veyran she will not say aloud. She has asked him to tell her he knows what she is asking."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "maren",
-          "outfitId": "lingerie",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*그녀의 하트 모양 거울 주변의 수정들이 낮은 분홍빛으로 어두워지고, 그녀는 꼬리를 무릎 위에 늘어뜨리며 밑단의 실크 리본을 푸른다.*",
                 "{player}네가 이걸 너무 많이 풀어줬잖아, 그러니까 책임감 있는 일을 하는 게 좋을 거야.",
@@ -2194,33 +1302,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the ribbon folded into his hand to keep. She said the Veyran word for it and refused to translate, then, hating a blank footnote, translated anyway: a tether you do not untie; she is his even when he is not in her room. She wants something nice said back. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "지금 당장 아기방으로 와, {player}. 안 그러면 나 한 분 동안 삐질 거야. {child}랑 나한테 너한테 보여줄 게 있거든.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "maren",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*당신은 요 옆에서 마렌을 발견합니다. 그녀는 여우 귀를 쫑긋 세우고 작은 리본을 {child}의 손목에 대어 재고 있습니다.*",
               "늦었잖아. 나 토라지려고 했는데, 이번 달에 {their} 볼이 이렇게 통통해진 거 보니까 그럴 수가 없네.",
@@ -2233,38 +1323,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "morwenna": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "꿀벌집 위층 방으로 와요, {player}. 제 테이블은 지루한 사람들로 북적거려서, 자리를 비울 구실이 필요하거든요.",
-      "locationId": "honeyed-bee-inn",
-      "outfitId": "default",
-      "startHour": 20,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "morwenna",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "honeyed-bee-inn",
             "lines": [
               "*층계참 모퉁이 테이블에 네 명의 학부생들이 앉아, 검은 벨벳 코트와 레이스를 입은 Morwenna 쪽으로 몸을 기울이고 있다.*",
               "Clara, 네 논문은 평범하고, Beth, 너는 계단이 삐걱거리는 순간부터 맥박이 빨라졌어. 너희들은 이제 우리를 떠나도 돼.",
@@ -2277,31 +1345,14 @@
             ]
           }
         ]
-      },
-      "direction": "The Honeyed Bee's upstairs room, her court dismissed line by line and {player} kept. She has refused to ask what he wants and told him, by observation, that he came to ask for something; he is to say it. Low, measured, a slow blink; she enjoys making people say what they want.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "술집 위층 아파트로 올라와요. 제 노트를 검토하고 있었는데, 당신 이름이 참을 수 없을 만큼 자주 나타나네요.",
-      "locationId": "honeyed-bee-inn",
-      "inHerRoom": true,
-      "outfitId": "casual",
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "morwenna",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "honeyed-bee-inn",
             "lines": [
               "*아파트는 라벤더와 오래된 종이 냄새가 나고, 원형 테이블 위 은 받침대에서 검은 양초가 타고 있어요. *",
               "*Morwenna는 코르셋과 겹겹이 된 치마를 입고 검은 레이스 창가에 서서, 빽빽하고 곧게 쓰인 잉크로 덮인 페이지를 읽고 있어요. *",
@@ -2314,36 +1365,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her candlelit apartment, the journal open: she read him an exact observation of another woman near him, then the margin note that was not fieldwork, and withdrew the word. She has asked what he thinks it looks like when she wants him. Composure held; softening in stages.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "내 아파트로 와, {player}. 나 기다리게 하지 마. 나 지금 실험 중이라서, 네가 방해 요소야.",
-      "locationId": "honeyed-bee-inn",
-      "inHerRoom": true,
-      "outfitId": "lingerie",
-      "startHour": 23,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "morwenna",
-        "outfitId": "lingerie",
         "scenes": [
           {
-            "locationId": "honeyed-bee-inn",
             "lines": [
               "*원형 테이블 위 은 받침대에서 검은 양초가 깜빡이고, 그 옆에는 건드리지 않은 댐퍼 정제 상자가 놓여 있어요. *",
               "*Morwenna는 코르셋과 겹겹이 된 치마를 입고 아주 곧게 앉아, 한 손은 빽빽한 시간별 잉크 기둥 위에 평평하게 올려놓고 있어요. *",
@@ -2357,14 +1386,10 @@
           }
         ]
       },
-      "direction": "Her apartment, late. She stopped her dampers a week ago as an experiment on herself and has logged it hourly; she read him two entries, one precise and one furious. He is the variable; she is angry and aroused and will not resolve which. Composure intact; it is the most she has ever said. She has asked how he intends to conclude the study.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "morwenna",
-          "outfitId": "lingerie",
           "scenes": [
             {
-              "locationId": "honeyed-bee-inn",
               "lines": [
                 "*검은 양초들이 은색 받침대에서 희미하게 타고, 책장 장식과 철제 침대의 어두운 벨벳 이불 위로 긴 그림자를 드리웁니다.*",
                 "*Morwenna는 코르셋과 겹겹이 된 치마를 입고 원탁자에 앉아, 가죽 일지 마지막 페이지에 무언가를 적고 있습니다.*",
@@ -2377,16 +1402,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her apartment, the journal of every encounter with him, read to nobody until the last entry: she has thrown her dampers away. Seven days unprotected and the Bloom in the room entirely hers; she has dismantled her own defenses on purpose and asked, as an observation, what he intends to do about it."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "morwenna",
-          "outfitId": "lingerie",
           "scenes": [
             {
-              "locationId": "honeyed-bee-inn",
               "lines": [
                 "*꿀벌집 위층에 있는 그녀의 아파트에서 촛불들이 은색 받침대 속에서 깜빡이며, 그녀의 무릎 위에 펼쳐진 가죽 장정 일지에 따뜻한 빛을 드리웁니다.*",
                 "자기, 당신은 제가 매일 밤 당신 침대에서 보낸 후마다 이걸 쓰게 하는 걸 지켜봤고, 그 내용이 뭔지 물어보지 않으려고 애써줬잖아요.",
@@ -2399,33 +1420,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her apartment, the journal closed. The last entry was not an observation but a confession that she is entirely, intolerably in love with him; composure is tedious at midnight. She has asked to be read instead of to read. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "시간 될 때 나랑 아기방에 와봐, 자기야. 너랑 나눌 경험적 증거가 한 달 치나 있거든.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "morwenna",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*는 요람 옆에 서서, 한 손은 조각된 난간에 기대고 {child}가 잠든 모습을 지켜본다.*",
               "자기야, 나가 생식자들의 경제학을 연구한 지 3년이나 됐어. 그 문헌들만 봐도 당신 같은 신분의 남자들이 어떻게 행동하는지 아주 명확하거든.",
@@ -2438,38 +1441,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "ottilie": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "생식 건강 센터 3B실로 오세요. 당신의 초기 검사 결과 곡선들을 메인 모니터에 띄워뒀어요. 실제 수치로 보면 무슨 소란인지 아실 거예요.",
-      "locationId": "health-centre",
-      "outfitId": "default",
-      "startHour": 19,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "ottilie",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "health-centre",
             "lines": [
               "*는 실험실이 조용하고, 원심분리기 낮은 냉각음만 들린다. Ottilie는 숯색 드레스 위에 걸친 실험 가운을 입고, 펜촉을 이 사이에 문지르며 넓은 모니터 옆에 서 있다.*",
               "문 닫아, {player}. 왼쪽에서 세 번째 열을 봐봐.",
@@ -2483,31 +1464,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her lab at the Health Center after hours: {player}'s own assay on the screen, walked through in numbers, \"potency\" corrected to resonance. She said \"interesting\" and meant it, and observed her own pulse aloud and attributed it to him. Precise, curious to the point of rudeness, kinder than she sounds.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "Petal & Pill 위에 있는 아파트로 와요. 약국 옆 비상 계단을 이용해요. 커피가 있고, 당신에게 속한 미완의 일이 하나 있어요.",
-      "locationId": "lantern-row",
-      "inHerRoom": true,
-      "outfitId": "casual",
-      "startHour": 20,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "ottilie",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "lantern-row",
             "lines": [
               "*그녀의 아파트는 밝고 휑하며, 바닥에는 일지들이 무릎 높이로 쌓여 있고, 그림이 걸려야 할 곳에는 화이트보드가 걸려 있다. 오틸리는 낙타색 터틀넥과 통 넓은 바지를 입고 에스프레소 머신의 무거운 크롬 레버를 작동시키고 있다.*",
               "의자에 앉으세요, {player}. 하나밖에 없어요.",
@@ -2521,34 +1485,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her apartment over Petal & Pill, coffee, the whiteboard. She has told him what she has told nobody: his assay was leaked from the Registry side, a clerk named Vane, and she cannot prove it. She is telling him because the data are his and he does not gossip, and her hands are not quite steady, which she explained as an observation.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "아파트로 와. 화이트보드에 종단 데이터가 11일치 있고 표본 크기는 1이야. 통제군이 필요해.",
-      "locationId": "lantern-row",
-      "inHerRoom": true,
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "ottilie",
         "scenes": [
           {
-            "locationId": "lantern-row",
             "lines": [
               "*저널 더미 위에 있는 화이트보드는 빽빽한 빨간색과 검은색 격자로 덮여 있고, 아래쪽에는 날짜가, 옆쪽에는 호르몬 수치가 적혀 있다. Ottilie가 주사기 뚜껑을 닫지 않은 마커를 쥔 채 그 앞에 서 있다.*",
               "저는 11일 전에 억제제를 끊었어요. 저를 그렇게 쳐다보지 마세요. 통제된 실험이었어요.",
@@ -2563,13 +1507,10 @@
           }
         ]
       },
-      "direction": "Her apartment, the whiteboard a chart. She stopped her suppressant eleven days ago and logged her own surge daily; the data say it is him. She is thirty-six and very bad at this part, and has said so. She has asked what he intends to do with her findings.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "ottilie",
           "scenes": [
             {
-              "locationId": "lantern-row",
               "lines": [
                 "* 저 저널 더미 위에 있는 화이트보드는 빽빽한 빨간색과 검은색 격자로 덮여 있고, 여러 항목이 두 번씩 동그라미 쳐져 있어요. Ottilie가 침대 옆에 서서 책들을 매트리스 한쪽으로 밀어두고 있어요.*",
                 "앉기 전에 저 보드 좀 봐요, {player}.",
@@ -2583,15 +1524,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her apartment, the chart circled at every night he stayed, which she admits is a diary with axes and not science. She has stopped her suppressant and shown him the red curve; the spike when he came through the door nearly took the top off her scale. She has asked what he observes."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "ottilie",
           "scenes": [
             {
-              "locationId": "lantern-row",
               "lines": [
                 "*그녀의 텅 빈 아파트에 있는 천장 조명이 Petal & Pill 위로 비치며, 화이트보드에 그려진 마커와 여백 차트들이 건식 지우개 격자판을 덮고 있다.*",
                 "제가 그 보드에 대한 깨끗한 데이터가 15년이나 있는데, {player}, 지난달 데이터는 하나도 반영 안 됐네요.",
@@ -2604,33 +1542,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her apartment, the whiteboard. Fifteen years of clean data and not one metric for the last month; her pulse and her focus reported as observations, and then the conclusion that is not an observation: she loves him, and will not defend it. She has asked what he intends to do with it. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "보육실로 와, {player}. {child}의 4주 개발 지표가 나왔는데, 네가 와야 해.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "ottilie",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*Ottilie가 가지고 있는 것: {child} 그녀의 어깨에 기대어, 작은 수첩 하나가 그녀 옆 테이블 위에 덮인 채 놓여 있었다.*",
               "{child}가 4주 연속으로 90백분위수 이상으로 체중이 증가했습니다.",
@@ -2643,39 +1563,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "seraphine": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "{player}, 내일 아침 일찍 랜턴 로우에 있는 에테르 훈련 센터에서 개인 약속이 있어요. 그러니까, 수업이 있어서 말인데, 와주시면 정말 좋을 것 같아요. 가게 문 열기 전에요.",
-      "locationId": "aether",
-      "outfitId": "casual",
-      "weekday": "Saturday",
-      "startHour": 8,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "seraphine",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "aether",
             "lines": [
               "*가 도착했을 때 랜턴 로는 여전히 아침의 습기로 셔터가 닫혀 있다. Seraphine의 보호 담당자가 Aether의 현관문 앞에 차를 담은 종이컵을 들고 서서 아무 말 없이 당신을 지나가게 한다.*",
               "*안으로 들어서니, 연습실은 오존과 분필 냄새가 난다. Seraphine은 순환 마법진 중앙에 순환 마법 장신구를 벗은 채 서서, 손바닥 사이에 떨리는 연한 금빛 구체를 들고 있다.*",
@@ -2689,30 +1586,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her Saturday warding lesson at Aether, the one thing nobody arranged for her, and {player} is the first person she has shown it to. She is off duty: no royal airs unless he pushes her. The ward keeps collapsing; she is embarrassed and delighted at being watched doing something badly by someone she chose. She asks him to keep it between them.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "평의회는 저녁 여덟 시에 Dawnbloom 하우스에서 식사하지만, 저는 그 자리에 없을 거예요. 동쪽 벽의 정원 문이 반 시에 열릴 거예요. 와요, {player}.",
-      "locationId": "dawnbloom-house",
-      "outfitId": "casual",
-      "startHour": 20,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "seraphine",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "dawnbloom-house",
             "lines": [
               "* 동쪽 벽의 철문이 소리 없이 열리며, 벽으로 둘러싸인 정원의 가로등이 켜진 길이 나타난다.*",
               "* 담장 위로, Dawnbloom 하우스의 높은 식당 창문들이 샹들리에 불빛을 비추고, 은식기들이 짤랑거리는 소리가 밤공기 속으로 스며든다.*",
@@ -2727,34 +1608,14 @@
             ]
           }
         ]
-      },
-      "direction": "The walled garden of Dawnbloom House while the council dines above: the first state occasion she has ever slipped out of. For the first time the heir tradition is something being done to her and not only her duty. She is testing whether he wants Seraphine or the Queen: nervous, a little reckless at having escaped, firm that she will be a good queen on her own terms. She is on the suppressant and says so if it comes close.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "오늘 밤 Dawnbloom House의 침실로 와주시겠어요, {player}. 오늘 저녁은 경비병들을 물렸어요. 당신에게 보여줘야 할 것이 있거든요.",
-      "locationId": "dawnbloom-house",
-      "inHerRoom": true,
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "seraphine",
         "scenes": [
           {
-            "locationId": "dawnbloom-house",
             "lines": [
               "* 이중문 옆의 보안 패널이 당신이 도착하면 녹색으로 빛나고, 복도는 비어 있어요. 안쪽의 흰 대리석 방은 고요하고, Seraphine이 금박 장식 책상과 흰색-금색 캐노피 침대 사이에 서 있어요.*",
               "이렇게 늦게 와주셔서 감사해요, {player}. 아니, 와주셔서 감사해요. 방이 좀 쌀쌀하네요.",
@@ -2769,13 +1630,10 @@
           }
         ]
       },
-      "direction": "Her bedchamber, the court suppressant untouched for a week: she has stopped it and chosen him, so that her reign is confirmed on her own terms and not the council's. It is her first time. Sincere, frightened and resolved; she wants him to say he understands what it means before anything happens.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "seraphine",
           "scenes": [
             {
-              "locationId": "dawnbloom-house",
               "lines": [
                 "* 이중문 옆의 보안 패널이 녹색으로 빛나고, 복도는 경비병들이 사라졌다. 안쪽에서 세라핀이 흰색과 금색의 캐노피 침대 근처에 서서, 한 손을 금도금 장식 책상 위에 올려놓고 있다.*",
                 "와주셔서 기뻐요, {player}. 아니, 그러니까—기뻐요. 마치 청원자처럼 당신을 부른 것이 미안해요. 다만—아니, 오늘 밤은 격식 차려야 했어요.",
@@ -2789,23 +1647,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her bedchamber, the court suppressant untouched for a week: she has stopped it and chosen him, so that her reign is confirmed on her own terms and not the council's. They have been to bed before; tonight is to be done as a queen chooses, not as a girl hides. Sincere and resolved; she wants him to say he understands what it means before anything happens."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true,
+      },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "seraphine",
           "scenes": [
             {
-              "locationId": "dawnbloom-house",
               "lines": [
                 "* 다운블룸 저택의 그녀의 침실로 통하는 키가 큰 하얀 대리석 문은 닫혀 있고 빗장도 걸려 있지 않으며, 복도에는 경비병도 없다.*",
                 "제가 스스로 칙령에 서명할 나이가 되기도 전에, 평의회는 저의 스승과 학교, 전공까지 정해버렸어요.",
@@ -2818,25 +1665,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her bedchamber, the doors unguarded. The council chose everything else and would have chosen her heart; she chose him because he looked at a girl and not a queen, told to no one until now. She has asked how an ordinary girl says it. Nothing about what her body is doing."
+        }
       }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "저희는—아니, 저는—당신이 아기방에 와주셨으면 해요, {player}. {child}가 깨서, 당신과 이야기하고 싶었어요.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "seraphine",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*Seraphine이 {child}를 무릎에 안고 흔들의자에 앉아 있다가, 당신이 온 것을 보고 자세를 바로잡습니다.*",
               "제가 어렸을 때, 저를 잘 돌보기 위해 재무부에서 사람 마흔 명이 고용되었는데, 그들 중 단 한 명도 제 아버지는 아니었어요.",
@@ -2849,39 +1686,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "tamsin": [
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "우리 벌집 가기 전에 내 방으로 와. 나 좀 봐줄 사람이 필요해. 이상한 짓 하지 마, 안 그러면 계단으로 밀어버릴 거야.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "outfitId": "default",
-      "startHour": 19,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "tamsin",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "*가 검은 드레스를 입고 문을 열고, 즉시 양손으로 옷자락을 잡아당기며, 뒤쪽 창가 조명의 보랏빛이 비치고 있다.*",
               "문 닫고, 감히 웃지 마세요, {player}.",
@@ -2895,29 +1709,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her room before a night at the Honeyed Bee, in the black dress: she is asking to be looked at and cannot bear to ask. The scene is her seeing herself through {player}, the one person who knew the kid. Any tenderness she covers with a shove or a dare. The photograph above the bed is the two of them as children.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "desire",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "오늘 밤 내 방으로 와, {player}. 문자로 설명하게 만들지 마. 그냥 와.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "startHour": 21,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "tamsin",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "*Tamsin이 네가 두 번 노크하기도 전에 문을 열고, 뒤로 물러서더니 창문 쪽으로 턱짓을 했어.*",
               "*성장등의 보랏빛 윙윙거림 아래, 모든 모종 트레이가 난장판이야—흰 뿌리가 플라스틱을 갈라놓고, 두꺼운 녹색 덩굴이 이미 램프 목을 조르고 있어.*",
@@ -2932,13 +1731,10 @@
           }
         ]
       },
-      "direction": "Her room, the windowsill gone wild: her green magic answers how she feels about {player}, and she has stopped the suppressant to know for sure. Blunt and brave about it, as about everything but being looked at; she does this instead of saying it. The plants will keep doing it whenever he is near.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "tamsin",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*Tamsin이 당신이 노크하자마자 문을 홱 열고, 마치 태클을 대비하는 것처럼 턱을 굳힌 채 비켜섰다.*",
                 "*보라색 성장등 아래, 창턱은 정글 같아—플라스틱 트레이에서 꺾꽂이가 터져 나오고, 덩굴 식물이 이미 램프 전선을 질식시키고 있어.*",
@@ -2951,23 +1747,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the windowsill gone wild: her green magic answers how she feels about {player}, and she has been pulling the growth up before he woke so he would not ask. She has stopped the suppressant to know for sure, and tonight he is to see what she was hiding. Blunt and brave about it, as about everything but being looked at. The plants will keep doing it whenever he is near."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true,
+      },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "tamsin",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*창가에 놓인 보라색 성장등 아래에서, 당신이 들어온 후부터 모종 트레이들이 뒤엉킨 녹색 덤불로 자라났어요.*",
                 "그런 눈으로 새싹들을 보지 마, {player}. 네가 이렇게 가까이 서 있으니까 내 마법이 예의가 없게 된 거야.",
@@ -2980,25 +1765,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the seedlings shot up into a thicket since he walked in. She has said the thing she would rather be thrown in the river than say: she has been his since they were nine and six years did not fix it; she shoved him before he could answer and dared him to say it back. Nothing about what her body is doing."
+        }
       }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "네서리 쪽으로 가, {player}. 너를 한 달 동안 지켜봤는데, 할 말이 좀 있어.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "tamsin",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*Tamsin이 {child}를 허리에 끼고, 여섯 명의 어린 사촌들을 키운 소녀처럼 자연스럽게 {them}를 튕긴다.*",
               "{them}의 덩치를 봐. 이건 좋은 크림과 따뜻한 지붕이 네 주머니에 들어온 황소 송아지 같아, 무려 4주 연속으로 말이야.",
@@ -3010,38 +1785,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "tink": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "허니드 비로 내려가, {player}. Rosk가 계산서가 열려 있고, 네 주머니에 있는 걸 다 빼면 문을 통과할 수 없을 거라고 내가 걸어볼게.",
-      "locationId": "honeyed-bee-inn",
-      "outfitId": "default",
-      "startHour": 21,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "tink",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "honeyed-bee-inn",
             "lines": [
               "*Tink는 허니드 비 문 옆 높은 의자에 앉아, 흰색 티셔츠와 크롭 가죽 재킷을 입고, 맥주잔 가장자리 너머로 군중을 지켜보고 있다.*",
               "주크박스 옆의 빨간 머리 여자애를 주시해, {player}. 그녀의 왼쪽 팔꿈치를 봐—저 3학년 애를 밀치고 손목 밴드를 가져가려고 해.",
@@ -3055,30 +1808,14 @@
             ]
           }
         ]
-      },
-      "direction": "The Honeyed Bee, her stool by the door where she watches the room for Rosk: she pointed out a lift across the bar, handed {player} his own wallet, which she took at the door, told one of her four arrests, and bet him double or nothing she can take it again before his first drink. Quick, cheeky, a little filthy.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "시간 되면 주조소로 와, {player}. 나 지금 진짜 일 하느라 꼼짝 못 하겠는데, 높은 거 좀 꺼내 줄 키 큰 사람 필요해. 농담이야. 대부분은.",
-      "locationId": "foundry",
-      "outfitId": "casual",
-      "startHour": 20,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "tink",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "foundry",
             "lines": [
               "*제련소는 거의 비어 있고, 환풍기 소리와 구석 작업대에서 오버사이즈 초록색 스웨터를 입은 Tink이 상자 위에서 무언가를 만지고 있다.*",
               "*벤치 중앙에는 상업용 보호막 코어가 자리 잡고 있는데, 깨끗한 구리 버스바로 재건되어 은은한 파란색을 내며 윙윙거립니다.*",
@@ -3092,34 +1829,14 @@
             ]
           }
         ]
-      },
-      "direction": "The Foundry late, the commercial ward she once beat with a hairpin rebuilt properly on her bench, humming. The magistrate's offer. She is very good at this and it annoys her, and she has said so; she named the most stealable thing in the room, only joking, and asked why he really came down.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "클로이스터 홀의 내 방으로 와, {player}. 문은 잠겨있지 않아. 나 기다리게 하지 마, 안 그러면 네 주머니를 뒤져버릴 테니까.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "startHour": 23,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "tink",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "*Tink의 방에서는 납땜 플럭스와 밤공기 냄새가 나요. 창문은 튼튼하게 감긴 등반 로프 위로 활짝 열려 있고, 그녀의 좁은 침대는 공구 게시판과 고장 난 휴대폰들로 가득 찬 책상 사이에 끼어 있어요.*",
               "*그녀는 당신을 바라보지 않고 창가에 서서 광장을 내려다보고 있어요.*",
@@ -3134,13 +1851,10 @@
           }
         ]
       },
-      "direction": "Her room: she shut the window she always keeps open and sat on the coiled rope. She has never stayed anywhere longer than a term and always kept a way out; she is staying. She is on her suppressant and this is not about that, said as a joke that is not one. She has asked what he says to that.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "tink",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*Tink의 방은 조용하고, 책상은 부서진 휴대폰들로 뒤덮여 있고 작은 드론은 창턱에 어둡게 놓여 있으며, 당신이 그녀를 알게 된 이후 처음으로 창문이 잠겨 있다.*",
                 "*창턱 아래에 보통 놓여 있는 등반 로프가 좁은 침대 밑으로 완전히 밀려 들어갔어요.*",
@@ -3154,15 +1868,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the window latched and the rope under the bed. Every time he stayed she went down the rope before he woke; tonight she is not going out the window, and has told him what that costs. Still on her suppressant, midterms and all. She has bet him she will be there when he wakes."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "tink",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*그녀의 작업실 기숙사 방은 조용하고, 늘 열어두던 창문은 닫혀 있고, 등반용 로프는 침대 밑으로 걷어차져 있었다.*",
                 "저런 식으로 빗장 보지 마, {player}. 의자 없이도 여기까지 왔다고—그리고 있잖아, 네 주머니 속 은색 시계, 누가 좀 가져가야 할 것 같아. 농담이야.",
@@ -3175,37 +1886,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the window latched and the rope under the bed. She has never stayed anywhere longer than a term and staying feels like handing over every lockpick she owns; she is staying anyway, and has bet him ten gold he will be sick of her at breakfast within the month. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
         }
-      ]
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "산실, {player}, 네가 2분 안에 여기로 올라올 수 없다는 걸 은화 열 개 걸게. 와서 {child} 좀 봐.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "tink",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*가 간호 의자 팔걸이에 앉아, 선반 위의 은색 딸랑이를 곁눈질하며 요에 누운 {child}를 내려다보며씩 웃고 있다.*",
               "저 딸랑이 주머니에 넣어서 세 크라운에 팔 수 있을 텐데, 식은땀 흘리게 하네—농담이야, 머리 잘 지켜.",
@@ -3218,39 +1907,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "vespera": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "탑 연구실로 올라와, 강아지. 두 손이 필요한 표본이 있어서 말이야. 그리고 네 손은 놀라울 정도로 한가해 보이거든.",
-      "locationId": "lecture-halls",
-      "inHerRoom": true,
-      "outfitId": "default",
-      "startHour": 21,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "vespera",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "lecture-halls",
             "lines": [
               "*의 둥근 돌방에서는 라벤더 향과 촛불 연기, 그리고 오래된 구리 냄새가 난다. Vespera는 납창문 아래의 무거운 책상에 기대어 앉아, 목에 걸린 은색 오각별을 손가락으로 만지작거린다.*",
               "정확한 시간에, {player}. 구석은 신경 쓰지 마, 흠칫하는 사람만 물거든.",
@@ -3263,30 +1929,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her tower study at night: the familiar, something with four amber eyes and no spine, has taken a liking to {player}; she has shown him the ward-circle and answered his question with a question. \"Puppy\", \"pet\", a drawl on the last word; the sass is an invitation.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "오래된 저수지 근처 랜턴 로우에서 만나요. 코트 챙겨 오세요, 애야. 오늘 보호막이 기침을 하네요. 당신이 필요해요.",
-      "locationId": "lantern-row",
-      "outfitId": "casual",
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "vespera",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "lantern-row",
             "lines": [
               "*랜턴 로드의 철제 가로등 아래, 자갈돌 바닥에 옅은 푸른빛의 틈이 젖은 심지처럼 깜빡이다가 꺼진다.*",
               "이 장인 정신 좀 봐. 200년의 학문 이론이, 겨울 서리에 의해 활짝 금이 가버렸네.",
@@ -3299,36 +1949,14 @@
             ]
           }
         ]
-      },
-      "direction": "Lantern Row at night by a broken ward-line. She has told him the secret: she can stitch a sympathetic link into the stone and the line would hold forever, and the Arcane Board would strike her off for it. Three years of notes shown to nobody; publish or burn, she has asked him, which she has asked no one.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "탑으로 올라와요, {player}. 책들은 두고 와요. 오늘 밤은 오래된 일을 해야 해서 당신이 필요해요.",
-      "locationId": "lecture-halls",
-      "inHerRoom": true,
-      "outfitId": "lingerie",
-      "startHour": 23,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "vespera",
-        "outfitId": "lingerie",
         "scenes": [
           {
-            "locationId": "lecture-halls",
             "lines": [
               "*E요, 탑의 촛불 하나하나가 켜져 있고, 왁스가 돌벽을 타고 흘러내리며, 바닥의 긁힌 보호막 원은 낮고 일정한 호박색으로 빛나고 있어요.*",
               "나랑 여기 분필 선 안에 서 있어요, 애야. 손은 가만히 하고.",
@@ -3342,14 +1970,10 @@
           }
         ]
       },
-      "direction": "The tower, the ward-circle lit: she has tied a thread from his sleeve to one from hers, a sympathetic link, so that each feels where the other is. She is off the dampers, \"a hex you earned\", and for once did not drawl the last word. She has asked plainly if he is staying the night.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "vespera",
-          "outfitId": "lingerie",
           "scenes": [
             {
-              "locationId": "lecture-halls",
               "lines": [
                 "*탑의 모든 양초 심지가 켜져 있고, 바닥의 보호막 원은 희미하고 호박색으로 빛나며 Vespera가 무거운 책상 옆에서 기다리고 있다.*",
                 "빛 속으로 걸어 나와, 아가야. 이제 나도 제대로 된 마녀가 될 시간이구나.",
@@ -3362,16 +1986,12 @@
               ]
             }
           ]
-        },
-        "direction": "The tower, the ward-circle lit. The link has been there since the second night he stayed; she tied it without asking and has felt him across the campus for weeks, and has stopped her dampers. She has laid a blade under the knot and asked whether he wants it cut or kept."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "vespera",
-          "outfitId": "lingerie",
           "scenes": [
             {
-              "locationId": "lecture-halls",
               "lines": [
                 "*촛불이 켜진 탑 서재에서, 바닥에 그려진 보호막 원이 은은하고 일정한 호박색으로 빛나며 당신이 안으로 들어섭니다.*",
                 "이리 와, 강아지. 아니면 저 계단들을 다 올라온 게 문 앞에서 맴돌려고였어?",
@@ -3385,33 +2005,15 @@
               ]
             }
           ]
-        },
-        "direction": "The tower, the ward-circle lit. She has shown him the threads already knotted, tied the second night without asking, and felt him across the campus for weeks; she has handed him the blade, handle first, and for once the amusement is gone from her voice. Cut or keep, she has asked. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "육아실로 와, 아가. 이 방에는 마법이 걸려 있어서 네가 봐야 해.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "vespera",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*Vespera는 창가에 서 있고, {child}가 그녀의 가슴에 감겨 있습니다. 그녀의 어두운 눈이 당신이 들어오는 것을 응시합니다.*",
               "말해봐요, 강아지. 이 대학에서 가장 어려운 마법이 뭔지 알아요?",
@@ -3424,39 +2026,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "yelena": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "시간을 좀 내주시면 정말 기쁠 거예요, {player}. 그러니까, 그냥 기숙사 내 내 방으로 와주세요. 아빠가 아닌 다른 눈이 필요해요.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "outfitId": "default",
-      "startHour": 16,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "yelena",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "*의 방은 열린 가운 상자에서 나는 삼나무 향이 나고, 벽에 새겨진 골드바인 문장 위에는 길거리 옷의 숯 스케치가 꽂혀 있다.*",
               "이렇게 갑작스럽게 와줘서 고마워요, {player}. 솔직히, 브로케이드 천을 한 야드만 더 보면 비명을 지를 것 같아요.",
@@ -3469,30 +2048,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her room in halls, the trunk of gowns open and her sketches pinned over the crest. She wants to buy something ordinary at Bloom & Co. with her own money and nobody taking notes, and wants {player} to come; she asked his permission by habit and caught herself. The family phone buzzed face down and stayed that way.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "리버사이드 공원 낮은 담벼락에서 나를 만나줘, {player}. 나 한 시간 시간 비었는데, 실내에 보내고 싶지 않아.",
-      "locationId": "riverside-park",
-      "outfitId": "casual",
-      "startHour": 17,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "yelena",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "riverside-park",
             "lines": [
               "*그녀는 크림색 실크 블라우스와 녹색 벨벳 스커트를 입고 돌담에 앉아, 늦은 오후 햇살 아래 맨 버드나무 가지를 손가락 사이로 돌리고 있다.*",
               "우리 이렇게 밖에 나올 때마다 너는 항상 너무 조용해, {player}. 나한테 뭘 해달라고 말하는 적이 없어.",
@@ -3505,36 +2068,14 @@
             ]
           }
         ]
-      },
-      "direction": "Riverside Park, late afternoon: she brought a cutting to flower for him because he did not ask. Her father briefed her on the Queen before she was twelve and nobody at home thinks it an accident she is in the Queen's year; she has said what it is to be her family's good idea, and asked what happens if she tires of it.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "오늘 밤 내 방에 와, {player}. 내가 이미 한 일이 있는데, 네 얼굴을 보고 말해주고 싶어.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "outfitId": "lingerie",
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "yelena",
-        "outfitId": "lingerie",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "*그녀의 벽에 걸린 골드바인 문장은 오늘 밤은 비어 있고, 스케치들은 내려져 있고, 봉인된 택배 영수증이 그녀의 얼굴을 아래로 한 채 놓인 가족용 휴대폰 옆에 있다.*",
               "우리 집에서는 여자가 자신의 생식자를 공개적으로, 스스로의 조건으로 선택하고, 온 도시가 그녀가 멋지게 선택하는 걸 지켜봐야 한다고 해.",
@@ -3548,14 +2089,10 @@
           }
         ]
       },
-      "direction": "Her room, the crest bare, a courier receipt beside the face-down phone. A Goldvine chooses her Sire in the open: she has written to her father naming him, and stopped her suppressant. She is a virgin and has said so without fuss. He is not a move against the crown or her father's strategy; she chose, in the open, and has asked what he says now.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "yelena",
-          "outfitId": "lingerie",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*그녀의 벽에 걸린 골드바인 문장은 오늘 밤은 비어 있고, 스케치들은 내려져 있고, 봉인된 택배 영수증이 그녀의 얼굴을 아래로 한 채 놓인 가족용 휴대폰 옆에 있다.*",
                 "우리 집에서는 여자가 공개적으로, 자기 방식대로 생식자를 고르는데, 뒷계단을 몰래 올라온 건 내가 해본 유일한 골드바인 아닌 행동이었어.",
@@ -3568,16 +2105,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the crest bare. They have been together in secret, the one un-Goldvine thing she has done; she has sent her father three lines saying she has taken him to her bed and stopped her suppressant, and did not ask leave. By morning the family will know. She wants to hear he is glad she said it aloud."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "yelena",
-          "outfitId": "lingerie",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "* 그녀의 기숙사 방 벽에는 골드바인 문장이 텅 빈 채 걸려 있고, 그녀의 얼굴을 향해 놓인 가족 휴대폰 옆에는 우표 찍힌 택배 영수증이 놓여 있다.*",
                 "골드바인 가문의 따님은 대낮에 의식을 치르는 게 일반적이에요. 근데, 실제로 해보면 진짜 엄청 강렬하답니다.",
@@ -3590,33 +2123,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the crest bare, the receipt on the desk. She sent a rider to her father naming him, three lines, no leave asked; he is not a move against the crown or a piece of strategy, she wanted him and knew it the first morning he stayed. It is in the open now and she has asked what he says back. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "{player} 저랑 아기방에 같이 가주시겠어요. 언제든지 와도 돼요, 그냥 당신이랑 얘기하고 싶어서요.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "yelena",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*Yelena는 아기 침대 옆에 서서 손을 가지런히 모았다가, 자신도 모르게 난간에 기대었다.*",
               "제 튜터들은 영주의 의무는 가문에 대한 후원의 꾸준함으로 측정된다고 늘 말했어요.",
@@ -3629,38 +2144,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "yulia": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "월세 주간이라 자기야, 언더그로스에서 비싼 글로우-썩은 거 팔고 있어요. 귀가 터지기 전에 시간 보내주세요. 팁 주는 척하는 사람한테는 첫 잔은 공짜예요.",
-      "locationId": "undergrowth",
-      "outfitId": "default",
-      "startHour": 23,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "yulia",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "undergrowth",
             "lines": [
               "* 언더그로스는 사람들로 꽉 차서, 바 뒤쪽 유리 선반들이 쿵쿵거리는 소리를 내고, 그 안에서 Yulia가 당신을 발견하고 방긋 웃어요.*",
               "* 그녀는 네온 블루 샷을 끈적한 나무 위에 슬쩍 내려놓고, 팔꿈치로 기대서 당신이 웅웅거리는 소리 위로 그녀의 목소리가 들리게 해요.*",
@@ -3672,31 +2165,14 @@
             ]
           }
         ]
-      },
-      "direction": "The Undergrowth on her bar shift, rent week, the club loud. In a lull she said the real thing as a joke: a hundred friends in the room and nobody who knows her mother's name, and clicked her tongue at herself. \"Babe\"; \"that's so Breedhaven\"; she wants to hear something good before the music comes back.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "바이트 앤 블룸 위층에 있는 우리 집으로 와. 거리가 너무 시끄럽고 나 오늘 밖에 나가고 싶지 않아. 문은 열려 있으니까, 코트들 좀 치워줘.",
-      "locationId": "lantern-row",
-      "inHerRoom": true,
-      "outfitId": "casual",
-      "startHour": 21,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "yulia",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "lantern-row",
             "lines": [
               "*유리아의 스튜디오 창문 틈으로 가로등 불빛이 새어 들어와, 그녀의 어지러운 침대 위로 엉킨 색유리 장식들을 비춘다.*",
               "*그녀는 스피커 스택 근처에 서서, 석고에 비뚤게 꽂힌 왁스 양피지 조각을 엄지손가락으로 가리킨다.*",
@@ -3708,34 +2184,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her studio over Byte & Bloom, late: the storm-line map in her mother's hand pinned over a hole in the wall. He looked at it with respect and she went still, which she never does, talked fast to cover it, then stopped covering. She has asked what made him look at it like that.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "랜턴 로우로 와. 너 혼자, 아무도 말고. 나 스피커도 안 켰는데. 나 기다리게 하지 마, 알았지?",
-      "locationId": "lantern-row",
-      "inHerRoom": true,
-      "startHour": 23,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "yulia",
         "scenes": [
           {
-            "locationId": "lantern-row",
             "lines": [
               "*스튜디오가 오늘따라 유난히 조용해. 열린 창문으로 라던 로우의 웅얼거리는 소리만 희미하게 들려올 뿐이야.*",
               "*깨진 거울 옆에 늘 있던 유리병이랑 은수저들이 사라지고, 그 아래 나무 서랍은 단단히 닫혀 있다.*",
@@ -3748,13 +2204,10 @@
           }
         ]
       },
-      "direction": "Her studio, the tray of vials shut away, the speakers off. She has taken nothing tonight, the first sober night since Hjalmark, because she wanted to be all the way here; she is on her dampers and this is not about that. Present, sober, scared of it, and has asked to be told she is not boring like this.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "yulia",
           "scenes": [
             {
-              "locationId": "lantern-row",
               "lines": [
                 "*스튜디오가 오늘따라 유난히 조용해. 열린 창문으로 라던 로우의 웅얼거리는 소리만 희미하게 들려올 뿐이야.*",
                 "*깨진 거울 옆에 늘 있던 유리병이랑 은수저들이 사라지고, 그 아래 나무 서랍은 단단히 닫혀 있다.*",
@@ -3766,15 +2219,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her studio, the drawer shut. Every time before she was flying on something; tonight she is not, and does not know who she is in bed with her head this quiet. Still on her dampers; that is not the thing. She has asked whether he wants to find out with her."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "yulia",
           "scenes": [
             {
-              "locationId": "lantern-row",
               "lines": [
                 "*Byte & Bloom 위 그녀의 어수선한 스튜디오. 스피커는 꺼져 있고 작은 약병 서랍은 단단히 닫혀 있다.*",
                 "우리 평범한 사람들처럼 조용히 앉아 있는 거 봐, 자기—이건 너무 브리드헤이븐 같아서 거의 아플 지경이야.",
@@ -3787,37 +2237,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her studio, the drawer shut, the speakers off. Sober for the first time in longer than she wants to say, to be all the way here; a hundred friends and he is the only one who knows her mother's name, which scares her more than anything in the drawer. She has asked him to say something. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "desire",
-          "amount": 10
         }
-      ]
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "자기야, 시간 될 때 보육실로 와봐. {child}가 엄청 커졌는데, 나 할 말이 좀 있어.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "yulia",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*율리아가 {child}를 품에 안고 느릿하게 원을 그리며 노래를 흥얼거리다가, 네가 들어오자 멈춰.*",
               "{them}봐, 자기야. 한 달 동안 {they}가 콧물 한 번 안 흘렸어.",
@@ -3830,39 +2258,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "zelie": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "집이 조용하네요, 나의 사랑. 그리고 제가 벽난로 방 문을 열어두었어요. 아직 안 주무셨다면 잠시 앉아 계세요.",
-      "locationId": "sire-house",
-      "inHerRoom": true,
-      "outfitId": "default",
-      "startHour": 20,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "zelie",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "sire-house",
             "lines": [
               "*벽난로 옆방은 군더더기 없이 깔끔하고, 좁은 침대는 병원처럼 각을 잡았으며 문은 당신 뒤로 열린 채로 기대어 있습니다.*",
               "*거울의 나무 프레임을 따라, 향수병들이 가지런히 놓인 위쪽으로, 여러 색깔의 짧은 리본 열한 개가 줄지어 묶여 있다.*",
@@ -3876,30 +2281,14 @@
             ]
           }
         ]
-      },
-      "direction": "Her room at Haven House, the door open to the hearth room: the eleven ribbons on her mirror, each child named in order and what the ribbon was. Four houses in six years and nobody has asked what they were for. Poised, teasing, \"mon cher\"; the house is {player}'s and she is its keeper.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "주방에 다림질할 테이블 리넨 바구니가 아직 있어요. 제가 접은 걸 구기지 않도록 도와줄 수 있다면, 저랑 같이 있어 주세요, {player}.",
-      "locationId": "sire-house",
-      "outfitId": "casual",
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "zelie",
-        "outfitId": "casual",
         "scenes": [
           {
-            "locationId": "sire-house",
             "lines": [
               "*주방은 전분과 증기로 따뜻하고, 그녀는 긴 작업대 앞에 서서 고개를 들지 않고 무거운 다리미로 다마스크 냅킨을 훑고 있다.*",
               "포르-뤼미에르에서 생트-오딜레에서 일을 마친 후, 저는 바노 집안과 일을 했습니다. 연말이 되기 전에, 바노 씨가 제 화장대 위에 놓인 편지가 있었는데, 신사가 자신의 아이의 가정교사에게 보내는 편지는 아니잖아요.",
@@ -3913,36 +2302,14 @@
             ]
           }
         ]
-      },
-      "direction": "The kitchen of Haven House late, the house asleep, the linen pressed as she talks. She has told him about Port-Lumière, the letter, the wife, the houses that closed; and the Office contract: a nanny who takes up with the Sire of her house is dismissed without reference. She has been careful for six years and is doing it badly with him. \"Non?\"",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "집이 조용할 때 내 방으로 와. 노크하지 말고, 나의 사랑, 그냥 문을 닫고 들어와.",
-      "locationId": "sire-house",
-      "inHerRoom": true,
-      "outfitId": "lingerie",
-      "startHour": 23,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "zelie",
-        "outfitId": "lingerie",
         "scenes": [
           {
-            "locationId": "sire-house",
             "lines": [
               "*당신 뒤로 문이 닫히고, 좁은 문턱 위에는 황동으로 된 청진기가 나무에 거꾸로 놓여 있다.*",
               "*그녀는 화장대 앞에 앉아 거울에 걸린 열한 개의 리본들 사이에서, 손가락 사이에 새로운 길이의 흰 비단 조각을 꺼내고 있다.*",
@@ -3957,14 +2324,10 @@
           }
         ]
       },
-      "direction": "Her room, the listening-charm turned face down, a twelfth ribbon uncut in her hand. She wants a household of her own and a child she does not pack her trunk and leave: never said aloud until now. She has stopped the suppressant and will lie to Una Fairweather. She has asked him to say he understands what she asks of a house that is his.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "zelie",
-          "outfitId": "lingerie",
           "scenes": [
             {
-              "locationId": "sire-house",
               "lines": [
                 "*그녀는 당신 뒤로 문을 닫고, 커튼 너머로 가서 황동으로 된 청진기 모양의 장식품을 창턱에 거꾸로 놓는다.*",
                 "자. 밤 12시가 넘어서 이 집에서 도둑처럼 몰래 돌아다닌 지 두 달이 됐고, 저는 조심하는 건 끝났어요.",
@@ -3978,16 +2341,12 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the listening-charm turned face down for good, the twelfth ribbon pressed into his palm. Two months of slipping down his hall like a thief; she is finished with careful. She has stopped the suppressant and will lie to the Office on Friday. She has asked, chéri, if he knows what she is asking of a house that is his."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "zelie",
-          "outfitId": "lingerie",
           "scenes": [
             {
-              "locationId": "sire-house",
               "lines": [
                 "*벽난로 옆의 좁은 방에서, 창턱에 놓인 청음 마법 장치는 나무 바닥에 거꾸로 놓여 있습니다.*",
                 "*Eleven 작은 리본들이 그녀의 거울 프레임을 따라 그녀가 돌봐온 열한 명의 아이들만큼 걸려 있고, 열두 번째 리본은 새것이고 풀리지 않은 채 그녀의 손가락 사이에 놓여 있다.*",
@@ -4000,33 +2359,15 @@
               ]
             }
           ]
-        },
-        "direction": "Her room, the charm face down, the twelfth ribbon in his hand. Six years the borrowed caretaker; she is done being sensible and will lie to the Office rather than pack her trunk again: not a post but a home that is hers. She has asked, chéri, if he understands what she asks of a house that is his. Nothing about what her body is doing."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "보육실로 와, 나의 사랑. 주간 장부는 끝났고, 결과가 보여주고 싶어.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "zelie",
         "scenes": [
           {
-            "locationId": "sire-house",
-            "backgroundId": "nursery",
             "lines": [
               "*elie는 능숙한 우아함으로 {child}의 담요를 정리하며, 구겨진 곳에 작게 콧방귀를 뀌고는 평평하게 펴준다.*",
               "자. 완벽한 건강, 맑은 눈, 튼튼한 폐, 그렇지?",
@@ -4039,38 +2380,16 @@
             ]
           }
         ]
-      },
-      "direction": "The nursery of his house, {child} kept thriving in it a month: she has just told him what that has meant to her, and the three of them are there together. Warm, and about the child and the house he has made for {them}; she is proud of him and says so in her own way. No sex, and nothing of another child.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ],
   "baixue": [
     {
       "id": "friend",
-      "stage": "friend",
       "invitation": "오후가 붐비기 전에 보바 블라썸에서 만나, {player}. 내 연구 때문에 부탁할 게 있는데, 빈속에선 아무 말도 못 하거든. 늦지 마, 안 그러면 네 몫까지 다 마셔버릴 거야.",
-      "locationId": "boba-blossom",
-      "outfitId": "default",
-      "startHour": 15,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "baixue",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "boba-blossom",
             "lines": [
               "*너는 보바 블라썸의 햇살 좋은 구석 테이블에서 크롭된 크림 트위드 재킷과 하이웨이스트 검은 미니 스커트를 입고 기다리는 그녀를 발견한다. 그녀는 따뜻하게 미소 지으며 신선한 우롱 밀크티 두 잔을 나무 테이블 위에 놓는다.*",
               "딱 맞춰 왔네, 帅哥. 나 혼자 둘 다 마셔야 할 줄 알았는데.",
@@ -4083,31 +2402,14 @@
             ]
           }
         ]
-      },
-      "direction": "At a sunny corner table in Boba Blossom, she fusses over {player} with warm oolong milk tea and homemade pork dumplings from her thermos before teasingly asking him to help with her Sire Genetics thesis. Light, warm and flirtatious.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ]
+      }
     },
     {
       "id": "dating",
-      "stage": "dating",
       "invitation": "오늘 식당 음식은 미각에 대한 범죄야, {player}. 저녁 일곱쯤에 회랑에 있는 내 방으로 올라와. 밥솥은 돌아가고 있고, 네 뺨에 생기를 돌게 할 국물도 준비해뒀어.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "outfitId": "default",
-      "startHour": 19,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "baixue",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "*네가 수도원 홀의 깔끔하고 스타일리시한 방으로 들어서자, 공기에서는 구운 우롱차와 끓고 있는 사골국 냄새가 나고, 주변에는 가지런히 놓인 스킨케어 제품들과 게시된 논문 메모들로 벽이 가득하네.*",
               "바람에 날린 네 모습 좀 봐, 帅哥; 책상에 앉아. 감기 걸리기 전에 따뜻한 거라도 좀 먹게 해줄게.",
@@ -4120,36 +2422,14 @@
             ]
           }
         ]
-      },
-      "direction": "In her stylish dormitory room filled with thesis notes, she feeds {player} homemade soup from her rice cooker and opens up about her younger brother's cruel rejection at the Imperial Assay. Tender, sad and warm.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 5
-        }
-      ]
+      }
     },
     {
       "id": "lover",
-      "stage": "lover",
       "invitation": "오빠, 아직 안 주무셨어요? 방금 클로이스터 홀에 있던 국무부 사절이 제 방에 다녀갔는데, 오늘 밤에 꼭 오빠 얼굴 보고 싶어요.",
-      "locationId": "dormitories",
-      "inHerRoom": true,
-      "outfitId": "default",
-      "startHour": 22,
-      "hours": 2,
       "cutscene": {
-        "speakerId": "baixue",
-        "outfitId": "default",
         "scenes": [
           {
-            "locationId": "dormitories",
             "lines": [
               "*네가 논문 노트와 깔끔하게 정리된 스킨케어 제품들 벽을 지나서 바이쉐 방으로 들어서자, 그녀는 크롭된 크림 트위드 재킷과 하이웨이스트 검은 미니 스커트를 입고, 은테 액자에 담긴 가족사진 옆에서 디자이너 향초가 은은하게 빛나는 가운데, 보온병에서 뜨거운 국물을 따르고 있었다.*",
               "이렇게 늦게까지 서두르다니, 감기 걸리기 전에 이거 마셔, 帅哥.",
@@ -4163,14 +2443,10 @@
           }
         ]
       },
-      "direction": "Baixue welcomes {player} into her dorm room after rejecting the Bureau envoy's political scheme and throws away her suppressant pills. She asks {player} to choose her for who she is and stay the night to start a family of their own.",
       "ifIntimate": {
         "cutscene": {
-          "speakerId": "baixue",
-          "outfitId": "default",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*그녀의 익숙한 클로이스터 홀 방으로 들어서자, 쌀밥솥이 그녀의 스킨케어 용품들 옆에서 부드럽게 '딸깍'거리고, 바이쉐는 즉시 당신의 깃을 만지작거리더니 보온병에 담긴 따뜻한 컵을 당신의 손에 쥐여줍니다.*",
                 "잘생긴 분, 밤마다 스카프를 놓고 가시네요. 제가 방금 떠난 불청객에 대해 말씀드리면서 술이나 한잔하세요.",
@@ -4183,16 +2459,12 @@
               ]
             }
           ]
-        },
-        "direction": "Already familiar as lovers, Baixue tells {player} how she turned down the Bureau envoy and discarded her suppressant to have a child with him. She invites him back into her bed for the night."
+        }
       },
       "ifUnprotected": {
         "cutscene": {
-          "speakerId": "baixue",
-          "outfitId": "default",
           "scenes": [
             {
-              "locationId": "dormitories",
               "lines": [
                 "*그녀의 클로이스터 홀 방의 따뜻한 불빛 속으로 발을 들여놓자, 바이쉐가 그녀의 은액자 가족사진 옆에 놓인 디자이너 향초의 향을 맡으며 당신에게 김이 모락모락 나는 차를 따라줍니다.*",
                 "밥솥 옆에 앉아서 손 좀 녹이고 가, 帅哥, 오늘 밤은 시끄러웠네.",
@@ -4205,32 +2477,15 @@
               ]
             }
           ]
-        },
-        "direction": "Baixue tells {player} that she rejected the Bureau envoy's political offer because she only wants to be chosen for herself rather than her clan. She draws him close and asks him to spend the night with her."
-      },
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
         }
-      ],
-      "stopsBirthControl": true
+      }
     },
     {
       "id": "thriving",
-      "stage": "thriving",
       "invitation": "오빠, 복도에서 끝나면 육아실로 와봐. 내가 보온병 가져왔고 {child}가 그냥 꾸벅꾸벅 졸고 있거든.",
-      "locationId": "sire-house",
-      "viewId": "nursery",
-      "inHerRoom": false,
-      "startHour": 18,
-      "hours": 1,
       "cutscene": {
-        "speakerId": "baixue",
         "scenes": [
           {
-            "locationId": "sire-house",
             "lines": [
               "*조용한 저녁, 집의 따뜻한 아기방에 들어서자, Baixue가 크롭된 크림색 트위드 재킷과 하이웨이스트 검은색 미니 스커트를 입고 {child}가 깊이 잠든 요람에 기대어 있는 모습이 보인다.*",
               "한 달 동안 지켜본 {their}의 통통한 볼 좀 봐, {player}. 네가 {them}가 {they}가 온 날부터 이렇게 건강하고 잘 지내게 해줬어.",
@@ -4240,25 +2495,10 @@
               "{child}와 이 집의 모든 사람들을 돌보느라 반쯤 지쳐 쓰러질 지경이니, 오늘 밤 내 수프 한 방울도 거르게 두지 않을 거야.",
               "*그녀는 목에 걸린 진주 한 가닥을 손가락으로 쓸어내리며, 애틋한 눈빛으로 뒤를 돌아보았다. {child}, 이불 속에서 부드럽게 꿈틀거리며 작은 손 하나를 아래에 놓는 {their} 진.*",
               "당신이 어떤 사람인지 정말 자랑스러워요, 帅哥. 그러니 여기 앉아서 저랑 같이 이 잔을 비우고 {them}가 잠든 걸 지켜보는 건 어때요?"
-            ],
-            "backgroundId": "nursery"
+            ]
           }
         ]
-      },
-      "direction": "In the evening nursery a month after {child}'s birth, Baixue fusses over {player} with warm soup and tells him how proud she is of how well he cares for {them} and the keep. She asks him to sit and rest beside her while {child} sleeps.",
-      "effects": [
-        {
-          "type": "meter",
-          "meter": "affection",
-          "amount": 10
-        },
-        {
-          "type": "meter",
-          "meter": "trust",
-          "amount": 10
-        }
-      ],
-      "stopsBirthControl": false
+      }
     }
   ]
 }

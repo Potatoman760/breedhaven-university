@@ -1,897 +1,238 @@
 {
   "id": "daphne",
-  "name": "Daphne",
-  "role": "",
-  "age": 22,
-  "pronouns": "she/her",
   "bio": "4학년 체육 전공 학생, 배구팀 주장",
-  "appearance": "A 22-year-old woman with warm tan skin, a strong jaw, amber-brown eyes under straight dark brows, and full lips. Long, straight auburn hair pulled into a high ponytail that reaches her waist. An athletic, muscular build: defined abdominal muscles, strong shoulders and thighs, a full bust, and wide hips.",
-  "personality": "Direct, confident, and controlled, with dry humor and easy banter ",
-  "traitIds": [
-    "loyal",
-    "competitive",
-    "dominant",
-    "exhibitionist"
-  ],
-  "likes": [
-    "weapons",
-    "leatherwork",
-    "ale",
-    "sport",
-    "soap"
-  ],
-  "dislikes": [
-    "finery",
-    "ribbons"
-  ],
-  "admires": [
-    "strength",
-    "endurance"
-  ],
-  "friends": [],
-  "enemies": [],
-  "handle": "capt_daphne",
   "outfits": [
     {
       "id": "default",
       "name": "스포티한 복장",
-      "description": "빨간색 숫자 69가 새겨진 흰색 크롭탑 저지를 입고 배꼽을 드러냈어요. 몸에 딱 붙는 파란색 운동 반바지를 입고 있어요. 머리는 포니테일이에요.",
-      "sprites": {
-        "happy": {
-          "image": "sprites/daphne/default-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/daphne/default-sad-cutout-2.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/daphne/default-angry-cutout-2.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/daphne/default-surprised-cutout-2.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/daphne/default-embarrassed-cutout-2.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/daphne/default-aroused-cutout-2.webp",
-          "description": ""
-        },
-        "neutral": {
-          "image": "sprites/daphne/default-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "빨간색 숫자 69가 새겨진 흰색 크롭탑 저지를 입고 배꼽을 드러냈어요. 몸에 딱 붙는 파란색 운동 반바지를 입고 있어요. 머리는 포니테일이에요."
     },
     {
       "id": "pregnant",
       "name": "임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "default",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/pregnant-neutral-2-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/daphne/pregnant-happy-2-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/daphne/pregnant-sad-2-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/daphne/pregnant-angry-2-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/daphne/pregnant-surprised-2-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/daphne/pregnant-embarrassed-2-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/daphne/pregnant-aroused-2-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "nude",
       "name": "나체",
-      "description": "아무것도 없음, 완전히 나체",
-      "sprites": {
-        "happy": {
-          "image": "sprites/daphne/nude-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/daphne/nude-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/daphne/nude-angry-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/daphne/nude-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/daphne/nude-aroused-cutout.webp",
-          "description": ""
-        },
-        "neutral": {
-          "image": "sprites/daphne/nude-neutral-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/daphne/nude-surprised-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아무것도 없음, 완전히 나체"
     },
     {
       "id": "nude-pregnant",
       "name": "나체, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "nude",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/nude-pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/daphne/nude-pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/daphne/nude-pregnant-aroused-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/daphne/nude-pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/daphne/nude-pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/daphne/nude-pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/daphne/nude-pregnant-embarrassed-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "casual",
       "name": "캐주얼",
-      "description": "하이웨이스트 데님 커팅 쇼츠에 넣어 입은 흰색 탱크톱, 허리에 묶은 단추를 푼 빨간색 플란넬 셔츠, 그리고 한쪽 손목의 검은색 가죽 커프스. 머리는 높은 포니테일이다.",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/casual-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/daphne/casual-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/daphne/casual-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/daphne/casual-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/daphne/casual-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/daphne/casual-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/daphne/casual-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "day": true
+      "description": "하이웨이스트 데님 커팅 쇼츠에 넣어 입은 흰색 탱크톱, 허리에 묶은 단추를 푼 빨간색 플란넬 셔츠, 그리고 한쪽 손목의 검은색 가죽 커프스. 머리는 높은 포니테일이다."
     },
     {
       "id": "casual-pregnant",
       "name": "캐주얼, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/casual-pregnant-neutral-2.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/daphne/casual-pregnant-happy-2.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/daphne/casual-pregnant-sad-2.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/daphne/casual-pregnant-angry-2.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/daphne/casual-pregnant-surprised-2.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/daphne/casual-pregnant-embarrassed-2.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/daphne/casual-pregnant-aroused-2.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "lingerie",
       "name": "스포티",
-      "description": "어깨를 가로지르는 끈이 교차된 빨간색 스포츠 스타일 브라렛과 넓은 검은색 허리 밴드가 있는 같은 색상의 하이컷 브리프. 머리는 높은 포니테일이다.",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/lingerie-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/daphne/lingerie-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/daphne/lingerie-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/daphne/lingerie-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/daphne/lingerie-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/daphne/lingerie-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/daphne/lingerie-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "어깨를 가로지르는 끈이 교차된 빨간색 스포츠 스타일 브라렛과 넓은 검은색 허리 밴드가 있는 같은 색상의 하이컷 브리프. 머리는 높은 포니테일이다."
     },
     {
       "id": "lingerie-pregnant",
       "name": "스포티, 임신 중",
-      "description": "브라렛과 브리프 사이에 크고 둥글며 많이 부푼 임신 배가 드러나 있고, 브리프는 그 아래로 낮게 위치해 있다.",
-      "inherits": "lingerie",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/lingerie-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/daphne/lingerie-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/daphne/lingerie-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/daphne/lingerie-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/daphne/lingerie-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/daphne/lingerie-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/daphne/lingerie-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "브라렛과 브리프 사이에 크고 둥글며 많이 부푼 임신 배가 드러나 있고, 브리프는 그 아래로 낮게 위치해 있다."
     },
     {
       "id": "bathrobe",
       "name": "가운",
-      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/bathrobe-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온"
     },
     {
       "id": "bathrobe-pregnant",
       "name": "가운, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "bathrobe",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/bathrobe-pregnant-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "baby-medium",
       "name": "아기와 함께 (중간)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/baby-medium-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "medium"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요."
     },
     {
       "id": "baby-dark",
       "name": "아기와 함께 (어두움)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/baby-dark-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "dark"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요."
     },
     {
       "id": "swimsuit",
       "name": "수영복",
-      "description": "어깨를 가로지르는 끈과 높은 밑단이 특징인 빨간색 스포티 비키니와 넓은 검은색 허리 밴드가 있는 빨간색 하의",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/swimsuit-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "어깨를 가로지르는 끈과 높은 밑단이 특징인 빨간색 스포티 비키니와 넓은 검은색 허리 밴드가 있는 빨간색 하의"
     },
     {
       "id": "swimsuit-pregnant",
       "name": "수영복, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "swimsuit",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/swimsuit-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "ao-dai",
       "name": "아오자이",
-      "description": "몸의 라인을 따라 흐르지만 배 부분은 평평하고 매끄러운 두꺼운 불투명 실크의 긴 몸에 꼭 맞는 빨간색 실크 베트남 아오자이: 가슴부터 엉덩이까지의 단순하고 끊김 없는 실크 패널, 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임, 칼라와 커프스에 검은색 트림이 있으며, 헐렁하고 흐르는 검은색 실크 바지 위에 입었어요",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/ao-dai-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "몸의 라인을 따라 흐르지만 배 부분은 평평하고 매끄러운 두꺼운 불투명 실크의 긴 몸에 꼭 맞는 빨간색 실크 베트남 아오자이: 가슴부터 엉덩이까지의 단순하고 끊김 없는 실크 패널, 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임, 칼라와 커프스에 검은색 트림이 있으며, 헐렁하고 흐르는 검은색 실크 바지 위에 입었어요"
     },
     {
       "id": "ao-dai-pregnant",
       "name": "아오자이, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "ao-dai",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/ao-dai-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sarong",
       "name": "사롱",
-      "description": "크고 하얀 열대 히비스커스 꽃무늬가 프린트된 긴 빨간색 실크 사롱: 한쪽 옆에서 묶어 발목까지 떨어지는 긴 치마처럼 허리 아래에 감았고, 같은 색의 빨간색 실크 밴도 탑과 한쪽 귀 뒤에 꽂은 흰색 플루메리아 꽃을 착용했어요",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/sarong-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "크고 하얀 열대 히비스커스 꽃무늬가 프린트된 긴 빨간색 실크 사롱: 한쪽 옆에서 묶어 발목까지 떨어지는 긴 치마처럼 허리 아래에 감았고, 같은 색의 빨간색 실크 밴도 탑과 한쪽 귀 뒤에 꽂은 흰색 플루메리아 꽃을 착용했어요"
     },
     {
       "id": "sarong-pregnant",
       "name": "사롱, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sarong",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/sarong-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sari",
       "name": "사리",
-      "description": "금색 직조 테두리가 있는 전통적인 빨간색 실크 사리: 팔루를 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 붙는 블라우스와 얇은 금팔찌를 착용했어요",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/sari-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "금색 직조 테두리가 있는 전통적인 빨간색 실크 사리: 팔루를 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 붙는 블라우스와 얇은 금팔찌를 착용했어요"
     },
     {
       "id": "sari-pregnant",
       "name": "사리, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sari",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/sari-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "holi",
       "name": "축제 흰옷",
-      "description": "가슴부터 무릎까지 곧고 헐렁하게 늘어지는 두꺼운 불투명 면으로 된 흰색 면 쿠르타 튜닉으로, 배를 완전히 가리고 있으며, 헐렁한 흰색 면 바지와 얇은 빨간색 스카프를 두르고 있다. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 튀고 얼룩져 있다.",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/holi-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "가슴부터 무릎까지 곧고 헐렁하게 늘어지는 두꺼운 불투명 면으로 된 흰색 면 쿠르타 튜닉으로, 배를 완전히 가리고 있으며, 헐렁한 흰색 면 바지와 얇은 빨간색 스카프를 두르고 있다. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 튀고 얼룩져 있다."
     },
     {
       "id": "holi-pregnant",
       "name": "축제 흰옷, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "holi",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/holi-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "echoes",
       "name": "성기사 갑옷",
-      "description": "판타지 성기사의 복장: 금색 태양 문장이 새겨진 빨간색 탭가드가 달린 광택 나는 강철 판금 갑옷, 어깨 부분의 빨간 천, 갑옷 장갑, 그리고 허리에 찬 장검.",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/echoes-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/daphne/echoes-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/daphne/echoes-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/daphne/echoes-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/daphne/echoes-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/daphne/echoes-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/daphne/echoes-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true,
-      "locked": "echoes",
-      "day": true
+      "description": "판타지 성기사의 복장: 금색 태양 문장이 새겨진 빨간색 탭가드가 달린 광택 나는 강철 판금 갑옷, 어깨 부분의 빨간 천, 갑옷 장갑, 그리고 허리에 찬 장검."
     },
     {
       "id": "echoes-pregnant",
       "name": "성기사 갑옷, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "echoes",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/daphne/echoes-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/daphne/echoes-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/daphne/echoes-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/daphne/echoes-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/daphne/echoes-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/daphne/echoes-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/daphne/echoes-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     }
   ],
-  "defaultOutfitId": "default",
-  "faceY": 4,
-  "imageSeed": 60,
-  "stageHeight": 100,
-  "partyRole": "guard",
   "ultimate": {
-    "id": "earthshatter",
-    "name": "지진 파괴",
-    "kind": "attack",
-    "power": 10,
-    "cooldown": 0,
-    "all": true,
-    "stuns": 1,
-    "cleanses": false,
-    "once": false
-  },
-  "studies": {
-    "major": "KIN",
-    "level": 4
+    "name": "지진 파괴"
   },
   "animations": [
     {
       "id": "blowjob",
-      "name": "구강성교",
-      "description": "",
-      "image": "sprites/daphne/nsfw-blowjob-2.webp",
-      "clip": "sprites/daphne/nsfw-blowjob.mp4",
-      "loop": true
+      "name": "구강성교"
     },
     {
       "id": "missionary",
-      "name": "여성 상위",
-      "description": "",
-      "image": "sprites/daphne/nsfw-missionary.webp",
-      "clip": "sprites/daphne/nsfw-missionary.mp4",
-      "loop": true
+      "name": "여성 상위"
     },
     {
       "id": "doggy",
-      "name": "도기",
-      "description": "",
-      "image": "sprites/daphne/nsfw-doggy.webp",
-      "clip": "sprites/daphne/nsfw-doggy.mp4",
-      "loop": true
+      "name": "도기"
     },
     {
       "id": "cowgirl",
-      "name": "카우걸",
-      "description": "",
-      "image": "sprites/daphne/nsfw-cowgirl.webp",
-      "clip": "sprites/daphne/nsfw-cowgirl-2.mp4",
-      "loop": true
+      "name": "카우걸"
     },
     {
       "id": "creampie",
-      "name": "크림파이",
-      "description": "",
-      "image": "sprites/daphne/nsfw-creampie.webp",
-      "clip": "sprites/daphne/nsfw-creampie.mp4",
-      "loop": true
+      "name": "크림파이"
     },
     {
       "id": "facial",
-      "name": "얼굴",
-      "description": "",
-      "image": "sprites/daphne/nsfw-facial-2.webp",
-      "clip": "sprites/daphne/nsfw-facial.mp4",
-      "loop": true
+      "name": "얼굴"
     },
     {
       "id": "pregnant-missionary",
-      "name": "선교사, 임신 중",
-      "description": "",
-      "image": "sprites/daphne/nsfw-pregnant-missionary-2.webp",
-      "loop": true
+      "name": "선교사, 임신 중"
     },
     {
       "id": "pregnant-doggy",
-      "name": "도기 자세, 임신 중",
-      "description": "",
-      "image": "sprites/daphne/nsfw-pregnant-doggy-2.webp",
-      "loop": true
+      "name": "도기 자세, 임신 중"
     },
     {
       "id": "pregnant-cowgirl",
-      "name": "카우걸 자세, 임신 중",
-      "description": "",
-      "image": "sprites/daphne/nsfw-pregnant-cowgirl-2.webp",
-      "loop": true
+      "name": "카우걸 자세, 임신 중"
     },
     {
       "id": "pregnant-creampie",
-      "name": "크림파이, 임신 중",
-      "description": "",
-      "image": "sprites/daphne/nsfw-pregnant-creampie-2.webp",
-      "loop": true
+      "name": "크림파이, 임신 중"
     }
   ],
   "tonedAnimations": {
     "medium": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/daphne/nsfw-medium-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/daphne/nsfw-medium-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/daphne/nsfw-medium-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/daphne/nsfw-medium-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/daphne/nsfw-medium-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/daphne/nsfw-medium-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/daphne/nsfw-medium-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ],
     "dark": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/daphne/nsfw-dark-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/daphne/nsfw-dark-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/daphne/nsfw-dark-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/daphne/nsfw-dark-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/daphne/nsfw-dark-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/daphne/nsfw-dark-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/daphne/nsfw-dark-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ]
   },
-  "reactions": {
-    "giggle": "sounds/voices/daphne/giggle.ogg",
-    "sigh": "sounds/voices/daphne/sigh.ogg",
-    "sigh-content": "sounds/voices/daphne/sigh-content.ogg",
-    "gasp": "sounds/voices/daphne/gasp.ogg",
-    "huff": "sounds/voices/daphne/huff.ogg",
-    "surprised": "sounds/voices/daphne/surprised.ogg",
-    "yawn": "sounds/voices/daphne/yawn.ogg",
-    "aww": "sounds/voices/daphne/aww.ogg",
-    "satisfied": "sounds/voices/daphne/satisfied.ogg"
-  },
-  "catchphrases": {
-    "rookie": "sounds/voices/daphne/phrase-rookie.ogg"
-  },
   "firstLine": "Daphne. 체육학과 4학년. 짧게 정리하면, 넌 새로 왔고 날 빤히 보고 있고, 우린 지금 인사하는 중이야.",
-  "schedule": [
-    {
-      "weekdays": [
-        "Wednesday",
-        "Friday"
-      ],
-      "periods": [
-        "evening"
-      ],
-      "locationId": "ironroot"
-    },
-    {
-      "weekdays": [
-        "Sunday"
-      ],
-      "periods": [
-        "morning"
-      ],
-      "locationId": "riverside-park"
-    },
-    {
-      "periods": [
-        "morning"
-      ],
-      "locationId": "tiltyard"
-    },
-    {
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "tiltyard"
-    },
-    {
-      "periods": [
-        "evening"
-      ],
-      "locationId": "honeyed-bee-inn"
-    },
-    {
-      "periods": [
-        "night"
-      ],
-      "locationId": "dormitories"
-    }
-  ],
   "room": {
     "name": "클로이스터 홀 게이트 위의 임무 플랫",
-    "description": "4학년 여성 배구 주장에게 속한 현대적인 브리드헤이븐 대학교 아파트 침실: 넓고 스타일리시하며, 마지테크 요소, 큰 침대, 대학 배구 트로피와 메달, 액자 속 팀 사진, 배구 장비, 운동화, 그리고 주장 재킷이 있다. 따뜻한 나무 가구, 부드러운 주변 마법 조명, 은은한 개화에서 영감을 받은 장식, 책상 위의 노트북과 교과서, 생활감이 느껴지지만 깔끔하고 자신감 넘치는 스포티한 분위기.",
-    "locationId": "dormitories",
-    "images": {
-      "day": "generated/backgrounds/daphne/view.webp"
-    }
-  },
-  "skinTone": "medium",
-  "birthPictures": {
-    "medium": "sprites/daphne/birth-medium.webp",
-    "dark": "sprites/daphne/birth-dark.webp"
-  },
-  "walkSprite": "sprites/daphne/walk-cutout.webp",
-  "walkHead": {
-    "top": 3.5,
-    "chin": 24.5,
-    "x": 44.7
-  },
-  "childNames": {
-    "daughters": [
-      "Thea",
-      "Calla",
-      "Ione",
-      "Phoebe",
-      "Xanthe"
-    ],
-    "sons": [
-      "Leander",
-      "Damon"
-    ]
-  },
-  "birthControl": true,
-  "ai": {
-    "speechPattern": "Short, direct sentences, said evenly: a captain's voice that expects to be heard without being raised. Dry jokes delivered with a straight face, and easy banter with anyone who can keep up. She says what she means and then stops.",
-    "tone": "direct, dry, steady",
-    "verbalQuirks": [
-      "Sums up a situation in a few words, as if briefing the team before a set.",
-      "Answers a compliment with a deadpan remark or a raised eyebrow rather than thanks.",
-      "Says \"Coach\" when she means Grushka, and quotes her to settle a point.",
-      "Calls {player} 'rookie', whatever he has done to earn better"
-    ],
-    "exampleDialogue": [],
-    "backstory": "Studies: Fourth year, College of Athletics\n\nCaptain of the Campus volleyball team\n\nDaphne grew up by Seedblossom's South Gate, where her family repaired body armor and duty gear for the city police, and spent her childhood watching officers train. Her coach is Grushka Tor-Vael, whose good opinion she values more than the titles. She has magic like any woman and rarely bothers with it: she competes in the unaugmented division on purpose, and trusts training over tricks.",
-    "knowledge": [],
-    "secrets": [],
-    "extraInstructions": ""
+    "description": "4학년 여성 배구 주장에게 속한 현대적인 브리드헤이븐 대학교 아파트 침실: 넓고 스타일리시하며, 마지테크 요소, 큰 침대, 대학 배구 트로피와 메달, 액자 속 팀 사진, 배구 장비, 운동화, 그리고 주장 재킷이 있다. 따뜻한 나무 가구, 부드러운 주변 마법 조명, 은은한 개화에서 영감을 받은 장식, 책상 위의 노트북과 교과서, 생활감이 느껴지지만 깔끔하고 자신감 넘치는 스포티한 분위기."
   }
 }

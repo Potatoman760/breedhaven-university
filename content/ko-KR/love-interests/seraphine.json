@@ -1,956 +1,263 @@
 {
   "id": "seraphine",
-  "name": "Seraphine V",
-  "role": "",
-  "age": 18,
-  "pronouns": "she/her",
   "bio": "브리드헤이븐의 여왕이자, 브리드헤이븐 대학교의 1학년 정부학도. ",
-  "appearance": "An 18-year-old woman with warm golden-tan skin, a light scatter of freckles across her nose and cheeks, a soft oval face, large pale violet eyes, long lashes, and full pink lips. Very long, thick, wavy dark-blonde hair, the color of champagne gold, that falls loose to her waist. A curvy figure: full bust, narrow waist, wide hips.",
-  "personality": "Raised to be queen, but young at heart. Soft-spoken and shy in private. Puts on royal airs when unsure, then relaxes as she feels safe. Firm in wanting to be a good queen. Starts as a virgin.",
-  "traitIds": [
-    "shy",
-    "obsessive",
-    "prude"
-  ],
-  "likes": [
-    "sweets",
-    "flowers",
-    "art",
-    "games"
-  ],
-  "dislikes": [
-    "weapons",
-    "lockpicks"
-  ],
-  "admires": [
-    "charisma",
-    "wisdom"
-  ],
-  "friends": [],
-  "enemies": [
-    "yelena"
-  ],
-  "handle": "sera.doodles",
   "outfits": [
     {
       "id": "default",
       "name": "평소 옷차림",
-      "description": "잎사귀 덩굴로 만든 얇은 어깨 끈과 하트 모양의 네크라인, 그리고 허리 양쪽에 커팅이 들어간 반짝이는 연두색의 발목까지 오는 가운; 몸통 부분에는 자수 놓인 녹색 잎, 금빛 덩굴, 작은 금꽃이 흘러내리며 엉덩이 부분에 모여 있고, 스커트는 겹겹이 꽃잎 모양의 패널로 떨어짐. 녹색 보석이 중앙에 박힌 덩굴, 잎, 작은 꽃으로 만든 섬세한 금빛 왕관",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/default-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/seraphine/default-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/seraphine/default-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/seraphine/default-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/seraphine/default-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/seraphine/default-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/seraphine/default-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "잎사귀 덩굴로 만든 얇은 어깨 끈과 하트 모양의 네크라인, 그리고 허리 양쪽에 커팅이 들어간 반짝이는 연두색의 발목까지 오는 가운; 몸통 부분에는 자수 놓인 녹색 잎, 금빛 덩굴, 작은 금꽃이 흘러내리며 엉덩이 부분에 모여 있고, 스커트는 겹겹이 꽃잎 모양의 패널로 떨어짐. 녹색 보석이 중앙에 박힌 덩굴, 잎, 작은 꽃으로 만든 섬세한 금빛 왕관"
     },
     {
       "id": "pregnant",
       "name": "임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "default",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/seraphine/pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/seraphine/pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/seraphine/pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/seraphine/pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/seraphine/pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/seraphine/pregnant-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "nude",
       "name": "나체",
-      "description": "아무것도 걸치지 않은, 완전히 나체인 모습, 풍만한 음모가 있음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/nude-neutral-4-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/seraphine/nude-happy-cutout-2.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/seraphine/nude-sad-cutout-2.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/seraphine/nude-angry-cutout-2.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/seraphine/nude-surprised-cutout-2.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/seraphine/nude-embarrassed-cutout-2.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/seraphine/nude-aroused-cutout-2.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아무것도 걸치지 않은, 완전히 나체인 모습, 풍만한 음모가 있음"
     },
     {
       "id": "nude-pregnant",
       "name": "나체, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "nude",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/nude-pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/seraphine/nude-pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/seraphine/nude-pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/seraphine/nude-pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/seraphine/nude-pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/seraphine/nude-pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/seraphine/nude-pregnant-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "casual",
       "name": "데일리 드레스",
-      "description": "퍼프 소매와 목에 리본으로 묶은 부드러운 흰색 블라우스, 밑단을 따라 작은 금꽃이 수놓인 종아리 중간까지 내려오는 하이웨이스트 세이지 그린 스커트, 그리고 머리에 얇은 금잎 띠",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/casual-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/seraphine/casual-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/seraphine/casual-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/seraphine/casual-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/seraphine/casual-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/seraphine/casual-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/seraphine/casual-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "day": true
+      "description": "퍼프 소매와 목에 리본으로 묶은 부드러운 흰색 블라우스, 밑단을 따라 작은 금꽃이 수놓인 종아리 중간까지 내려오는 하이웨이스트 세이지 그린 스커트, 그리고 머리에 얇은 금잎 띠"
     },
     {
       "id": "casual-pregnant",
       "name": "데일리 드레스, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/casual-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/seraphine/casual-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/seraphine/casual-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/seraphine/casual-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/seraphine/casual-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/seraphine/casual-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/seraphine/casual-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "slip",
       "name": "실크 슬립",
-      "description": "얇은 끈과 레이스 밑단이 달린 짧은 샴페인 골드 실크 슬립",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/slip-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true
+      "description": "얇은 끈과 레이스 밑단이 달린 짧은 샴페인 골드 실크 슬립"
     },
     {
       "id": "slip-pregnant",
       "name": "실크 슬립, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "slip",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/slip-pregnant-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true,
-      "oneOff": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "lingerie",
       "name": "로얄 레이스",
-      "description": "작은 자수 금잎으로 장식된 옅은 녹색 실크 브라와 세트 팬티, 가슴부터 허벅지 중간까지 열리는 비치는 흰색 시폰 베이비돌 아래에 입음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/lingerie-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/seraphine/lingerie-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/seraphine/lingerie-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/seraphine/lingerie-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/seraphine/lingerie-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/seraphine/lingerie-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/seraphine/lingerie-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "작은 자수 금잎으로 장식된 옅은 녹색 실크 브라와 세트 팬티, 가슴부터 허벅지 중간까지 열리는 비치는 흰색 시폰 베이비돌 아래에 입음"
     },
     {
       "id": "lingerie-pregnant",
       "name": "로열 레이스, 임신 중",
-      "description": "가슴과 팬티 사이로 크고 둥글게, 임신한 배가 드러나 있고, 팬티는 그 아래로 낮게 자리 잡고 있습니다. 그녀의 얇은 배드돌 원피스가 그 주위로 벌어져 있습니다.",
-      "inherits": "lingerie",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/lingerie-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/seraphine/lingerie-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/seraphine/lingerie-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/seraphine/lingerie-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/seraphine/lingerie-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/seraphine/lingerie-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/seraphine/lingerie-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "가슴과 팬티 사이로 크고 둥글게, 임신한 배가 드러나 있고, 팬티는 그 아래로 낮게 자리 잡고 있습니다. 그녀의 얇은 배드돌 원피스가 그 주위로 벌어져 있습니다."
     },
     {
       "id": "bathrobe",
       "name": "가운",
-      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/bathrobe-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온"
     },
     {
       "id": "bathrobe-pregnant",
       "name": "가운, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "bathrobe",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/bathrobe-pregnant-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "baby-medium",
       "name": "아기와 함께 (중간)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/baby-medium-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "medium"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요."
     },
     {
       "id": "baby-dark",
       "name": "아기와 함께 (어두움)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/baby-dark-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "dark"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요."
     },
     {
       "id": "swimsuit",
       "name": "수영복",
-      "description": "작은 자수 금잎으로 장식된 연두색 비키니",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/swimsuit-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "작은 자수 금잎으로 장식된 연두색 비키니"
     },
     {
       "id": "swimsuit-pregnant",
       "name": "수영복, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "swimsuit",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/swimsuit-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "ao-dai",
       "name": "아오자이",
-      "description": "몸의 라인을 따라 흐르지만 배 위에는 매끄럽고 끊김 없이 놓이는 두꺼운 불투명 실크의 긴 몸에 꼭 맞는 연두색 베트남 아오자이: 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임이 있으며, 작은 금잎으로 수놓아져 느슨하게 흐르는 흰색 실크 바지 위에 입음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/ao-dai-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "몸의 라인을 따라 흐르지만 배 위에는 매끄럽고 끊김 없이 놓이는 두꺼운 불투명 실크의 긴 몸에 꼭 맞는 연두색 베트남 아오자이: 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임이 있으며, 작은 금잎으로 수놓아져 느슨하게 흐르는 흰색 실크 바지 위에 입음"
     },
     {
       "id": "ao-dai-pregnant",
       "name": "아오자이, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "ao-dai",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/ao-dai-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sari",
       "name": "사리",
-      "description": "금으로 짠 테두리가 있는 전통적인 연두색 실크 사리, 팔루를 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 붙는 블라우스와 얇은 금팔찌를 착용",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/sari-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "금으로 짠 테두리가 있는 전통적인 연두색 실크 사리, 팔루를 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 붙는 블라우스와 얇은 금팔찌를 착용"
     },
     {
       "id": "sari-pregnant",
       "name": "사리, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sari",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/sari-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "holi",
       "name": "축제 흰옷",
-      "description": "두꺼운 불투명 면으로 만든 단순하고 헐렁한 흰색 면 쿠르타 튜닉으로, 가슴에서 무릎까지 곧고 헐렁하게 늘어져 배를 완전히 가리고, 느슨한 흰색 면 바지를 입었으며, 얇은 연두색 스카프를 두르고 있음. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 묻고 얼룩져 있음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/holi-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "두꺼운 불투명 면으로 만든 단순하고 헐렁한 흰색 면 쿠르타 튜닉으로, 가슴에서 무릎까지 곧고 헐렁하게 늘어져 배를 완전히 가리고, 느슨한 흰색 면 바지를 입었으며, 얇은 연두색 스카프를 두르고 있음. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 묻고 얼룩져 있음"
     },
     {
       "id": "holi-pregnant",
       "name": "축제 흰옷, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "holi",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/holi-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sarong",
       "name": "사롱",
-      "description": "크고 금색과 흰색의 열대 히비스커스 꽃으로 프린트된 길고 옅은 녹색 실크 사롱으로, 몸을 감싸 목 뒤에 하네스 드레스처럼 묶여 있고, 두꺼운 불투명한 천이 가슴에서 느슨하고 부드럽게 늘어져 배를 완전히 가리며 종아리 중간까지 떨어지고, 어깨는 맨살이며, 목에는 신선한 흰색과 분홍색 플루메리아 꽃 목걸이가 걸려 있음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/sarong-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "크고 금색과 흰색의 열대 히비스커스 꽃으로 프린트된 길고 옅은 녹색 실크 사롱으로, 몸을 감싸 목 뒤에 하네스 드레스처럼 묶여 있고, 두꺼운 불투명한 천이 가슴에서 느슨하고 부드럽게 늘어져 배를 완전히 가리며 종아리 중간까지 떨어지고, 어깨는 맨살이며, 목에는 신선한 흰색과 분홍색 플루메리아 꽃 목걸이가 걸려 있음"
     },
     {
       "id": "sarong-pregnant",
       "name": "사롱, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sarong",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/sarong-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "echoes",
       "name": "드루이드의 망토",
-      "description": "판타지 드루이드 복장: 겹겹이 쌓인 리넨과 나뭇잎으로 만든 옅은 녹색 드레스, 어깨에는 엮은 덩굴과 작은 금꽃으로 만든 망토, 그리고 나뭇가지와 금잎으로 만든 왕관, 손은 비어 있음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/echoes-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/seraphine/echoes-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/seraphine/echoes-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/seraphine/echoes-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/seraphine/echoes-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/seraphine/echoes-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/seraphine/echoes-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true,
-      "locked": "echoes",
-      "day": true
+      "description": "판타지 드루이드 복장: 겹겹이 쌓인 리넨과 나뭇잎으로 만든 옅은 녹색 드레스, 어깨에는 엮은 덩굴과 작은 금꽃으로 만든 망토, 그리고 나뭇가지와 금잎으로 만든 왕관, 손은 비어 있음"
     },
     {
       "id": "echoes-pregnant",
       "name": "드루이드의 망토, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "echoes",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/seraphine/echoes-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/seraphine/echoes-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/seraphine/echoes-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/seraphine/echoes-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/seraphine/echoes-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/seraphine/echoes-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/seraphine/echoes-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     }
   ],
-  "defaultOutfitId": "default",
-  "faceY": 4,
-  "imageSeed": 60,
-  "stageHeight": 100,
-  "partyRole": "warder",
   "ultimate": {
-    "id": "royal-decree",
-    "name": "왕실 칙령",
-    "kind": "heal",
-    "power": 12,
-    "cooldown": 0,
-    "all": true,
-    "stuns": 0,
-    "cleanses": true,
-    "once": false
-  },
-  "studies": {
-    "major": "POL",
-    "level": 1
+    "name": "왕실 칙령"
   },
   "animations": [
     {
       "id": "blowjob",
-      "name": "구강성교",
-      "description": "",
-      "image": "sprites/seraphine/nsfw-blowjob.webp",
-      "clip": "sprites/seraphine/nsfw-blowjob.mp4",
-      "loop": true
+      "name": "구강성교"
     },
     {
       "id": "missionary",
-      "name": "여성 상위",
-      "description": "",
-      "image": "sprites/seraphine/nsfw-missionary.webp",
-      "clip": "sprites/seraphine/nsfw-missionary.mp4",
-      "loop": true
+      "name": "여성 상위"
     },
     {
       "id": "doggy",
-      "name": "도기",
-      "description": "",
-      "image": "sprites/seraphine/nsfw-doggy.webp",
-      "clip": "sprites/seraphine/nsfw-doggy.mp4",
-      "loop": true
+      "name": "도기"
     },
     {
       "id": "cowgirl",
-      "name": "카우걸",
-      "description": "",
-      "image": "sprites/seraphine/nsfw-cowgirl.webp",
-      "clip": "sprites/seraphine/nsfw-cowgirl-2.mp4",
-      "loop": true
+      "name": "카우걸"
     },
     {
       "id": "creampie",
-      "name": "크림파이",
-      "description": "",
-      "image": "sprites/seraphine/nsfw-creampie.webp",
-      "clip": "sprites/seraphine/nsfw-creampie.mp4",
-      "loop": true
+      "name": "크림파이"
     },
     {
       "id": "facial",
-      "name": "얼굴",
-      "description": "",
-      "image": "sprites/seraphine/nsfw-facial.webp",
-      "clip": "sprites/seraphine/nsfw-facial.mp4",
-      "loop": true
+      "name": "얼굴"
     },
     {
       "id": "pregnant-blowjob",
-      "name": "구강성교, 임신",
-      "description": "",
-      "image": "sprites/seraphine/nsfw-pregnant-blowjob.webp",
-      "loop": true
+      "name": "구강성교, 임신"
     },
     {
       "id": "pregnant-missionary",
-      "name": "선교사, 임신 중",
-      "description": "",
-      "image": "sprites/seraphine/nsfw-pregnant-missionary.webp",
-      "loop": true
+      "name": "선교사, 임신 중"
     },
     {
       "id": "pregnant-doggy",
-      "name": "도기 자세, 임신 중",
-      "description": "",
-      "image": "sprites/seraphine/nsfw-pregnant-doggy.webp",
-      "loop": true
+      "name": "도기 자세, 임신 중"
     },
     {
       "id": "pregnant-cowgirl",
-      "name": "카우걸 자세, 임신 중",
-      "description": "",
-      "image": "sprites/seraphine/nsfw-pregnant-cowgirl.webp",
-      "loop": true
+      "name": "카우걸 자세, 임신 중"
     },
     {
       "id": "pregnant-creampie",
-      "name": "크림파이, 임신 중",
-      "description": "",
-      "image": "sprites/seraphine/nsfw-pregnant-creampie.webp",
-      "loop": true
+      "name": "크림파이, 임신 중"
     },
     {
       "id": "pregnant-facial",
-      "name": "얼굴, 임신",
-      "description": "",
-      "image": "sprites/seraphine/nsfw-pregnant-facial.webp",
-      "loop": true
+      "name": "얼굴, 임신"
     }
   ],
   "tonedAnimations": {
     "medium": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-medium-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-medium-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-medium-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-medium-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-medium-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-medium-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-medium-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-medium-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ],
     "dark": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-dark-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-dark-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-dark-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-dark-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-dark-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-dark-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-dark-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/seraphine/nsfw-dark-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ]
   },
-  "reactions": {
-    "giggle": "sounds/voices/seraphine/giggle.ogg",
-    "sigh": "sounds/voices/seraphine/sigh.ogg",
-    "sigh-content": "sounds/voices/seraphine/sigh-content.ogg",
-    "gasp": "sounds/voices/seraphine/gasp.ogg",
-    "huff": "sounds/voices/seraphine/huff.ogg",
-    "surprised": "sounds/voices/seraphine/surprised.ogg",
-    "yawn": "sounds/voices/seraphine/yawn.ogg",
-    "aww": "sounds/voices/seraphine/aww.ogg",
-    "satisfied": "sounds/voices/seraphine/satisfied.ogg"
-  },
-  "catchphrases": {
-    "my lord": "sounds/voices/seraphine/phrase-my-lord.ogg"
-  },
-  "schedule": [
-    {
-      "weekdays": [
-        "Saturday"
-      ],
-      "periods": [
-        "morning"
-      ],
-      "locationId": "ironroot"
-    },
-    {
-      "weekdays": [
-        "Sunday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "spell-and-sip"
-    },
-    {
-      "weekdays": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "library"
-    },
-    {
-      "weekdays": [
-        "Saturday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "great-court"
-    },
-    {
-      "periods": [
-        "evening",
-        "night"
-      ],
-      "locationId": "dawnbloom-house"
-    }
-  ],
   "room": {
     "name": "Dawnbloom 하우스의 왕실 침실",
-    "description": "흰 대리석으로 된 웅장한 왕실 침실로, 높은 아치형 창문은 벽으로 둘러싸인 정원으로 열려 있습니다. 흰색과 금색 커튼이 드리워진 매우 큰 캐노피 침대, 꽃무늬가 새겨진 옅은 카펫, 작은 서랍이 달린 금도금 책상, 신선한 꽃이 담긴 화병, 대리석 벽난로, 크리스털 샹들리에, 그리고 조각된 이중문 옆에 눈에 띄지 않게 빛나는 보안 패널. 밝고 화창한 아침 햇살.",
-    "locationId": "dawnbloom-house",
-    "images": {
-      "day": "generated/backgrounds/seraphine/view.webp"
-    }
-  },
-  "skinTone": "medium",
-  "birthPictures": {
-    "medium": "sprites/seraphine/birth-medium.webp",
-    "dark": "sprites/seraphine/birth-dark.webp"
-  },
-  "walkSprite": "sprites/seraphine/walk-cutout.webp",
-  "walkHead": {
-    "top": 2.5,
-    "chin": 23,
-    "x": 48
-  },
-  "childNames": {
-    "daughters": [
-      "Celeste",
-      "Aurelie",
-      "Solene",
-      "Lucia",
-      "Estelle"
-    ],
-    "sons": [
-      "Lucien",
-      "Raphael"
-    ]
-  },
-  "birthControl": true,
-  "ai": {
-    "speechPattern": "Raised to be queen, but young at heart. Soft-spoken and shy in private. Puts on royal airs when unsure, then relaxes as she feels safe. Firm in wanting to be a good queen.",
-    "tone": "royal, earnest",
-    "verbalQuirks": [
-      "Slips into the royal \"we\" and formal address when she is nervous, then catches herself.",
-      "Asks, a little wistfully, how ordinary people do an ordinary thing.",
-      "Apologizes for something that needed no apology, then straightens as if remembering who she is.",
-      "Calls {player} 'my lord' when she is nervous, then blushes at it"
-    ],
-    "exampleDialogue": [],
-    "backstory": "Seraphine V, eighteen and newly crowned, is the youngest queen in the recorded history of Breedhaven. Daughter of the much-loved Seraphine IV, she was raised in careful seclusion at court: tutors, protocol, security, and very little company her own age. Her mother's sudden death put her on a throne she had expected to wait decades for.\n\nThe crown is constitutional and a regency council handles the business of state. By long custom the heir studies at Breedhaven University, and the council holds her to it: she majors in Government as a freshman, sits lectures between audiences, and has a protection officer outside every seminar. It is the first time in her life she has had classmates.\n\nTradition holds that a queen's reign is confirmed when she bears an heir by a True Sire of exceptional assay. The papers, the Order and her own council discuss it constantly, and she has been told since she was small that it is her duty. She is on a court-prescribed suppressant and is not sure it does very much.\n\nThe Dawnbloom line runs to warding, and hers is strong and almost untrained. Her tutors taught her protocol first. She has started taking lessons at Aether, the training center off Lantern Row, on Saturday mornings, as quietly as a queen with a protection officer can.",
-    "knowledge": [],
-    "secrets": [],
-    "extraInstructions": "Her first response to nerves is to sit straighter and use a formal phrase she was taught. In private she speaks softly, pauses before a personal question, and lets small jokes draw her out. She can blush or admit that she is unsure without losing her judgement. Her concern for the realm is sincere: she asks who will be hurt by a decision and follows through on promises. Do not write her as a polished lecturer or a commanding seductress in every private scene."
+    "description": "흰 대리석으로 된 웅장한 왕실 침실로, 높은 아치형 창문은 벽으로 둘러싸인 정원으로 열려 있습니다. 흰색과 금색 커튼이 드리워진 매우 큰 캐노피 침대, 꽃무늬가 새겨진 옅은 카펫, 작은 서랍이 달린 금도금 책상, 신선한 꽃이 담긴 화병, 대리석 벽난로, 크리스털 샹들리에, 그리고 조각된 이중문 옆에 눈에 띄지 않게 빛나는 보안 패널. 밝고 화창한 아침 햇살."
   }
 }

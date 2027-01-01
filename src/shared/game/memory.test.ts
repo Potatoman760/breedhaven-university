@@ -272,6 +272,11 @@ describe('what a scene does to how she feels', () => {
     expect(parseSummary(content, reply)).toMatchObject({ memory, feelings: { affection: 4 } })
   })
 
+  it('recovers line breaks written inside a string, leaving those between fields alone', () => {
+    const reply = '{\n  "memory": "We had tea.\nThen he walked her home.",\r\n  "affection": "more",\n}'
+    expect(parseSummary(content, reply)).toMatchObject({ memory: 'We had tea.\nThen he walked her home.', feelings: { affection: 4 } })
+  })
+
   it('leaves broken structured replies to the activity fallback and keeps plain memories', () => {
     for (const reply of ['{"memory":"unfinished', '```json\n{"memory":bad}\n```', '{"memory":"tea",,}']) {
       expect(parseSummary(content, reply)).toEqual({ memory: '' })

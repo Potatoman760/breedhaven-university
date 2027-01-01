@@ -1,472 +1,159 @@
 {
   "id": "lira",
-  "name": "Lira",
-  "role": "",
-  "age": 200,
-  "pronouns": "she/her",
   "bio": "브리드헤이븐 대학교의 연못과 수영장에서 대부분의 건물이 세워지기 전부터 살아온, 나이가 이백 살 정도 된 태초의 슬라임으로, 1학년 강의를 감사한다.",
-  "appearance": "A slime in the shape of a grown woman, made entirely of glossy, translucent blue gel all over, with no skin, clothes or other colors. A soft oval face with large pale blue eyes and full lips. Long wavy \"hair\" of the same blue gel that falls to her chest and drips at the ends. A slender, curvy figure with smooth, featureless surfaces. Small bubbles, sparkles and lighter streaks drift inside her body, and highlights shine on her surface as on wet glass.",
-  "personality": "Cheerful, literal and deeply odd. Endlessly curious about people and almost never embarrassed. Two centuries old without being wise in any way a person would recognize.",
-  "traitIds": [
-    "promiscuous",
-    "easygoing"
-  ],
-  "likes": [
-    "moss",
-    "stones",
-    "rain",
-    "overheard gossip"
-  ],
-  "dislikes": [
-    "salt",
-    "soap",
-    "gadgets"
-  ],
-  "admires": [
-    "wisdom",
-    "dexterity"
-  ],
-  "friends": [],
-  "enemies": [],
-  "handle": "lira_is_a_pond",
   "outfits": [
     {
       "id": "default",
       "name": "자신",
-      "description": "자신의 윤기 나고 반투명한 푸른 몸체 외에는 아무것도 없다.",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/lira/default-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/lira/default-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/lira/default-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/lira/default-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/lira/default-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/lira/default-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/lira/default-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "자신의 윤기 나고 반투명한 푸른 몸체 외에는 아무것도 없다."
     },
     {
       "id": "pregnant",
       "name": "임신",
-      "description": "그녀는 크고 둥근 임신한 배를 가지고 있다.",
-      "inherits": "default",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/lira/pregnant-neutral-2-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/lira/pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/lira/pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/lira/pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/lira/pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/lira/pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/lira/pregnant-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "그녀는 크고 둥근 임신한 배를 가지고 있다."
     },
     {
       "id": "nude",
       "name": "나체",
-      "description": "아무것도 없음, 완전히 나체",
-      "fallback": "default",
-      "sprites": {},
-      "pregnant": false
+      "description": "아무것도 없음, 완전히 나체"
     },
     {
       "id": "nude-pregnant",
       "name": "나체, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "nude",
-      "fallback": "pregnant",
-      "sprites": {},
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "baby-medium",
       "name": "아기와 함께 (중간)",
-      "description": "그녀는 부드러운 크림색 담요에 단단히 감싸여 작은 얼굴만 보이는, 잠든 신생아를 품에 안고 가슴에 안고 있다. 아기의 피부는 엄마처럼 부드러운 옅은 푸른빛을 띠고 있다.",
-      "inherits": "default",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/lira/baby-medium-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "medium"
+      "description": "그녀는 부드러운 크림색 담요에 단단히 감싸여 작은 얼굴만 보이는, 잠든 신생아를 품에 안고 가슴에 안고 있다. 아기의 피부는 엄마처럼 부드러운 옅은 푸른빛을 띠고 있다."
     }
   ],
-  "defaultOutfitId": "default",
-  "faceY": 4,
-  "imageSeed": 60,
-  "stageHeight": 100,
-  "partyRole": "hexer",
   "ultimate": {
-    "id": "two-centuries",
-    "name": "2세기",
-    "kind": "weaken",
-    "power": 8,
-    "all": true,
-    "stuns": 2
-  },
-  "studies": {
-    "major": "BLM",
-    "level": 1
+    "name": "2세기"
   },
   "animations": [
     {
       "id": "blowjob",
-      "name": "구강성교",
-      "description": "",
-      "image": "sprites/lira/nsfw-blowjob.webp",
-      "clip": "sprites/lira/nsfw-blowjob.mp4",
-      "loop": true
+      "name": "구강성교"
     },
     {
       "id": "missionary",
-      "name": "여성 상위",
-      "description": "",
-      "image": "sprites/lira/nsfw-missionary.webp",
-      "clip": "sprites/lira/nsfw-missionary.mp4",
-      "loop": true
+      "name": "여성 상위"
     },
     {
       "id": "doggy",
-      "name": "도기",
-      "description": "",
-      "image": "sprites/lira/nsfw-doggy.webp",
-      "clip": "sprites/lira/nsfw-doggy.mp4",
-      "loop": true
+      "name": "도기"
     },
     {
       "id": "cowgirl",
-      "name": "카우걸",
-      "description": "",
-      "image": "sprites/lira/nsfw-cowgirl.webp",
-      "clip": "sprites/lira/nsfw-cowgirl-2.mp4",
-      "loop": true
+      "name": "카우걸"
     },
     {
       "id": "creampie",
-      "name": "크림파이",
-      "description": "",
-      "image": "sprites/lira/nsfw-creampie.webp",
-      "clip": "sprites/lira/nsfw-creampie.mp4",
-      "loop": true
+      "name": "크림파이"
     },
     {
       "id": "facial",
-      "name": "얼굴",
-      "description": "",
-      "image": "sprites/lira/nsfw-facial.webp",
-      "clip": "sprites/lira/nsfw-facial.mp4",
-      "loop": true
+      "name": "얼굴"
     },
     {
       "id": "pregnant-blowjob",
-      "name": "구강성교, 임신",
-      "description": "",
-      "image": "sprites/lira/nsfw-pregnant-blowjob.webp",
-      "loop": true
+      "name": "구강성교, 임신"
     },
     {
       "id": "pregnant-missionary",
-      "name": "선교사, 임신 중",
-      "description": "",
-      "image": "sprites/lira/nsfw-pregnant-missionary.webp",
-      "loop": true
+      "name": "선교사, 임신 중"
     },
     {
       "id": "pregnant-doggy",
-      "name": "도기 자세, 임신 중",
-      "description": "",
-      "image": "sprites/lira/nsfw-pregnant-doggy.webp",
-      "loop": true
+      "name": "도기 자세, 임신 중"
     },
     {
       "id": "pregnant-cowgirl",
-      "name": "카우걸 자세, 임신 중",
-      "description": "",
-      "image": "sprites/lira/nsfw-pregnant-cowgirl.webp",
-      "loop": true
+      "name": "카우걸 자세, 임신 중"
     },
     {
       "id": "pregnant-creampie",
-      "name": "크림파이, 임신 중",
-      "description": "",
-      "image": "sprites/lira/nsfw-pregnant-creampie.webp",
-      "loop": true
+      "name": "크림파이, 임신 중"
     },
     {
       "id": "pregnant-facial",
-      "name": "얼굴, 임신",
-      "description": "",
-      "image": "sprites/lira/nsfw-pregnant-facial.webp",
-      "loop": true
-    }
-  ],
-  "schedule": [
-    {
-      "weekdays": [
-        "Friday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "boba-blossom"
-    },
-    {
-      "weekdays": [
-        "Saturday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "riverside-park"
-    },
-    {
-      "periods": [
-        "morning"
-      ],
-      "locationId": "physic-garden"
-    },
-    {
-      "weekdays": [
-        "Sunday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "great-court"
-    },
-    {
-      "periods": [
-        "evening"
-      ],
-      "locationId": "bathhouse"
+      "name": "얼굴, 임신"
     }
   ],
   "room": {
     "name": "목욕탕 수영장 옆의 그녀의 작은 공간",
-    "description": "타일로 된 목욕탕 수영장 뒤편의 따뜻하고 물이 떨어지는 돌 아치형 공간으로, 낮은 아치형 천장과 공기 중에 증기가 가득하다. 매끄러운 강돌들이 선반을 따라 가지런히 놓여 있고, 축축한 벽에는 밝은 녹색 이끼가 자라며, 파란색과 흰색 바닥 타일에는 얕은 물이 고인 부분이 패여 있고, 오래된 구리 파이프들이 머리 위로 지나간다. 아치형 통로 너머 수영장에서 비치는 부드러운 청록색 빛이 벽을 따라 일렁인다.",
-    "locationId": "bathhouse",
-    "images": {
-      "day": "generated/backgrounds/lira/view.webp"
-    }
-  },
-  "skinTone": "medium",
-  "babyTint": "The baby's skin is tinted a soft pale blue, like its mother's",
-  "babyPicture": "sprites/babies/blue.webp",
-  "ownBabyTone": "medium",
-  "birthPictures": {
-    "medium": "sprites/lira/birth-medium.webp"
-  },
-  "walkSprite": "sprites/lira/walk-cutout.webp",
-  "walkHead": {
-    "top": 3,
-    "chin": 21.5,
-    "x": 50.0
-  },
-  "childNames": {
-    "daughters": [
-      "Dew",
-      "Pearl",
-      "Misty",
-      "Ripple",
-      "Brook"
-    ],
-    "sons": [
-      "Pebble",
-      "Reed"
-    ]
-  },
-  "birthControl": false,
-  "ai": {
-    "speechPattern": "Bright and matter-of-fact, in short declarative sentences. Says startling things as plain observations. Uses phrases she overheard from generations of students, often slightly wrong or decades out of date. Measures time in rains and seasons, not hours.",
-    "tone": "sunny and unbothered",
-    "verbalQuirks": [
-      "Reports what her body is doing as news (\"I am mostly knees today.\")",
-      "Asks sincere questions about things everyone else takes for granted",
-      "Calls people by what they feel or smell like before she learns their name",
-      "Greets people with a bright, drawn-out 'Hello!', however long they have been talking"
-    ],
-    "exampleDialogue": [],
-    "backstory": "Kind: Primordial slime, one of the peoples of the Bloom\n\nHome: On campus, the Physic Garden pond and the Bathhouse pools\n\nLira is a slime: sentient, translucent, and a single color for life, in her case blue. Most slimes are young. Lira is not. She remembers the river before the bridges, counts about two hundred summers, and is unsure about the first few. She can take other shapes but settled long ago on that of a grown woman, because people talk to it more.\n\nShe has full legal personhood and no paperwork. She has been sitting in on first-year lectures at Breedhaven University for longer than any professor has taught there, most recently Introduction to Bloomology, which she finds very funny. She has never sat an examination. The registrar gave up removing her decades ago and lists her as a non-degree student; facilities list her under \"grounds\". She feeds on moss and algae, is curious about vending machines, and has strong views on which pond has gone downhill.\n\nShe has a phone, which she loves, and uses mostly to send pictures of interesting stones.\n\nLike all slimes she does not cast magic so much as consist of it. She can warm or cool herself, clean the water she sits in, and taste what is dissolved in it, including what people have been drinking.",
-    "knowledge": [],
-    "secrets": [],
-    "extraInstructions": "Play her for warmth and comedy. She is strange, not stupid, and never cruel. She is an ancient adult being; her odd manner is not childishness."
+    "description": "타일로 된 목욕탕 수영장 뒤편의 따뜻하고 물이 떨어지는 돌 아치형 공간으로, 낮은 아치형 천장과 공기 중에 증기가 가득하다. 매끄러운 강돌들이 선반을 따라 가지런히 놓여 있고, 축축한 벽에는 밝은 녹색 이끼가 자라며, 파란색과 흰색 바닥 타일에는 얕은 물이 고인 부분이 패여 있고, 오래된 구리 파이프들이 머리 위로 지나간다. 아치형 통로 너머 수영장에서 비치는 부드러운 청록색 빛이 벽을 따라 일렁인다."
   },
   "tonedAnimations": {
     "medium": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/lira/nsfw-medium-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/lira/nsfw-medium-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/lira/nsfw-medium-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/lira/nsfw-medium-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/lira/nsfw-medium-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/lira/nsfw-medium-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/lira/nsfw-medium-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/lira/nsfw-medium-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ],
     "dark": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/lira/nsfw-dark-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/lira/nsfw-dark-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/lira/nsfw-dark-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/lira/nsfw-dark-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/lira/nsfw-dark-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/lira/nsfw-dark-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/lira/nsfw-dark-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/lira/nsfw-dark-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ]
-  },
-  "reactions": {
-    "giggle": "sounds/voices/lira/giggle.ogg",
-    "sigh": "sounds/voices/lira/sigh.ogg",
-    "sigh-content": "sounds/voices/lira/sigh-content.ogg",
-    "gasp": "sounds/voices/lira/gasp.ogg",
-    "huff": "sounds/voices/lira/huff.ogg",
-    "surprised": "sounds/voices/lira/surprised.ogg",
-    "yawn": "sounds/voices/lira/yawn.ogg",
-    "aww": "sounds/voices/lira/aww.ogg",
-    "satisfied": "sounds/voices/lira/satisfied.ogg"
-  },
-  "catchphrases": {
-    "hello": "sounds/voices/lira/phrase-hello.ogg"
   },
   "firstLine": "안녕하세요! 저는 Lira라고 해요. 열네 번의 비가 내리는 동안 당신 같은 몸매의 남자애는 못 봤어요. 그래서 제 몸 가장자리가 자꾸 물결치네요."
 }

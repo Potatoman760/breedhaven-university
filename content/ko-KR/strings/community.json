@@ -52,7 +52,6 @@
   "listing.ratingCount": "{n, plural, one {# 평점} other {# 평점}}",
   "listing.downloads": "다운로드",
   "listing.size": "크기",
-  "listing.megabytes": "{n} MB",
   "listing.files": "파일",
   "listing.updated": "업데이트됨",
   "listing.gameVersion": "버전 {version} 제작",

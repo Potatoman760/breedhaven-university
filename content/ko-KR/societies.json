@@ -1,27 +1,9 @@
 {
-  "fairId": "societies-fair",
-  "hours": 1,
-  "maxMembers": 2,
-  "statGain": 1,
-  "energy": 6,
   "societies": [
     {
       "id": "debating-union",
       "name": "토론 연합",
       "description": "대학교에서 가장 오래된 사회이자 의회의 보육원: 동의안이 발의되고, 학생 공용 공간 구석에서 양측이 논쟁하며, 방이 투표합니다. 여왕님은 정부 벤치에 앉아 계시고, 골드바인 상속녀는 한 번도 여왕님과 의견을 같이한 적이 없습니다.",
-      "locationId": "commons",
-      "weekday": "Monday",
-      "startHour": 18,
-      "stats": [
-        "charisma",
-        "intelligence"
-      ],
-      "memberIds": [
-        "seraphine",
-        "yelena"
-      ],
-      "sponsorId": "caelwen",
-      "iconImage": "sprites/icons/societies-debating-union-cutout.webp",
       "syllabus": [
         "소개와 워밍업 동작: \"이 하원은 개화가 축복이라고 믿습니다.\" Caelwen은 누가 이겼는지 말하기를 거부한다.",
         "주장을 구성하는 방법: 주장, 이유, 증거. 세라핀과 옐레나는 서로의 주장을 하나하나 파헤친다.",
@@ -43,18 +25,10 @@
       "adultEvents": [
         {
           "id": "forfeit-debate",
-          "meeting": 3,
           "name": "실격 토론",
           "intro": {
-            "speakerId": "seraphine",
             "scenes": [
               {
-                "locationId": "commons",
-                "castIds": [
-                  "seraphine",
-                  "yelena",
-                  "caelwen"
-                ],
                 "lines": [
                   "*학생 공용 공간 구석이 비워지고 커튼이 쳐졌다. 벽에 칠판이 걸려 있고, Caelwen의 깔끔한 글씨로 쓰여 있다: 몰수 토론.*",
                   "Caelwen: 공용 공간보다 더 오래된 연합의 전통이지. 네가 양보하는 모든 점수는 옷 한 벌의 가치를 지녀. 내가 점수를 세고 있고, 뇌물은 받지 않아.",
@@ -72,23 +46,14 @@
                 ]
               }
             ]
-          },
-          "direction": "The Forfeit Debate: each point conceded costs a piece of clothing. Seraphine and Yelena are competitive about it, and Caelwen keeps score with a glass of wine and no intention of stopping them. The scene opens with Seraphine in her slip and Yelena nearly naked, and Yelena paying her forfeit by unbuckling his belt while Seraphine watches, flushed."
+          }
         },
         {
           "id": "lock-in",
-          "meeting": 10,
           "name": "잠금",
           "intro": {
-            "speakerId": "caelwen",
             "scenes": [
               {
-                "locationId": "commons",
-                "castIds": [
-                  "seraphine",
-                  "yelena",
-                  "caelwen"
-                ],
                 "lines": [
                   "*회의가 길어졌다. 누군가 시계를 쳐다볼 때쯤, 포터는 공용 홀을 밤새 잠가버리고 집으로 가버렸다.*",
                   "Yelena: 가뒀어. 그녀와 함께. 정말 멋지네.",
@@ -104,8 +69,7 @@
                 ]
               }
             ]
-          },
-          "direction": "They are locked in the Commons overnight with Caelwen's wine, and the evening has turned into truth or dare. The rivalry between Seraphine and Yelena has become something warmer, and nobody wants it to stop. The scene opens on the first dare under way: Seraphine has her hand down his trousers, working him hard, while Yelena watches with her lip between her teeth and Caelwen refills her glass."
+          }
         }
       ]
     },
@@ -113,19 +77,6 @@
       "id": "volleyball-club",
       "name": "배구 클럽",
       "description": "Tiltyard의 모래 코트에서 열리는 공개 훈련: 드릴, 그리고 주장이 너무 심각하게 임하는 스크리미지 게임. 누구나 참여 가능; 마법사 코트에서만 주문 시전 허용.",
-      "locationId": "tiltyard",
-      "weekday": "Tuesday",
-      "startHour": 18,
-      "stats": [
-        "strength",
-        "dexterity"
-      ],
-      "memberIds": [
-        "daphne",
-        "tamsin"
-      ],
-      "sponsorId": "grushka",
-      "iconImage": "sprites/icons/societies-volleyball-club-cutout.webp",
       "syllabus": [
         "체험전: Daphne은 모두가 서브하는 것을 지켜보며 아무 말도 하지 않는데, 그게 더 최악이다.",
         "발놀림과 준비 자세. Grushka는 모두가 다리가 떨릴 때까지 그 자세를 유지하게 한다.",
@@ -147,18 +98,10 @@
       "adultEvents": [
         {
           "id": "shared-showers",
-          "meeting": 3,
           "name": "공용 샤워실",
           "intro": {
-            "speakerId": "tamsin",
             "scenes": [
               {
-                "locationId": "tiltyard",
-                "castIds": [
-                  "daphne",
-                  "tamsin",
-                  "grushka"
-                ],
                 "lines": [
                   "*한 시간 동안의 연습 끝에, 모두 팔꿈치까지 모래투성이다. 남자 탈의실 문에 '청소 중'이라는 표지판이 붙어 있다.*",
                   "Grushka: 청소. 오늘. 당연하지.",
@@ -177,23 +120,14 @@
                 ]
               }
             ]
-          },
-          "direction": "The men's locker room is closed, so he showers with the team in the women's. Tamsin is delighted, Daphne pretends not to look and does, and Grushka says nobody on her team is shy. The scene opens naked in the steaming showers: Tamsin is soaping him and her hands have gone well below his waist, Daphne is pressed against his back, and Grushka watches from under the next shower."
+          }
         },
         {
           "id": "recovery-night",
-          "meeting": 10,
           "name": "회복의 밤",
           "intro": {
-            "speakerId": "grushka",
             "scenes": [
               {
-                "locationId": "tiltyard",
-                "castIds": [
-                  "daphne",
-                  "tamsin",
-                  "grushka"
-                ],
                 "lines": [
                   "*훈련 대신 모래 위에 매트가 깔려 있고, 냄비에 따뜻한 오일이 담겨 있으며, Grushka가 소매를 걷어붙이고 있다.*",
                   "Grushka: 회복. 돌보지 않는 몸은 부서져. 오늘 밤, 서로를 돌보는 법을 배우게 될 거야.",
@@ -209,8 +143,7 @@
                 ]
               }
             ]
-          },
-          "direction": "Grushka is teaching sports massage: shirts off, warm oil, everyone working on everyone. The massage turns into something else, and Grushka is not about to stop it. The scene opens with Tamsin naked on the massage mat under his oiled hands, guiding them lower, Daphne coming over at Grushka's order, and Grushka next in line."
+          }
         }
       ]
     },
@@ -218,18 +151,6 @@
       "id": "physic-garden-society",
       "name": "물리원예학회",
       "description": "대학이 돌아간 후, 벽으로 둘러싸인 학습 정원을 잡초 제거하고, 물을 주고, 식물을 심는 자원봉사자들. 그리고 그 수고에 대한 기념으로 꺾꽂이를 집으로 가져간다. 이 모임의 가장 오래된 회원은 정원에 벽이 생기기 전부터 연못을 돌봐왔다.",
-      "locationId": "physic-garden",
-      "weekday": "Wednesday",
-      "startHour": 18,
-      "stats": [
-        "wisdom",
-        "endurance"
-      ],
-      "memberIds": [
-        "lira",
-        "tamsin"
-      ],
-      "iconImage": "sprites/icons/societies-physic-garden-society-cutout.webp",
       "syllabus": [
         "벽으로 둘러싸인 정원과 Lira의 연못 투어. 파란 연못에서는 마시지 마세요.",
         "허브 화단을 잡초 제거하며, 어떤 잡초가 되돌아오는지를 배우기.",
@@ -251,17 +172,10 @@
       "adultEvents": [
         {
           "id": "venus-orchids",
-          "meeting": 3,
           "name": "비너스 난초",
           "intro": {
-            "speakerId": "lira",
             "scenes": [
               {
-                "locationId": "physic-garden",
-                "castIds": [
-                  "lira",
-                  "tamsin"
-                ],
                 "lines": [
                   "*온실에서 키가 큰 보라색 난초들이 황혼에 피어나고 있어요. 각각 손바닥만 한 크기에 따뜻한 꿀 향이 나네요.*",
                   "Lira: 이건 비너스 난초예요. 밤에만 피거든요. 깃털로 이렇게 수분을 시켜줘야 해요.",
@@ -278,22 +192,14 @@
                 ]
               }
             ]
-          },
-          "direction": "Venus orchid pollen is an aphrodisiac, and everyone in the glasshouse has breathed it in. They are flushed, warm and very friendly for the next hour, and they all know why. The scene opens with Tamsin topless and kissing him hard, both of them dizzy with orchid pollen, and Lira wrapped warm and slick around them both."
+          }
         },
         {
           "id": "warm-spring",
-          "meeting": 10,
           "name": "따뜻한 온천",
           "intro": {
-            "speakerId": "tamsin",
             "scenes": [
               {
-                "locationId": "physic-garden",
-                "castIds": [
-                  "lira",
-                  "tamsin"
-                ],
                 "lines": [
                   "*정원 중앙의 샘은 차가운 밤공기 속에서 김을 뿜고 있다. Lira는 겨울이 오기 전에 그 안의 나뭇잎들을 치우고 싶어 한다.*",
                   "Lira: 물은 항상 따뜻해요. 아주 깊은 곳에서 올라와요. 옷이 젖으니까 대부분의 사람들은 벤치에 두고 가요.",
@@ -309,8 +215,7 @@
                 ]
               }
             ]
-          },
-          "direction": "They are clearing leaves from the warm spring pool at night, undressed and waist-deep. The water is warm, the night is dark, and nobody is in a hurry to finish the job. The scene opens waist-deep in the warm spring, all of them naked: Tamsin is pressed to his back with her hand on him under the water, and Lira has risen in front of him."
+          }
         }
       ]
     },
@@ -318,18 +223,6 @@
       "id": "furrow-choir",
       "name": "밭의 성가대",
       "description": "첫 번째 밭의 기사단 성가대. 음정을 유지할 수 있는 사람과 몇몇의 사람들을 받아들인다. 연습은 오래된 파종 찬송가 한 시간과 성가대 지휘자가 좋아하지 않는 척하는 현대 노래 한 곡으로 이루어져 있다.",
-      "locationId": "chapel",
-      "weekday": "Thursday",
-      "startHour": 19,
-      "stats": [
-        "charisma",
-        "wisdom"
-      ],
-      "memberIds": [
-        "maren",
-        "morwenna"
-      ],
-      "iconImage": "sprites/icons/societies-furrow-choir-cutout.webp",
       "syllabus": [
         "오디션. Morwenna가 한 소절을 부르자 방 안이 조용해진다.",
         "호흡: 가슴이 아니라 배에서부터. Maren이 열정적으로 시범을 보인다.",
@@ -351,17 +244,10 @@
       "adultEvents": [
         {
           "id": "sowing-rite",
-          "meeting": 3,
           "name": "파종 의식",
           "intro": {
-            "speakerId": "morwenna",
             "scenes": [
               {
-                "locationId": "chapel",
-                "castIds": [
-                  "maren",
-                  "morwenna"
-                ],
                 "lines": [
                   "*성당은 촛불 외에는 아무도 없다. 강단 위에는 아주 오래된 찬송가가 놓여 있는데, 음악은 없고 가사만 적힌 페이지가 펼쳐져 있다.*",
                   "Maren: 이것이 파종 의식이다. 첫 번째 의식. 생식자가 밭으로 오면 들판에서 부르던 노래다.",
@@ -377,22 +263,14 @@
                 ]
               }
             ]
-          },
-          "direction": "The original Sowing Rite was not only sung: the old hymnal says it was performed, with a Sire, as a blessing on the fields. Maren is flustered and excited, Morwenna is amused and curious, and the chapel is theirs for the night. The scene opens on the Sowing Rite as written: both women are kneeling before him in the candlelit chapel, Morwenna has drawn him out of his trousers, and the hymn is turning into something else."
+          }
         },
         {
           "id": "snowed-in",
-          "meeting": 10,
           "name": "눈에 갇히다",
           "intro": {
-            "speakerId": "maren",
             "scenes": [
               {
-                "locationId": "chapel",
-                "castIds": [
-                  "maren",
-                  "morwenna"
-                ],
                 "lines": [
                   "*Carol의 연습이 종탑에서 늦게까지 이어졌다. 밖을 내다보니 눈이 창턱을 넘어 창문 밖까지 쌓여 있고 계단 문은 움직이지 않는다.*",
                   "Maren: 우린 갇혔어! 오 안 돼. 오, 이건 마치 이야기 같아.",
@@ -409,8 +287,7 @@
                 ]
               }
             ]
-          },
-          "direction": "They are snowed into the bell tower overnight with one small blanket, and the only way to keep warm is to share it, close and undressed. Morwenna pretends it is practical. Maren does not pretend at all. The scene opens naked under one blanket in the snowed-in bell tower: Maren has her hand on him and Morwenna is pressed along his back, whispering in his ear."
+          }
         }
       ]
     },
@@ -418,17 +295,6 @@
       "id": "bloomist-fellowship",
       "name": "개화주의 동료회",
       "description": "개화가 원하는 것을 신성시하고, 생식자는 기려야 할 선물이라고 믿는 학생들. 그들은 예배당 옆방에 모여 독서와 차, 그리고 진지한 토론을 나누고, 한 남자를 만나게 되어 매우 기뻐한다.",
-      "locationId": "chapel",
-      "weekday": "Tuesday",
-      "startHour": 19,
-      "stats": [
-        "wisdom"
-      ],
-      "memberIds": [
-        "dinah"
-      ],
-      "sponsorId": "lola-hopworth",
-      "iconImage": "sprites/icons/societies-bloomist-fellowship-cutout.webp",
       "syllabus": [
         "첫 번째 독서: 개화, 그리고 동료회가 그것을 신성하게 여기는 이유. Lola가 케이크를 가져온다.",
         "아침과 저녁 기도, 그리고 그들이 바라는 것들.",
@@ -450,17 +316,10 @@
       "adultEvents": [
         {
           "id": "lola-s-confession",
-          "meeting": 3,
           "name": "Lola의 고백",
           "intro": {
-            "speakerId": "lola-hopworth",
             "scenes": [
               {
-                "locationId": "chapel",
-                "castIds": [
-                  "dinah",
-                  "lola-hopworth"
-                ],
                 "lines": [
                   "*강당 옆방, 독서 후에. Lola가 케이크를 건드리지 않았어. 이건 전례 없는 일이야.*",
                   "Lola: 고백할 게 있어. 그리고 이 친구들이 모인 곳이 적절해. 개화가 이번 학기 내내 나한테 무언가를 요구하고 있었는데, 내가 못 들은 척했어.",
@@ -478,21 +337,13 @@
               }
             ]
           },
-          "direction": "Lola has confessed that the Bloom wants her to bear his child, and she wants him to breed her, tonight. Dinah, who is not ready yet, has left the two of them alone. The scene opens with Lola naked in the locked side room, his hand on her breast, asking him to breed her now.",
           "reserved": [
             {
               "id": "dinah",
-              "loveInterestId": "dinah",
               "ifIntimate": {
                 "intro": {
-                  "speakerId": "lola-hopworth",
                   "scenes": [
                     {
-                      "locationId": "chapel",
-                      "castIds": [
-                        "dinah",
-                        "lola-hopworth"
-                      ],
                       "lines": [
                         "*강당 옆방, 독서 후에. Lola가 케이크를 건드리지 않았어. 이건 전례 없는 일이야.*",
                         "Lola: 고백할 게 있어. 그리고 이 친구들이 모인 곳이 적절해. 개화가 이번 학기 내내 나한테 무언가를 요구하고 있었는데, 내가 못 들은 척했어.",
@@ -510,25 +361,17 @@
                       ]
                     }
                   ]
-                },
-                "direction": "Lola has confessed that the Bloom wants her to bear his child, and she wants him to breed her, tonight. Dinah, who has already been with him, confesses she wants the same and joins her: both of them want to be bred by him. The scene opens with both women naked in the locked side room, Dinah holding his hand to her belly, both asking him to breed them."
+                }
               }
             }
           ]
         },
         {
           "id": "rite-of-the-first-seed",
-          "meeting": 10,
           "name": "첫 씨앗의 의식",
           "intro": {
-            "speakerId": "dinah",
             "scenes": [
               {
-                "locationId": "chapel",
-                "castIds": [
-                  "dinah",
-                  "lola-hopworth"
-                ],
                 "lines": [
                   "*옆방은 신전으로 꾸며져 있다: 모든 표면에 흰 꽃들이, 중앙에는 낮은 쿠션 침대가, 따뜻한 기름 한 그릇, 그리고 동료회에서 가장 오래된 책이 받침대 위에 펼쳐져 있다.*",
                   "Dinah: 첫 씨앗의 의식. 이걸 치른 지 백 년이 되었어요. 그럴 만한 생식자가 없었기 때문이에요.",
@@ -544,8 +387,7 @@
                 ]
               }
             ]
-          },
-          "direction": "Dinah and Lola are performing the Rite of the First Seed, an ancient Bloomist rite in which two of the faithful are anointed and joined with a Sire together. Both are ready and want it, Dinah as devoutly as Lola; it is a threesome, and sacred to them. The scene opens on the Rite under way: he has been anointed, both women are naked, and Dinah is kneeling before him to offer her mouth, as the old book says."
+          }
         }
       ]
     },
@@ -553,18 +395,6 @@
       "id": "freewill-society",
       "name": "자유의지 학회",
       "description": "개화주의자들의 반대편: 여자의 의지가 개화가 그녀에게 불러일으키는 것이 무엇이든 간에 그녀 자신의 것임을 주장하는 학생들. 그들은 허니드 비의 위층 방에 모여 술을 마시고 그 주의 뉴스를 파헤친다. 모임에 참석한 생식자는 연구 대상이다.",
-      "locationId": "honeyed-bee-inn",
-      "weekday": "Friday",
-      "startHour": 19,
-      "stats": [
-        "intelligence"
-      ],
-      "memberIds": [
-        "morwenna",
-        "elowen"
-      ],
-      "sponsorId": "ottilie",
-      "iconImage": "sprites/icons/societies-freewill-society-cutout.webp",
       "syllabus": [
         "근본적인 질문: 여자의 의지는 그녀 자신의 것인가, 아니면 개화의 것인가? Elowen이 이를 중계한다.",
         "생식자가 실제로 측정하는 것이 무엇인지에 대한 Ottilie의 의견.",
@@ -586,18 +416,10 @@
       "adultEvents": [
         {
           "id": "truth-or-dare",
-          "meeting": 3,
           "name": "진실 혹은 대담",
           "intro": {
-            "speakerId": "elowen",
             "scenes": [
               {
-                "locationId": "honeyed-bee-inn",
-                "castIds": [
-                  "morwenna",
-                  "elowen",
-                  "ottilie"
-                ],
                 "lines": [
                   "*사이다 세 주전자를 마시니, 모임이 모임이 아니게 되었다. Elowen이 테이블 위에서 병을 돌리고 있다.*",
                   "Elowen: 진실 혹은 도전! 집 규칙: 도전을 거절할 수 없어, 그게 자유의지 부분이야.",
@@ -613,23 +435,14 @@
                 ]
               }
             ]
-          },
-          "direction": "Truth or dare after too much cider, and the dares escalate fast. Morwenna argues philosophy between turns, Elowen dares everyone into everything, and Ottilie treats it all as research. The scene opens with the dares already escalating: Ottilie has just kissed him hard, Morwenna is undressing him with her teeth, and Elowen is stripping on her own dare."
+          }
         },
         {
           "id": "resistance-trial",
-          "meeting": 10,
           "name": "저항주의 재판",
           "intro": {
-            "speakerId": "ottilie",
             "scenes": [
               {
-                "locationId": "honeyed-bee-inn",
-                "castIds": [
-                  "morwenna",
-                  "elowen",
-                  "ottilie"
-                ],
                 "lines": [
                   "*꿀벌집 위층 방이 비워졌다. 중앙에 커다란 소파 하나, 벽에 시계, 그리고 클립보드를 든 오틸리가 있다.*",
                   "오틸리: 사교계의 창립 질문, 마침내 시험대에 올랐군. 여인의 의지가 자신만의 것이라면, 그녀는 개화에 저항할 수 있다. 여기에서도. 심지어 그와 함께일지라도.",
@@ -649,8 +462,7 @@
                 ]
               }
             ]
-          },
-          "direction": "The resistance trial: all of them are naked and cuddled up to him on one couch, to test whether their will can hold out against the Bloom. Each is trying to resist, and each is finding it harder than she expected; who gives in first, and how far it goes, is up to how he plays it. The scene opens four minutes into the resistance trial: all of them naked and tangled with him on the couch, he is hard against them, and every one of them is a breath away from breaking."
+          }
         }
       ]
     },
@@ -658,18 +470,6 @@
       "id": "card-and-dice-society",
       "name": "카드와 주사위 학회",
       "description": "픽셀 앤 룬의 뒷방에서 보드게임, 카드게임, 주사위 놀이를 공짜로 즐길 수 있어요. 공식적으로요. 한 명은 모든 패의 확률을 계산하고, 다른 한 명은 그 계산이 틀렸는지 확인하죠.",
-      "locationId": "pixel-and-rune",
-      "weekday": "Wednesday",
-      "startHour": 20,
-      "stats": [
-        "dexterity",
-        "intelligence"
-      ],
-      "memberIds": [
-        "tink",
-        "isolde"
-      ],
-      "iconImage": "sprites/icons/societies-card-and-dice-society-cutout.webp",
       "syllabus": [
         "환영합니다: 규칙, 이 장소, 그리고 아무도 믿지 않는 팅크가 속이지 않겠다는 약속이요.",
         "아이졸데의 확률 계산: 모든 패를 종이에 적어 계산합니다.",
@@ -691,17 +491,10 @@
       "adultEvents": [
         {
           "id": "strip-poker",
-          "meeting": 3,
           "name": "스트립 포커",
           "intro": {
-            "speakerId": "tink",
             "scenes": [
               {
-                "locationId": "pixel-and-rune",
-                "castIds": [
-                  "tink",
-                  "isolde"
-                ],
                 "lines": [
                   "*픽셀 앤 룬의 뒷방, 문이 잠겨 있다. 팅크가 웃음을 흘리며 카드 덱을 부채질한다.*",
                   "Tink: 오늘 밤 게임은 포커야. 돈은 없어. 공식적으로는.",
@@ -718,22 +511,14 @@
                 ]
               }
             ]
-          },
-          "direction": "Strip poker in the locked back room: lose a hand, lose a layer. Tink cheats shamelessly, Isolde calculates the odds out loud, and both of them want to see him lose. The scene opens with Isolde naked but for her glasses, straddling his lap to pay her forfeit, and Tink in her underwear dealing the next hand."
+          }
         },
         {
           "id": "bloom-and-bed",
-          "meeting": 10,
           "name": "개화와 침대",
           "intro": {
-            "speakerId": "isolde",
             "scenes": [
               {
-                "locationId": "pixel-and-rune",
-                "castIds": [
-                  "tink",
-                  "isolde"
-                ],
                 "lines": [
                   "*Tink가 상자 바닥에서 보드게임을 발견했다: 그림이 그려진 판, 분홍색 주사위, 그리고 BLOOM AND BED라는 제목의 카드 뭉치.*",
                   "Tink: 이거 200년이나 됐어. 규칙은 뚜껑에 적혀 있어.",
@@ -748,8 +533,7 @@
                 ]
               }
             ]
-          },
-          "direction": "An old bawdy board game, Bloom and Bed, where every card is an intimate instruction to carry out on another player. Tink is gleeful, Isolde is flustered and very thorough, and the dice keep rolling. The scene opens on the first card of Bloom and Bed: Isolde is undressing him with her mouth, and Tink is helping whether the card says so or not."
+          }
         }
       ]
     },
@@ -757,18 +541,6 @@
       "id": "merchants-society",
       "name": "상인 협회",
       "description": "비즈니스 학생들과 부자가 되고 싶은 모든 이들이 Spell & Sip에서 커피를 마시며 만납니다. 브루드마켓이나 랜턴 로우의 초청 연사 강연, 피칭, 흥정 연습, 그리고 누가 사람을 뽑는지에 대한 가십이 오가는 곳이죠.",
-      "locationId": "spell-and-sip",
-      "weekday": "Friday",
-      "startHour": 18,
-      "stats": [
-        "charisma",
-        "intelligence"
-      ],
-      "memberIds": [
-        "faye",
-        "anwen"
-      ],
-      "iconImage": "sprites/icons/societies-merchants-society-cutout.webp",
       "syllabus": [
         "브루드마켓의 초청 연사분께서 어떤 물건이 잘 팔리는지, 그리고 그 이유에 대해 말씀해 주십니다.",
         "흥정 방식: Anwen이 가격을 정하고, Faye가 깎아내린다.",
@@ -790,17 +562,10 @@
       "adultEvents": [
         {
           "id": "love-potion-deal",
-          "meeting": 3,
           "name": "사랑의 물약 거래",
           "intro": {
-            "speakerId": "faye",
             "scenes": [
               {
-                "locationId": "spell-and-sip",
-                "castIds": [
-                  "faye",
-                  "anwen"
-                ],
                 "lines": [
                   "*Spell & Sip은 오늘 밤 문을 닫았습니다. 의자가 쓰러진 테이블 위에는 하트 문양이 찍힌 작은 분홍색 병들이 담긴 상자가 놓여 있습니다.*",
                   "Faye: 쇼핑 첫 번째 교훈: 절대 정가로 사지 마세요. 랜턴 로에 있는 포션 상인이 재고 정리를 하고 있었어요. 40병이요, 가격의 4분의 1에요.",
@@ -815,22 +580,14 @@
                 ]
               }
             ]
-          },
-          "direction": "Faye bought a crate of love potions at a discount, and the three of them are testing whether they work. They do: everyone who has had a sip is warm and wanting, and Faye keeps topping up the glasses for the sake of quality control. The scene opens with the potion working: Anwen is in his lap kissing him hard, and Faye is undressing as she watches, very pleased with her purchase."
+          }
         },
         {
           "id": "relic",
-          "meeting": 10,
           "name": "유물",
           "intro": {
-            "speakerId": "faye",
             "scenes": [
               {
-                "locationId": "spell-and-sip",
-                "castIds": [
-                  "faye",
-                  "anwen"
-                ],
                 "lines": [
                   "*Faye가 승리의 기쁨에 들떠, 벨벳 케이스를 들고 늦게 도착했다. 그녀는 그것을 테이블 위에 놓고 천천히 열었다.*",
                   "Faye: 오늘 브루드마켓에서 모든 구매자들을 나보다 높은 가격에 사들였어. Anwen은 내가 지불한 돈을 좋아하지 않을 거야.",
@@ -845,8 +602,7 @@
                 ]
               }
             ]
-          },
-          "direction": "Faye has bought a rare relic of the old University, the First Bloom, which calls the Bloom up in everyone near it. All of them are intensely, overwhelmingly aroused while it sits open on the table, and nobody wants it closed. The scene opens with the First Bloom open and burning: Faye is kissing him against the counter and Anwen is behind him with her hands at his belt."
+          }
         }
       ]
     },
@@ -854,17 +610,6 @@
       "id": "needle-and-thread",
       "name": "클로이스터 런웨이 소사이어티",
       "description": "클로이스터 홀의 공용실에 있는 패션 클럽: 스타일링, 룩북, 트렌드 예측을 하며, 반짝이는 잡지들이 돌아다니고 모두의 옷차림에 대한 의견이 자유롭게 오고 갑니다.",
-      "locationId": "dormitories",
-      "weekday": "Thursday",
-      "startHour": 18,
-      "stats": [
-        "charisma"
-      ],
-      "memberIds": [
-        "maren",
-        "baixue"
-      ],
-      "iconImage": "sprites/icons/societies-needle-and-thread-2.png",
       "syllabus": [
         "Maren과 Baixue가 페이스트리 상자와 무드 보드, 그리고 Veyran 레이스 대 Yuelan 가죽에 대한 치열한 토론과 함께 {player}를 맞이합니다.",
         "두 감사관 {player}의 옷장을 뒤지며 그가 로맨틱한 벨벳에 어울리는지 미니멀리스트 디자이너 스트리트웨어에 어울리는지 논쟁한다.",
@@ -886,17 +631,10 @@
       "adultEvents": [
         {
           "id": "made-to-measure",
-          "meeting": 3,
           "name": "맞춤 제작",
           "intro": {
-            "speakerId": "baixue",
             "scenes": [
               {
-                "locationId": "dormitories",
-                "castIds": [
-                  "maren",
-                  "baixue"
-                ],
                 "lines": [
                   "*클로이스터 홀의 공용실. 재봉사의 줄자가 아몬드 페이스트리 통 옆에 놓여 있고, 저쪽 구석에는 벨벳 커튼이 드리워져 있다.*",
                   "Baixue: 저 커튼 뒤에서 맨살만 걸치고 나와 봐, 帅哥. 율란에 있는 우리 엄마의 재단사님이 추측만으로 맞춤 양복을 그려주질 않거든.",
@@ -913,22 +651,14 @@
                 ]
               }
             ]
-          },
-          "direction": "They are measuring him for a made-to-measure suit from Baixue's family tailor, which means he is naked and they are very thorough with the tape. Baixue is possessive and competitive; Maren is openly enjoying it. The scene opens with him naked by the curtain, hard, both women on their knees, Baixue's tongue on his shaft and Maren kissing the head."
+          }
         },
         {
           "id": "lookbook-shoot",
-          "meeting": 10,
           "name": "룩북 촬영",
           "intro": {
-            "speakerId": "maren",
             "scenes": [
               {
-                "locationId": "dormitories",
-                "castIds": [
-                  "maren",
-                  "baixue"
-                ],
                 "lines": [
                   "*링 라이트가 잠긴 공용실을 비춘다. Maren과 Baixue는 비단 로브를 털어내고 {player}의 의자로 성큼성큼 다가간다.*",
                   "[OUTFIT: Maren=lingerie]",
@@ -945,8 +675,7 @@
                 ]
               }
             ]
-          },
-          "direction": "Maren and Baixue are modeling the designer lingerie they chose for the club's lookbook, and he is the judge; they compete for his verdict by how easily it comes off. The scene opens with both women in their lingerie, Baixue between his knees with his hand inside her bra and Maren astride his thigh with his fingers under her lace."
+          }
         }
       ]
     },
@@ -954,19 +683,6 @@
       "id": "midnight-circle",
       "name": "미드나잇 서클",
       "description": "어둠이 되어 물리적 정원에서 모이는 마녀 사회: 촛불, 분필 원 그리고 실전적인 헥싱. 3학년 때까지는 가르치지 않는 종류지. 미드나잇 교수님이 후원하시고, 그래서 지금까지 한 번도 폐쇄된 적이 없어.",
-      "locationId": "physic-garden",
-      "weekday": "Thursday",
-      "startHour": 20,
-      "stats": [
-        "wisdom",
-        "intelligence"
-      ],
-      "memberIds": [
-        "faye",
-        "yulia"
-      ],
-      "sponsorId": "vespera",
-      "iconImage": "sprites/icons/societies-midnight-circle-cutout.webp",
       "syllabus": [
         "촛불 아래 분필로 첫 원을 그린다. Vespera에 따르면 아무도 저주받지 않는다고. 아마도.",
         "보호막 표시와 그것들이 막아내는 것들.",
@@ -988,18 +704,10 @@
       "adultEvents": [
         {
           "id": "love-charm",
-          "meeting": 3,
           "name": "사랑의 매력",
           "intro": {
-            "speakerId": "yulia",
             "scenes": [
               {
-                "locationId": "physic-garden",
-                "castIds": [
-                  "faye",
-                  "yulia",
-                  "vespera"
-                ],
                 "lines": [
                   "어두운 정원에 그려진 *의 분필 원, 세 개의 촛불, 한 그릇의 장미 꽃잎. Vespera는 지팡이에 기대어 지켜본다.*",
                   "Vespera: 사랑의 부적. 초보 마법. 꽃잎 위로 주문을 외우고, 누군가에게 불어넣으렴. 부드럽게.",
@@ -1017,23 +725,14 @@
                 ]
               }
             ]
-          },
-          "direction": "Yulia overcast a love charm and it has hit everyone in the circle, Vespera included. Everyone is flushed, giddy and very aroused, and nobody wants to break the circle until it wears off. The scene opens with the charm at full strength: Yulia is kissing him on the chalk, Faye has pulled her dress off, and Vespera has dropped her hat and is coming to join them."
+          }
         },
         {
           "id": "full-moon-rite",
-          "meeting": 10,
           "name": "만월 의식",
           "intro": {
-            "speakerId": "vespera",
             "scenes": [
               {
-                "locationId": "physic-garden",
-                "castIds": [
-                  "faye",
-                  "yulia",
-                  "vespera"
-                ],
                 "lines": [
                   "*물리 식물원 위로 보름달이 밝게 빛나고 있다. 오늘 밤은 원이 더 크고, 예복도 펼쳐져 있지 않다.*",
                   "Vespera: 오래된 의식은 벌거벗은 채로 끝났어. 너와 달 사이에는 아무것도 없어. 옷도 마찬가지고.",
@@ -1052,91 +751,16 @@
                 ]
               }
             ]
-          },
-          "direction": "The full-moon rite is performed skyclad and ends in a union to bind the circle, and he is at its center. Vespera leads it, Yulia is giddy, and Faye has been waiting for this all term. The scene opens on the rite's union: all four of them naked in the moonlit circle, Vespera astride him, and Faye and Yulia kneeling on either side with their hands on him."
+          }
         }
       ]
     }
   ],
   "fair": {
-    "tables": [
-      {
-        "societyId": "debating-union",
-        "x": 24,
-        "y": 44,
-        "gift": "lantern-row-whisper"
-      },
-      {
-        "societyId": "volleyball-club",
-        "x": 32,
-        "y": 74,
-        "gift": "energy-drink"
-      },
-      {
-        "societyId": "physic-garden-society",
-        "x": 37,
-        "y": 44,
-        "gift": "seed-packets"
-      },
-      {
-        "societyId": "furrow-choir",
-        "x": 71,
-        "y": 44,
-        "gift": "book-of-hymns"
-      },
-      {
-        "societyId": "bloomist-fellowship",
-        "x": 7,
-        "y": 50,
-        "gift": "prayer-beads"
-      },
-      {
-        "societyId": "freewill-society",
-        "x": 80,
-        "y": 70,
-        "gift": "heretics-history"
-      },
-      {
-        "societyId": "card-and-dice-society",
-        "x": 17,
-        "y": 62,
-        "gift": "playing-cards"
-      },
-      {
-        "societyId": "merchants-society",
-        "x": 48,
-        "y": 44,
-        "gift": "coffee-to-go"
-      },
-      {
-        "societyId": "needle-and-thread",
-        "x": 60,
-        "y": 76,
-        "gift": "silk-ribbon"
-      },
-      {
-        "societyId": "midnight-circle",
-        "x": 59,
-        "y": 45,
-        "gift": "ward-candles"
-      }
-    ],
-    "visitors": [
-      {
-        "id": "edda",
-        "x": 84,
-        "y": 52
-      }
-    ],
     "hellos": {
       "debating-union": [
         {
           "id": "seraphine-yelena-caelwen",
-          "cast": [
-            "seraphine",
-            "yelena",
-            "caelwen"
-          ],
           "lines": [
             "*교차된 깃펜의 현수막 아래, 여왕과 Yelena Goldvine이 토론회 연합 테이블에 나란히 서서 전단지를 나눠주며 서로를 아주 조심스럽게 쳐다보지 않아. 그들 뒤쪽으로, 학자 코트를 입은 엘프가 차를 홀짝이고 있다.*",
             "Seraphine: 좋은 아침이에요. 유니언에 잠깐 시간 괜찮으세요? 월요일에 6시에 학생 공용 공간에서 만나요.",
@@ -1150,10 +774,6 @@
         },
         {
           "id": "seraphine-caelwen",
-          "cast": [
-            "seraphine",
-            "caelwen"
-          ],
           "lines": [
             "*오늘 오후의 토론 유니언 테이블은 더 조용하네요. 여왕님은 전단지들을 깔끔하게 한 더미로 쌓아두셨고, 옆에 있는 엘프는 네 번째 차를 마시는 것 같아요.*",
             "Caelwen: 골드바인 아가씨는 못 봤네요. 한 시간 동안 물건에 핀을 꽂고 있었어요.",
@@ -1167,11 +787,6 @@
       "volleyball-club": [
         {
           "id": "daphne-tamsin-grushka",
-          "cast": [
-            "daphne",
-            "tamsin",
-            "grushka"
-          ],
           "lines": [
             "*배구공이 테이블 가장자리에서 튕겨 나옵니다. Daphne이 돌아보지도 않고 한 손으로 받습니다. Tamsin은 테이블 뒤가 아니라 테이블 위에 앉아, 분명 다른 사람 부스에서 얻은 듯한 프레첼을 먹고 있고, 그들 뒤에는 오크 한 명이 팔짱을 끼고 서 있습니다.*",
             "Tamsin: {player}! Daphne한테 네트가 해먹이 아니라고 말해줘. 안 믿을 거야.",
@@ -1185,10 +800,6 @@
         },
         {
           "id": "daphne-grushka",
-          "cast": [
-            "daphne",
-            "grushka"
-          ],
           "lines": [
             "*Daphne이 배구 클럽 테이블에서 한 손가락으로 배구공을 돌리고 있어. 그녀 옆의 오크는 장군이 전장을 바라보듯 군중을 지켜보고 있어.*",
             "Daphne: Tamsin은 정원 테이블로 가버려서 우리만 남았네. 배구 클럽. 매주 화요일 여섯 시, 틸티아드 모래 코트.",
@@ -1202,9 +813,6 @@
       "physic-garden-society": [
         {
           "id": "lira",
-          "cast": [
-            "lira"
-          ],
           "lines": [
             "*식물원 소사이어티 테이블의 모종 트레이들 사이에서, 옅은 파란색 소녀가 물이 담긴 대야에 아주 가만히 앉아 지나가는 모든 사람에게 미소 짓고 있다.*",
             "Lira: 안녕하세요! 저는 Lira예요. 저는 연못을 돌봐요. 이 정원에 벽이 없었을 때부터 돌봐왔어요.",
@@ -1216,10 +824,6 @@
         },
         {
           "id": "lira-tamsin",
-          "cast": [
-            "lira",
-            "tamsin"
-          ],
           "lines": [
             "*피직 가든 협회 테이블에서 Tamsin이 Lira의 세면대 옆에 무릎을 꿇고 앉아 씨앗 봉지를 분류하는 것을 돕고 있어요. 이따금씩 물에 하나씩 떨어뜨리면 Lira가 물에 젖은 것을 다시 건네줘요.*",
             "Tamsin: {player}! 자리 옮겼어요. 아침엔 공, 오후엔 콩이네요.",
@@ -1234,10 +838,6 @@
       "furrow-choir": [
         {
           "id": "maren-morwenna",
-          "cast": [
-            "maren",
-            "morwenna"
-          ],
           "lines": [
             "*더 퍼로우 합창단 테이블은 한쪽 끝은 분홍색 레이스로 거품 같고, 그곳에 Maren이 양산과 클립보드를 들고 서 있고, 다른 쪽 끝에는 검은 옷을 입은 인물이 있어. 아무도 지나가면서 믿지 못하는 듯해.Morwenna Thriceborn이 그 테이블에 앉아 있어.*",
             "Maren: 봉주르, 봉주르! 아, 죄송해요, 다른 나라네요. 안녕하세요! 저 Maren이에요. 노래 부르세요?",
@@ -1252,10 +852,6 @@
       "bloomist-fellowship": [
         {
           "id": "dinah-lola-hopworth",
-          "cast": [
-            "dinah",
-            "lola-hopworth"
-          ],
           "lines": [
             "*개화주의 동문회에서, 수련생 복장의 젊은 여성이 일어나 당신을 맞이합니다. 그녀 옆에서는, 밀가루를 뒤집어쓴 통통한 여성이 누구보다 빠르게 씨앗 케이크를 사각형으로 자르고 있습니다.*",
             "Lola: 케이크부터. 한 조각 가져가. 두 조각 가져가, 너무 말라 보여.",
@@ -1271,10 +867,6 @@
       "freewill-society": [
         {
           "id": "elowen-ottilie",
-          "cast": [
-            "elowen",
-            "ottilie"
-          ],
           "lines": [
             "*Elowen이 자유의지 사회의 테이블을 리본으로 덮고 승인 목록에 없는 사이다를 나눠주고 있어요. 맨 끝에는 실험복을 입은 날카로운 얼굴의 여자가 저널을 읽으며 박람회 전체를 무시하다가, 당신을 발견해요.*",
             "Elowen: 안녕! 안녕. 새로 오셨네요, 얼굴에서 알겠어요. 차 한 잔 하세요, 향신료가 들어갔어요. 저는 Elowen이에요.",
@@ -1287,11 +879,6 @@
         },
         {
           "id": "morwenna-elowen-ottilie",
-          "cast": [
-            "morwenna",
-            "elowen",
-            "ottilie"
-          ],
           "lines": [
             "*자유의지 학회 테이블에 그녀의 장례식장에서 과부가 생겼어. Morwenna Thriceborn이 그 중앙에 앉아 있고, Elowen의 리본들 사이에서 온통 검은 레이스만 걸치고 일어나지 않아.*",
             "Morwenna: 아. 맥박이 뛰는 신선한 고기라니. 참 신기하네.",
@@ -1307,10 +894,6 @@
       "card-and-dice-society": [
         {
           "id": "tink-isolde",
-          "cast": [
-            "tink",
-            "isolde"
-          ],
           "lines": [
             "*Tink가 카드와 주사위 테이블에서 덱을 너무 빨리 섞어서 덱이 할 말이 없는 것 같아. 반대편에서는 Isolde Verrane이 줄이 그어진 칸이 있는 장부에 참가자 명단을 적고 있어.*",
             "Tink: 카드 하나 골라봐. 아니, 그거 말고. 좋아, 그거. 컵의 여왕이었나?",
@@ -1326,10 +909,6 @@
       "merchants-society": [
         {
           "id": "faye-anwen",
-          "cast": [
-            "faye",
-            "anwen"
-          ],
           "lines": [
             "*상인 협회 테이블에서 Faye Fertillay가 주전자 주변이 아니라 자신을 중심으로 줄을 서게 만든 사람들에게 커피를 따르고 있다. Anwen이 그 뒤에 서서 Faye가 나눠주는 커피 값을 조용히 받고 있다.*",
             "Faye: 어머, 안녕하세요. 모두가 수군거리는 분이시군요. 그건 당신이 재산이라는 뜻이에요, 자기.",
@@ -1342,9 +921,6 @@
         },
         {
           "id": "anwen",
-          "cast": [
-            "anwen"
-          ],
           "lines": [
             "*상인 협회 테이블에서 Anwen이 아침에 모은 동전들을 열 개씩 깔끔하게 쌓고 있다. 그녀 옆의 커피 주전자는 식어버렸다.*",
             "Anwen: Faye는 오후에 마녀들에게 갔어요. 커피도 같이 갔고요.",
@@ -1358,10 +934,6 @@
       "needle-and-thread": [
         {
           "id": "maren-baixue",
-          "cast": [
-            "maren",
-            "baixue"
-          ],
           "lines": [
             "*클로이스터 런웨이 소사이어티의 테이블은 반은 분홍색 레이스, 반은 매끈한 검은색 가죽으로 되어 있고, 파스텔 무드 보드, 광택지 잡지, 그리고 디자이너 코트가 걸린 크롬 레일로 가득해.*",
             "Maren: {player}! 클로이스터 런웨이 소사이어티: 목요일 6시, 클로이스터 홀의 공용실. 로맨스, 트렌드, 그리고 개인 스타일!",
@@ -1375,9 +947,6 @@
         },
         {
           "id": "baixue",
-          "cast": [
-            "baixue"
-          ],
           "lines": [
             "*클로이스터 런웨이 소사이어티의 테이블은 온통 광택 나는 잡지, 무드 보드, 그리고 넘쳐흐르는 옷걸이로 가득 차 있고, Baixue 옆 의자는 레이스가 달린 분홍색 파라솔 하나만 놓여 있다.*",
             "Baixue: 거기 멈춰봐, {player}. 아무도 내 테이블을 지나가면서 인사하고 마카롱 하나 안 가져가고는 못 지나가게 할 거야, 帅哥.",
@@ -1391,10 +960,6 @@
       "midnight-circle": [
         {
           "id": "yulia-vespera",
-          "cast": [
-            "yulia",
-            "vespera"
-          ],
           "lines": [
             "*미드나잇 서클의 테이블은 검은 벨벳으로 덮여 있고, 대낮에 켜진 양초들이 놓여 있다. 플래티넘 블론드 머리의 소녀가 그 가장자리에 앉아 종이컵 속의 무언가를 휘젓고 있고, 뾰족한 모자를 쓴 여자가 의자에 기대앉아 당신을 훑어본다.*",
             "Yulia: 안녕? 네가 생식자 맞지? 다들 너만 쳐다보더라. 나 Yulia야.",
@@ -1407,11 +972,6 @@
         },
         {
           "id": "faye-yulia-vespera",
-          "cast": [
-            "faye",
-            "yulia",
-            "vespera"
-          ],
           "lines": [
             "*미드나잇 서클의 벨벳 촛불이 심지 끝만 남았네요. Faye Fertillay가 상인 테이블에서 와서 Yulia 옆에 앉아, 각자 종이컵에 담긴 빛나는 것을 나눠 마시고 있어요. 그들 뒤로, 뾰족한 모자를 쓴 여자가 당신을 훑어보고 있어요.*",
             "Faye: 어머, 누가 흥미로운 테이블을 찾았네.",
@@ -1426,9 +986,6 @@
       "edda": [
         {
           "id": "edda",
-          "cast": [
-            "edda"
-          ],
           "lines": [
             "*Professor Lorne이 폴더를 들고 테이블 사이를 돌아다니며 모두, 당신까지도 메모하고 있어요.*",
             "Edda: {player}. 왔구나. 잘됐네.",
@@ -1439,20 +996,9 @@
       ]
     },
     "rivalry": {
-      "societyIds": [
-        "bloomist-fellowship",
-        "freewill-society"
-      ],
       "intro": {
-        "speakerId": "dinah",
         "scenes": [
           {
-            "locationId": "great-court",
-            "castIds": [
-              "dinah",
-              "morwenna"
-            ],
-            "backgroundId": "societies-fair",
             "lines": [
               "*두 테이블 중 두 번째 테이블에서 겨우 물러섰을 때, 당신의 양옆에 그들의 여성들이 둘 다 나타나서 코트를 가로질러 온 걸 발견했어.*",
               "Dinah: Morwenna. 여기까지 왔구나.",

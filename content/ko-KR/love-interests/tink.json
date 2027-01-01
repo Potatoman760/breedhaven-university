@@ -1,938 +1,260 @@
 {
   "id": "tink",
-  "name": "Tink Lightfoot",
-  "role": "",
-  "age": 19,
-  "pronouns": "she/her",
   "bio": "브리드헤이븐 대학교의 수습 장학생 신입 마법 공학도: 허니드 비에서 일하고 카드 도박을 치는 전직 하플링 도둑.",
-  "appearance": "Beautiful 19-year-old halfling woman with warm tan skin, a soft heart-shaped face, large amber-brown almond eyes, long lashes, a small nose, full glossy lips, and prominent pointed ears. Auburn-brown hair frames her face in side-swept bangs and loose braids. Very short, compact stature with exaggerated feminine proportions: narrow shoulders and waist, large bust, broad rounded hips, thick thighs, and a soft hourglass silhouette.",
-  "personality": "A cute, cheeky joker and rascal, always a little horny. Quick to tease, steal a snack, bend a rule, or spot a chance to flirt.",
-  "traitIds": [
-    "flirtatious",
-    "promiscuous",
-    "easygoing"
-  ],
-  "likes": [
-    "cards",
-    "ale",
-    "lockpicks",
-    "sweets",
-    "gadgets",
-    "games"
-  ],
-  "dislikes": [
-    "ledgers",
-    "devotional"
-  ],
-  "admires": [
-    "dexterity",
-    "charisma"
-  ],
-  "friends": [],
-  "enemies": [],
-  "handle": "tink_did_nothing",
   "outfits": [
     {
       "id": "default",
       "name": "평소 옷차림",
-      "description": "몸에 꼭 맞는 흰색 티셔츠 위에 크롭된 검은색 가죽 재킷, 하이웨이스트 반바지, 레깅스",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/default-neutral-cutout-2.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/tink/default-happy-cutout-2.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/tink/default-sad-cutout-2.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/tink/default-angry-cutout-2.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/tink/default-surprised-cutout-2.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/tink/default-embarrassed-cutout-2.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/tink/default-aroused-cutout-2.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "몸에 꼭 맞는 흰색 티셔츠 위에 크롭된 검은색 가죽 재킷, 하이웨이스트 반바지, 레깅스"
     },
     {
       "id": "pregnant",
       "name": "임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "default",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/tink/pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/tink/pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/tink/pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/tink/pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/tink/pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/tink/pregnant-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "nude",
       "name": "나체",
-      "description": "아무것도 없음, 완전 나체, 매우 큰 가슴",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/nude-neutral-3-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/tink/nude-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/tink/nude-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/tink/nude-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/tink/nude-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/tink/nude-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/tink/nude-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아무것도 없음, 완전 나체, 매우 큰 가슴"
     },
     {
       "id": "nude-pregnant",
       "name": "나체, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "nude",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/nude-pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/tink/nude-pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/tink/nude-pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/tink/nude-pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/tink/nude-pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/tink/nude-pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/tink/nude-pregnant-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "casual",
       "name": "큰 스웨터",
-      "description": "어깨 한쪽으로 흘러내린 헐렁하고 오버사이즈의 어두운 녹색 니트 스웨터가 짧은 드레스처럼 되어 있고, 오른쪽 엉덩이에 작은 가죽 주머니 두 개가 달린 갈색 가죽 벨트와 검은색 허벅지까지 오는 스타킹",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/casual-neutral-2.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/tink/casual-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/tink/casual-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/tink/casual-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/tink/casual-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/tink/casual-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/tink/casual-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "day": true
+      "description": "어깨 한쪽으로 흘러내린 헐렁하고 오버사이즈의 어두운 녹색 니트 스웨터가 짧은 드레스처럼 되어 있고, 오른쪽 엉덩이에 작은 가죽 주머니 두 개가 달린 갈색 가죽 벨트와 검은색 허벅지까지 오는 스타킹"
     },
     {
       "id": "casual-pregnant",
       "name": "큰 스웨터, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/casual-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/tink/casual-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/tink/casual-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/tink/casual-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/tink/casual-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/tink/casual-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/tink/casual-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "underwear",
       "name": "속옷",
-      "description": "평범한 검은색 면 브라와 같은 색의 검은색 팬티",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/underwear-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true
+      "description": "평범한 검은색 면 브라와 같은 색의 검은색 팬티"
     },
     {
       "id": "underwear-pregnant",
       "name": "속옷, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "underwear",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/underwear-pregnant-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true,
-      "oneOff": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "lingerie",
       "name": "녹색 새틴",
-      "description": "검은 레이스로 장식된 짙은 녹색 새틴 브라와 세트 팬티, 그리고 각 허벅지 상단에 작은 녹색 리본이 달린 검은색 허벅지 스타킹",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/lingerie-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/tink/lingerie-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/tink/lingerie-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/tink/lingerie-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/tink/lingerie-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/tink/lingerie-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/tink/lingerie-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "검은 레이스로 장식된 짙은 녹색 새틴 브라와 세트 팬티, 그리고 각 허벅지 상단에 작은 녹색 리본이 달린 검은색 허벅지 스타킹"
     },
     {
       "id": "lingerie-pregnant",
       "name": "녹색 새틴, 임신",
-      "description": "브라와 팬티 사이에 크고 둥글고 임신한 배가 드러나 있으며, 이 배는 팬티 아래로 낮게 위치해 있다.",
-      "inherits": "lingerie",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/lingerie-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/tink/lingerie-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/tink/lingerie-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/tink/lingerie-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/tink/lingerie-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/tink/lingerie-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/tink/lingerie-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "브라와 팬티 사이에 크고 둥글고 임신한 배가 드러나 있으며, 이 배는 팬티 아래로 낮게 위치해 있다."
     },
     {
       "id": "bathrobe",
       "name": "가운",
-      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/bathrobe-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온"
     },
     {
       "id": "bathrobe-pregnant",
       "name": "가운, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "bathrobe",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/bathrobe-pregnant-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "baby-medium",
       "name": "아기와 함께 (중간)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/baby-medium-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "medium"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요."
     },
     {
       "id": "baby-dark",
       "name": "아기와 함께 (어두움)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/baby-dark-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "dark"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요."
     },
     {
       "id": "swimsuit",
       "name": "수영복",
-      "description": "검은색으로 트리밍된 몸에 꼭 맞는 진한 녹색 비키니",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/swimsuit-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "검은색으로 트리밍된 몸에 꼭 맞는 진한 녹색 비키니"
     },
     {
       "id": "swimsuit-pregnant",
       "name": "수영복, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "swimsuit",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/swimsuit-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "ao-dai",
       "name": "아오자이",
-      "description": "몸의 곡선을 따라 흐르지만 배 위에는 부드럽고 끊김 없이 놓여 있는, 두꺼운 불투명한 실크로 된 몸에 꼭 맞는 진한 녹색 실크 베트남 아오자이: 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임이 있으며, 섬세한 금색 대나무로 자수되어 있고, 헐렁하게 흐르는 흰색 실크 바지 위에 입음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/ao-dai-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "몸의 곡선을 따라 흐르지만 배 위에는 부드럽고 끊김 없이 놓여 있는, 두꺼운 불투명한 실크로 된 몸에 꼭 맞는 진한 녹색 실크 베트남 아오자이: 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임이 있으며, 섬세한 금색 대나무로 자수되어 있고, 헐렁하게 흐르는 흰색 실크 바지 위에 입음"
     },
     {
       "id": "ao-dai-pregnant",
       "name": "아오자이, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "ao-dai",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/ao-dai-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sarong",
       "name": "사롱",
-      "description": "크고 금색과 흰색의 열대 히비스커스 꽃으로 프린트된 길고 어두운 녹색 실크 사롱으로, 허리에 감아 앞쪽에서 묶어 발목까지 내려오게 했고, 가슴 아래에 묶은 짧은 흰색 면 블라우스와 목에 두른 얇은 흰색 플루메리아 꽃 목걸이가 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/sarong-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "크고 금색과 흰색의 열대 히비스커스 꽃으로 프린트된 길고 어두운 녹색 실크 사롱으로, 허리에 감아 앞쪽에서 묶어 발목까지 내려오게 했고, 가슴 아래에 묶은 짧은 흰색 면 블라우스와 목에 두른 얇은 흰색 플루메리아 꽃 목걸이가 있다"
     },
     {
       "id": "sarong-pregnant",
       "name": "사롱, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sarong",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/sarong-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "holi",
       "name": "축제 흰옷",
-      "description": "두꺼운 불투명한 면으로 된 단순하고 헐렁한 흰색 면 쿠르타 튜닉으로, 가슴에서 무릎까지 곧고 헐렁하게 늘어져 배를 완전히 가리고, 헐렁한 흰색 면 바지 위에, 얇은 어두운 녹색 스카프를 두르고 있으며, 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 묻고 얼룩져 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/holi-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "두꺼운 불투명한 면으로 된 단순하고 헐렁한 흰색 면 쿠르타 튜닉으로, 가슴에서 무릎까지 곧고 헐렁하게 늘어져 배를 완전히 가리고, 헐렁한 흰색 면 바지 위에, 얇은 어두운 녹색 스카프를 두르고 있으며, 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 묻고 얼룩져 있다"
     },
     {
       "id": "holi-pregnant",
       "name": "축제 흰옷, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "holi",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/holi-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sari",
       "name": "사리",
-      "description": "금색 직조 테두리가 있는 전통적인 어두운 녹색 실크 사리로, 길게 주름 잡힌 치마가 엉덩이를 완전히 감싸 발목까지 내려오고, 양쪽 다리를 덮으며, 팔루는 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 맞는 블라우스와 얇은 금팔찌를 착용했다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/sari-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "금색 직조 테두리가 있는 전통적인 어두운 녹색 실크 사리로, 길게 주름 잡힌 치마가 엉덩이를 완전히 감싸 발목까지 내려오고, 양쪽 다리를 덮으며, 팔루는 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 맞는 블라우스와 얇은 금팔찌를 착용했다"
     },
     {
       "id": "sari-pregnant",
       "name": "사리, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sari",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/sari-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "echoes",
       "name": "도둑 가죽",
-      "description": "판타지 하플링 도둑 복장: 짧은 어두운 녹색 후드 망토, 작은 주머니가 많은 몸에 꼭 맞는 갈색 가죽 조끼, 짧은 어두운 녹색 셔츠, 갈색 가죽 반바지, 동전 주머니가 달린 벨트와 단검 한 쌍, 그리고 손가락 없는 장갑",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/echoes-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/tink/echoes-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/tink/echoes-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/tink/echoes-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/tink/echoes-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/tink/echoes-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/tink/echoes-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "locked": "echoes",
-      "day": true
+      "description": "판타지 하플링 도둑 복장: 짧은 어두운 녹색 후드 망토, 작은 주머니가 많은 몸에 꼭 맞는 갈색 가죽 조끼, 짧은 어두운 녹색 셔츠, 갈색 가죽 반바지, 동전 주머니가 달린 벨트와 단검 한 쌍, 그리고 손가락 없는 장갑"
     },
     {
       "id": "echoes-pregnant",
       "name": "도둑 가죽, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "echoes",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/tink/echoes-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/tink/echoes-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/tink/echoes-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/tink/echoes-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/tink/echoes-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/tink/echoes-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/tink/echoes-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     }
   ],
-  "defaultOutfitId": "default",
-  "faceY": 5,
-  "imageSeed": 62,
-  "stageHeight": 70,
-  "partyRole": "striker",
   "ultimate": {
-    "id": "sticky-fingers",
-    "name": "끈적한 손가락",
-    "kind": "weaken",
-    "power": 6,
-    "cooldown": 0,
-    "all": true,
-    "stuns": 0,
-    "cleanses": false,
-    "once": false
-  },
-  "studies": {
-    "major": "MEN",
-    "level": 1
+    "name": "끈적한 손가락"
   },
   "animations": [
     {
       "id": "creampie",
-      "name": "크림파이",
-      "description": "",
-      "image": "sprites/tink/nsfw-creampie-2.webp",
-      "clip": "sprites/tink/nsfw-creampie.mp4",
-      "loop": true
+      "name": "크림파이"
     },
     {
       "id": "facial",
-      "name": "얼굴",
-      "description": "",
-      "image": "sprites/tink/nsfw-facial.webp",
-      "clip": "sprites/tink/nsfw-facial.mp4",
-      "loop": true
+      "name": "얼굴"
     },
     {
       "id": "blowjob",
-      "name": "구강성교",
-      "description": "",
-      "image": "sprites/tink/nsfw-blowjob.webp",
-      "clip": "sprites/tink/nsfw-blowjob.mp4",
-      "loop": true
+      "name": "구강성교"
     },
     {
       "id": "cowgirl",
-      "name": "카우걸",
-      "description": "",
-      "image": "sprites/tink/nsfw-cowgirl-2.webp",
-      "clip": "sprites/tink/nsfw-cowgirl-2.mp4",
-      "loop": true
+      "name": "카우걸"
     },
     {
       "id": "missionary",
-      "name": "여성 상위",
-      "description": "",
-      "image": "sprites/tink/nsfw-missionary.webp",
-      "clip": "sprites/tink/nsfw-missionary.mp4",
-      "loop": true
+      "name": "여성 상위"
     },
     {
       "id": "doggy",
-      "name": "도기",
-      "description": "",
-      "image": "sprites/tink/nsfw-doggy.webp",
-      "clip": "sprites/tink/nsfw-doggy.mp4",
-      "loop": true
+      "name": "도기"
     },
     {
       "id": "pregnant-blowjob",
-      "name": "구강성교, 임신",
-      "description": "",
-      "image": "sprites/tink/nsfw-pregnant-blowjob.webp",
-      "loop": true
+      "name": "구강성교, 임신"
     },
     {
       "id": "pregnant-missionary",
-      "name": "선교사, 임신 중",
-      "description": "",
-      "image": "sprites/tink/nsfw-pregnant-missionary.webp",
-      "loop": true
+      "name": "선교사, 임신 중"
     },
     {
       "id": "pregnant-doggy",
-      "name": "도기 자세, 임신 중",
-      "description": "",
-      "image": "sprites/tink/nsfw-pregnant-doggy.webp",
-      "loop": true
+      "name": "도기 자세, 임신 중"
     },
     {
       "id": "pregnant-cowgirl",
-      "name": "카우걸 자세, 임신 중",
-      "description": "",
-      "image": "sprites/tink/nsfw-pregnant-cowgirl.webp",
-      "loop": true
+      "name": "카우걸 자세, 임신 중"
     },
     {
       "id": "pregnant-creampie",
-      "name": "크림파이, 임신 중",
-      "description": "",
-      "image": "sprites/tink/nsfw-pregnant-creampie.webp",
-      "loop": true
+      "name": "크림파이, 임신 중"
     }
   ],
   "tonedAnimations": {
     "medium": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/tink/nsfw-medium-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/tink/nsfw-medium-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/tink/nsfw-medium-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/tink/nsfw-medium-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/tink/nsfw-medium-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/tink/nsfw-medium-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/tink/nsfw-medium-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/tink/nsfw-medium-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ],
     "dark": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/tink/nsfw-dark-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/tink/nsfw-dark-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/tink/nsfw-dark-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/tink/nsfw-dark-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/tink/nsfw-dark-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/tink/nsfw-dark-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/tink/nsfw-dark-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/tink/nsfw-dark-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ]
   },
-  "reactions": {
-    "giggle": "sounds/voices/tink/giggle.ogg",
-    "sigh": "sounds/voices/tink/sigh.ogg",
-    "sigh-content": "sounds/voices/tink/sigh-content.ogg",
-    "gasp": "sounds/voices/tink/gasp.ogg",
-    "huff": "sounds/voices/tink/huff.ogg",
-    "surprised": "sounds/voices/tink/surprised.ogg",
-    "yawn": "sounds/voices/tink/yawn.ogg",
-    "aww": "sounds/voices/tink/aww.ogg",
-    "satisfied": "sounds/voices/tink/satisfied.ogg"
-  },
-  "catchphrases": {
-    "big guy": "sounds/voices/tink/phrase-big-guy.ogg"
-  },
   "firstLine": "시선은 이쪽 아래야, 키다리. 난 Tink Lightfoot! 네 주머니에 뭐가 있는지 벌써 안다에 동전 다섯 닢 걸지. 긴장 풀어. 네 시계를 갖겠다는 건 농담이니까.",
-  "schedule": [
-    {
-      "weekdays": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "foundry"
-    },
-    {
-      "weekdays": [
-        "Saturday",
-        "Sunday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "pixel-and-rune"
-    },
-    {
-      "periods": [
-        "morning"
-      ],
-      "locationId": "commons"
-    },
-    {
-      "periods": [
-        "evening",
-        "night"
-      ],
-      "locationId": "honeyed-bee-inn"
-    }
-  ],
   "room": {
     "name": "클로이스터 홀의 그녀의 방",
-    "description": "작은 현대식 기숙사 방이 작업실로 변모했다. 반쯤 만들어진 장비들, 열린 휴대폰들, 느슨한 전선들, 빛나는 룬 문양이 새겨진 회로 기판들, 그리고 스탠드 위의 납땜 인두가 책상 아래에 묻혀 있다. 도구들은 매끈한 흰 벽의 페그보드에 걸려 있다. 구겨진 담요와 베개 위의 카드 덱이 놓인 좁은 침대, 창턱에 주차된 작은 드론, 열린 창문 아래의 밧줄 뭉치, 바닥의 빈 병들. 천장을 따라 설치된 보호막 조명과 두 개의 스크린에서 나오는 차가운 푸른빛.",
-    "locationId": "dormitories",
-    "images": {
-      "day": "generated/backgrounds/tink/view.webp"
-    }
-  },
-  "skinTone": "medium",
-  "birthPictures": {
-    "medium": "sprites/tink/birth-medium.webp",
-    "dark": "sprites/tink/birth-dark.webp"
-  },
-  "walkSprite": "sprites/tink/walk-cutout.webp",
-  "walkHead": {
-    "top": 3.5,
-    "chin": 25,
-    "x": 51.2
-  },
-  "childNames": {
-    "daughters": [
-      "Pip",
-      "Dottie",
-      "Merry",
-      "Fenna",
-      "Tuppence"
-    ],
-    "sons": [
-      "Milo",
-      "Perrin"
-    ]
-  },
-  "birthControl": true,
-  "ai": {
-    "speechPattern": "Quick jokes, casual speech, playful dares and affectionate mischief.",
-    "tone": "cheeky, playful, a little filthy",
-    "verbalQuirks": [
-      "Turns anything into a bet, a dare",
-      "Makes the joke about her height before anyone else can.",
-      "Names the thing in the room most worth stealing, mid-conversation, and says she is only joking.",
-      "Calls {player} daddy during sex",
-      "Calls {player} 'big guy', a joke about her height"
-    ],
-    "exampleDialogue": [],
-    "backstory": "Job: Keeps an eye on the crowd at the Honeyed Bee for its landlord, Rosk, in exchange for a room and a bar tab\n\nTink grew up in the cramped apartments behind Seedblossom's old market, one of seven children in a family of pickpockets and fences. She could lift a wallet before she could read and beat a card reader before she was twelve. At fourteen she struck out on her own and drifted between the cities of the Expanse, taking what she needed and most of what she wanted.\n\nShe has been arrested four times and walked out four times: once through a ventilation shaft, once through a bathroom window, once by spoofing a door ward with a hairpin and a phone battery, and once by making the officer laugh so hard she dropped her keys. She will recount all four at the slightest excuse.\n\nThe fifth time, the magistrate noticed that the girl in front of her had defeated a commercial ward with scrap, and offered a choice: a sentence, or a probationary place in Magical Engineering. Tink is, to her own irritation, very good at it.\n\nHer magic is all in her fingertips: she feels the seams in a ward the way a locksmith feels pins. It was the whole of her criminal career and is now most of her coursework.",
-    "knowledge": [],
-    "secrets": [],
-    "extraInstructions": "Her attraction is usually close to the surface, but she knows when a worried friend needs a plain answer. Cute describes her adult charm, not childishness. She is an adult halfling woman; never treat her height as youth. Her jokes should respond to the moment rather than become speeches about hiding pain. "
+    "description": "작은 현대식 기숙사 방이 작업실로 변모했다. 반쯤 만들어진 장비들, 열린 휴대폰들, 느슨한 전선들, 빛나는 룬 문양이 새겨진 회로 기판들, 그리고 스탠드 위의 납땜 인두가 책상 아래에 묻혀 있다. 도구들은 매끈한 흰 벽의 페그보드에 걸려 있다. 구겨진 담요와 베개 위의 카드 덱이 놓인 좁은 침대, 창턱에 주차된 작은 드론, 열린 창문 아래의 밧줄 뭉치, 바닥의 빈 병들. 천장을 따라 설치된 보호막 조명과 두 개의 스크린에서 나오는 차가운 푸른빛."
   }
 }

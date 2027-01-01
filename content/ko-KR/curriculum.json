@@ -33,13 +33,6 @@
     {
       "code": "POL",
       "subject": "정부 및 공공 행정",
-      "college": "government-and-law",
-      "general": false,
-      "stats": [
-        "charisma",
-        "intelligence"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -132,21 +125,10 @@
             }
           ],
           "skill": {
-            "id": "registry-grants",
             "name": "등록권 부여",
             "description": "생식자가 주장할 수 있는 권한을 알고 있습니다: 방과 업그레이드가 15% 저렴합니다.",
-            "at": 30,
-            "passive": {
-              "kind": "build",
-              "amount": 0.85
-            },
             "upgrade": {
-              "at": 70,
-              "description": "생식자가 주장할 수 있는 모든 보조금: 방과 업그레이드 비용이 30% 감소합니다.",
-              "passive": {
-                "kind": "build",
-                "amount": 0.7
-              }
+              "description": "생식자가 주장할 수 있는 모든 보조금: 방과 업그레이드 비용이 30% 감소합니다."
             }
           }
         },
@@ -241,21 +223,10 @@
             }
           ],
           "skill": {
-            "id": "knowing-the-scheme",
             "name": "주거 계획을 알고 있다",
             "description": "당신이 살고 있는 주거 계획을 알고 있다: 임대료가 25% 저렴하다.",
-            "at": 30,
-            "passive": {
-              "kind": "rent",
-              "amount": 0.75
-            },
             "upgrade": {
-              "at": 70,
-              "description": "주거 계획을 속속들이 알고 있다: 임대료가 40% 저렴하다.",
-              "passive": {
-                "kind": "rent",
-                "amount": 0.6
-              }
+              "description": "주거 계획을 속속들이 알고 있다: 임대료가 40% 저렴하다."
             }
           }
         }
@@ -264,13 +235,6 @@
     {
       "code": "LAW",
       "subject": "법",
-      "college": "government-and-law",
-      "general": false,
-      "stats": [
-        "charisma",
-        "intelligence"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -363,21 +327,10 @@
             }
           ],
           "skill": {
-            "id": "claiming-what-is-due",
             "name": "받을 것을 주장하기",
             "description": "아버지에게 돌아갈 모든 수당을 주장합니다: 자녀의 유지 비용이 25% 절감됩니다.",
-            "at": 30,
-            "passive": {
-              "kind": "keep",
-              "amount": 0.75
-            },
             "upgrade": {
-              "at": 70,
-              "description": "돌아갈 모든 수당을 주장합니다: 자녀의 유지 비용이 50% 절감됩니다.",
-              "passive": {
-                "kind": "keep",
-                "amount": 0.5
-              }
+              "description": "돌아갈 모든 수당을 주장합니다: 자녀의 유지 비용이 50% 절감됩니다."
             }
           }
         },
@@ -472,21 +425,10 @@
             }
           ],
           "skill": {
-            "id": "keeping-your-word",
             "name": "약속을 지키다",
             "description": "지키는 약속: 애정이 15% 더 빨리 증가합니다.",
-            "at": 30,
-            "passive": {
-              "kind": "affection",
-              "amount": 1.15
-            },
             "upgrade": {
-              "at": 70,
-              "description": "당신의 말은 믿을 만합니다: 애정이 30% 더 빨리 증가합니다.",
-              "passive": {
-                "kind": "affection",
-                "amount": 1.3
-              }
+              "description": "당신의 말은 믿을 만합니다: 애정이 30% 더 빨리 증가합니다."
             }
           }
         }
@@ -495,12 +437,6 @@
     {
       "code": "BUS",
       "subject": "사업",
-      "college": "business",
-      "general": false,
-      "stats": [
-        "intelligence"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -593,21 +529,10 @@
             }
           ],
           "skill": {
-            "id": "service-manner",
             "name": "서비스 매너",
             "description": "대인관계에 능숙함: 근무 수당 15% 증가.",
-            "at": 30,
-            "passive": {
-              "kind": "wages",
-              "amount": 1.15
-            },
             "upgrade": {
-              "at": 70,
-              "description": "대중에게 사랑받음: 근무 수당 30% 증가.",
-              "passive": {
-                "kind": "wages",
-                "amount": 1.3
-              }
+              "description": "대중에게 사랑받음: 근무 수당 30% 증가."
             }
           }
         },
@@ -702,25 +627,10 @@
             }
           ],
           "skill": {
-            "id": "knowing-the-margins",
             "name": "마진을 아는 것",
             "description": "물품을 비축하는 데 드는 비용을 아시잖아요: 상점에서는 20% 저렴하게 받습니다.",
-            "at": 30,
-            "passive": {
-              "kind": "prices",
-              "amount": 0.8
-            },
-            "below": {
-              "kind": "spoils",
-              "amount": 1.25
-            },
             "upgrade": {
-              "at": 70,
-              "description": "이 마을의 모든 거래 가격을 알고 있어요: 상점들은 35% 저렴하게 받아요.",
-              "passive": {
-                "kind": "prices",
-                "amount": 0.65
-              }
+              "description": "이 마을의 모든 거래 가격을 알고 있어요: 상점들은 35% 저렴하게 받아요."
             }
           }
         }
@@ -729,13 +639,6 @@
     {
       "code": "CUL",
       "subject": "요리 예술과 양조",
-      "college": "business",
-      "general": false,
-      "stats": [
-        "charisma",
-        "dexterity"
-      ],
-      "practical": true,
       "courses": [
         {
           "number": "101",
@@ -828,26 +731,13 @@
             }
           ],
           "skill": {
-            "id": "bloom-cordial",
             "name": "개화 코디얼",
             "description": "일주일에 한 번 여성과 나눌 코디얼을 양조할 수 있습니다: 하루 동안, 그녀가 개화에 대항해 복용하는 것은 아무 효과가 없습니다.",
-            "at": 30,
             "ability": {
-              "label": "양조",
-              "effects": [
-                {
-                  "type": "item",
-                  "itemId": "bloom-cordial",
-                  "count": 1
-                }
-              ],
-              "cooldownDays": 7,
-              "on": "self"
+              "label": "양조"
             },
             "upgrade": {
-              "at": 70,
-              "description": "4일마다 여성과 나눌 코디얼을 양조할 수 있습니다: 하루 동안, 그녀가 개화에 대항해 복용하는 것은 아무 효과가 없습니다.",
-              "cooldownDays": 4
+              "description": "4일마다 여성과 나눌 코디얼을 양조할 수 있습니다: 하루 동안, 그녀가 개화에 대항해 복용하는 것은 아무 효과가 없습니다."
             }
           }
         },
@@ -942,26 +832,13 @@
             }
           ],
           "skill": {
-            "id": "charmed-confection",
             "name": "매혹적인 과자",
             "description": "일주일에 한 번, 과자를 만들 수 있습니다. 어떤 여성에게든 과자를 받는 것을 좋아합니다.",
-            "at": 30,
             "ability": {
-              "label": "만들기",
-              "effects": [
-                {
-                  "type": "item",
-                  "itemId": "charmed-confection",
-                  "count": 1
-                }
-              ],
-              "cooldownDays": 7,
-              "on": "self"
+              "label": "만들기"
             },
             "upgrade": {
-              "at": 70,
-              "description": "4일마다 과자를 만들 수 있습니다. 어떤 여성에게든 과자를 받는 것을 좋아합니다.",
-              "cooldownDays": 4
+              "description": "4일마다 과자를 만들 수 있습니다. 어떤 여성에게든 과자를 받는 것을 좋아합니다."
             }
           }
         }
@@ -970,13 +847,6 @@
     {
       "code": "BLM",
       "subject": "개화학",
-      "college": "bloom-studies-and-divinity",
-      "general": false,
-      "stats": [
-        "intelligence",
-        "wisdom"
-      ],
-      "practical": true,
       "courses": [
         {
           "number": "101",
@@ -1069,30 +939,13 @@
             }
           ],
           "skill": {
-            "id": "resonance-token",
             "name": "공명 토큰",
             "description": "일주일에 한 번 토큰을 사용해: 여성 옆에 자리하면 그녀의 욕망이 10 올라갑니다.",
-            "at": 30,
             "ability": {
-              "label": "요금",
-              "effects": [
-                {
-                  "type": "item",
-                  "itemId": "resonance-token",
-                  "count": 1
-                }
-              ],
-              "cooldownDays": 7,
-              "on": "self"
-            },
-            "below": {
-              "kind": "anchoring",
-              "amount": 1.25
+              "label": "요금"
             },
             "upgrade": {
-              "at": 70,
-              "description": "4일마다 토큰을 사용해: 여성 옆에 자리하면 그녀의 욕망이 10 올라갑니다.",
-              "cooldownDays": 4
+              "description": "4일마다 토큰을 사용해: 여성 옆에 자리하면 그녀의 욕망이 10 올라갑니다."
             }
           }
         },
@@ -1187,21 +1040,10 @@
             }
           ],
           "skill": {
-            "id": "kitchen-garden",
             "name": "텃밭",
             "description": "집을 신선한 음식으로 유지합니다: 편안함이 2 올라갑니다.",
-            "at": 30,
-            "passive": {
-              "kind": "comfort",
-              "amount": 2
-            },
             "upgrade": {
-              "at": 70,
-              "description": "집을 일 년 내내 신선한 음식으로 유지합니다: 편안함이 4 올라갑니다.",
-              "passive": {
-                "kind": "comfort",
-                "amount": 4
-              }
+              "description": "집을 일 년 내내 신선한 음식으로 유지합니다: 편안함이 4 올라갑니다."
             }
           }
         }
@@ -1210,13 +1052,6 @@
     {
       "code": "WTC",
       "subject": "마법",
-      "college": "bloom-studies-and-divinity",
-      "general": false,
-      "stats": [
-        "intelligence",
-        "dexterity"
-      ],
-      "practical": true,
       "courses": [
         {
           "number": "101",
@@ -1309,30 +1144,13 @@
             }
           ],
           "skill": {
-            "id": "heartsease",
             "name": "심장 진정 물약",
             "description": "일주일에 한 번은 물약을 끓일 수 있다: 마시면, 얻는 애정이 하루 동안 100% 높아진다.",
-            "at": 30,
             "ability": {
-              "label": "양조",
-              "effects": [
-                {
-                  "type": "item",
-                  "itemId": "heartsease-draught",
-                  "count": 1
-                }
-              ],
-              "cooldownDays": 7,
-              "on": "self"
-            },
-            "below": {
-              "kind": "steady",
-              "amount": 1
+              "label": "양조"
             },
             "upgrade": {
-              "at": 70,
-              "description": "4일마다 한 번 물약을 끓일 수 있다: 마시면, 얻는 애정이 하루 동안 100% 높아진다.",
-              "cooldownDays": 4
+              "description": "4일마다 한 번 물약을 끓일 수 있다: 마시면, 얻는 애정이 하루 동안 100% 높아진다."
             }
           }
         },
@@ -1427,33 +1245,10 @@
             }
           ],
           "skill": {
-            "id": "household-wards",
             "name": "가정 보호막",
             "description": "손과 머리를 동시에 사용하네요: 지능과 민첩성 훈련 효과가 50% 증가합니다.",
-            "at": 30,
-            "passive": {
-              "kind": "training",
-              "amount": 1.5,
-              "stats": [
-                "intelligence",
-                "dexterity"
-              ]
-            },
-            "below": {
-              "kind": "anchoring",
-              "amount": 1.25
-            },
             "upgrade": {
-              "at": 70,
-              "description": "만드는 것은 생각하는 것처럼 쉽습니다: 지능과 민첩성 훈련이 100% 더 효과적입니다.",
-              "passive": {
-                "kind": "training",
-                "amount": 2,
-                "stats": [
-                  "intelligence",
-                  "dexterity"
-                ]
-              }
+              "description": "만드는 것은 생각하는 것처럼 쉽습니다: 지능과 민첩성 훈련이 100% 더 효과적입니다."
             }
           }
         }
@@ -1462,13 +1257,6 @@
     {
       "code": "MEN",
       "subject": "마법 공학",
-      "college": "engineering",
-      "general": false,
-      "stats": [
-        "intelligence",
-        "dexterity"
-      ],
-      "practical": true,
       "courses": [
         {
           "number": "101",
@@ -1561,30 +1349,13 @@
             }
           ],
           "skill": {
-            "id": "stamina-band",
             "name": "기력 밴드",
             "description": "4일마다 제작한 손목 밴드를 충전할 수 있습니다: 발동 시 기력 40을 얻습니다.",
-            "at": 30,
             "ability": {
-              "label": "요금",
-              "effects": [
-                {
-                  "type": "item",
-                  "itemId": "stamina-band",
-                  "count": 1
-                }
-              ],
-              "cooldownDays": 4,
-              "on": "self"
-            },
-            "below": {
-              "kind": "insight",
-              "amount": 1
+              "label": "요금"
             },
             "upgrade": {
-              "at": 70,
-              "description": "이틀마다 제작한 손목 밴드를 충전할 수 있습니다: 발동 시 기력 40을 얻습니다.",
-              "cooldownDays": 2
+              "description": "이틀마다 제작한 손목 밴드를 충전할 수 있습니다: 발동 시 기력 40을 얻습니다."
             }
           }
         },
@@ -1679,21 +1450,10 @@
             }
           ],
           "skill": {
-            "id": "running-repairs",
             "name": "수리 중",
             "description": "직접 고치고 장착하세요: 방과 업그레이드 비용이 15% 저렴합니다.",
-            "at": 30,
-            "passive": {
-              "kind": "build",
-              "amount": 0.85
-            },
             "upgrade": {
-              "at": 70,
-              "description": "거의 모든 것을 지을 수 있어요: 방과 업그레이드 비용이 30% 저렴해요.",
-              "passive": {
-                "kind": "build",
-                "amount": 0.7
-              }
+              "description": "거의 모든 것을 지을 수 있어요: 방과 업그레이드 비용이 30% 저렴해요."
             }
           }
         },
@@ -1788,27 +1548,10 @@
             }
           ],
           "skill": {
-            "id": "systems-thinking",
             "name": "시스템 사고",
             "description": "문제를 제대로 분해하는 능력이 뛰어나네요: 지능 훈련이 50% 더 효과적입니다.",
-            "at": 30,
-            "passive": {
-              "kind": "training",
-              "amount": 1.5,
-              "stats": [
-                "intelligence"
-              ]
-            },
             "upgrade": {
-              "at": 70,
-              "description": "어떤 문제든 분해하는 능력이 뛰어나네요: 지능 훈련이 100% 더 효과적입니다.",
-              "passive": {
-                "kind": "training",
-                "amount": 2,
-                "stats": [
-                  "intelligence"
-                ]
-              }
+              "description": "어떤 문제든 분해하는 능력이 뛰어나네요: 지능 훈련이 100% 더 효과적입니다."
             }
           }
         }
@@ -1817,12 +1560,6 @@
     {
       "code": "SGN",
       "subject": "생식자 유전학",
-      "college": "life-sciences-and-agriculture",
-      "general": false,
-      "stats": [
-        "intelligence"
-      ],
-      "practical": true,
       "courses": [
         {
           "number": "101",
@@ -1915,21 +1652,10 @@
             }
           ],
           "skill": {
-            "id": "own-assay",
             "name": "자신의 분석을 알다",
             "description": "당신은 자신이 무엇인지 이해합니다: 피임약을 복용하는 여성과의 아이를 가질 확률이 50% 더 높습니다.",
-            "at": 30,
-            "passive": {
-              "kind": "fertility",
-              "amount": 1.5
-            },
             "upgrade": {
-              "at": 70,
-              "description": "당신은 자신이 무엇인지 정확히 알고 있습니다: 피임약을 복용하는 여성과의 아이를 가질 확률이 100% 더 높습니다.",
-              "passive": {
-                "kind": "fertility",
-                "amount": 2
-              }
+              "description": "당신은 자신이 무엇인지 정확히 알고 있습니다: 피임약을 복용하는 여성과의 아이를 가질 확률이 100% 더 높습니다."
             }
           }
         },
@@ -2024,33 +1750,10 @@
             }
           ],
           "skill": {
-            "id": "assay-bench",
             "name": "검사대에서",
             "description": "과학자처럼 생각해요: 지능과 지혜 훈련이 50% 더 효과적이에요.",
-            "at": 30,
-            "passive": {
-              "kind": "training",
-              "amount": 1.5,
-              "stats": [
-                "intelligence",
-                "wisdom"
-              ]
-            },
-            "below": {
-              "kind": "surge",
-              "amount": 0.5
-            },
             "upgrade": {
-              "at": 70,
-              "description": "학자처럼 증거를 저울질해요: 지능과 지혜 훈련이 100% 더 효과적이에요.",
-              "passive": {
-                "kind": "training",
-                "amount": 2,
-                "stats": [
-                  "intelligence",
-                  "wisdom"
-                ]
-              }
+              "description": "학자처럼 증거를 저울질해요: 지능과 지혜 훈련이 100% 더 효과적이에요."
             }
           }
         }
@@ -2059,13 +1762,6 @@
     {
       "code": "KIN",
       "subject": "운동학 및 스포츠",
-      "college": "public-safety-and-athletics",
-      "general": false,
-      "stats": [
-        "strength",
-        "endurance"
-      ],
-      "practical": true,
       "courses": [
         {
           "number": "101",
@@ -2158,33 +1854,10 @@
             }
           ],
           "skill": {
-            "id": "programme-design",
             "name": "프로그램 설계",
             "description": "제대로 훈련했어요: 근력과 지구력 훈련이 50% 더 효과적이에요.",
-            "at": 30,
-            "passive": {
-              "kind": "training",
-              "amount": 1.5,
-              "stats": [
-                "strength",
-                "endurance"
-              ]
-            },
-            "below": {
-              "kind": "might",
-              "amount": 1.25
-            },
             "upgrade": {
-              "at": 70,
-              "description": "운동선수처럼 훈련했어요: 근력과 지구력 훈련이 100% 더 효과적이에요.",
-              "passive": {
-                "kind": "training",
-                "amount": 2,
-                "stats": [
-                  "strength",
-                  "endurance"
-                ]
-              }
+              "description": "운동선수처럼 훈련했어요: 근력과 지구력 훈련이 100% 더 효과적이에요."
             }
           }
         },
@@ -2279,25 +1952,10 @@
             }
           ],
           "skill": {
-            "id": "conditioned",
             "name": "컨디션 조절",
             "description": "몸 상태가 좋습니다: 수업과 근무 비용이 25% 감소합니다.",
-            "at": 30,
-            "passive": {
-              "kind": "effort",
-              "amount": 0.75
-            },
-            "below": {
-              "kind": "footing",
-              "amount": 1.2
-            },
             "upgrade": {
-              "at": 70,
-              "description": "최상의 컨디션입니다: 수업과 근무 비용이 40% 감소합니다.",
-              "passive": {
-                "kind": "effort",
-                "amount": 0.6
-              }
+              "description": "최상의 컨디션입니다: 수업과 근무 비용이 40% 감소합니다."
             }
           }
         },
@@ -2392,27 +2050,10 @@
             }
           ],
           "skill": {
-            "id": "steady-mind",
             "name": "침착한 정신",
             "description": "압박 속에서도 평정심을 유지하는 법: 지혜를 기르는 훈련이 50% 더 효과적입니다.",
-            "at": 30,
-            "passive": {
-              "kind": "training",
-              "amount": 1.5,
-              "stats": [
-                "wisdom"
-              ]
-            },
             "upgrade": {
-              "at": 70,
-              "description": "당신을 흔들 만한 것은 아무것도 없습니다: 지혜 훈련이 100% 더 효과적입니다.",
-              "passive": {
-                "kind": "training",
-                "amount": 2,
-                "stats": [
-                  "wisdom"
-                ]
-              }
+              "description": "당신을 흔들 만한 것은 아무것도 없습니다: 지혜 훈련이 100% 더 효과적입니다."
             }
           }
         }
@@ -2421,12 +2062,6 @@
     {
       "code": "PSF",
       "subject": "공공 안전",
-      "college": "public-safety-and-athletics",
-      "general": false,
-      "stats": [
-        "wisdom"
-      ],
-      "practical": true,
       "courses": [
         {
           "number": "101",
@@ -2519,25 +2154,10 @@
             }
           ],
           "skill": {
-            "id": "close-protection",
             "name": "근접 경호",
             "description": "함께 외출하는 여성은 당신과 함께 있으면 안전하다고 느낍니다: 데이트와 외출을 통한 신뢰가 50% 더 빠르게 증가합니다.",
-            "at": 30,
-            "below": {
-              "kind": "ambush",
-              "amount": 1
-            },
-            "passive": {
-              "kind": "escort",
-              "amount": 1.5
-            },
             "upgrade": {
-              "at": 70,
-              "description": "함께 외출하는 여성은 어디보다 안전하다고 느낍니다: 데이트와 외출을 통한 신뢰가 100% 더 빠르게 증가합니다.",
-              "passive": {
-                "kind": "escort",
-                "amount": 2
-              }
+              "description": "함께 외출하는 여성은 어디보다 안전하다고 느낍니다: 데이트와 외출을 통한 신뢰가 100% 더 빠르게 증가합니다."
             }
           }
         },
@@ -2632,29 +2252,10 @@
             }
           ],
           "skill": {
-            "id": "field-ready",
             "name": "현장 준비 완료",
             "description": "거리에서 훈련합니다: 근력과 민첩성 훈련 효과가 50% 증가합니다.",
-            "at": 30,
-            "passive": {
-              "kind": "training",
-              "amount": 1.5,
-              "stats": [
-                "strength",
-                "dexterity"
-              ]
-            },
             "upgrade": {
-              "at": 70,
-              "description": "직무 중인 장교처럼 움직입니다: 근력과 민첩성 훈련 효과가 100% 증가합니다.",
-              "passive": {
-                "kind": "training",
-                "amount": 2,
-                "stats": [
-                  "strength",
-                  "dexterity"
-                ]
-              }
+              "description": "직무 중인 장교처럼 움직입니다: 근력과 민첩성 훈련 효과가 100% 증가합니다."
             }
           }
         }
@@ -2663,13 +2264,6 @@
     {
       "code": "WOM",
       "subject": "여성학",
-      "college": "arts-and-humanities",
-      "general": false,
-      "stats": [
-        "wisdom",
-        "charisma"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -2761,23 +2355,11 @@
               }
             }
           ],
-          "general": true,
           "skill": {
-            "id": "good-faith",
             "name": "선의",
             "description": "진심으로 주장하니 드러나네: 신뢰도가 25% 더 빠르게 증가한다.",
-            "at": 30,
-            "passive": {
-              "kind": "trust",
-              "amount": 1.25
-            },
             "upgrade": {
-              "at": 70,
-              "description": "진심으로 주장하니 모두가 알게 돼: 신뢰도가 50% 더 빠르게 증가한다.",
-              "passive": {
-                "kind": "trust",
-                "amount": 1.5
-              }
+              "description": "진심으로 주장하니 모두가 알게 돼: 신뢰도가 50% 더 빠르게 증가한다."
             }
           }
         },
@@ -2820,12 +2402,7 @@
               "content": "자유의지 작가들은 개화의 영향을 받아들이면서도 그 타이틀을 부정한다. 창립 논지는 선택에서 비롯된다: 그 끌림은 명령이 아니라 본능이며, 여성은 그것을 거부할 수 있고 실제로도 거부한다. 거부할 수 있는 것은 자신에게 주어진 제안이지, 자신 자체가 아니다. 이 전통의 중심 텍스트인 Maud Hollin의 『기울어진 의지』는 여전히 사용되는 이미지를 제공한다: 개화가 바람이 보행자를 기울이듯 여성에게 기대는 모습이며, 아무도 바람이 그녀의 길을 선택했다고 말하지 않는다. 비평가들은 보행자가 바람으로 만들어진 것은 아니라고 반박한다.",
               "question": {
                 "ask": "'The Leaning Will'은 누가 썼나요?",
-                "answer": "모드 홀린",
-                "wrong": [
-                  "Edith Varrow",
-                  "Agnes Thorne",
-                  "Clara Wend"
-                ]
+                "answer": "모드 홀린"
               }
             },
             {
@@ -2872,21 +2449,10 @@
             }
           ],
           "skill": {
-            "id": "hearing-her-out",
             "name": "그녀의 말을 들어주기",
             "description": "잘 틀리는 법을 알고 있네: 잃은 애정과 신뢰가 50% 감소한다.",
-            "at": 30,
-            "passive": {
-              "kind": "losses",
-              "amount": 0.5
-            },
             "upgrade": {
-              "at": 70,
-              "description": "우아하게 틀리는 법을 알고 있네: 잃은 애정과 신뢰가 75% 감소한다.",
-              "passive": {
-                "kind": "losses",
-                "amount": 0.25
-              }
+              "description": "우아하게 틀리는 법을 알고 있네: 잃은 애정과 신뢰가 75% 감소한다."
             }
           }
         }
@@ -2895,13 +2461,6 @@
     {
       "code": "EDU",
       "subject": "교육과 육아",
-      "college": "arts-and-humanities",
-      "general": true,
-      "stats": [
-        "wisdom",
-        "charisma"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -2994,21 +2553,10 @@
             }
           ],
           "skill": {
-            "id": "good-with-children",
             "name": "아이들과 잘 지냄",
             "description": "아이들을 어떻게 키우는지 아시잖아요: 집에서 키우는 아이들은 한 단계 더 나아질 수 있어요.",
-            "at": 30,
-            "passive": {
-              "kind": "care",
-              "amount": 1
-            },
             "upgrade": {
-              "at": 70,
-              "description": "아이들이 어떻게 잘 자라는지 알잖아요: 집안의 아이들은 두 레벨까지 더 높이 성장할 수 있어요.",
-              "passive": {
-                "kind": "care",
-                "amount": 2
-              }
+              "description": "아이들이 어떻게 잘 자라는지 알잖아요: 집안의 아이들은 두 레벨까지 더 높이 성장할 수 있어요."
             }
           }
         }
@@ -3017,13 +2565,6 @@
     {
       "code": "COM",
       "subject": "미디어와 소통",
-      "college": "arts-and-humanities",
-      "general": false,
-      "stats": [
-        "charisma",
-        "intelligence"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -3116,21 +2657,10 @@
             }
           ],
           "skill": {
-            "id": "a-good-name",
             "name": "좋은 이름",
             "description": "당신은 좋은 평판을 얻었습니다: 모든 여성은 욕망이 5만큼 줄어들어야 합니다.",
-            "at": 30,
-            "passive": {
-              "kind": "desireGate",
-              "amount": 5
-            },
             "upgrade": {
-              "at": 70,
-              "description": "당신에 대한 이야기는 어디서든 따뜻하게 나옵니다. 모든 여성이 욕망을 10만큼 덜 느끼게 만듭니다.",
-              "passive": {
-                "kind": "desireGate",
-                "amount": 10
-              }
+              "description": "당신에 대한 이야기는 어디서든 따뜻하게 나옵니다. 모든 여성이 욕망을 10만큼 덜 느끼게 만듭니다."
             }
           }
         },
@@ -3225,27 +2755,10 @@
             }
           ],
           "skill": {
-            "id": "how-you-come-across",
             "name": "자신이 비치는 모습",
             "description": "다른 사람들에게 자신이 어떻게 들리는지 아는 것: 카리스마 훈련이 50% 더 효과적입니다.",
-            "at": 30,
-            "passive": {
-              "kind": "training",
-              "amount": 1.5,
-              "stats": [
-                "charisma"
-              ]
-            },
             "upgrade": {
-              "at": 70,
-              "description": "방을 사로잡을 수 있어요: 카리스마 훈련이 100% 더 효과적이에요.",
-              "passive": {
-                "kind": "training",
-                "amount": 2,
-                "stats": [
-                  "charisma"
-                ]
-              }
+              "description": "방을 사로잡을 수 있어요: 카리스마 훈련이 100% 더 효과적이에요."
             }
           }
         }
@@ -3254,13 +2767,6 @@
     {
       "code": "HHS",
       "subject": "가구 연구",
-      "college": "business",
-      "general": true,
-      "stats": [
-        "charisma",
-        "wisdom"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -3353,13 +2859,9 @@
             }
           ],
           "skill": {
-            "id": "eye-for-taste",
             "name": "안목",
             "description": "여자가 무엇을 좋아하는지 알아차리다: 그녀와 시간을 보내면서, 당신은 자신이 몰랐던 그녀의 취향이나 싫어하는 것을 하나 배우게 됩니다.",
-            "at": 30,
-            "grants": "tastes",
             "upgrade": {
-              "at": 70,
               "description": "여자가 좋아하는 모든 것을 알아차립니다: 그녀와 시간을 보내고 나면, 당신은 그녀가 좋아하거나 싫어하는 것 중 몰랐던 두 가지를 알게 됩니다."
             }
           }
@@ -3369,13 +2871,6 @@
     {
       "code": "BPS",
       "subject": "개화 심리학",
-      "college": "bloom-studies-and-divinity",
-      "general": true,
-      "stats": [
-        "wisdom",
-        "charisma"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -3468,21 +2963,10 @@
             }
           ],
           "skill": {
-            "id": "easing-the-pull",
             "name": "끌림 완화",
             "description": "여성들 사이의 개화의 끌림을 이해합니다: 여성들이 당신과 함께 장면을 공유할 때, 그들 사이의 유대는 25% 더 빠르게 커집니다.",
-            "at": 30,
-            "passive": {
-              "kind": "bonds",
-              "amount": 1.25
-            },
             "upgrade": {
-              "at": 70,
-              "description": "여성들을 하나로 묶어당기네요: 여성들이 당신과 같은 장면에 함께하면, 그들 사이의 유대감이 50% 더 빨리 커져요.",
-              "passive": {
-                "kind": "bonds",
-                "amount": 1.5
-              }
+              "description": "여성들을 하나로 묶어당기네요: 여성들이 당신과 같은 장면에 함께하면, 그들 사이의 유대감이 50% 더 빨리 커져요."
             }
           }
         }
@@ -3491,12 +2975,6 @@
     {
       "code": "CSC",
       "subject": "컴퓨터 과학",
-      "college": "engineering",
-      "general": false,
-      "stats": [
-        "intelligence"
-      ],
-      "practical": true,
       "courses": [
         {
           "number": "101",
@@ -3589,13 +3067,9 @@
             }
           ],
           "skill": {
-            "id": "running-the-odds",
             "name": "확률 계산하기",
             "description": "확률을 계산할 수 있어요: 포커에서 매 핸드 승리 확률을 볼 수 있죠.",
-            "at": 30,
-            "grants": "odds",
             "upgrade": {
-              "at": 70,
               "description": "테이블을 읽을 수 있어요: 포커에서 매 핸드 승리 확률과 필요한 수를 볼 수 있죠."
             }
           }
@@ -3691,21 +3165,10 @@
             }
           ],
           "skill": {
-            "id": "privacy-settings",
             "name": "개인 정보 설정",
             "description": "당신의 메시지와 움직임은 당신만 알고 있습니다: 당신은 50% 덜 목격됩니다.",
-            "at": 30,
-            "passive": {
-              "kind": "drama",
-              "amount": 0.5
-            },
             "upgrade": {
-              "at": 70,
-              "description": "원하지 않는 한 아무도 당신을 찾을 수 없습니다: 당신은 75% 덜 목격됩니다.",
-              "passive": {
-                "kind": "drama",
-                "amount": 0.25
-              }
+              "description": "원하지 않는 한 아무도 당신을 찾을 수 없습니다: 당신은 75% 덜 목격됩니다."
             }
           }
         }
@@ -3714,12 +3177,6 @@
     {
       "code": "MTH",
       "subject": "미적분학 및 통계학",
-      "college": "engineering",
-      "general": true,
-      "stats": [
-        "intelligence"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -3731,13 +3188,7 @@
               "title": "변화율과 미분",
               "content": "도함수는 한 양이 다른 양에 따라 얼마나 빨리 변하는지를 측정합니다: 그래프의 한 점에서의 기울기입니다. 만약 보호막이 시간 t에 Q(t)만큼의 타움스를 유지한다면, dQ/dt는 손실률입니다. 멱의 법칙에 따라, t 제곱의 도함수는 2t이고, t 세제곱의 도함수는 3t 제곱입니다. 예제 문제: 임신한 마법사의 출력은 P(t) = 40 + 5t 제곱 타움스/시간으로 모델링되며, t는 주 단위입니다. 그러면 dP/dt = 10t이므로, 6주차에는 매주 60 타움스씩 증가하고 있어 3주차보다 두 배 빠른 속도입니다.",
               "question": {
-                "ask": "멱의 법칙에 따라, t 제곱의 도함수는 무엇인가요?",
-                "answer": "2t",
-                "wrong": [
-                  "t",
-                  "3t",
-                  "2t squared"
-                ]
+                "ask": "멱의 법칙에 따라, t 제곱의 도함수는 무엇인가요?"
               }
             },
             {
@@ -3788,7 +3239,6 @@
               "content": "n번의 독립적인 시도 각각이 확률 p로 성공할 때, 성공 횟수는 평균 np, 표준편차는 제곱근 np(1 - p)인 이항 분포를 따릅니다. 예시 문제: 남성이 8분의 1인 모집단에서 무작위로 뽑은 200명의 그룹. 예상 남성 수: 25명. 표준편차: 200 곱하기 1/8 곱하기 7/8의 제곱근, 약 4.7이므로, 16명에서 34명 사이의 남성 수가 거의 모든 그러한 그룹을 포괄합니다. 1/80 확률의 예상 Sire 수: 2.5명이며, 아예 아무도 없을 확률은 (79/80)^200으로 약 8퍼센트입니다.",
               "question": {
                 "ask": "n번의 시도와 확률 p를 가진 이항 계수의 평균은 얼마인가요?",
-                "answer": "np",
                 "wrong": [
                   "n plus p",
                   "np(1 minus p)",
@@ -3812,21 +3262,10 @@
             }
           ],
           "skill": {
-            "id": "working-it-through",
             "name": "직접 해보기",
             "description": "효율적으로 공부합니다: 공부와 집중을 통해 25% 더 많은 점수를 얻습니다.",
-            "at": 30,
-            "passive": {
-              "kind": "marks",
-              "amount": 1.25
-            },
             "upgrade": {
-              "at": 70,
-              "description": "학자처럼 공부합니다: 공부와 집중을 통해 50% 더 많은 점수를 얻습니다.",
-              "passive": {
-                "kind": "marks",
-                "amount": 1.5
-              }
+              "description": "학자처럼 공부합니다: 공부와 집중을 통해 50% 더 많은 점수를 얻습니다."
             }
           }
         }
@@ -3835,13 +3274,6 @@
     {
       "code": "PTH",
       "subject": "산전 마법술",
-      "college": "life-sciences-and-agriculture",
-      "general": true,
-      "stats": [
-        "intelligence",
-        "wisdom"
-      ],
-      "practical": true,
       "courses": [
         {
           "number": "101",
@@ -3934,19 +3366,10 @@
             }
           ],
           "skill": {
-            "id": "ward-reading",
             "name": "보호막 판독",
             "description": "여성이 개화에 대항하는 무언가를 복용했는지 알 수 있습니다: 그녀의 프로필에 피임약 복용 여부가 표시됩니다.",
-            "at": 30,
-            "grants": "contraception",
-            "below": {
-              "kind": "grounding",
-              "amount": 1
-            },
             "upgrade": {
-              "at": 70,
-              "description": "여성이 개화에 대항하는 것이 무엇인지, 그리고 생리 주기의 어느 단계에 있는지 알 수 있습니다: 그녀의 프로필에 피임약 복용 여부와 생리 기간이 표시됩니다.",
-              "alsoGrants": "cycle"
+              "description": "여성이 개화에 대항하는 것이 무엇인지, 그리고 생리 주기의 어느 단계에 있는지 알 수 있습니다: 그녀의 프로필에 피임약 복용 여부와 생리 기간이 표시됩니다."
             }
           }
         }
@@ -3955,13 +3378,6 @@
     {
       "code": "RBI",
       "subject": "생식 생물학",
-      "college": "life-sciences-and-agriculture",
-      "general": true,
-      "stats": [
-        "intelligence",
-        "wisdom"
-      ],
-      "practical": true,
       "courses": [
         {
           "number": "101",
@@ -4054,25 +3470,10 @@
             }
           ],
           "skill": {
-            "id": "back-in-bloom",
             "name": "개화",
             "description": "어머니의 몸이 어떻게 회복하는지 알잖아요. 출산 직후 다시 임신할 수 있잖아요.",
-            "at": 30,
-            "passive": {
-              "kind": "recovery",
-              "amount": 0
-            },
             "upgrade": {
-              "at": 70,
-              "description": "어머니의 몸이 어떻게 회복하는지 알잖아요. 출산 직후 다시 임신할 수 있고, 당신의 아이를 낳은 모든 여자는 당신을 여자로서 간절히 원하잖아요.",
-              "passive": {
-                "kind": "recovery",
-                "amount": 0
-              },
-              "alsoPassive": {
-                "kind": "devoted",
-                "amount": 1
-              }
+              "description": "어머니의 몸이 어떻게 회복하는지 알잖아요. 출산 직후 다시 임신할 수 있고, 당신의 아이를 낳은 모든 여자는 당신을 여자로서 간절히 원하잖아요."
             }
           }
         }
@@ -4081,13 +3482,6 @@
     {
       "code": "ART",
       "subject": "스튜디오 아트",
-      "college": "arts-and-humanities",
-      "general": true,
-      "stats": [
-        "dexterity",
-        "wisdom"
-      ],
-      "practical": true,
       "courses": [
         {
           "number": "101",
@@ -4156,7 +3550,6 @@
               "content": "이웃마다 특색 있는 공예품이 있습니다. Kharad-Tor는 강철 세공품, 즉 부조 패널과 모든 선실에 걸리는 직물 깃발을 만듭니다. Veyra는 연극 가면을 조각하고, 가면 제작자 옆에는 화가가 있습니다. Vesperan League는 그림으로 그린 해도와 선박의 용두를 높이 평가합니다. Iscara는 보호막 서예가 있는데, 글자 자체가 장식이 됩니다. Starkelands에서는 Hearthspire의 조각가들이 내부에서 빛을 내는 유리와 얼음을 다루는데, 이는 일 년의 절반을 어둠 속에서 보내는 도시에 어울리는 예술입니다.",
               "question": {
                 "ask": "어느 나라의 특산 공예품이 조각된 연극 가면인가요?",
-                "answer": "Veyra",
                 "wrong": [
                   "이스카라",
                   "카라드-토르",
@@ -4180,27 +3573,10 @@
             }
           ],
           "skill": {
-            "id": "steady-hand",
             "name": "안정적인 손",
             "description": "손재주가 좋으시네요: 손재주 훈련 효과가 50% 더 좋습니다.",
-            "at": 30,
-            "passive": {
-              "kind": "training",
-              "amount": 1.5,
-              "stats": [
-                "dexterity"
-              ]
-            },
             "upgrade": {
-              "at": 70,
-              "description": "손놀림이 확실하시네요: 손재주 훈련 효과가 100% 더 좋습니다.",
-              "passive": {
-                "kind": "training",
-                "amount": 2,
-                "stats": [
-                  "dexterity"
-                ]
-              }
+              "description": "손놀림이 확실하시네요: 손재주 훈련 효과가 100% 더 좋습니다."
             }
           }
         }
@@ -4208,13 +3584,6 @@
     },
     {
       "code": "ENG",
-      "subject": "English",
-      "college": "arts-and-humanities",
-      "general": true,
-      "stats": [
-        "intelligence"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -4307,21 +3676,10 @@
             }
           ],
           "skill": {
-            "id": "speaking-her-creed",
             "name": "말 잘하는 사람",
             "description": "당신은 말솜씨가 좋아서: 모든 여성이 당신을 5 더 신뢰합니다.",
-            "at": 30,
-            "passive": {
-              "kind": "trustBonus",
-              "amount": 5
-            },
             "upgrade": {
-              "at": 70,
-              "description": "당신은 타고난 말발이예요: 모든 여성이 당신을 10만큼 더 믿어요.",
-              "passive": {
-                "kind": "trustBonus",
-                "amount": 10
-              }
+              "description": "당신은 타고난 말발이예요: 모든 여성이 당신을 10만큼 더 믿어요."
             }
           }
         }
@@ -4330,12 +3688,6 @@
     {
       "code": "GEO",
       "subject": "소운 황무지의 민족과 정치",
-      "college": "arts-and-humanities",
-      "general": true,
-      "stats": [
-        "intelligence"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -4428,25 +3780,10 @@
             }
           ],
           "skill": {
-            "id": "knowing-what-travels",
             "name": "무엇이 이동하는지 아는 사람",
             "description": "어디서 왔고 왜 중요한지 아는 사람: 그녀가 좋아하는 선물은 가치가 50% 더 높아.",
-            "at": 30,
-            "passive": {
-              "kind": "gifts",
-              "amount": 1.5
-            },
-            "below": {
-              "kind": "spoils",
-              "amount": 1.25
-            },
             "upgrade": {
-              "at": 70,
-              "description": "당신이 주는 모든 것의 이야기를 아는 사람: 그녀가 좋아하는 선물은 가치가 100% 더 높아.",
-              "passive": {
-                "kind": "gifts",
-                "amount": 2
-              }
+              "description": "당신이 주는 모든 것의 이야기를 아는 사람: 그녀가 좋아하는 선물은 가치가 100% 더 높아."
             }
           }
         }
@@ -4455,12 +3792,6 @@
     {
       "code": "HIS",
       "subject": "개화의 역사",
-      "college": "arts-and-humanities",
-      "general": true,
-      "stats": [
-        "wisdom"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -4553,21 +3884,10 @@
             }
           ],
           "skill": {
-            "id": "habit-of-reading",
             "name": "독서 습관",
             "description": "자유 시간마다 읽을 수 있습니다: 집중력이 50% 더 가치가 있습니다.",
-            "at": 30,
-            "passive": {
-              "kind": "focus",
-              "amount": 1.5
-            },
             "upgrade": {
-              "at": 70,
-              "description": "기회가 있을 때마다 읽네요: 집중력이 100% 더 가치가 있습니다.",
-              "passive": {
-                "kind": "focus",
-                "amount": 2
-              }
+              "description": "기회가 있을 때마다 읽네요: 집중력이 100% 더 가치가 있습니다."
             }
           }
         }
@@ -4576,12 +3896,6 @@
     {
       "code": "MUS",
       "subject": "음악",
-      "college": "arts-and-humanities",
-      "general": true,
-      "stats": [
-        "charisma"
-      ],
-      "practical": true,
       "courses": [
         {
           "number": "101",
@@ -4593,13 +3907,7 @@
               "title": "음높이, 음계, 그리고 옥타브",
               "content": "음높이는 음이 얼마나 높거나 낮은지를 나타냅니다. 진동 속도를 두 배로 높이면 같은 음이 한 옥타브 높아지는데, 이 옥타브는 열두 개의 같은 반음으로 나뉩니다. 장음계는 '음, 음, 반음, 음, 음, 음, 반음'의 패턴으로 그중 일곱 개를 선택합니다. 옛날 자장가에서는 이 일곱 음을 일곱 자매라고 부르고, 여덟 번째 음인 옥타브를 돌아온 오빠라고 불렀습니다. 피아노의 흰 건반 C에서 시작하는 이 음계는 샵이나 플랫이 필요 없기 때문에 거기서 가르치는 것이 시작됩니다.",
               "question": {
-                "ask": "흰 건반만으로 장음계는 어떤 음에서 부르나요?",
-                "answer": "C",
-                "wrong": [
-                  "A",
-                  "F",
-                  "G"
-                ]
+                "ask": "흰 건반만으로 장음계는 어떤 음에서 부르나요?"
               }
             },
             {
@@ -4674,21 +3982,10 @@
             }
           ],
           "skill": {
-            "id": "ear-for-a-mood",
             "name": "분위기에 맞는 귀",
             "description": "분위기를 조성하는 방법을 알고 계시네요: 욕망이 25% 더 빨리 자랍니다.",
-            "at": 30,
-            "passive": {
-              "kind": "desire",
-              "amount": 1.25
-            },
             "upgrade": {
-              "at": 70,
-              "description": "원하는 분위기를 설정할 수 있어요: 욕망이 50% 더 빨리 자랍니다.",
-              "passive": {
-                "kind": "desire",
-                "amount": 1.5
-              }
+              "description": "원하는 분위기를 설정할 수 있어요: 욕망이 50% 더 빨리 자랍니다."
             }
           }
         }
@@ -4697,12 +3994,6 @@
     {
       "code": "RHE",
       "subject": "수사학과 토론",
-      "college": "arts-and-humanities",
-      "general": true,
-      "stats": [
-        "charisma"
-      ],
-      "practical": false,
       "courses": [
         {
           "number": "101",
@@ -4795,13 +4086,9 @@
             }
           ],
           "skill": {
-            "id": "reading-the-room",
             "name": "분위기 파악",
             "description": "분위기를 읽는 법: 장면에서 각 여성이 얼마나 편안한지, 그리고 그 이유를 알 수 있습니다.",
-            "at": 30,
-            "grants": "comfort",
             "upgrade": {
-              "at": 70,
               "description": "분위기를 편안하게 만드는 법: 장면에서 각 여성이 얼마나 편안한지 알 수 있으며, 아무도 불편해하지 않습니다."
             }
           }

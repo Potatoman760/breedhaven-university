@@ -1,901 +1,243 @@
 {
   "id": "baixue",
-  "name": "Baixue Fang",
-  "role": "",
-  "age": 18,
-  "pronouns": "she/her",
   "bio": "Baixue Fang은 율란 출신의 눈부시고 패션 감각이 뛰어난 1학년 생식자 유전학 학생이자, 최대 복합기업 중 하나인 화창 바이오테크의 CEO의 외동딸입니다.",
-  "appearance": "A very beautiful Chinese girl aged 18, clear, smooth, flawless fair porcelain skin with a soft natural glow, bright dark brown almond-shaped eyes with long thick lashes and a lively gaze, neat arched dark brows, a delicate straight nose, full rosy lips, a soft oval face with high cheekbones, long, straight, silky ink-black hair with soft wispy see-through bangs, a slender and feminine body with a healthy, toned, smooth shoulders, full breasts, a narrow waist, and rounded hips.",
-  "personality": "Warm, playful, and unapologetically high-maintenance, Baixue is a modern city socialite whose glossy designer polish hides real sincerity and a quick wit. She is fiercely loyal and spoils the people she adores with expensive takeout, homemade dumplings from a sleek thermos, and late-night voice notes. Openly flirtatious and affectionate, she has a sharp possessive streak and turns instantly frosty when other girls hover around {player}. Above all, she refuses to be treated as a corporate asset or just another name on a Sire's roster, and aches to be chosen for who she truly is.",
-  "traitIds": [
-    "loyal",
-    "flirtatious",
-    "jealous"
-  ],
-  "likes": [
-    "tea",
-    "finery",
-    "sweets",
-    "flowers",
-    "candles"
-  ],
-  "dislikes": [
-    "ale",
-    "moss"
-  ],
-  "admires": [
-    "intelligence",
-    "endurance"
-  ],
-  "friends": [],
-  "enemies": [],
-  "handle": "baixue.whitecrane",
   "outfits": [
     {
       "id": "default",
       "name": "평소 옷차림",
-      "description": "머리 윗부분을 뒤로 묶고 커다란 검은 새틴 리본으로 묶었으며, 금색 단추가 달린 크롭 크림 트위드 재킷에 검은색 실크 캐미솔을 입고, 하이웨이스트 검은색 미니 스커트, 진주 목걸이 한 줄, 작은 다이아몬드 스터드 귀걸이, 그리고 금 체인에 걸린 퀼팅 검은색 가죽 숄더백",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/default-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/baixue/default-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/baixue/default-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/baixue/default-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/baixue/default-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/baixue/default-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/baixue/default-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "머리 윗부분을 뒤로 묶고 커다란 검은 새틴 리본으로 묶었으며, 금색 단추가 달린 크롭 크림 트위드 재킷에 검은색 실크 캐미솔을 입고, 하이웨이스트 검은색 미니 스커트, 진주 목걸이 한 줄, 작은 다이아몬드 스터드 귀걸이, 그리고 금 체인에 걸린 퀼팅 검은색 가죽 숄더백"
     },
     {
       "id": "pregnant",
       "name": "임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "default",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/baixue/pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/baixue/pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/baixue/pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/baixue/pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/baixue/pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/baixue/pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "nude",
       "name": "나체",
-      "description": "아무것도 없다, 완전히 나체,",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/nude-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/baixue/nude-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/baixue/nude-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/baixue/nude-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/baixue/nude-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/baixue/nude-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/baixue/nude-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아무것도 없다, 완전히 나체,"
     },
     {
       "id": "nude-pregnant",
       "name": "나체, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "nude",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/nude-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/baixue/nude-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/baixue/nude-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/baixue/nude-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/baixue/nude-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/baixue/nude-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/baixue/nude-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "casual",
       "name": "낮",
-      "description": "머리에 올려진 오버사이즈 거북이 등껍질 선글라스, 한쪽 어깨에서 흘러내리는 오버사이즈 크림색 캐시미어 스웨터, 짧은 흰색 주름 플리츠 테니스 스커트, 쌓인 금 팔찌, 그리고 슬림한 금 목걸이",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/casual-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/baixue/casual-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/baixue/casual-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/baixue/casual-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/baixue/casual-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/baixue/casual-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/baixue/casual-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "day": true
+      "description": "머리에 올려진 오버사이즈 거북이 등껍질 선글라스, 한쪽 어깨에서 흘러내리는 오버사이즈 크림색 캐시미어 스웨터, 짧은 흰색 주름 플리츠 테니스 스커트, 쌓인 금 팔찌, 그리고 슬림한 금 목걸이"
     },
     {
       "id": "casual-pregnant",
       "name": "낮, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/casual-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/baixue/casual-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/baixue/casual-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/baixue/casual-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/baixue/casual-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/baixue/casual-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/baixue/casual-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "bathrobe",
       "name": "가운",
-      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/bathrobe-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온"
     },
     {
       "id": "bathrobe-pregnant",
       "name": "가운, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "bathrobe",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/bathrobe-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "swimsuit",
       "name": "수영복",
-      "description": "얇은 아이보리색 끈과 상단 중앙에 작은 비취 구슬이 장식된 우아한 하늘색 비키니",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/swimsuit-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "얇은 아이보리색 끈과 상단 중앙에 작은 비취 구슬이 장식된 우아한 하늘색 비키니"
     },
     {
       "id": "swimsuit-pregnant",
       "name": "수영복, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "swimsuit",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/swimsuit-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "ao-dai",
       "name": "아오자이",
-      "description": "몸에 꼭 맞는 하늘색 실크 베트남 아오자이: 두꺼운 불투명 실크로 된 길고 몸에 붙는 상의로, 그녀의 몸매를 따라 흐르지만 배 위에서는 매끄럽고 끊김 없이 놓여 있으며, 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임이 있고, 작은 흰색 차꽃으로 자수되어 있으며, 헐렁하게 흐르는 아이보리색 실크 바지 위에 입음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/ao-dai-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "몸에 꼭 맞는 하늘색 실크 베트남 아오자이: 두꺼운 불투명 실크로 된 길고 몸에 붙는 상의로, 그녀의 몸매를 따라 흐르지만 배 위에서는 매끄럽고 끊김 없이 놓여 있으며, 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임이 있고, 작은 흰색 차꽃으로 자수되어 있으며, 헐렁하게 흐르는 아이보리색 실크 바지 위에 입음"
     },
     {
       "id": "ao-dai-pregnant",
       "name": "아오자이, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "ao-dai",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/ao-dai-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sarong",
       "name": "사롱",
-      "description": "커다란 아이보리색과 흰색 열대 히비스커스 꽃무늬가 프린트된 긴 하늘색 실크 사롱으로, 팔 아래에 몸을 감싸는 스트랩리스 드레스로 가슴 위에서 매듭지어져 있으며, 두꺼운 불투명한 천이 가슴에서 느슨하고 매끄럽게 늘어져 배를 완전히 가리고 종아리 중간까지 내려오며, 어깨는 노출되어 있고, 머리에 흰색 히비스커스 꽃 한 송이를 꽂음",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/sarong-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "커다란 아이보리색과 흰색 열대 히비스커스 꽃무늬가 프린트된 긴 하늘색 실크 사롱으로, 팔 아래에 몸을 감싸는 스트랩리스 드레스로 가슴 위에서 매듭지어져 있으며, 두꺼운 불투명한 천이 가슴에서 느슨하고 매끄럽게 늘어져 배를 완전히 가리고 종아리 중간까지 내려오며, 어깨는 노출되어 있고, 머리에 흰색 히비스커스 꽃 한 송이를 꽂음"
     },
     {
       "id": "sarong-pregnant",
       "name": "사롱, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sarong",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/sarong-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sari",
       "name": "사리",
-      "description": "아이보리색 직조 테두리가 있는 전통적인 하늘색 실크 사리, 팔루를 한쪽 어깨에 걸치고, 같은 색상의 짧고 몸에 붙는 블라우스와 얇은 비취 팔찌를 착용함",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/sari-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아이보리색 직조 테두리가 있는 전통적인 하늘색 실크 사리, 팔루를 한쪽 어깨에 걸치고, 같은 색상의 짧고 몸에 붙는 블라우스와 얇은 비취 팔찌를 착용함"
     },
     {
       "id": "sari-pregnant",
       "name": "사리, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sari",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/sari-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "holi",
       "name": "축제 흰옷",
-      "description": "가슴부터 무릎까지 곧고 헐렁하게 늘어지는 두꺼운 불투명 면으로 된 심플한 흰색 면 쿠르타 튜닉으로, 배를 완전히 가리고 있으며, 헐렁한 흰색 면 바지와 얇은 하늘색 스카프를 두르고 있다. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 초록색, 파란색 축제 색 가루가 묻어 얼룩져 있다.",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/holi-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "가슴부터 무릎까지 곧고 헐렁하게 늘어지는 두꺼운 불투명 면으로 된 심플한 흰색 면 쿠르타 튜닉으로, 배를 완전히 가리고 있으며, 헐렁한 흰색 면 바지와 얇은 하늘색 스카프를 두르고 있다. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 초록색, 파란색 축제 색 가루가 묻어 얼룩져 있다."
     },
     {
       "id": "holi-pregnant",
       "name": "축제 흰옷, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "holi",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/holi-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "echoes",
       "name": "수호자의 실크",
-      "description": "판타지 무술 수호자의 복장: 목깃이 높은 하늘색 실크 재킷에 앞쪽에 비취 개구리 단추가 줄지어 있으며, 천이 배 위로 매끄럽게 걸쳐져 있고, 허리에는 넓은 아이보리색 실크 사시가 묶여 있으며, 팔뚝에는 갈색 가죽 팔찌를 하고 있고, 발목 부분에 주름 잡힌 헐렁한 아이보리색 바지를 입고 있다. 손은 비어 있다.",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/echoes-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/baixue/echoes-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/baixue/echoes-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/baixue/echoes-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/baixue/echoes-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/baixue/echoes-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/baixue/echoes-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true,
-      "locked": "echoes",
-      "day": true
+      "description": "판타지 무술 수호자의 복장: 목깃이 높은 하늘색 실크 재킷에 앞쪽에 비취 개구리 단추가 줄지어 있으며, 천이 배 위로 매끄럽게 걸쳐져 있고, 허리에는 넓은 아이보리색 실크 사시가 묶여 있으며, 팔뚝에는 갈색 가죽 팔찌를 하고 있고, 발목 부분에 주름 잡힌 헐렁한 아이보리색 바지를 입고 있다. 손은 비어 있다."
     },
     {
       "id": "echoes-pregnant",
       "name": "수호자의 실크, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "echoes",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/echoes-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/baixue/echoes-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/baixue/echoes-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/baixue/echoes-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/baixue/echoes-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/baixue/echoes-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/baixue/echoes-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "lingerie",
       "name": "아이보리색 실크 란제리",
-      "description": "앞쪽에 작은 하늘색 새틴 리본이 달린 아이보리색 실크 레이스 발코네트 브라, 세트인 아이보리색 실크 레이스 팬티, 가터벨트와 속이 비치는 흰색 스타킹",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/lingerie-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/baixue/lingerie-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/baixue/lingerie-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/baixue/lingerie-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/baixue/lingerie-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/baixue/lingerie-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/baixue/lingerie-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "앞쪽에 작은 하늘색 새틴 리본이 달린 아이보리색 실크 레이스 발코네트 브라, 세트인 아이보리색 실크 레이스 팬티, 가터벨트와 속이 비치는 흰색 스타킹"
     },
     {
       "id": "lingerie-pregnant",
       "name": "아이보리색 실크 란제리, 임신",
-      "description": "둥글고 임신한 배가 브라와 가터벨트 사이에 노출되어 있고, 팬티 아래로 낮게 자리 잡고 있다.",
-      "inherits": "lingerie",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/baixue/lingerie-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/baixue/lingerie-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/baixue/lingerie-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/baixue/lingerie-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/baixue/lingerie-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/baixue/lingerie-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/baixue/lingerie-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "둥글고 임신한 배가 브라와 가터벨트 사이에 노출되어 있고, 팬티 아래로 낮게 자리 잡고 있다."
     }
   ],
-  "defaultOutfitId": "default",
-  "faceY": 4,
-  "imageSeed": 61,
-  "stageHeight": 95,
-  "partyRole": "guard",
   "ultimate": {
-    "id": "cauldron-stance",
-    "name": "흰 학의 영약 숨결",
-    "kind": "heal",
-    "power": 14,
-    "cooldown": 0,
-    "all": true,
-    "stuns": 0,
-    "cleanses": false,
-    "once": false
-  },
-  "studies": {
-    "major": "SGN",
-    "level": 1
+    "name": "흰 학의 영약 숨결"
   },
   "animations": [
     {
       "id": "blowjob",
-      "name": "구강성교",
-      "description": "",
-      "image": "sprites/baixue/nsfw-blowjob.webp",
-      "clip": "sprites/baixue/nsfw-blowjob.mp4",
-      "loop": true
+      "name": "구강성교"
     },
     {
       "id": "missionary",
-      "name": "여성 상위",
-      "description": "",
-      "image": "sprites/baixue/nsfw-missionary.webp",
-      "clip": "sprites/baixue/nsfw-missionary.mp4",
-      "loop": true
+      "name": "여성 상위"
     },
     {
       "id": "doggy",
-      "name": "도기",
-      "description": "",
-      "image": "sprites/baixue/nsfw-doggy.webp",
-      "clip": "sprites/baixue/nsfw-doggy.mp4",
-      "loop": true
+      "name": "도기"
     },
     {
       "id": "cowgirl",
-      "name": "카우걸",
-      "description": "",
-      "image": "sprites/baixue/nsfw-cowgirl.webp",
-      "clip": "sprites/baixue/nsfw-cowgirl.mp4",
-      "loop": true
+      "name": "카우걸"
     },
     {
       "id": "pregnant-blowjob",
-      "name": "구강성교, 임신",
-      "description": "",
-      "image": "sprites/baixue/nsfw-pregnant-blowjob.webp",
-      "loop": true
+      "name": "구강성교, 임신"
     },
     {
       "id": "pregnant-missionary",
-      "name": "선교사, 임신 중",
-      "description": "",
-      "image": "sprites/baixue/nsfw-pregnant-missionary.webp",
-      "loop": true
+      "name": "선교사, 임신 중"
     },
     {
       "id": "pregnant-doggy",
-      "name": "도기 자세, 임신 중",
-      "description": "",
-      "image": "sprites/baixue/nsfw-pregnant-doggy.webp",
-      "loop": true
+      "name": "도기 자세, 임신 중"
     },
     {
       "id": "pregnant-cowgirl",
-      "name": "카우걸 자세, 임신 중",
-      "description": "",
-      "image": "sprites/baixue/nsfw-pregnant-cowgirl.webp",
-      "loop": true
+      "name": "카우걸 자세, 임신 중"
     },
     {
       "id": "creampie",
-      "name": "크림파이",
-      "description": "",
-      "image": "sprites/baixue/nsfw-creampie.webp",
-      "clip": "sprites/baixue/nsfw-creampie.mp4",
-      "loop": true
+      "name": "크림파이"
     },
     {
       "id": "facial",
-      "name": "얼굴",
-      "description": "",
-      "image": "sprites/baixue/nsfw-facial.webp",
-      "clip": "sprites/baixue/nsfw-facial-2.mp4",
-      "loop": true
+      "name": "얼굴"
     },
     {
       "id": "pregnant-creampie",
-      "name": "크림파이, 임신 중",
-      "description": "",
-      "image": "sprites/baixue/nsfw-pregnant-creampie.webp",
-      "loop": true
+      "name": "크림파이, 임신 중"
     },
     {
       "id": "pregnant-facial",
-      "name": "얼굴, 임신",
-      "description": "",
-      "image": "sprites/baixue/nsfw-pregnant-facial.webp",
-      "loop": true
+      "name": "얼굴, 임신"
     }
   ],
   "tonedAnimations": {
     "medium": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/baixue/nsfw-medium-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/baixue/nsfw-medium-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/baixue/nsfw-medium-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/baixue/nsfw-medium-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/baixue/nsfw-medium-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/baixue/nsfw-medium-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/baixue/nsfw-medium-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/baixue/nsfw-medium-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ],
     "dark": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/baixue/nsfw-dark-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/baixue/nsfw-dark-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/baixue/nsfw-dark-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/baixue/nsfw-dark-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/baixue/nsfw-dark-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/baixue/nsfw-dark-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/baixue/nsfw-dark-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/baixue/nsfw-dark-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       }
     ]
   },
-  "reactions": {
-    "giggle": "sounds/voices/baixue/giggle.ogg",
-    "sigh": "sounds/voices/baixue/sigh.ogg",
-    "sigh-content": "sounds/voices/baixue/sigh-content.ogg",
-    "gasp": "sounds/voices/baixue/gasp.ogg",
-    "huff": "sounds/voices/baixue/huff.ogg",
-    "surprised": "sounds/voices/baixue/surprised.ogg",
-    "yawn": "sounds/voices/baixue/yawn.ogg",
-    "aww": "sounds/voices/baixue/aww.ogg",
-    "satisfied": "sounds/voices/baixue/satisfied.ogg"
-  },
-  "catchphrases": {
-    "帅哥": "sounds/voices/baixue/phrase-5e05-54e5.ogg"
-  },
-  "schedule": [
-    {
-      "weekdays": [
-        "Saturday"
-      ],
-      "periods": [
-        "morning"
-      ],
-      "locationId": "market"
-    },
-    {
-      "weekdays": [
-        "Saturday"
-      ],
-      "periods": [
-        "evening"
-      ],
-      "locationId": "lantern-row"
-    },
-    {
-      "weekdays": [
-        "Sunday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "boba-blossom"
-    },
-    {
-      "weekdays": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "library"
-    },
-    {
-      "weekdays": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "periods": [
-        "evening"
-      ],
-      "locationId": "commons"
-    },
-    {
-      "locationId": "dormitories"
-    }
-  ],
   "room": {
     "name": "클로이스터 홀의 그녀의 방",
-    "description": "아이보리와 하늘색 톤의 스타일리시하고 깔끔한 대학 기숙사 방. 대리석 상판의 화장대 위에는 유리 스킨케어 병, 크리스털 향수 아토라이저, 디자이너 향초가 놓여 있고, 은테 액자의 가족사진, 깔끔하게 핀 유전학 노트 벽, 신선한 흰 난초 화병, 사이드 카운터 위의 세련된 현대식 밥솥, 아이보리색 이불이 덮인 깔끔한 침대, 그리고 캠퍼니티를 내다보는 큰 창문.",
-    "locationId": "dormitories",
-    "images": {
-      "day": "generated/backgrounds/baixue/view.webp"
-    }
-  },
-  "skinTone": "light",
-  "birthPictures": {
-    "light": "sprites/baixue/birth-light.webp",
-    "medium": "sprites/baixue/birth-medium.webp"
-  },
-  "walkSprite": "sprites/baixue/walk.webp",
-  "childNames": {
-    "daughters": [
-      "Meilin",
-      "Xiaoyan",
-      "Chunhua",
-      "Yueqin",
-      "Lihua"
-    ],
-    "sons": [
-      "Jianyu",
-      "Wenhao"
-    ]
-  },
-  "birthControl": true,
-  "ai": {
-    "speechPattern": "She speaks with the fast, breezy cadence of a megacity it-girl, weaving luxury brand names and modern slang into bright, teasing banter. When her jealousy flares or her pride is pricked, her bubbly warmth drops into crisp, clipped precision.",
-    "tone": "playful, affectionate, glamorous, candid, possessive",
-    "verbalQuirks": [
-      "She calls {player} '帅哥' (handsome), always in Chinese, whatever language she is speaking.",
-      "She taps her knuckles twice on the nearest piece of wood for luck whenever she mentions the future.",
-      "She fusses over whether {player} has eaten and presses warm soup or snacks on him whenever she feels affectionate."
-    ],
-    "exampleDialogue": [],
-    "backstory": "Baixue grew up among the glittering towers of Yuelan, the only daughter of the CEO of White Crane Biotech, a conglomerate that makes everything from maglev components to luxury cultivation elixirs. For all its wealth, the Fang clan is new money: its matrilineal genealogy book goes back only three generations, so the Bureau of Lineages ranks it far below the old clans. White Crane can buy skyscrapers, but not a top Sire allotment.\n\nThe system came home when her younger brother sat the Imperial Assay at sixteen, was graded infertile, and was sent off to a rail-yard clerkship. Watching him be discarded broke her heart and left her with a quiet hatred for how her country ranks people.\n\nHer mother funded a research wing at Breedhaven University and sent Baixue to study Sire Genetics, so that White Crane can pioneer fertility treatments and force the Bureau to raise the clan's rank. She has just arrived and has not yet met {player}, whom she hopes to win as a research partner for her thesis on how a True Sire's aura warms Yuelan inner alchemy. She knows the Bureau will send an envoy for him, fears her clan will never make his list, and will not use her mother's money to outbid it, because then she would never know if he loved her for herself.\n\nHer magic is cultivation: steady breath and inner alchemy. Like most women at the University she takes a daily suppressant.",
-    "knowledge": [],
-    "secrets": [],
-    "extraInstructions": "Play Baixue as a warm, modern heiress who shows care by feeding {player} and sending voice notes, and lets her sharp jealousy show when rivals get close. She is not an old-world aristocrat or a working-class girl: no period-drama speech, haggling, or ledger and money metaphors."
+    "description": "아이보리와 하늘색 톤의 스타일리시하고 깔끔한 대학 기숙사 방. 대리석 상판의 화장대 위에는 유리 스킨케어 병, 크리스털 향수 아토라이저, 디자이너 향초가 놓여 있고, 은테 액자의 가족사진, 깔끔하게 핀 유전학 노트 벽, 신선한 흰 난초 화병, 사이드 카운터 위의 세련된 현대식 밥솥, 아이보리색 이불이 덮인 깔끔한 침대, 그리고 캠퍼니티를 내다보는 큰 창문."
   }
 }

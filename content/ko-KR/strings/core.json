@@ -3,6 +3,5 @@
   "weekday.short": "{day, select, Sunday {일요일} Monday {월요일} Tuesday {화요일} Wednesday {수요일} Thursday {목요일} Friday {금요일} Saturday {토요일} other {{day}}}",
   "llm.writeIn": "한국어로 작성하세요. 인물 이름과 화자 표시는 Tamsin처럼 원래 영문 표기를 유지하세요. [LEAVES: Tamsin] 같은 대괄호 제어 태그는 영어와 원래 구두점을 그대로 유지하세요. 세계관 용어: Sire=생식자, True Sire=진정한 생식자, Primordial Bloom=태초의 개화, the Bloom=개화.",
   "editor.englishOnly": "게임이 영어로 설정되어 있을 때만 콘텐츠를 변경할 수 있습니다.",
-  "settings.language": "언어",
-  "language.en": "English"
+  "settings.language": "언어"
 }

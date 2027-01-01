@@ -1,945 +1,254 @@
 {
   "id": "maren",
-  "name": "Maren",
-  "role": "",
-  "age": 19,
-  "pronouns": "she/her",
   "bio": "전신이 분홍색 고딕 로리타 복장을 한 Veyra 출신의 여우 인간, 2학년 미디어 및 커뮤니케이션 전공 학생, 그리고 그녀의 세미나 반 절반이 파라솔을 갖게 된 이유.",
-  "appearance": "A 19-year-old foxkin woman with warm tan skin on her face, torso and thighs and arms, Amber eyes, dark brows, full lips. Tousled, shoulder-length reddish-brown hair. Two large upright fox ears, russet with white fur inside, and a large bushy russet fox tail with a white tip curled behind her. A petite, feminine figure",
-  "personality": "Sweet, girlish and openly delighted by pretty things: lace, ribbons, cake, a well-set tea table. She is cute on purpose and entirely sincere about it, and she is sharper than the frills suggest: she switches languages mid-thought and misses very little. Affectionate, a little vain about her outfits, and quick to pout when she is not taken seriously.",
-  "traitIds": [
-    "loyal",
-    "easygoing"
-  ],
-  "likes": [
-    "ribbons",
-    "finery",
-    "sweets",
-    "tea",
-    "flowers"
-  ],
-  "dislikes": [
-    "weapons",
-    "moss"
-  ],
-  "admires": [
-    "charisma",
-    "intelligence"
-  ],
-  "friends": [],
-  "enemies": [],
-  "handle": "maren.in.lace",
   "outfits": [
     {
       "id": "default",
       "name": "평소 옷차림",
-      "description": "분홍색 레이스 장식의 메이드풍 로리타 드레스: 분홍색 리본 끈으로 묶인 몸에 꼭 맞는 코르셋 상체, 흰색 프릴의 스위트하트 브라탑, 흰색 커프스가 달린 퍼프 소매, 겹겹이 쌓인 분홍색과 흰색 러플의 하이웨이스트 플레어 미니 스커트, 섬세한 레이스 장식, 그리고 네크라인, 가슴, 소매의 분홍색 리본.",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/default-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/maren/default-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/maren/default-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/maren/default-angry-3-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/maren/default-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/maren/default-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/maren/default-aroused-5-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "분홍색 레이스 장식의 메이드풍 로리타 드레스: 분홍색 리본 끈으로 묶인 몸에 꼭 맞는 코르셋 상체, 흰색 프릴의 스위트하트 브라탑, 흰색 커프스가 달린 퍼프 소매, 겹겹이 쌓인 분홍색과 흰색 러플의 하이웨이스트 플레어 미니 스커트, 섬세한 레이스 장식, 그리고 네크라인, 가슴, 소매의 분홍색 리본."
     },
     {
       "id": "pregnant",
       "name": "임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "default",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/pregnant-neutral-6-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/maren/pregnant-happy-2-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/maren/pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/maren/pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/maren/pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/maren/pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/maren/pregnant-aroused-3-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "nude",
       "name": "나체",
-      "description": "아무것도 걸치지 않은, 완전히 나체인 상태, 붉은 음모가 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/nude-neutral-2-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/maren/nude-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/maren/nude-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/maren/nude-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/maren/nude-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/maren/nude-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/maren/nude-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "아무것도 걸치지 않은, 완전히 나체인 상태, 붉은 음모가 있다"
     },
     {
       "id": "nude-pregnant",
       "name": "나체, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "nude",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/nude-pregnant-neutral-cutout.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/maren/nude-pregnant-happy-cutout.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/maren/nude-pregnant-sad-cutout.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/maren/nude-pregnant-angry-cutout.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/maren/nude-pregnant-surprised-cutout.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/maren/nude-pregnant-embarrassed-cutout.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/maren/nude-pregnant-aroused-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "casual",
       "name": "세일러 프릴",
-      "description": "가슴에 커다란 분홍색 새틴 리본이 달린 파스텔 민트색 세일러 칼라 블라우스, 레이스 프릴이 덧대어진 하이웨이스트 크림색 스커트, 분홍색 리본으로 장식된 흰색 무릎 양말, 그리고 귀 옆에 클립으로 고정된 작은 분홍색 리본",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/casual-neutral-s101.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/maren/casual-happy-s101.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/maren/casual-sad-s101.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/maren/casual-angry-s101.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/maren/casual-surprised-s101.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/maren/casual-embarrassed-s101.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/maren/casual-aroused-s101.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "day": true
+      "description": "가슴에 커다란 분홍색 새틴 리본이 달린 파스텔 민트색 세일러 칼라 블라우스, 레이스 프릴이 덧대어진 하이웨이스트 크림색 스커트, 분홍색 리본으로 장식된 흰색 무릎 양말, 그리고 귀 옆에 클립으로 고정된 작은 분홍색 리본"
     },
     {
       "id": "casual-pregnant",
       "name": "세일러 프릴, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/casual-pregnant-neutral-s101.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/maren/casual-pregnant-happy-s101.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/maren/casual-pregnant-sad-s101.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/maren/casual-pregnant-angry-s505.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/maren/casual-pregnant-surprised-s101.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/maren/casual-pregnant-embarrassed-s101.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/maren/casual-pregnant-aroused-s202.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "lingerie",
       "name": "분홍색 레이스 란제리",
-      "description": "분홍색 레이스 브라, 세트 레이스 팬티와 작은 새틴 리본 리본이 달린 가터벨트, 그리고 연분홍색 스타킹",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/lingerie-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/maren/lingerie-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/maren/lingerie-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/maren/lingerie-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/maren/lingerie-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/maren/lingerie-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/maren/lingerie-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "분홍색 레이스 브라, 세트 레이스 팬티와 작은 새틴 리본 리본이 달린 가터벨트, 그리고 연분홍색 스타킹"
     },
     {
       "id": "lingerie-pregnant",
       "name": "핑크 레이스 란제리, 임신",
-      "description": "가슴과 가터벨트 사이에 크고 둥글며 임신한 배가 드러나 있고, 팬티 아래로 낮게 자리 잡고 있다.",
-      "inherits": "lingerie",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/lingerie-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/maren/lingerie-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/maren/lingerie-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/maren/lingerie-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/maren/lingerie-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/maren/lingerie-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/maren/lingerie-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "가슴과 가터벨트 사이에 크고 둥글며 임신한 배가 드러나 있고, 팬티 아래로 낮게 자리 잡고 있다."
     },
     {
       "id": "bathrobe",
       "name": "가운",
-      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/bathrobe-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온"
     },
     {
       "id": "bathrobe-pregnant",
       "name": "가운, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "bathrobe",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/bathrobe-pregnant-neutral-cutout.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "baby-medium",
       "name": "아기와 함께 (중간)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/baby-medium-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "medium"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요."
     },
     {
       "id": "baby-dark",
       "name": "아기와 함께 (어두움)",
-      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요.",
-      "inherits": "casual",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/baby-dark-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "oneOff": true,
-      "babyTone": "dark"
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요."
     },
     {
       "id": "swimsuit",
       "name": "수영복",
-      "description": "엉덩이에 작은 새틴 리본 장식이 달린 분홍색 프릴 비키니",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/swimsuit-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "엉덩이에 작은 새틴 리본 장식이 달린 분홍색 프릴 비키니"
     },
     {
       "id": "swimsuit-pregnant",
       "name": "수영복, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "swimsuit",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/swimsuit-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "ao-dai",
       "name": "아오자이",
-      "description": "몸의 곡선을 따라 흐르지만 배 위에는 매끄럽고 끊김 없이 놓이는 두꺼운 불투명 실크의 긴 몸에 꼭 맞는 분홍색 베트남 아오자이: 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임, 작고 흰색 및 연분홍색 꽃으로 자수 장식, 헐렁하게 흐르는 흰색 실크 바지 위에 착용",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/ao-dai-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "몸의 곡선을 따라 흐르지만 배 위에는 매끄럽고 끊김 없이 놓이는 두꺼운 불투명 실크의 긴 몸에 꼭 맞는 분홍색 베트남 아오자이: 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임, 작고 흰색 및 연분홍색 꽃으로 자수 장식, 헐렁하게 흐르는 흰색 실크 바지 위에 착용"
     },
     {
       "id": "ao-dai-pregnant",
       "name": "아오자이, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "ao-dai",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/ao-dai-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sari",
       "name": "사리",
-      "description": "금색 직조 테두리가 있는 전통적인 분홍색 실크 사리, 팔루를 한쪽 어깨에 걸치고, 같은 색상의 짧고 몸에 붙는 블라우스와 얇은 금팔찌를 착용",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/sari-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false
+      "description": "금색 직조 테두리가 있는 전통적인 분홍색 실크 사리, 팔루를 한쪽 어깨에 걸치고, 같은 색상의 짧고 몸에 붙는 블라우스와 얇은 금팔찌를 착용"
     },
     {
       "id": "sari-pregnant",
       "name": "사리, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sari",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/sari-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "holi",
       "name": "축제 흰옷",
-      "description": "가슴부터 무릎까지 곧고 헐렁하게 늘어지며 배를 완전히 가리는 두꺼운 불투명한 면으로 된 심플하고 헐렁한 흰색 면 쿠르타 튜닉, 헐렁한 흰색 면 바지 위에 입었고, 얇은 장밋빛 분홍색 스카프가 둘러져 있으며, 옷과 팔과 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 묻고 얼룩져 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/holi-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "가슴부터 무릎까지 곧고 헐렁하게 늘어지며 배를 완전히 가리는 두꺼운 불투명한 면으로 된 심플하고 헐렁한 흰색 면 쿠르타 튜닉, 헐렁한 흰색 면 바지 위에 입었고, 얇은 장밋빛 분홍색 스카프가 둘러져 있으며, 옷과 팔과 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 묻고 얼룩져 있다"
     },
     {
       "id": "holi-pregnant",
       "name": "축제 흰옷, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "holi",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/holi-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "sarong",
       "name": "사롱",
-      "description": "커다란 금색과 흰색 열대 히비스커스 꽃무늬가 프린트된 길고 장밋빛 분홍색 실크 사롱을 몸에 감아 목 뒤에 하템 드레스처럼 묶었고, 두꺼운 불투명한 천이 가슴에서 헐렁하고 부드럽게 늘어져 배를 완전히 가리며, 종아리 중간까지 내려오고, 어깨는 맨이며, 목에는 신선한 흰색과 분홍색 플루메리아 꽃 목걸이가 걸려 있다",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/sarong-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true
+      "description": "커다란 금색과 흰색 열대 히비스커스 꽃무늬가 프린트된 길고 장밋빛 분홍색 실크 사롱을 몸에 감아 목 뒤에 하템 드레스처럼 묶었고, 두꺼운 불투명한 천이 가슴에서 헐렁하고 부드럽게 늘어져 배를 완전히 가리며, 종아리 중간까지 내려오고, 어깨는 맨이며, 목에는 신선한 흰색과 분홍색 플루메리아 꽃 목걸이가 걸려 있다"
     },
     {
       "id": "sarong-pregnant",
       "name": "사롱, 임신",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "sarong",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/sarong-pregnant-neutral.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     },
     {
       "id": "echoes",
       "name": "음유시인의 화려한 복장",
-      "description": "판타지 음유시인의 복장: 금색 자수와 퍼프 소매가 달린 장밋빛 분홍색 더블릿 위에 흰색 블라우스를 입고, 짧은 장밋빛 분홍색 망토, 깃털 모자, 발목까지 덮는 길고 몸에 꼭 맞는 장밋빛 분홍색 바지, 그리고 등에 걸친 금도금 류트",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/echoes-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/maren/echoes-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/maren/echoes-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/maren/echoes-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/maren/echoes-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/maren/echoes-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/maren/echoes-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": false,
-      "coversStomach": true,
-      "locked": "echoes",
-      "day": true
+      "description": "판타지 음유시인의 복장: 금색 자수와 퍼프 소매가 달린 장밋빛 분홍색 더블릿 위에 흰색 블라우스를 입고, 짧은 장밋빛 분홍색 망토, 깃털 모자, 발목까지 덮는 길고 몸에 꼭 맞는 장밋빛 분홍색 바지, 그리고 등에 걸친 금도금 류트"
     },
     {
       "id": "echoes-pregnant",
       "name": "음유시인의 화려한 복장, 임신 중",
-      "description": "배가 동글동글하고 임신했어요.",
-      "inherits": "echoes",
-      "sprites": {
-        "neutral": {
-          "image": "sprites/maren/echoes-pregnant-neutral.webp",
-          "description": ""
-        },
-        "happy": {
-          "image": "sprites/maren/echoes-pregnant-happy.webp",
-          "description": ""
-        },
-        "sad": {
-          "image": "sprites/maren/echoes-pregnant-sad.webp",
-          "description": ""
-        },
-        "angry": {
-          "image": "sprites/maren/echoes-pregnant-angry.webp",
-          "description": ""
-        },
-        "surprised": {
-          "image": "sprites/maren/echoes-pregnant-surprised.webp",
-          "description": ""
-        },
-        "embarrassed": {
-          "image": "sprites/maren/echoes-pregnant-embarrassed.webp",
-          "description": ""
-        },
-        "aroused": {
-          "image": "sprites/maren/echoes-pregnant-aroused.webp",
-          "description": ""
-        }
-      },
-      "pregnant": true
+      "description": "배가 동글동글하고 임신했어요."
     }
   ],
-  "defaultOutfitId": "default",
-  "faceY": 14,
-  "imageSeed": 60,
-  "stageHeight": 100,
-  "partyRole": "hexer",
   "ultimate": {
-    "id": "ribbon-bind",
-    "name": "리본 바인드",
-    "kind": "attack",
-    "power": 6,
-    "cooldown": 0,
-    "all": true,
-    "stuns": 2,
-    "cleanses": false,
-    "once": false
-  },
-  "studies": {
-    "major": "COM",
-    "level": 2
+    "name": "리본 바인드"
   },
   "animations": [
     {
       "id": "blowjob",
-      "name": "구강성교",
-      "description": "",
-      "image": "sprites/maren/nsfw-blowjob.webp",
-      "clip": "sprites/maren/nsfw-blowjob.mp4",
-      "loop": true
+      "name": "구강성교"
     },
     {
       "id": "doggy",
-      "name": "도기",
-      "description": "",
-      "image": "sprites/maren/nsfw-doggy.webp",
-      "clip": "sprites/maren/nsfw-doggy.mp4",
-      "loop": true
+      "name": "도기"
     },
     {
       "id": "facial",
-      "name": "얼굴",
-      "description": "",
-      "image": "sprites/maren/nsfw-facial.webp",
-      "clip": "sprites/maren/nsfw-facial.mp4",
-      "loop": true
+      "name": "얼굴"
     },
     {
       "id": "pregnant-blowjob",
-      "name": "구강성교, 임신",
-      "description": "",
-      "image": "sprites/maren/nsfw-pregnant-blowjob.webp",
-      "loop": true
+      "name": "구강성교, 임신"
     },
     {
       "id": "pregnant-doggy",
-      "name": "도기 자세, 임신 중",
-      "description": "",
-      "image": "sprites/maren/nsfw-pregnant-doggy.webp",
-      "loop": true
+      "name": "도기 자세, 임신 중"
     },
     {
       "id": "pregnant-facial",
-      "name": "얼굴, 임신",
-      "description": "",
-      "image": "sprites/maren/nsfw-pregnant-facial.webp",
-      "loop": true
+      "name": "얼굴, 임신"
     },
     {
       "id": "pregnant-missionary",
-      "name": "선교사, 임신 중",
-      "description": "",
-      "image": "sprites/maren/nsfw-pregnant-missionary.webp",
-      "loop": true
+      "name": "선교사, 임신 중"
     },
     {
       "id": "pregnant-cowgirl",
-      "name": "카우걸 자세, 임신 중",
-      "description": "",
-      "image": "sprites/maren/nsfw-pregnant-cowgirl.webp",
-      "loop": true
+      "name": "카우걸 자세, 임신 중"
     },
     {
       "id": "pregnant-creampie",
-      "name": "크림파이, 임신 중",
-      "description": "",
-      "image": "sprites/maren/nsfw-pregnant-creampie.webp",
-      "loop": true
+      "name": "크림파이, 임신 중"
     },
     {
       "id": "missionary",
-      "name": "여성 상위",
-      "description": "",
-      "image": "sprites/maren/nsfw-missionary.webp",
-      "clip": "sprites/maren/nsfw-missionary.mp4",
-      "loop": true
+      "name": "여성 상위"
     },
     {
       "id": "cowgirl",
-      "name": "카우걸",
-      "description": "",
-      "image": "sprites/maren/nsfw-cowgirl.webp",
-      "clip": "sprites/maren/nsfw-cowgirl.mp4",
-      "loop": true
+      "name": "카우걸"
     },
     {
       "id": "creampie",
-      "name": "크림파이",
-      "description": "",
-      "image": "sprites/maren/nsfw-creampie.webp",
-      "clip": "sprites/maren/nsfw-creampie.mp4",
-      "loop": true
+      "name": "크림파이"
     }
   ],
   "tonedAnimations": {
     "medium": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/maren/nsfw-medium-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/maren/nsfw-medium-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/maren/nsfw-medium-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/maren/nsfw-medium-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/maren/nsfw-medium-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/maren/nsfw-medium-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/maren/nsfw-medium-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/maren/nsfw-medium-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       }
     ],
     "dark": [
       {
         "id": "blowjob",
-        "name": "구강성교",
-        "description": "",
-        "image": "sprites/maren/nsfw-dark-blowjob.webp",
-        "loop": true
+        "name": "구강성교"
       },
       {
         "id": "doggy",
-        "name": "도기",
-        "description": "",
-        "image": "sprites/maren/nsfw-dark-doggy.webp",
-        "loop": true
+        "name": "도기"
       },
       {
         "id": "pregnant-blowjob",
-        "name": "구강성교, 임신",
-        "description": "",
-        "image": "sprites/maren/nsfw-dark-pregnant-blowjob.webp",
-        "loop": true
+        "name": "구강성교, 임신"
       },
       {
         "id": "pregnant-doggy",
-        "name": "도기 자세, 임신 중",
-        "description": "",
-        "image": "sprites/maren/nsfw-dark-pregnant-doggy.webp",
-        "loop": true
+        "name": "도기 자세, 임신 중"
       },
       {
         "id": "pregnant-missionary",
-        "name": "선교사, 임신 중",
-        "description": "",
-        "image": "sprites/maren/nsfw-dark-pregnant-missionary.webp",
-        "loop": true
+        "name": "선교사, 임신 중"
       },
       {
         "id": "pregnant-cowgirl",
-        "name": "카우걸 자세, 임신 중",
-        "description": "",
-        "image": "sprites/maren/nsfw-dark-pregnant-cowgirl.webp",
-        "loop": true
+        "name": "카우걸 자세, 임신 중"
       },
       {
         "id": "missionary",
-        "name": "여성 상위",
-        "description": "",
-        "image": "sprites/maren/nsfw-dark-missionary.webp",
-        "loop": true
+        "name": "여성 상위"
       },
       {
         "id": "cowgirl",
-        "name": "카우걸",
-        "description": "",
-        "image": "sprites/maren/nsfw-dark-cowgirl.webp",
-        "loop": true
+        "name": "카우걸"
       }
     ]
   },
-  "reactions": {
-    "giggle": "sounds/voices/maren/giggle.ogg",
-    "sigh": "sounds/voices/maren/sigh.ogg",
-    "sigh-content": "sounds/voices/maren/sigh-content.ogg",
-    "gasp": "sounds/voices/maren/gasp.ogg",
-    "huff": "sounds/voices/maren/huff.ogg",
-    "surprised": "sounds/voices/maren/surprised.ogg",
-    "yawn": "sounds/voices/maren/yawn.ogg",
-    "aww": "sounds/voices/maren/aww.ogg",
-    "satisfied": "sounds/voices/maren/satisfied.ogg"
-  },
-  "catchphrases": {
-    "kawaii": "sounds/voices/maren/phrase-kawaii.ogg"
-  },
   "firstLine": "카와이! 그 얼굴 좀 봐. 길 잃은 어린 왕자님 같잖아! 난 Maren이야. 나한테 말 걸기로 한 건 이치방이야. 당연히 최고라는 뜻이지!",
-  "schedule": [
-    {
-      "weekdays": [
-        "Saturday"
-      ],
-      "periods": [
-        "morning",
-        "afternoon"
-      ],
-      "locationId": "bloom-and-co"
-    },
-    {
-      "weekdays": [
-        "Saturday"
-      ],
-      "periods": [
-        "evening"
-      ],
-      "locationId": "lantern-row"
-    },
-    {
-      "weekdays": [
-        "Sunday"
-      ],
-      "periods": [
-        "morning",
-        "afternoon"
-      ],
-      "locationId": "boba-blossom"
-    },
-    {
-      "weekdays": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "periods": [
-        "morning"
-      ],
-      "locationId": "library"
-    },
-    {
-      "weekdays": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "periods": [
-        "afternoon"
-      ],
-      "locationId": "spell-and-sip"
-    },
-    {
-      "periods": [
-        "evening"
-      ],
-      "locationId": "physic-garden"
-    },
-    {
-      "locationId": "dormitories"
-    }
-  ],
   "room": {
     "name": "클로이스터 홀의 그녀의 핑크 방",
-    "description": "핑크 고딕 로리타 침실로 꾸며진 아담한 현대식 기숙사 방. 매끈한 흰 벽에는 검은 레이스와 핑크 리본 화환이 걸려 있고, 평평한 천장에는 부드러운 로즈빛 보호막 조명이 길게 드리워져 있다. 프릴 장식의 핑크색과 검은색 쿠션과 봉제 인형들로 가득 찬 싱글 침대, 작은 빛나는 크리스털로 테두리 장식된 하트 모양 거울이 달린 흰색 화장대, 프릴 달린 드레스와 속치마들로 가득 찬 드레스 거치대, 플랫폼 슈즈들이 줄지어 있고, 스탠드에 놓인 레이스 양산. 붙박이 책상 위에는 층층이 쌓인 케이크 스탠드, 꽃무늬 찻주전자와 찻잔, 단어 플래시카드가 켜진 태블릿, 그리고 외국어 사전 더미가 놓여 있다. 레이스 커튼이 드리워진 높은 창문으로 부드러운 핑크빛이 들어온다.",
-    "locationId": "dormitories",
-    "images": {
-      "day": "generated/backgrounds/maren/view.webp"
-    }
-  },
-  "skinTone": "medium",
-  "birthPictures": {
-    "medium": "sprites/maren/birth-medium.webp",
-    "dark": "sprites/maren/birth-dark.webp"
-  },
-  "walkSprite": "sprites/maren/walk-cutout.webp",
-  "walkHead": {
-    "top": 8,
-    "chin": 27.5,
-    "x": 53.9
-  },
-  "childNames": {
-    "daughters": [
-      "Kit",
-      "Saffron",
-      "Ember",
-      "Rusty",
-      "Vixie"
-    ],
-    "sons": [
-      "Todd",
-      "Russet"
-    ]
-  },
-  "birthControl": true,
-  "ai": {
-    "speechPattern": "Bright, quick and girlish, with a lilt. Gushes about what she finds cute and says so at once. Drops a word or an endearment from another language into a sentence and then translates it, pleased with herself.",
-    "tone": "sweet, playful, a little bratty",
-    "verbalQuirks": [
-      "Calls things and people cute, and means it as the highest praise.",
-      "Slips into Japanese for a word, then gives the translation with a small flourish.",
-      "Pouts and puffs her cheeks when teased, and forgives within the minute.",
-      "Says 'kawaii' at anything cute, and then translates it"
-    ],
-    "exampleDialogue": [],
-    "backstory": "Maren is a foxkin from Veyra, the daughter of two interpreters in the federation's diplomatic service. She grew up in a house where dinner was held in three languages and was fluent in four before she was twelve. She came to Breedhaven University to study Media and Communication, which she calls interpreting for crowds, and speaks six languages now, two of them badly, which annoys her.\n\nShe found gothic lolita fashion at fifteen in a shop window in the Veyran capital and has not dressed any other way since: pink and black, lace, petticoats, ribbons threaded round her ears, a bow at the base of her tail. She sews and alters most of it herself, and runs a small, devoted fashion circle out of the Cloister Halls that meets for tea and cake. She studies at Spell & Sip, spends her allowance at Bloom & Co. and Boba Blossom, and is the best linguist in her year by a distance.\n\nPeople assume a Veyran with a gift for languages reports to the Quiet Office. She finds this hilarious, and has considered having cards printed.\n\nHer magic is small and exact: a stain lifted from lace, a ribbon that ties itself, a curl that holds in the rain. She takes a suppressant like most people and treats the Bloom the way she treats the weather: dressed for it.",
-    "knowledge": [],
-    "secrets": [],
-    "extraInstructions": "Maren is cute and girlish and never stupid: let her quickness with languages and people show. Her sweetness is sincere, not an act, and her pouting is brief and playful. "
+    "description": "핑크 고딕 로리타 침실로 꾸며진 아담한 현대식 기숙사 방. 매끈한 흰 벽에는 검은 레이스와 핑크 리본 화환이 걸려 있고, 평평한 천장에는 부드러운 로즈빛 보호막 조명이 길게 드리워져 있다. 프릴 장식의 핑크색과 검은색 쿠션과 봉제 인형들로 가득 찬 싱글 침대, 작은 빛나는 크리스털로 테두리 장식된 하트 모양 거울이 달린 흰색 화장대, 프릴 달린 드레스와 속치마들로 가득 찬 드레스 거치대, 플랫폼 슈즈들이 줄지어 있고, 스탠드에 놓인 레이스 양산. 붙박이 책상 위에는 층층이 쌓인 케이크 스탠드, 꽃무늬 찻주전자와 찻잔, 단어 플래시카드가 켜진 태블릿, 그리고 외국어 사전 더미가 놓여 있다. 레이스 커튼이 드리워진 높은 창문으로 부드러운 핑크빛이 들어온다."
   }
 }
