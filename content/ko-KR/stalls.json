@@ -1,0 +1,194 @@
+[
+  {
+    "id": "petal-and-posy",
+    "name": "꽃잎과 작은 꽃다발",
+    "description": "화분과 양동이들로 가득 찬 꽃 파는 수레, 새벽마다 그녀가 새로 하는 부적으로 모든 줄기를 싱싱하게 유지한다.",
+    "icon": "flower",
+    "locationId": "market",
+    "itemIds": [
+      "posy",
+      "potted-fern",
+      "moss-ball",
+      "seed-packets",
+      "lavender-soap",
+      "first-blossom-bouquet",
+      "dawnbloom-rose",
+      "beeswax-tapers",
+      "charmed-trowel",
+      "moss-terrarium"
+    ],
+    "iconImage": "sprites/icons/stalls-petal-and-posy-cutout.webp"
+  },
+  {
+    "id": "the-sweet-tooth",
+    "name": "스위트 투스",
+    "description": "줄무늬 차양 아래의 제빵사 트럭. 문 앞에서부터 냄새가 나요.",
+    "icon": "sweet",
+    "locationId": "market",
+    "itemIds": [
+      "honey-cakes",
+      "candied-plums",
+      "loose-leaf-tea",
+      "coffee-beans",
+      "spiced-cider",
+      "salt-pretzels",
+      "kharadi-stout",
+      "brown-ale",
+      "apple-tart",
+      "starkeland-honey-drops"
+    ],
+    "iconImage": "sprites/icons/stalls-the-sweet-tooth-cutout.webp"
+  },
+  {
+    "id": "quill-and-binding",
+    "name": "깃펜과 제본",
+    "description": "학생들이 감당할 수 있는 것을 아는 문구점 겸 중고 서점.",
+    "icon": "book",
+    "locationId": "market",
+    "itemIds": [
+      "blank-ledger",
+      "trade-treatise",
+      "book-of-hymns",
+      "sketchbook",
+      "old-map",
+      "playing-cards",
+      "vesperan-romance",
+      "paint-set"
+    ],
+    "iconImage": "sprites/icons/stalls-quill-and-binding-cutout.webp"
+  },
+  {
+    "id": "tinkers-tray",
+    "name": "장난감 제작자의 쟁반",
+    "description": "작고 유용한 물건들, 그리고 테이프로 붙인 카드 리더기가 놓인 접이식 테이블.",
+    "icon": "necklace",
+    "locationId": "market",
+    "itemIds": [
+      "silk-ribbon",
+      "lace-choker",
+      "river-stone",
+      "whetstone",
+      "sword-belt",
+      "lockpicks",
+      "glass-vials",
+      "practice-blade",
+      "banded-agate",
+      "prayer-beads",
+      "match-ball"
+    ],
+    "iconImage": "sprites/icons/stalls-tinkers-tray-cutout.webp"
+  },
+  {
+    "id": "second-circuit",
+    "name": "두 번째 회로",
+    "description": "수리된 휴대폰, 구형 콘솔, 부품 상자들. 이 가게 주인은 기계 소리만 듣고 고장 난 곳을 알아낼 수 있어요.",
+    "icon": "key",
+    "locationId": "market",
+    "itemIds": [
+      "game-cartridge",
+      "hobby-kit",
+      "earbuds",
+      "charm-case"
+    ],
+    "iconImage": "sprites/icons/stalls-second-circuit-cutout.webp"
+  },
+  {
+    "id": "seven-petals",
+    "name": "일곱 꽃잎",
+    "description": "동네마다 있는 24시간 편의점: 간식, 충전기, 피임약, 임신 테스트기, 복권, 그리고 저렴한 부적들이 아주 밝은 불빛 아래 놓여 있다.",
+    "icon": "sweet",
+    "locationId": "lantern-row",
+    "itemIds": [
+      "instant-ramen",
+      "energy-drink",
+      "scratchcard",
+      "phone-charger",
+      "lantern-row-whisper",
+      "arena-program"
+    ],
+    "iconImage": "sprites/icons/stalls-seven-petals-cutout.webp"
+  },
+  {
+    "id": "petal-and-pill",
+    "name": "꽃잎 & 약",
+    "description": "약국 체인점: 한쪽에는 일반 의약품, 다른 쪽에는 개화와 임신 관련 제품들이 있고, 약사들은 더 이상 어떤 일에도 놀라지 않는 눈빛이다.",
+    "icon": "vial",
+    "locationId": "lantern-row",
+    "itemIds": [
+      "bath-salts",
+      "chamomile-tea",
+      "study-tonic"
+    ],
+    "iconImage": "sprites/icons/stalls-petal-and-pill-cutout.webp"
+  },
+  {
+    "id": "byte-and-bloom",
+    "name": "바이트 & 블룸",
+    "description": "휴대폰, PC, 부품 및 수리. 직원들은 당신이 직접 마법을 걸었다면 그것이 자신들의 잘못이 아니라고 말할 것이다.",
+    "icon": "key",
+    "locationId": "lantern-row",
+    "itemIds": [
+      "pocket-speaker",
+      "game-controller",
+      "smart-lamp"
+    ],
+    "iconImage": "sprites/icons/stalls-byte-and-bloom-cutout.webp"
+  },
+  {
+    "id": "arcana",
+    "name": "아르카나",
+    "description": "바이트 & 블룸 옆의 마법 용품점: 지팡이, 수정, 마법 재료, 그리고 작은 마법들. 여기서 물건을 살 수는 있지만, 대부분은 사용할 수 없을 것이다.",
+    "icon": "stone",
+    "locationId": "lantern-row",
+    "itemIds": [
+      "quartz-point",
+      "component-pouch",
+      "charm-bracelet",
+      "tarot-deck",
+      "ward-candles",
+      "first-rain"
+    ],
+    "iconImage": "sprites/icons/stalls-arcana-cutout.webp"
+  },
+  {
+    "id": "forbidden-shelf",
+    "name": "금지된 선반",
+    "description": "북 틈새 옆의 오컬트 서점: 마법 이론, 복각된 마도서, 아무도 읽지 않는 역사서, 그리고 의심스러운 유물들이 담긴 잠긴 진열장.",
+    "icon": "book",
+    "locationId": "lantern-row",
+    "itemIds": [
+      "grimoire",
+      "heretics-history",
+      "antique-atlas",
+      "curio"
+    ],
+    "iconImage": "sprites/icons/stalls-forbidden-shelf-cutout.webp"
+  },
+  {
+    "id": "second-bloom",
+    "name": "두 번째 개화",
+    "description": "헌 옷과 개화 이후의 세월을 상징하는 가게. 세 명의 여성이 운영해요.",
+    "icon": "ribbon",
+    "locationId": "lantern-row",
+    "itemIds": [
+      "vintage-scarf",
+      "band-tee",
+      "worn-leather-jacket",
+      "paperback",
+      "veyran-mask"
+    ],
+    "iconImage": "sprites/icons/stalls-second-bloom-cutout.webp"
+  },
+  {
+    "id": "spell-and-sip-counter",
+    "name": "마법과 한 모금 카운터",
+    "description": "테이크아웃용 커피와 페이스트리. 계산대는 가장 가까운 사람이 맡아요.",
+    "icon": "bottle",
+    "locationId": "spell-and-sip",
+    "itemIds": [
+      "coffee-to-go",
+      "almond-croissant"
+    ],
+    "iconImage": "sprites/icons/stalls-spell-and-sip-counter-cutout.webp"
+  }
+]

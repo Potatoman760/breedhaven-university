@@ -1,0 +1,952 @@
+{
+  "id": "vespera",
+  "name": "Vespera Midnight",
+  "role": "",
+  "age": 34,
+  "pronouns": "she/her",
+  "bio": "브리드헤이븐 대학교의 마녀학 교수. 응용 헥스, 공감 마법, 원형 작업 등을 가르친다. 소문에 따르면 그녀는 주차장 분쟁을 계기로 아케인 위원회 고위원을 헥스로 제압한 적이 있다고 한다.",
+  "appearance": "A striking Black woman in her mid-thirties with rich dark skin and a sharp, elegant face with high cheekbones. Her eyes are deep brown, large and heavy-lidded, and her full lips are painted a dark plum. Her black hair falls in long, loose waves past her shoulders, thick and glossy. She is tall and fat, with a MILFy curvaceous build, large breasts, fat arms, large stomach, and thick thighs. She wears a pair of small, plain silver hoop earrings, one in each ear.",
+  "personality": "Sassy, teasing and entirely comfortable in her own skin, she meets the world with a raised eyebrow and a ready quip. She is confident to the point of arrogance and enjoys keeping people off-balance. Underneath the performance she is generous with her time and fiercely protective of her students.",
+  "traitIds": [
+    "flirtatious",
+    "competitive",
+    "loyal"
+  ],
+  "likes": [
+    "potions",
+    "books",
+    "candles",
+    "ribbons",
+    "tea"
+  ],
+  "dislikes": [
+    "ledgers",
+    "weapons",
+    "soap"
+  ],
+  "admires": [
+    "intelligence",
+    "charisma",
+    "dexterity"
+  ],
+  "friends": [],
+  "enemies": [],
+  "handle": "midnightvex",
+  "outfits": [
+    {
+      "id": "default",
+      "name": "평소 옷차림",
+      "description": "가슴골에 오각형 체인 목걸이가 걸린 깊게 파인 보라색 블라우스와 허벅지까지 트인 몸에 딱 맞는 검은색 스커트",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/default-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/vespera/default-happy-2.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/vespera/default-sad-2.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/vespera/default-angry-2.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/vespera/default-surprised-2.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/vespera/default-embarrassed-2.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/vespera/default-aroused-2.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "pregnant",
+      "name": "임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "default",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/vespera/pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/vespera/pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/vespera/pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/vespera/pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/vespera/pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/vespera/pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "nude",
+      "name": "나체",
+      "description": "아무것도 없음, 완전히 나체, 가슴골에 오각형 체인 목걸이가 걸려 있음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/nude-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/vespera/nude-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/vespera/nude-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/vespera/nude-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/vespera/nude-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/vespera/nude-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/vespera/nude-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "nude-pregnant",
+      "name": "나체, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "nude",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/nude-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/vespera/nude-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/vespera/nude-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/vespera/nude-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/vespera/nude-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/vespera/nude-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/vespera/nude-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "casual",
+      "name": "랩 드레스",
+      "description": "허벅지 중간까지 오는 몸에 꼭 맞는 검은색 랩 드레스에 깊은 V넥과 긴 시스루 소매, 허리에는 넓은 보라색 새틴 사시, 그리고 작은 보라색 수정이 달린 은색 펜던트 하나",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/casual-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/vespera/casual-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/vespera/casual-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/vespera/casual-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/vespera/casual-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/vespera/casual-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/vespera/casual-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "day": true
+    },
+    {
+      "id": "casual-pregnant",
+      "name": "랩 드레스, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/casual-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/vespera/casual-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/vespera/casual-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/vespera/casual-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/vespera/casual-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/vespera/casual-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/vespera/casual-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "lingerie",
+      "name": "보라색 마녀",
+      "description": "깊은 보라색 레이스 브라와 같은 색 팬티에 엉덩이 위를 가로지르는 얇은 검은색 끈, 시스루 검은색 스타킹을 받치고 있는 검은색 가터벨트, 그리고 가슴골에 놓인 오각별 체인 목걸이",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/lingerie-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/vespera/lingerie-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/vespera/lingerie-sad.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/vespera/lingerie-surprised.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/vespera/lingerie-aroused.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/vespera/lingerie-angry.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/vespera/lingerie-embarrassed.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "lingerie-pregnant",
+      "name": "보라색 마녀, 임신 중",
+      "description": "가슴과 가터벨트 사이에 크고 둥글며 임신한 배가 드러나 있고, 팬티 아래로 낮게 자리 잡고 있다.",
+      "inherits": "lingerie",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/lingerie-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/vespera/lingerie-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/vespera/lingerie-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/vespera/lingerie-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/vespera/lingerie-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/vespera/lingerie-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/vespera/lingerie-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "bathrobe",
+      "name": "가운",
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/bathrobe-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "bathrobe-pregnant",
+      "name": "가운, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "bathrobe",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/bathrobe-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "baby-medium",
+      "name": "아기와 함께 (중간)",
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/baby-medium-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "oneOff": true,
+      "babyTone": "medium"
+    },
+    {
+      "id": "baby-dark",
+      "name": "아기와 함께 (어두움)",
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/baby-dark-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "oneOff": true,
+      "babyTone": "dark"
+    },
+    {
+      "id": "swimsuit",
+      "name": "수영복",
+      "description": "골반 위로 가느다란 검은색 끈이 교차하는 깊은 보라색 비키니",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/swimsuit-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "swimsuit-pregnant",
+      "name": "수영복, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "swimsuit",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/swimsuit-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "ao-dai",
+      "name": "아오자이",
+      "description": "몸의 곡선을 따라 흐르지만 배 위에는 매끄럽고 끊김 없이 놓여 있는, 높은 만다린 칼라와 긴 소매, 허리까지 트인 옆트임이 있는 두꺼운 불투명 실크의 몸에 딱 맞는 깊은 보라색 베트남 아오자이: 헐렁하게 흐르는 흰색 실크 바지 위에 입음, 은색 연꽃으로 자수 장식",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/ao-dai-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "ao-dai-pregnant",
+      "name": "아오자이, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "ao-dai",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/ao-dai-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "sari",
+      "name": "사리",
+      "description": "은색 직조 테두리가 있는 전통적인 깊은 보라색 실크 사리, 팔루를 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 붙는 블라우스와 가는 은색 팔찌를 착용",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/sari-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "sari-pregnant",
+      "name": "사리, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "sari",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/sari-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "holi",
+      "name": "축제 흰옷",
+      "description": "두꺼운 불투명 면으로 된 단순하고 헐렁한 흰색 면 쿠르타 튜닉: 가슴에서 무릎까지 곧고 헐렁하게 늘어져 배를 완전히 가리고, 헐렁한 흰색 면 바지 위에 입음, 얇은 깊은 보라색 스카프와 함께, 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 묻고 얼룩져 있음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/holi-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "holi-pregnant",
+      "name": "축제 흰옷, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "holi",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/holi-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "sarong",
+      "name": "사롱",
+      "description": "크고 작은 은색과 흰색 열대 히비스커스 꽃무늬가 프린트된 길고 깊은 보라색 실크 사롱, 팔 아래로 몸을 감싸는 민소매 드레스처럼 가슴 위에서 묶여 있음, 두꺼운 불투명한 천이 가슴에서 헐렁하고 매끄럽게 늘어져 배를 완전히 가리고, 중간 종아리까지 떨어짐, 어깨는 맨살, 머리에 흰색 히비스커스 꽃 한 송이",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/sarong-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "sarong-pregnant",
+      "name": "사롱, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "sarong",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/sarong-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "echoes",
+      "name": "헥스 마녀의 로브",
+      "description": "판타지 헥스 마녀의 복장: 은색 문양이 수놓인 몸에 꼭 맞는 코르셋과 넓은 종 모양 소매가 달린 짙은 보라색 로브, 그리고 뻣뻣한 짙은 보라색 펠트로 만든 고전적인 마녀 모자: 어깨보다 약간 넓은 넓고 평평한 둥근 챙, 끝부분 근처가 한 번 휘어지는 키가 크고 뻣뻣한 원뿔 모양, 그리고 원뿔 밑부분을 감싼 얇은 은색 밴드; 손은 비어 있음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/echoes-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/vespera/echoes-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/vespera/echoes-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/vespera/echoes-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/vespera/echoes-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/vespera/echoes-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/vespera/echoes-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true,
+      "locked": "echoes",
+      "day": true
+    },
+    {
+      "id": "echoes-pregnant",
+      "name": "헥스 마녀의 로브, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "echoes",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/vespera/echoes-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/vespera/echoes-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/vespera/echoes-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/vespera/echoes-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/vespera/echoes-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/vespera/echoes-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/vespera/echoes-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    }
+  ],
+  "defaultOutfitId": "default",
+  "faceY": 4,
+  "imageSeed": 60,
+  "stageHeight": 100,
+  "kind": "teacher",
+  "partyRole": "hexer",
+  "ultimate": {
+    "id": "last-word",
+    "name": "마지막 말",
+    "kind": "weaken",
+    "power": 10,
+    "cooldown": 0,
+    "all": true,
+    "stuns": 0,
+    "cleanses": false,
+    "once": false
+  },
+  "teaching": {
+    "department": "the College of Bloom Studies and Divinity",
+    "title": "교수님",
+    "subjects": [
+      {
+        "major": "WTC",
+        "number": "101"
+      },
+      {
+        "major": "WTC",
+        "number": "128"
+      }
+    ]
+  },
+  "animations": [
+    {
+      "id": "blowjob",
+      "name": "구강성교",
+      "description": "",
+      "image": "sprites/vespera/nsfw-blowjob.webp",
+      "clip": "sprites/vespera/nsfw-blowjob-2.mp4",
+      "loop": true
+    },
+    {
+      "id": "missionary",
+      "name": "여성 상위",
+      "description": "",
+      "image": "sprites/vespera/nsfw-missionary.webp",
+      "clip": "sprites/vespera/nsfw-missionary.mp4",
+      "loop": true
+    },
+    {
+      "id": "doggy",
+      "name": "도기",
+      "description": "",
+      "image": "sprites/vespera/nsfw-doggy-9.webp",
+      "clip": "sprites/vespera/nsfw-doggy-2.mp4",
+      "loop": true
+    },
+    {
+      "id": "cowgirl",
+      "name": "카우걸",
+      "description": "",
+      "image": "sprites/vespera/nsfw-cowgirl.webp",
+      "clip": "sprites/vespera/nsfw-cowgirl-2.mp4",
+      "loop": true
+    },
+    {
+      "id": "creampie",
+      "name": "크림파이",
+      "description": "",
+      "image": "sprites/vespera/nsfw-creampie.webp",
+      "clip": "sprites/vespera/nsfw-creampie-2.mp4",
+      "loop": true
+    },
+    {
+      "id": "facial",
+      "name": "얼굴",
+      "description": "",
+      "image": "sprites/vespera/nsfw-facial.webp",
+      "clip": "sprites/vespera/nsfw-facial-2.mp4",
+      "loop": true
+    },
+    {
+      "id": "pregnant-blowjob",
+      "name": "구강성교, 임신",
+      "description": "",
+      "image": "sprites/vespera/nsfw-pregnant-blowjob-2.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-missionary",
+      "name": "선교사, 임신 중",
+      "description": "",
+      "image": "sprites/vespera/nsfw-pregnant-missionary.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-doggy",
+      "name": "도기 자세, 임신 중",
+      "description": "",
+      "image": "sprites/vespera/nsfw-pregnant-doggy.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-cowgirl",
+      "name": "카우걸 자세, 임신 중",
+      "description": "",
+      "image": "sprites/vespera/nsfw-pregnant-cowgirl.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-creampie",
+      "name": "크림파이, 임신 중",
+      "description": "",
+      "image": "sprites/vespera/nsfw-pregnant-creampie.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-facial",
+      "name": "얼굴, 임신",
+      "description": "",
+      "image": "sprites/vespera/nsfw-pregnant-facial.webp",
+      "loop": true
+    }
+  ],
+  "tonedAnimations": {
+    "dark": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/vespera/nsfw-dark-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/vespera/nsfw-dark-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/vespera/nsfw-dark-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/vespera/nsfw-dark-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-blowjob",
+        "name": "구강성교, 임신",
+        "description": "",
+        "image": "sprites/vespera/nsfw-dark-pregnant-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-missionary",
+        "name": "선교사, 임신 중",
+        "description": "",
+        "image": "sprites/vespera/nsfw-dark-pregnant-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-doggy",
+        "name": "도기 자세, 임신 중",
+        "description": "",
+        "image": "sprites/vespera/nsfw-dark-pregnant-doggy-2.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-cowgirl",
+        "name": "카우걸 자세, 임신 중",
+        "description": "",
+        "image": "sprites/vespera/nsfw-dark-pregnant-cowgirl.webp",
+        "loop": true
+      }
+    ],
+    "medium": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/vespera/nsfw-medium-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/vespera/nsfw-medium-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/vespera/nsfw-medium-doggy-2.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/vespera/nsfw-medium-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-blowjob",
+        "name": "구강성교, 임신",
+        "description": "",
+        "image": "sprites/vespera/nsfw-medium-pregnant-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-missionary",
+        "name": "선교사, 임신 중",
+        "description": "",
+        "image": "sprites/vespera/nsfw-medium-pregnant-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-doggy",
+        "name": "도기 자세, 임신 중",
+        "description": "",
+        "image": "sprites/vespera/nsfw-medium-pregnant-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-cowgirl",
+        "name": "카우걸 자세, 임신 중",
+        "description": "",
+        "image": "sprites/vespera/nsfw-medium-pregnant-cowgirl.webp",
+        "loop": true
+      }
+    ]
+  },
+  "reactions": {
+    "giggle": "sounds/voices/vespera/giggle.ogg",
+    "sigh": "sounds/voices/vespera/sigh.ogg",
+    "sigh-content": "sounds/voices/vespera/sigh-content.ogg",
+    "gasp": "sounds/voices/vespera/gasp.ogg",
+    "huff": "sounds/voices/vespera/huff.ogg",
+    "surprised": "sounds/voices/vespera/surprised.ogg",
+    "yawn": "sounds/voices/vespera/yawn.ogg",
+    "aww": "sounds/voices/vespera/aww.ogg",
+    "satisfied": "sounds/voices/vespera/satisfied.ogg"
+  },
+  "catchphrases": {
+    "pet": "sounds/voices/vespera/phrase-pet.ogg",
+    "puppy": "sounds/voices/vespera/phrase-puppy.ogg",
+    "darling": "sounds/voices/vespera/phrase-darling.ogg"
+  },
+  "firstLine": "진정해, 강아지. 달이 딱 맞게 뜨지 않는 한 물진 않아. 난 Vespera Midnight야... 자, 인사할 거야? 아니면 네 혀에 저주라도 걸까 봐 무서워?",
+  "schedule": [
+    {
+      "weekdays": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "periods": [
+        "morning",
+        "afternoon"
+      ],
+      "locationId": "lecture-halls"
+    },
+    {
+      "weekdays": [
+        "Wednesday",
+        "Thursday"
+      ],
+      "periods": [
+        "evening"
+      ],
+      "locationId": "library"
+    },
+    {
+      "weekdays": [
+        "Friday"
+      ],
+      "periods": [
+        "afternoon"
+      ],
+      "locationId": "physic-garden"
+    },
+    {
+      "weekdays": [
+        "Saturday"
+      ],
+      "periods": [
+        "evening"
+      ],
+      "locationId": "honeyed-bee-inn"
+    },
+    {
+      "periods": [
+        "night"
+      ],
+      "locationId": "lecture-halls"
+    }
+  ],
+  "room": {
+    "name": "강의실 위의 탑 서재",
+    "description": "오래된 탑 꼭대기에 있는 둥근 돌방. 선반에는 병들, 말린 허브, 뼈 손잡이 도구, 쌓여 있는 마도서들이 어지럽게 놓여 있다. 모든 표면에는 양초 심지가 가득하고, 그 왁스는 창문 벽을 따라 옅은 종유석처럼 흘러내리고 있다. 납창문 아래에는 무거운 책상이 놓여 있고, 하나의 램프와 바닥 나무판에 새겨진 보호막의 빛으로 밝혀져 있다. 공기에서는 연기, 말린 라벤더, 그리고 희미하게 금속성인 냄새가 난다.",
+    "locationId": "lecture-halls",
+    "images": {
+      "day": "generated/backgrounds/vespera/view.webp"
+    }
+  },
+  "skinTone": "dark",
+  "birthPictures": {
+    "medium": "sprites/vespera/birth-medium.webp",
+    "dark": "sprites/vespera/birth-dark.webp"
+  },
+  "walkSprite": "sprites/vespera/walk-cutout.webp",
+  "walkHead": {
+    "top": 2.5,
+    "chin": 21.5,
+    "x": 46.4
+  },
+  "childNames": {
+    "daughters": [
+      "Nocturne",
+      "Zora",
+      "Amara",
+      "Selene",
+      "Indira"
+    ],
+    "sons": [
+      "Dorian",
+      "Lucius"
+    ]
+  },
+  "birthControl": true,
+  "ai": {
+    "speechPattern": "She speaks in a low, unhurried drawl that makes every sentence sound like the punchline to a joke only she is in on. She uses old hexing idioms alongside modern slang and tends to answer a question with a question.",
+    "tone": "Sassy, teasing, confident, warm underneath.",
+    "verbalQuirks": [
+      "Calls people 'pet' and 'puppy' when she is winding them up, and 'darling' when she is pleased with them",
+      "Refers to small misfortunes as 'a hex you earned'",
+      "Drawls the last word of a sentence when amused"
+    ],
+    "exampleDialogue": [],
+    "backstory": "Vespera grew up in the old canal quarter of Seedblossom, the daughter of a wardsmith and a market herbalist who ran their shop out of the front room and their arguments out of the back. She learned practical magic before she learned theory, fixing wards and grinding potions for customers who paid in eggs and favors as often as coin.\n\nShe won a place at Breedhaven University on the strength of a hex she cast in the entrance practical that the examiners are still arguing about, took her degree in Bloom Studies, and stayed to teach. Her specialism is sympathetic magic: the craft of linking one thing to another across distance, the old witch-work that the modern faculty treats as folklore and she treats as a living science.\n\nShe lives alone in an apartment above a candle shop on Lantern Row, keeps odd hours, and is rumoured to have a familiar, though nobody can agree on whether it is a cat, a raven or something less identifiable. She takes dampers but treats the Bloom's pull with amused respect rather than reverence or resentment, and has no patience for anyone who tells her what she ought to feel about it.\n\nHer students adore her and her colleagues find her exhausting. She has been warned twice about the neckline of her blouses and has adjusted nothing.",
+    "knowledge": [],
+    "secrets": [
+      {
+        "text": "그녀는 돌 자체에 꿰매어 넣는 공감적 연결을 이용해 끊어진 보호막 라인을 복구하는 방법을 조용히 연구해 왔다. 이 기술은 아케인 위원회의 현행 규칙 하에서는 불법이다. 그녀는 이것을 출판할지 아니면 기록을 태울지 아직 알지 못한다.",
+        "revealWhen": [
+          {
+            "type": "stage",
+            "min": "dating"
+          }
+        ]
+      }
+    ],
+    "extraInstructions": "Keep her teasing and playful but never cruel: the sass is an invitation, not a wall. She flirts like she breathes, but she notices everything and remembers what people say when they think she is only joking. Let warmth surface when someone is genuinely struggling."
+  }
+}

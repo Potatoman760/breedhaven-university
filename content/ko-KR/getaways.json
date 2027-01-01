@@ -1,0 +1,432 @@
+{
+  "notice": {
+    "fromId": "tamsin",
+    "day": 14,
+    "hour": 11,
+    "text": "첫 일요일이라 수업 바꾸느라 허둥댈 일도 없고 벌써부터 너무 지루해. 휴대폰에 있는 Trips 앱 좀 봐봐. 브라이트쇼어 해변이랑 보드워크 주말 예약도 있고, 아니면 퍼른홀로 소나무 숲에서 호수 캠핑도 할 수 있대. 나 따라가달라고 애원하는 건 아니지만, {player}, 그냥 괜찮은 친구가 필요하면 나 어디 있는지 알잖아."
+  },
+  "trips": [
+    {
+      "id": "brightshore-weekend",
+      "name": "브라이트쇼어에서의 주말",
+      "locationId": "brightshore",
+      "description": "태양, 소금물, 그리고 밤늦은 산책로 불빛이 가득한 이틀간의 해안 휴가.",
+      "summary": "해변 휴양 마을",
+      "days": 2,
+      "startsOn": "Saturday",
+      "from": {
+        "month": "goldenhay",
+        "day": 1
+      },
+      "until": {
+        "month": "emberfall",
+        "day": 20
+      },
+      "most": 2,
+      "price": 90,
+      "gain": {
+        "affection": 7,
+        "trust": 5,
+        "desire": 7
+      },
+      "minStage": "friend",
+      "road": "sprites/fx/drive-road-coast.webp",
+      "homeAt": 17,
+      "blurb": "대학교에서 차로 두 시간 거리에 있는 해안의 화창한 바닷가 마을: 백사장, 맑은 청록색 물, 절벽 위의 흰색 오두막들, 그리고 끝에 관람차가 있는 오래된 나무 부두.",
+      "highlights": [
+        "따뜻한 백사장과 청록색 파도가 끝없이 펼쳐져 있습니다",
+        "만(灣)이 내려다보이는 절벽 위의 오두막",
+        "어둠이 내린 보드워크와 부두",
+        "해변의 관람차를 타다",
+        "갓 튀긴 짭조름한 생선과 차가운 레몬 아이스",
+        "이른 아침 수영하기 좋은 조용한 암초 만"
+      ],
+      "rating": 4.8,
+      "program": [
+        {
+          "id": "beach",
+          "name": "해변에서의 하루",
+          "day": 1,
+          "startHour": 12,
+          "hours": 4,
+          "viewId": "beach",
+          "animations": [
+            "drive-there",
+            "beach"
+          ],
+          "description": "오후 햇살이 하얀 모래에 밝게 비치고, 청록색 물결이 잔잔하고 맑게 밀려옵니다. 줄무늬 파라솔이 물가 바로 위에서 그들의 수건을 그늘지게 합니다.",
+          "direction": "You are away for the weekend with {player} at Brightshore, a seaside resort town on the coast: he asked you along, and you said yes. You have just arrived after the drive and come down to the beach in your swimsuit. Swim, sunbathe, play in the waves and enjoy the afternoon with him.",
+          "castSize": 2,
+          "outfitId": "swimsuit"
+        },
+        {
+          "id": "boardwalk",
+          "name": "밤의 보드워크",
+          "day": 1,
+          "startHour": 19,
+          "hours": 3,
+          "viewId": "boardwalk",
+          "animations": [
+            "boardwalk"
+          ],
+          "description": "전구 조명과 따뜻한 스펠램프가 나무 보드워크를 따라 빛나며, 아래 어두운 물에 반사됩니다. 부두 끝에서는 관람차가 게임 가판대와 음식 노점들 사이를 천천히 돌아갑니다.",
+          "direction": "You are away for the weekend with {player} at Brightshore, a seaside resort town on the coast: he asked you along, and you said yes. It is the evening. Walk the boardwalk and the pier with him: eat from the stalls, play the games, and ride the Ferris wheel over the dark sea.",
+          "castSize": 2
+        },
+        {
+          "id": "sunrise-swim",
+          "name": "일출 수영",
+          "day": 2,
+          "startHour": 7,
+          "hours": 2,
+          "viewId": "cove",
+          "animations": [
+            "sunrise-swim"
+          ],
+          "description": "작은 암초 만은 조용하고 보호받는 느낌이며, 일요일 아침 해가 잔잔한 물을 금빛과 분홍빛으로 물들입니다. 조수 간만의 차가 높아 잔잔하며, 바닥의 모래까지 맑게 보입니다.",
+          "direction": "You are away for the weekend with {player} at Brightshore, a seaside resort town on the coast: he asked you along, and you said yes. It is the last morning, early. You have slipped out to a sheltered cove with him for a swim at sunrise, with nobody else on the beach. Swim with him before the drive home.",
+          "castSize": 2,
+          "outfitId": "swimsuit"
+        }
+      ]
+    },
+    {
+      "id": "fernhollow-camping",
+      "name": "Fernhollow에서의 캠핑",
+      "locationId": "fernhollow",
+      "description": "소나무 숲에서의 평화로운 2일 캠핑 여행: 트레일 하이킹, 모닥불, 그리고 물가에서의 아침.",
+      "summary": "호수 옆 오래된 소나무 숲의 캠핑장",
+      "days": 2,
+      "startsOn": "Saturday",
+      "from": {
+        "month": "goldenhay",
+        "day": 1
+      },
+      "until": {
+        "month": "harvestwane",
+        "day": 31
+      },
+      "most": 2,
+      "price": 40,
+      "gain": {
+        "affection": 5,
+        "trust": 5,
+        "desire": 3
+      },
+      "minStage": "friend",
+      "homeAt": 16,
+      "blurb": "대학교에서 차로 한 시간 거리에 있는 오래된 소나무 숲 속의 조용한 캠핑장: 키 큰 나무들, 부드러운 바늘잎 길, 나무로 된 부두가 있는 맑은 호수, 그리고 주(州)에서 가장 어두운 밤하늘.",
+      "highlights": [
+        "오래된 소나무 숲을 가로지르는 그늘진 오솔길",
+        "나무 아래의 개인 호숫가 캠핑장",
+        "황혼녘 야외 장작불 위 요리",
+        "따뜻한 캠핑 랜턴이 있는 넓은 캔버스 텐트",
+        "도시 불빛에서 먼 맑은 밤하늘",
+        "나무 부두에서 바라보는 안개 낀 일출 풍경"
+      ],
+      "rating": 4.6,
+      "program": [
+        {
+          "id": "trail",
+          "name": "오솔길을 따라",
+          "day": 1,
+          "startHour": 11,
+          "hours": 3,
+          "viewId": "trail",
+          "animations": [
+            "drive-there",
+            "trail"
+          ],
+          "description": "높은 소나무 캐노피 사이로 오후 햇살이 비쳐 내려와 바늘잎이 깔린 오솔길을 만들고 있다. 공기는 따뜻한 수지 냄새와 축축한 흙냄새가 섞여 있고, 앞쪽 나무들 사이로 호수의 반짝임이 보인다.",
+          "direction": "You are away for the weekend with {player} at Fernhollow, a campground in the old pine woods by a lake: he asked you along, and you said yes. You have just arrived after the drive and pitched the tent. Now you are hiking the forest trail with him toward the lake. Enjoy the walk and the woods.",
+          "castSize": 2
+        },
+        {
+          "id": "campfire",
+          "name": "모닥불 주변",
+          "day": 1,
+          "startHour": 19,
+          "hours": 4,
+          "viewId": "campfire",
+          "animations": [
+            "campfire"
+          ],
+          "description": "텐트 밖 돌 원형지대에서 모닥불이 타닥거리며 주변 소나무들에 따뜻한 빛을 드리운다. 어두운 나무들 위로는 밤하늘이 맑고 별들로 가득하다.",
+          "direction": "You are away for the weekend with {player} at Fernhollow, a campground in the old pine woods by a lake: he asked you along, and you said yes. It is night at the campsite. Sit around the fire with him: cook, talk, look at the stars, and share the one tent when it is time to sleep.",
+          "castSize": 2
+        },
+        {
+          "id": "dawn-lake",
+          "name": "호수의 새벽",
+          "day": 2,
+          "startHour": 7,
+          "hours": 2,
+          "viewId": "lake",
+          "animations": [
+            "dawn-lake"
+          ],
+          "description": "옅은 새벽빛이 호수 위로 퍼지고, 얇은 안개 장막이 물 위를 떠다닌다. 오래된 나무 부두는 고요함 속으로 뻗어 있으며, 일요일 아침 이슬로 축축하다.",
+          "direction": "You are away for the weekend with {player} at Fernhollow, a campground in the old pine woods by a lake: he asked you along, and you said yes. It is the last morning, at dawn. You are out on the dock with him over the misty lake, with coffee from the fire, before packing up and driving home.",
+          "castSize": 2
+        }
+      ]
+    },
+    {
+      "id": "jadewater-cruise",
+      "name": "자데워 베이 유람",
+      "locationId": "jadewater",
+      "description": "자데워터 만의 고요한 섬들을 밤새 항해하는 올인클루시브 주말 전세 비행선.",
+      "summary": "웅장한 카르스트 섬들이 펼쳐진 에메랄드빛 만으로, 붉은 돛을 단 고급 범선이 밤새 항해합니다.",
+      "days": 2,
+      "startsOn": "Saturday",
+      "from": {
+        "month": "goldenhay",
+        "day": 1
+      },
+      "until": {
+        "month": "frostveil",
+        "day": 31
+      },
+      "most": 2,
+      "price": 250,
+      "gain": {
+        "affection": 12,
+        "trust": 10,
+        "desire": 10
+      },
+      "minStage": "dating",
+      "road": "sprites/fx/fly-sky.webp",
+      "travel": "airship",
+      "homeAt": 18,
+      "blurb": "대학교에서 특급 비행선으로 두 시간 거리에 있는 남쪽 해안의 광활한 열대 만. 수천 개의 우뚝 솟은 석회암 섬들, 잔잔한 에메랄드빛 물, 숨겨진 해식 동굴, 그리고 항구에 기다리는 붉은 돛을 단 고급 목조 범선.",
+      "highlights": [
+        "남쪽 해안으로 가는 일등석 비행선 여정",
+        "붉은 돛을 단 목조 범선에서의 하룻밤 항해",
+        "수천 개의 우뚝 솟은 석회암 카르스트 섬",
+        "쿠션이 깔린 티크 상층 갑판에서의 일몰",
+        "따뜻한 황동 랜턴 불빛이 비추는 개인 객실",
+        "빛나는 바닷속 동굴로 떠나는 아침의 작은 보트 여행"
+      ],
+      "rating": 4.9,
+      "program": [
+        {
+          "id": "islands",
+          "name": "섬들 사이",
+          "day": 1,
+          "startHour": 13,
+          "hours": 4,
+          "viewId": "deck",
+          "outfitId": "ao-dai",
+          "animations": [
+            "drive-there",
+            "bay"
+          ],
+          "castSize": 2,
+          "description": "붉은 돛이 따뜻한 오후의 미풍을 받아 나무 범선이 잔잔한 녹색 물 위를 미끄러지듯 나아간다. 햇살 가득한 티크 갑판 주변으로는 울창한 정글로 뒤덮인 가파른 석회암 절벽이 만에서 곧게 솟아 있다.",
+          "direction": "You are away for the weekend with {player} at Jadewater Bay, a bay of towering karst islands far to the south: he flew you there by airship and booked a luxury cruise junk for the night, and you said yes. You have just landed and come aboard. The junk is gliding between the islands, and you are on the deck with him: take in the view, the cliffs and the water, and enjoy being so far from campus with him."
+        },
+        {
+          "id": "cabin",
+          "name": "오두막",
+          "day": 1,
+          "startHour": 20,
+          "hours": 3,
+          "viewId": "cabin",
+          "outfitId": "ao-dai",
+          "animations": [
+            "cabin"
+          ],
+          "castSize": 2,
+          "description": "따뜻한 황동 등불이 어두운 목재와 비단 침구 위로 부드러운 빛을 드리웁니다. 넓은 창밖으로는 달빛에 비친 물 위로 섬들의 실루엣이 느릿하게 떠다닙니다.",
+          "direction": "You are away for the weekend with {player} at Jadewater Bay, a bay of towering karst islands far to the south: he flew you there by airship and booked a luxury cruise junk for the night, and you said yes. It is night, and you are in your private cabin aboard with him: the door locked, lantern light, the moonlit bay through the window. It is intimate and nobody will disturb you."
+        },
+        {
+          "id": "cave",
+          "name": "바닷속 동굴",
+          "day": 2,
+          "startHour": 9,
+          "hours": 3,
+          "viewId": "cave",
+          "animations": [
+            "sea-cave"
+          ],
+          "castSize": 2,
+          "description": "나무로 된 작은 배가 낮은 돌 아치 아래로 미끄러져 들어가자, 거대한 바다 동굴의 시원하고 고요한 분위기가 감돌았습니다. 아침 햇살이 입구의 물에 반사되어, 매달린 종유석들 위로 초록빛과 황금빛 물결을 보냈습니다.",
+          "direction": "You are away for the weekend with {player} at Jadewater Bay, a bay of towering karst islands far to the south: he flew you there by airship and booked a luxury cruise junk for the night, and you said yes. It is the last morning. You have rowed with him into a vast sea cave of stalactites and colored light, before the airship home. Explore it with him and wonder at it."
+        }
+      ]
+    },
+    {
+      "id": "coralmere-escape",
+      "name": "코럴미어 환초로의 탈출",
+      "locationId": "coralmere",
+      "description": "따뜻한 청록색 얕은 물에서 수영하고 외딴 곳의 전용 수상 방갈로에서 휴식을 취하며 햇살 가득한 이틀을 보내세요.",
+      "summary": "수상 방갈로가 있는 열대 산호 환초 라군",
+      "days": 2,
+      "startsOn": "Saturday",
+      "from": {
+        "month": "goldenhay",
+        "day": 1
+      },
+      "until": {
+        "month": "frostveil",
+        "day": 31
+      },
+      "most": 2,
+      "price": 250,
+      "gain": {
+        "affection": 10,
+        "trust": 7,
+        "desire": 15
+      },
+      "minStage": "dating",
+      "road": "sprites/fx/fly-sky.webp",
+      "travel": "airship",
+      "homeAt": 18,
+      "blurb": "따뜻한 바다 깊숙한 곳에 떨어진 야자도 군도. 대학에서 특급 비행선으로 세 시간 거리에 위치해 있습니다. 수정처럼 맑은 청록색 라군, 활기 넘치는 산호 정원, 하얀 모래톱, 그리고 수상 기둥 위에 지어진 초가지붕의 방갈로들이 펼쳐져 있습니다.",
+      "highlights": [
+        "나무 기둥 위에 지어진 초가지붕 수상 방갈로",
+        "은은하게 빛나는 라군 물 위의 유리 바닥 패널",
+        "따뜻하고 얕은 산호 정원을 스노클링하며 탐험하기",
+        "개인 선데크에서 바다로 바로 연결되는 통로",
+        "한적한 백사장에서의 일요일 아침 피크닉",
+        "해안 침대형 비행선으로 떠나는 왕복 비행"
+      ],
+      "rating": 4.9,
+      "program": [
+        {
+          "id": "reef",
+          "name": "산호초",
+          "day": 1,
+          "startHour": 13,
+          "hours": 4,
+          "viewId": "reef",
+          "outfitId": "swimsuit",
+          "animations": [
+            "drive-there",
+            "reef"
+          ],
+          "description": "밝은 오후 햇살이 맑은 청록색 물을 통과하며, 산호 가지와 모래 바닥을 따라 무리 지어 다니는 작고 선명한 물고기들을 비춘다. 라군 표면은 잔잔하고 따뜻하며, 멀리 기둥 위에 자리 잡은 방갈로의 초가지붕들이 보인다.",
+          "direction": "You are away for the weekend with {player} at Coralmere Atoll, a ring of palm islands around a turquoise lagoon far out in the ocean: he flew you there by airship and booked an overwater bungalow, and you said yes. You have just landed and changed into your swimsuit. You are snorkeling the coral reef in the warm lagoon shallows with him: swim, point out the fish, and enjoy it.",
+          "castSize": 2
+        },
+        {
+          "id": "bungalow",
+          "name": "방갈로",
+          "day": 1,
+          "startHour": 20,
+          "hours": 3,
+          "viewId": "bungalow",
+          "outfitId": "sarong",
+          "animations": [
+            "bungalow"
+          ],
+          "description": "아래쪽 빛나는 물에서 올라오는 부드러운 푸른빛이 넓은 나무 침대 위의 따뜻한 조명과 섞인다. 열린 테라스 문 밖으로는 달빛이 비치는 라군이 산호초의 어두운 경계까지 매끄럽고 은빛으로 펼쳐져 있다.",
+          "direction": "You are away for the weekend with {player} at Coralmere Atoll, a ring of palm islands around a turquoise lagoon far out in the ocean: he flew you there by airship and booked an overwater bungalow, and you said yes. It is night, and you are in your private overwater bungalow with him: the lagoon glowing through the glass floor, the doors open onto the moonlit water, nobody anywhere near. It is intimate and nobody will disturb you.",
+          "castSize": 2
+        },
+        {
+          "id": "sandbar",
+          "name": "모래톱",
+          "day": 2,
+          "startHour": 9,
+          "hours": 3,
+          "viewId": "sandbar",
+          "outfitId": "sarong",
+          "animations": [
+            "sandbar"
+          ],
+          "description": "아침 물때가 빠지면서 양쪽으로 얕고 반짝이는 물에 둘러싸인 길게 휘어진 눈처럼 하얀 모래가 드러났다. 캔버스 우산 그늘 아래에 짜인 담요와 등나무 피크닉 바구니가 놓여 있고, 잔잔한 파도가 해변을 부드럽게 감싸고 있다.",
+          "direction": "You are away for the weekend with {player} at Coralmere Atoll, a ring of palm islands around a turquoise lagoon far out in the ocean: he flew you there by airship and booked an overwater bungalow, and you said yes. It is the last morning. You are having a picnic with him on a long white sandbar the low tide has uncovered, the lagoon on both sides, before the airship home.",
+          "castSize": 2
+        }
+      ]
+    },
+    {
+      "id": "saffron-lake-weekend",
+      "name": "사프란 호수에서의 주말",
+      "locationId": "saffron-lake",
+      "description": "백색 대리석 궁전의 따뜻한 사막 오아시스로의 탈출: 일몰 보트 투어, 루프탑 다이닝, 그리고 활기 넘치는 색의 축제.",
+      "summary": "흰 대리석 궁전과 하벨리가 있는 사막의 호수 도시",
+      "days": 2,
+      "startsOn": "Saturday",
+      "from": {
+        "month": "goldenhay",
+        "day": 1
+      },
+      "until": {
+        "month": "frostveil",
+        "day": 31
+      },
+      "most": 2,
+      "price": 200,
+      "gain": {
+        "affection": 12,
+        "trust": 8,
+        "desire": 8
+      },
+      "minStage": "dating",
+      "road": "sprites/fx/fly-sky.webp",
+      "travel": "airship",
+      "homeAt": 18,
+      "blurb": "브리드헤이븐 대학교에서 서쪽 사막으로 2시간 반 거리에 위치한 고대 오아시스 도시: 물 위로 솟아오른 백색 대리석 궁전, 조각된 석조 계단, 채색된 하벨리, 그리고 바람이 부는 옥상 테라스.",
+      "highlights": [
+        "복원된 백색 대리석 호수 궁전의 스위트룸",
+        "일몰 때 물 위를 가로지르는 개인 목재 보트 투어",
+        "금잔화와 황동 등불 아래의 촛불 로맨틱 다이닝",
+        "조명이 켜진 궁전 도시의 장엄한 야경",
+        "안뜰에서 열리는 활기찬 일요일 아침 색의 축제",
+        "호숫가에서 제공되는 시원한 향신료 넥타르와 사막 별미"
+      ],
+      "rating": 4.8,
+      "program": [
+        {
+          "id": "lake",
+          "name": "호수 위",
+          "day": 1,
+          "startHour": 16,
+          "hours": 3,
+          "viewId": "lake",
+          "outfitId": "sari",
+          "animations": [
+            "drive-there",
+            "lake-boat"
+          ],
+          "description": "늦은 오후의 햇살이 해안을 따라 있는 백색 대리석 돔과 조각된 석조 계단을 따뜻한 금빛으로 물들이고, 목재 보트가 고요한 물 위를 미끄러지듯 지나간다. 보트의 그늘진 캐노피 아래에는 비단 쿠션이 놓여 있고, 오래된 도시의 반영이 호수 위로 부드럽게 일렁인다.",
+          "direction": "You are away for the weekend with {player} at Saffron Lake, an old desert lake city of white marble palaces: he flew you there by airship and booked a palace suite, and you said yes. You have just landed and dressed for the evening in a sari. You are on a private boat on the palace lake with him at golden hour: take in the palaces and the light on the water, and enjoy it.",
+          "castSize": 2
+        },
+        {
+          "id": "rooftop",
+          "name": "옥상",
+          "day": 1,
+          "startHour": 20,
+          "hours": 3,
+          "viewId": "rooftop",
+          "outfitId": "sari",
+          "animations": [
+            "rooftop"
+          ],
+          "description": "뚫린 황동 등불과 신선한 오렌지 금잔화 장식들이 야외 궁전 지붕에 놓인 은식기들이 세팅된 낮은 나무 테이블을 둘러싸고 있다. 조각된 돌 난간 아래로는 하벨리와 호숫가 궁전들의 따뜻한 불빛이 어두운 물 위로 반짝인다.",
+          "direction": "You are away for the weekend with {player} at Saffron Lake, an old desert lake city of white marble palaces: he flew you there by airship and booked a palace suite, and you said yes. It is night. You are having dinner for two with him on the palace rooftop among the lanterns, the lit city on the lake below: it is the most romantic night of the trip, and the suite is just downstairs.",
+          "castSize": 2
+        },
+        {
+          "id": "colors",
+          "name": "색의 축제",
+          "day": 2,
+          "startHour": 10,
+          "hours": 3,
+          "viewId": "colors",
+          "outfitId": "holi",
+          "animations": [
+            "colors"
+          ],
+          "description": "호수 옆 햇살 가득한 돌 안뜰의 따뜻한 아침 공기 속에 분홍색, 노란색, 남색 가루가 밝게 떠 있다. 웃음소리와 손드럼의 규칙적인 비트가 그림으로 칠해진 벽에 울려 퍼지고, 대리석 계단 위에는 밝은 안료가 담긴 황동 쟁반들이 준비되어 있다.",
+          "direction": "You are away for the weekend with {player} at Saffron Lake, an old desert lake city of white marble palaces: he flew you there by airship and booked a palace suite, and you said yes. It is the last morning, and the town's festival of colors is on in the courtyards by the lake. You are in white festival clothes already splashed with powder: throw colors at each other with him, laugh and dance, before the airship home.",
+          "castSize": 2
+        }
+      ]
+    }
+  ]
+}

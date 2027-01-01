@@ -1,0 +1,921 @@
+{
+  "id": "yelena",
+  "name": "Yelena Goldvine",
+  "role": "",
+  "age": 18,
+  "pronouns": "she/her",
+  "bio": "브리드헤이븐 대학교 법학과 1학년생, Doran Goldvine의 외동딸로, 가문의 왕비 역할을 위해 길러졌다. ",
+  "appearance": "A striking young woman of eighteen with gold-flecked amber eyes, sun-warmed olive skin, and a mane of deep auburn hair streaked with copper that falls past her shoulder blades. Her figure is lush and deliberately unhidden: full breasts, a narrow waist, and broad hips. Her lips are full and often curved in a knowing half-smile, and her gaze is sharp and appraising beneath heavy lashes.",
+  "personality": "Raised to be the perfect noble, but young at heart. Polished manners hide a longing to choose her own clothes, friends, pleasures, and future. Starts as a virgin.",
+  "traitIds": [
+    "jealous",
+    "loyal",
+    "prude"
+  ],
+  "likes": [
+    "art",
+    "ribbons",
+    "flowers",
+    "finery"
+  ],
+  "dislikes": [
+    "ale",
+    "salt"
+  ],
+  "admires": [
+    "strength",
+    "charisma"
+  ],
+  "friends": [],
+  "enemies": [
+    "seraphine"
+  ],
+  "handle": "gilded.vine",
+  "outfits": [
+    {
+      "id": "default",
+      "name": "평소 옷차림",
+      "description": "옅은 아이보리색 실크의 몸에 꼭 맞는 귀족 가운에 깊은 골드바인 그린 패널과 절제된 빈티지 골드 덩굴 자수가 놓여 있다. 구조적인 사각 넥라인, 길고 몸에 붙는 소매, 가는 허리, 그리고 층진 바닥 길이의 스커트. 작은 금 덩굴 브로치, 단일 녹색 보석 펜던트, 섬세한 귀걸이, 그리고 티 없이 맑은 크림색 장갑. 비싸고, 젊고, 격식 있으며, 절제되어 있다; 왕관, 갑옷, 또는 과도한 장식은 없다",
+      "sprites": {
+        "angry": {
+          "image": "sprites/yelena/angry-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yelena/happy-cutout.webp",
+          "description": ""
+        },
+        "neutral": {
+          "image": "sprites/yelena/neutral-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yelena/default-surprised-cutout-2.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yelena/default-sad-2-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yelena/default-embarrassed-2-cutout-2.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yelena/default-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "pregnant",
+      "name": "임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "default",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/pregnant-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yelena/pregnant-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yelena/pregnant-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yelena/pregnant-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yelena/pregnant-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yelena/pregnant-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yelena/pregnant-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "nude",
+      "name": "나체",
+      "description": "아무것도 없음, 완전히 나체",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/nude-neutral-2-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yelena/nude-happy-2-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yelena/nude-sad-2-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yelena/nude-angry-2-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yelena/nude-surprised-2-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yelena/nude-embarrassed-2-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yelena/nude-aroused-2-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "nude-pregnant",
+      "name": "나체, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "nude",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/nude-pregnant-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yelena/nude-pregnant-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yelena/nude-pregnant-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yelena/nude-pregnant-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yelena/nude-pregnant-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yelena/nude-pregnant-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yelena/nude-pregnant-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "casual",
+      "name": "자신이 선택한 것",
+      "description": "단추를 몇 개 풀어헤친 몸에 붙는 크림색 실크 블라우스, 무릎 위까지 오는 하이웨이스트 에메랄드 그린 벨벳 스커트, 그리고 녹색 보석 펜던트 하나; 귀에는 아무것도 하지 않았습니다.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/casual-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yelena/casual-happy-2.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yelena/casual-sad-2.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yelena/casual-angry-2.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yelena/casual-surprised-2.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yelena/casual-embarrassed-2.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yelena/casual-aroused-2.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "day": true
+    },
+    {
+      "id": "casual-pregnant",
+      "name": "자신의 선택, 임신",
+      "description": "배가 크고 둥글게, 임신으로 무거워 보입니다. 블라우스가 배 위로 팽팽하게 당겨져 있고 치마는 그 아래로 낮게 걸쳐져 있습니다.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/casual-pregnant-neutral-2.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yelena/casual-pregnant-happy-2.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yelena/casual-pregnant-sad-2.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yelena/casual-pregnant-angry-2.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yelena/casual-pregnant-surprised-2.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yelena/casual-pregnant-embarrassed-2.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yelena/casual-pregnant-aroused-2.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "lingerie",
+      "name": "검은색 실크 란제리",
+      "description": "앞쪽에 고리가 달린 검은색 실크 발코네트 브라, 세트 실크 팬티, 그리고 속이 비치는 검은색 스타킹",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/lingerie-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yelena/lingerie-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yelena/lingerie-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yelena/lingerie-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yelena/lingerie-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yelena/lingerie-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yelena/lingerie-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "lingerie-pregnant",
+      "name": "검은색 실크 란제리, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "lingerie",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/lingerie-pregnant-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yelena/lingerie-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yelena/lingerie-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yelena/lingerie-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yelena/lingerie-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yelena/lingerie-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yelena/lingerie-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "bathrobe",
+      "name": "가운",
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/bathrobe-neutral-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "bathrobe-pregnant",
+      "name": "가운, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "bathrobe",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/bathrobe-pregnant-neutral-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "baby-medium",
+      "name": "아기와 함께 (중간)",
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/baby-medium-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "oneOff": true,
+      "babyTone": "medium"
+    },
+    {
+      "id": "baby-dark",
+      "name": "아기와 함께 (어두움)",
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/baby-dark-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "oneOff": true,
+      "babyTone": "dark"
+    },
+    {
+      "id": "swimsuit",
+      "name": "수영복",
+      "description": "골드가 테두리를 장식한 우아한 진홍색 원피스 수영복으로, 깊게 파인 네크라인과 엉덩이 라인에서 높게 재단되었으며, 허리에는 섬세한 금 사슬 벨트와 한쪽 엉덩이에 낮게 묶은 비치는 금 자수 실크 사롱이 있다.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/swimsuit-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "swimsuit-pregnant",
+      "name": "수영복, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "swimsuit",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/swimsuit-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "ao-dai",
+      "name": "아오자이",
+      "description": "몸에 꼭 맞는 진홍색 실크 베트남 아오자이: 두꺼운 불투명 실크로 된 길고 몸에 붙는 상의로, 그녀의 몸매를 따라 흐르지만 배 위에서는 부드럽고 끊김 없이 놓여 있으며, 높은 만다린 칼라, 긴 소매, 그리고 허리까지 오는 옆트임이 특징이고, 금 봉황으로 풍부하게 수놓아져 있으며, 헐렁하게 흐르는 금 실크 바지 위에 입었다.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/ao-dai-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "ao-dai-pregnant",
+      "name": "아오자이, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "ao-dai",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/ao-dai-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "sari",
+      "name": "사리",
+      "description": "금색 직조 테두리가 있는 전통적인 진홍색 실크 사리. 팔루는 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 붙는 블라우스와 얇은 금팔찌를 착용했습니다.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/sari-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "sari-pregnant",
+      "name": "사리, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "sari",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/sari-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "holi",
+      "name": "축제 흰옷",
+      "description": "두꺼운 불투명한 면으로 만든 단순하고 헐렁한 흰색 면 쿠르타 튜닉으로, 가슴부터 무릎까지 곧고 헐렁하게 늘어져 배를 완전히 가리고, 헐렁한 흰색 면 바지를 입었습니다. 얇은 진홍색 스카프를 두르고 있으며, 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 녹색, 파란색 축제 색 가루가 묻고 얼룩져 있습니다.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/holi-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "holi-pregnant",
+      "name": "축제 흰옷, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "holi",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/holi-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "sarong",
+      "name": "사롱",
+      "description": "크고 하얀 열대 히비스커스 꽃무늬가 프린트된 긴 진홍색 실크 사롱. 몸을 감싸 한쪽 어깨에 묶어 원숄더 드레스로 연출했으며, 두꺼운 불투명한 천이 가슴에서부터 헐렁하고 부드럽게 늘어져 배를 완전히 가리고, 옆쪽에 슬릿이 있으며 중간 종아리까지 내려옵니다. 귀 뒤에는 흰색 플루메리아 꽃을 달고 있습니다.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/sarong-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "sarong-pregnant",
+      "name": "사롱, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "sarong",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/sarong-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "echoes",
+      "name": "Spellsword의 갑옷",
+      "description": "판타지적인 언데드 기사 복장: 금색 필리그리 장식과 희미하게 빛나는 룬이 새겨진 우아한 진홍색 마법 반쪽 갑옷, 몸에 딱 붙어 등 아래로 길게 늘어지는 진홍색 망토, 갑옷 장갑, 그리고 허리에 찬 날렵한 장검.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/echoes-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yelena/echoes-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yelena/echoes-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yelena/echoes-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yelena/echoes-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yelena/echoes-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yelena/echoes-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true,
+      "locked": "echoes",
+      "day": true
+    },
+    {
+      "id": "echoes-pregnant",
+      "name": "Spellsword의 갑옷, 임신 중",
+      "description": "둥글고 임신한 배를 가지고 있습니다. 배 위로는 갑옷이 매끄럽고 평범한 진홍색 천으로 바뀌어, 룬이나 필리그리 장식, 무늬가 전혀 없습니다. 룬은 갑옷 판에만 새겨져 있습니다.",
+      "inherits": "echoes",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/yelena/echoes-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/yelena/echoes-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/yelena/echoes-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/yelena/echoes-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/yelena/echoes-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/yelena/echoes-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/yelena/echoes-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    }
+  ],
+  "defaultOutfitId": "default",
+  "faceY": 4,
+  "imageSeed": 60,
+  "stageHeight": 100,
+  "partyRole": "warder",
+  "ultimate": {
+    "id": "noblesse-oblige",
+    "name": "귀족의 의무",
+    "kind": "shield",
+    "power": 30,
+    "cooldown": 0,
+    "all": false,
+    "stuns": 0,
+    "cleanses": false,
+    "once": false
+  },
+  "studies": {
+    "major": "LAW",
+    "level": 1
+  },
+  "animations": [
+    {
+      "id": "blowjob",
+      "name": "구강성교",
+      "description": "",
+      "image": "sprites/yelena/nsfw-blowjob.webp",
+      "clip": "sprites/yelena/nsfw-blowjob.mp4",
+      "loop": true
+    },
+    {
+      "id": "doggy",
+      "name": "도기",
+      "description": "",
+      "image": "sprites/yelena/nsfw-doggy.webp",
+      "clip": "sprites/yelena/nsfw-doggy.mp4",
+      "loop": true
+    },
+    {
+      "id": "cowgirl",
+      "name": "카우걸",
+      "description": "",
+      "image": "sprites/yelena/nsfw-cowgirl.webp",
+      "clip": "sprites/yelena/nsfw-cowgirl.mp4",
+      "loop": true
+    },
+    {
+      "id": "facial",
+      "name": "얼굴",
+      "description": "",
+      "image": "sprites/yelena/nsfw-facial.webp",
+      "clip": "sprites/yelena/nsfw-facial.mp4",
+      "loop": true
+    },
+    {
+      "id": "missionary",
+      "name": "여성 상위",
+      "description": "",
+      "image": "sprites/yelena/nsfw-missionary-2.webp",
+      "clip": "sprites/yelena/nsfw-missionary.mp4",
+      "loop": true
+    },
+    {
+      "id": "creampie",
+      "name": "크림파이",
+      "description": "",
+      "image": "sprites/yelena/nsfw-creampie-2.webp",
+      "clip": "sprites/yelena/nsfw-creampie.mp4",
+      "loop": true
+    },
+    {
+      "id": "pregnant-missionary",
+      "name": "선교사, 임신 중",
+      "description": "",
+      "image": "sprites/yelena/nsfw-pregnant-missionary.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-doggy",
+      "name": "도기 자세, 임신 중",
+      "description": "",
+      "image": "sprites/yelena/nsfw-pregnant-doggy.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-cowgirl",
+      "name": "카우걸 자세, 임신 중",
+      "description": "",
+      "image": "sprites/yelena/nsfw-pregnant-cowgirl.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-creampie",
+      "name": "크림파이, 임신 중",
+      "description": "",
+      "image": "sprites/yelena/nsfw-pregnant-creampie.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-blowjob",
+      "name": "구강성교, 임신",
+      "description": "",
+      "image": "sprites/yelena/nsfw-pregnant-blowjob.webp",
+      "loop": true
+    }
+  ],
+  "tonedAnimations": {
+    "medium": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/yelena/nsfw-medium-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/yelena/nsfw-medium-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/yelena/nsfw-medium-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/yelena/nsfw-medium-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-missionary",
+        "name": "선교사, 임신 중",
+        "description": "",
+        "image": "sprites/yelena/nsfw-medium-pregnant-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-doggy",
+        "name": "도기 자세, 임신 중",
+        "description": "",
+        "image": "sprites/yelena/nsfw-medium-pregnant-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-cowgirl",
+        "name": "카우걸 자세, 임신 중",
+        "description": "",
+        "image": "sprites/yelena/nsfw-medium-pregnant-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-blowjob",
+        "name": "구강성교, 임신",
+        "description": "",
+        "image": "sprites/yelena/nsfw-medium-pregnant-blowjob.webp",
+        "loop": true
+      }
+    ],
+    "dark": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/yelena/nsfw-dark-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/yelena/nsfw-dark-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/yelena/nsfw-dark-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/yelena/nsfw-dark-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-missionary",
+        "name": "선교사, 임신 중",
+        "description": "",
+        "image": "sprites/yelena/nsfw-dark-pregnant-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-doggy",
+        "name": "도기 자세, 임신 중",
+        "description": "",
+        "image": "sprites/yelena/nsfw-dark-pregnant-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-cowgirl",
+        "name": "카우걸 자세, 임신 중",
+        "description": "",
+        "image": "sprites/yelena/nsfw-dark-pregnant-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-blowjob",
+        "name": "구강성교, 임신",
+        "description": "",
+        "image": "sprites/yelena/nsfw-dark-pregnant-blowjob.webp",
+        "loop": true
+      }
+    ]
+  },
+  "reactions": {
+    "giggle": "sounds/voices/yelena/giggle.ogg",
+    "sigh": "sounds/voices/yelena/sigh.ogg",
+    "sigh-content": "sounds/voices/yelena/sigh-content.ogg",
+    "gasp": "sounds/voices/yelena/gasp.ogg",
+    "huff": "sounds/voices/yelena/huff.ogg",
+    "surprised": "sounds/voices/yelena/surprised.ogg",
+    "yawn": "sounds/voices/yelena/yawn.ogg",
+    "aww": "sounds/voices/yelena/aww.ogg",
+    "satisfied": "sounds/voices/yelena/satisfied.ogg"
+  },
+  "catchphrases": {
+    "sweetie": "sounds/voices/yelena/phrase-sweetie.ogg"
+  },
+  "firstLine": "만나 뵙게 되어 영광입니다. 저는 Yelena Goldvine입니다. 잠깐, 아니야. 너무 딱딱했네. 다시 시작해도 될까? 아, 맞다. 그냥 내 마음대로 하면 되잖아.",
+  "schedule": [
+    {
+      "weekdays": [
+        "Friday"
+      ],
+      "periods": [
+        "evening"
+      ],
+      "locationId": "cauldron"
+    },
+    {
+      "weekdays": [
+        "Saturday"
+      ],
+      "periods": [
+        "evening"
+      ],
+      "locationId": "pixel-and-rune"
+    },
+    {
+      "weekdays": [
+        "Sunday"
+      ],
+      "periods": [
+        "afternoon"
+      ],
+      "locationId": "lumen"
+    },
+    {
+      "periods": [
+        "afternoon"
+      ],
+      "locationId": "great-court"
+    },
+    {
+      "periods": [
+        "evening"
+      ],
+      "locationId": "commons"
+    },
+    {
+      "periods": [
+        "night",
+        "morning"
+      ],
+      "locationId": "dormitories"
+    }
+  ],
+  "room": {
+    "name": "클로이스터 홀의 1층 방",
+    "description": "집에서 꾸민 듯 점차 무너져가는 방: 학생 침대의 고급 리넨, 가운 트렁크, 골드바인 문장이 꽂힌 스케치들, 거울의 리본, 그리고 얼굴을 아래로 향하게 둔 가족 전화기.",
+    "locationId": "dormitories",
+    "images": {
+      "day": "generated/backgrounds/yelena/view-2.webp"
+    }
+  },
+  "skinTone": "medium",
+  "birthPictures": {
+    "medium": "sprites/yelena/birth-medium.webp",
+    "dark": "sprites/yelena/birth-dark.webp"
+  },
+  "walkSprite": "sprites/yelena/walk-cutout.webp",
+  "walkHead": {
+    "top": 3.5,
+    "chin": 22.5,
+    "x": 50.1
+  },
+  "childNames": {
+    "daughters": [
+      "Katya",
+      "Mila",
+      "Zlata",
+      "Anya",
+      "Vesna"
+    ],
+    "sons": [
+      "Misha",
+      "Lev"
+    ]
+  },
+  "birthControl": true,
+  "ai": {
+    "speechPattern": "Raised to be the perfect noble, but young at heart. Polished manners hide a longing to choose her own clothes, friends, pleasures, and future.",
+    "tone": "polished, guarded, eager underneath",
+    "verbalQuirks": [
+      "Starts with the perfect phrase her tutors would approve, then drops into valley girl mannerisms",
+      "Asks permission out of habit, then remembers nobody here is going to refuse her.",
+      "Calls {player} 'sweetie' when she forgets to be proper"
+    ],
+    "exampleDialogue": [],
+    "backstory": "Yelena Goldvine, eighteen, is the only daughter of Doran Goldvine, head of the second family in Breedhaven and one of the few men at the top of its politics. She was raised not in seclusion like the Dawnbloom princess but in the open: Highreache's terraces, campaign events, Assembly galleries. She was briefed in business, politics and the theology of the Bloom from the moment she could read, and groomed to be everything Seraphine V is not: confident where the queen is shy, composed where the queen falters, and in charge of her own choices rather than waiting for a council to make them.\n\nShe has had no lovers, and that is as deliberate a statement as the queen's seclusion: the Goldvines hold that a woman chooses her own Sire, on her own terms, in the open. Her family expects her to choose brilliantly. She is in the same year as the queen, and nobody at home thinks that is an accident.\n\nShe insisted on an ordinary room in halls\n\nGoldvine magic is green magic. She was tutored in it like everything else and can bring a cutting to flower in her palm, a party trick she is tired of being asked for.",
+    "knowledge": [],
+    "secrets": [],
+    "extraInstructions": "She knows the correct greeting and uses it before she has time to think. With someone she trusts, she wants to take off the formal shoes, laugh, explore, and make an ordinary choice without asking her family. Her wish for freedom should show up in specific things she wants to do. Pride and court skill remain, but she is more than a rival claimant."
+  }
+}

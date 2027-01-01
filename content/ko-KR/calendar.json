@@ -1,0 +1,741 @@
+{
+  "months": [
+    {
+      "id": "thawmoon",
+      "name": "해빙월",
+      "days": 30
+    },
+    {
+      "id": "greening",
+      "name": "녹색",
+      "days": 30
+    },
+    {
+      "id": "bloomtide",
+      "name": "블룸타이드",
+      "days": 31
+    },
+    {
+      "id": "suncrest",
+      "name": "선크레스트",
+      "days": 30
+    },
+    {
+      "id": "highsun",
+      "name": "하이선",
+      "days": 31
+    },
+    {
+      "id": "goldenhay",
+      "name": "골든헤이",
+      "days": 31
+    },
+    {
+      "id": "emberfall",
+      "name": "엠버폴",
+      "days": 30
+    },
+    {
+      "id": "harvestwane",
+      "name": "하베스트웨인",
+      "days": 31
+    },
+    {
+      "id": "mistmoon",
+      "name": "미스트문",
+      "days": 30
+    },
+    {
+      "id": "frostveil",
+      "name": "프로스트베일",
+      "days": 31
+    },
+    {
+      "id": "deepwinter",
+      "name": "딥윈터",
+      "days": 31
+    },
+    {
+      "id": "icebreak",
+      "name": "아이스브레이크",
+      "days": 28
+    }
+  ],
+  "weekdays": [
+    "Sunday",
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+  ],
+  "hoursPerDay": 24,
+  "periods": [
+    {
+      "id": "morning",
+      "name": "모닝",
+      "startHour": 6,
+      "light": "day"
+    },
+    {
+      "id": "afternoon",
+      "name": "오후",
+      "startHour": 12,
+      "light": "day"
+    },
+    {
+      "id": "evening",
+      "name": "저녁",
+      "startHour": 18,
+      "light": "night"
+    },
+    {
+      "id": "night",
+      "name": "밤",
+      "startHour": 22,
+      "light": "night"
+    }
+  ],
+  "start": {
+    "year": 412,
+    "month": "goldenhay",
+    "day": 15,
+    "hour": 8
+  },
+  "startWeekday": 1,
+  "lengthDays": 133,
+  "weather": [
+    {
+      "id": "clear",
+      "name": "맑음",
+      "icon": "clear",
+      "description": "맑고 건조하며, 산들바람이 불어요.",
+      "effect": "none",
+      "chance": {
+        "thawmoon": 28,
+        "greening": 32,
+        "bloomtide": 40,
+        "suncrest": 46,
+        "highsun": 46,
+        "goldenhay": 44,
+        "emberfall": 40,
+        "harvestwane": 28,
+        "mistmoon": 18,
+        "frostveil": 18,
+        "deepwinter": 20,
+        "icebreak": 22
+      },
+      "iconImage": "sprites/icons/weather-clear-cutout.webp"
+    },
+    {
+      "id": "overcast",
+      "name": "흐림",
+      "icon": "cloudy",
+      "description": "흐린 하늘, 온화하고 고요해요.",
+      "effect": "none",
+      "chance": {
+        "thawmoon": 30,
+        "greening": 26,
+        "bloomtide": 24,
+        "suncrest": 20,
+        "highsun": 16,
+        "goldenhay": 18,
+        "emberfall": 24,
+        "harvestwane": 28,
+        "mistmoon": 32,
+        "frostveil": 32,
+        "deepwinter": 30,
+        "icebreak": 30
+      },
+      "iconImage": "sprites/icons/weather-overcast-cutout.webp"
+    },
+    {
+      "id": "drizzle",
+      "name": "가랑비",
+      "icon": "rain",
+      "description": "코트에 맺히고 길을 어둡게 만드는 부드럽고 꾸준한 이슬비.",
+      "effect": "rain",
+      "chance": {
+        "thawmoon": 18,
+        "greening": 22,
+        "bloomtide": 18,
+        "suncrest": 12,
+        "highsun": 8,
+        "goldenhay": 8,
+        "emberfall": 14,
+        "harvestwane": 18,
+        "mistmoon": 20,
+        "frostveil": 14,
+        "deepwinter": 8,
+        "icebreak": 10
+      },
+      "iconImage": "sprites/icons/weather-drizzle-cutout.webp"
+    },
+    {
+      "id": "downpour",
+      "name": "폭우",
+      "icon": "storm",
+      "description": "비가 쏟아지고, 저 멀리 강 건너편에서 천둥소리가 들려와요. 트램은 만원이고 밖에 나갈 사람이 없네요.",
+      "effect": "storm",
+      "chance": {
+        "thawmoon": 6,
+        "greening": 6,
+        "bloomtide": 6,
+        "suncrest": 8,
+        "highsun": 10,
+        "goldenhay": 10,
+        "emberfall": 6,
+        "harvestwane": 6,
+        "mistmoon": 6,
+        "frostveil": 4,
+        "deepwinter": 2,
+        "icebreak": 2
+      },
+      "iconImage": "sprites/icons/weather-downpour-cutout.webp"
+    },
+    {
+      "id": "windy",
+      "name": "강풍",
+      "icon": "wind",
+      "description": "종이, 옷자락, 차양을 낚아채는 돌풍.",
+      "effect": "wind",
+      "chance": {
+        "thawmoon": 10,
+        "greening": 8,
+        "bloomtide": 6,
+        "suncrest": 4,
+        "highsun": 2,
+        "goldenhay": 4,
+        "emberfall": 6,
+        "harvestwane": 8,
+        "mistmoon": 8,
+        "frostveil": 8,
+        "deepwinter": 8,
+        "icebreak": 10
+      },
+      "iconImage": "sprites/icons/weather-windy-cutout.webp"
+    },
+    {
+      "id": "mist",
+      "name": "안개",
+      "icon": "fog",
+      "description": "땅을 뒤덮은 안개가 소리를 먹먹하게 하고 양털에 이슬을 맺히게 한다.",
+      "effect": "mist",
+      "chance": {
+        "thawmoon": 6,
+        "greening": 6,
+        "bloomtide": 4,
+        "suncrest": 2,
+        "goldenhay": 2,
+        "emberfall": 8,
+        "harvestwane": 12,
+        "mistmoon": 14,
+        "frostveil": 8,
+        "deepwinter": 6,
+        "icebreak": 6
+      },
+      "iconImage": "sprites/icons/weather-mist-cutout.webp"
+    },
+    {
+      "id": "snow",
+      "name": "눈",
+      "icon": "snow",
+      "description": "눈이 조용히 내리며 지붕과 벽에 쌓인다.",
+      "effect": "snow",
+      "chance": {
+        "thawmoon": 2,
+        "mistmoon": 2,
+        "frostveil": 16,
+        "deepwinter": 26,
+        "icebreak": 20
+      },
+      "iconImage": "sprites/icons/weather-snow-cutout.webp"
+    },
+    {
+      "id": "heat",
+      "name": "찜통더위",
+      "icon": "clear",
+      "description": "무겁고 습한 더위. 모두가 느릿느릿하고 그늘을 찾고 있다.",
+      "effect": "motes",
+      "chance": {
+        "bloomtide": 2,
+        "suncrest": 8,
+        "highsun": 18,
+        "goldenhay": 14,
+        "emberfall": 2
+      },
+      "iconImage": "sprites/icons/weather-heat-cutout.webp"
+    }
+  ],
+  "events": [
+    {
+      "id": "orientation-day",
+      "name": "오리엔테이션 데이",
+      "month": "goldenhay",
+      "day": 15,
+      "locationId": "great-court",
+      "description": "가을 학기 첫날: 총장 집회, 신입생들을 위한 캠퍼스 투어, 그리고 기숙사에서의 첫날 저녁 식사. 수업은 없습니다."
+    },
+    {
+      "id": "societies-fair",
+      "name": "사교 모임 박람회",
+      "month": "goldenhay",
+      "day": 20,
+      "durationDays": 2,
+      "locationId": "great-court",
+      "startHour": 10,
+      "hours": 6,
+      "description": "대학교의 모든 동아리나 사교 모임은 대강당에 테이블을 차립니다. 세 부문의 스포츠, 토론 연합, 블루미스트와 프리윌 학생 그룹들이 조심스러운 거리를 두고 배치되어 있고, 자유로운 필기도구들이 놓여 있습니다."
+    },
+    {
+      "id": "masquerade",
+      "name": "가면 무도회",
+      "description": "대강당에서 열리는 대학의 가면 무도회: 가운, 누가 아래에 있는지 감추는 마법 가면, 그리고 어쩌면 낯설지 않을지도 모르는 낯선 이들과의 춤의 밤.",
+      "month": "emberfall",
+      "day": 20,
+      "locationId": "ballroom",
+      "startHour": 19,
+      "hours": 3,
+      "program": [
+        {
+          "id": "ball",
+          "name": "무도회",
+          "day": 1,
+          "startHour": 19,
+          "hours": 3,
+          "description": "그랜드 볼룸은 샹들리에 아래 반짝이고 있다: 갤러리에서는 현악 4중주가, 바닥에는 가운과 마법의 가면을 쓴 무용수들이, 그리고 유리문은 달빛이 비치는 테라스로 열려 있다.",
+          "direction": "It is the Masquerade Ball in the Grand Ballroom, the University's masked ball: chandeliers, a string quartet, and everyone in gowns and enchanted masks that hide who they are. With nobody knowing who you are, you are bolder than you would ever be unmasked: you say what you would not say, and do what you would not do.",
+          "castSize": 1,
+          "masquerade": {
+            "masks": [
+              {
+                "id": "crimson",
+                "name": "진홍색",
+                "description": "긴 소매와 높은 목선, 긴 진홍색 장갑, 화려한 금속 세공 가면, 순간마다 색이 변하는 눈, 그리고 반짝이는 마법의 올림머리로 가려진 머리카락을 가진 풍성한 크림색 실크 무도회 가운",
+                "faceY": 8,
+                "sprites": {
+                  "neutral": "sprites/masquerade-crimson/default-neutral-cutout.webp",
+                  "happy": "sprites/masquerade-crimson/default-happy-cutout.webp",
+                  "aroused": "sprites/masquerade-crimson/default-aroused-cutout.webp"
+                },
+                "walk": "sprites/masquerade-crimson/walk-cutout.webp",
+                "animations": [
+                  {
+                    "id": "blowjob",
+                    "name": "구강성교",
+                    "description": "테라스에 가운을 입고 무릎을 꿇은 그녀, 그녀의 입안에 있는 그",
+                    "image": "sprites/masquerade-crimson/nsfw-blowjob.webp",
+                    "clip": "sprites/masquerade-crimson/nsfw-blowjob.mp4"
+                  },
+                  {
+                    "id": "doggy",
+                    "name": "도기",
+                    "description": "돌 난간에 허리를 굽히고, 치마를 올린 그녀, 뒤에서 그가 그녀를 취하다",
+                    "image": "sprites/masquerade-crimson/nsfw-doggy.webp",
+                    "clip": "sprites/masquerade-crimson/nsfw-doggy.mp4"
+                  },
+                  {
+                    "id": "missionary",
+                    "name": "여성 상위",
+                    "description": "정원 벤치에 등을 대고, 치마를 올린 그녀",
+                    "image": "sprites/masquerade-crimson/nsfw-missionary.webp",
+                    "clip": "sprites/masquerade-crimson/nsfw-missionary.mp4"
+                  },
+                  {
+                    "id": "creampie",
+                    "name": "크림파이",
+                    "description": "벤치 위에서 그가 그녀 안에 사정하는 순간",
+                    "image": "sprites/masquerade-crimson/nsfw-creampie.webp",
+                    "clip": "sprites/masquerade-crimson/nsfw-creampie.mp4"
+                  }
+                ]
+              },
+              {
+                "id": "midnight",
+                "name": "자정",
+                "description": "긴 소매와 높은 목선, 긴 은색 장갑, 크리스털 장식 은색 가면, 순간마다 색이 변하는 눈, 그리고 반짝이는 마법의 올림머리로 가려진 머리카락을 가진 은하수처럼 반짝이는 자정색 벨벳 무도회 가운",
+                "faceY": 8,
+                "sprites": {
+                  "neutral": "sprites/masquerade-midnight/default-neutral-cutout.webp",
+                  "happy": "sprites/masquerade-midnight/default-happy-cutout.webp",
+                  "aroused": "sprites/masquerade-midnight/default-aroused-cutout.webp"
+                },
+                "walk": "sprites/masquerade-midnight/walk-cutout.webp",
+                "animations": [
+                  {
+                    "id": "blowjob",
+                    "name": "구강성교",
+                    "description": "테라스에 가운을 입고 무릎을 꿇은 그녀, 그녀의 입안에 있는 그",
+                    "image": "sprites/masquerade-midnight/nsfw-blowjob.webp",
+                    "clip": "sprites/masquerade-midnight/nsfw-blowjob.mp4"
+                  },
+                  {
+                    "id": "doggy",
+                    "name": "도기",
+                    "description": "돌 난간에 허리를 굽히고, 치마를 올린 그녀, 뒤에서 그가 그녀를 취하다",
+                    "image": "sprites/masquerade-midnight/nsfw-doggy.webp",
+                    "clip": "sprites/masquerade-midnight/nsfw-doggy.mp4"
+                  },
+                  {
+                    "id": "missionary",
+                    "name": "여성 상위",
+                    "description": "정원 벤치에 등을 대고, 치마를 올린 그녀",
+                    "image": "sprites/masquerade-midnight/nsfw-missionary.webp",
+                    "clip": "sprites/masquerade-midnight/nsfw-missionary.mp4"
+                  },
+                  {
+                    "id": "creampie",
+                    "name": "크림파이",
+                    "description": "벤치 위에서 그가 그녀 안에 사정하는 순간",
+                    "image": "sprites/masquerade-midnight/nsfw-creampie.webp",
+                    "clip": "sprites/masquerade-midnight/nsfw-creampie.mp4"
+                  }
+                ]
+              },
+              {
+                "id": "emerald",
+                "name": "에메랄드",
+                "description": "금박 자수가 놓인 풍성한 에메랄드 새틴 볼 가운, 긴 소매와 높은 목선, 긴 검은 장갑, 깃털 장식의 검은 레이스 마스크, 순간마다 색이 변하는 눈, 그리고 반짝이는 마법의 올림머리로 가려진 머리카락",
+                "faceY": 8,
+                "sprites": {
+                  "neutral": "sprites/masquerade-emerald/default-neutral-cutout.webp",
+                  "happy": "sprites/masquerade-emerald/default-happy-cutout.webp",
+                  "aroused": "sprites/masquerade-emerald/default-aroused-cutout.webp"
+                },
+                "walk": "sprites/masquerade-emerald/walk-cutout.webp",
+                "animations": [
+                  {
+                    "id": "blowjob",
+                    "name": "구강성교",
+                    "description": "테라스에 가운을 입고 무릎을 꿇은 그녀, 그녀의 입안에 있는 그",
+                    "image": "sprites/masquerade-emerald/nsfw-blowjob.webp",
+                    "clip": "sprites/masquerade-emerald/nsfw-blowjob.mp4"
+                  },
+                  {
+                    "id": "doggy",
+                    "name": "도기",
+                    "description": "돌 난간에 허리를 굽히고, 치마를 올린 그녀, 뒤에서 그가 그녀를 취하다",
+                    "image": "sprites/masquerade-emerald/nsfw-doggy.webp",
+                    "clip": "sprites/masquerade-emerald/nsfw-doggy.mp4"
+                  },
+                  {
+                    "id": "missionary",
+                    "name": "여성 상위",
+                    "description": "정원 벤치에 등을 대고, 치마를 올린 그녀",
+                    "image": "sprites/masquerade-emerald/nsfw-missionary.webp",
+                    "clip": "sprites/masquerade-emerald/nsfw-missionary.mp4"
+                  },
+                  {
+                    "id": "creampie",
+                    "name": "크림파이",
+                    "description": "벤치 위에서 그가 그녀 안에 사정하는 순간",
+                    "image": "sprites/masquerade-emerald/nsfw-creampie.webp",
+                    "clip": "sprites/masquerade-emerald/nsfw-creampie.mp4"
+                  }
+                ]
+              }
+            ],
+            "standInId": "lira",
+            "privateViewId": "terrace",
+            "loss": 10
+          },
+          "cutscene": {
+            "speakerId": "agnes",
+            "scenes": [
+              {
+                "locationId": "ballroom",
+                "castIds": [
+                  "agnes"
+                ],
+                "lines": [
+                  "*샹들리에 불빛 아래 대강당이 화려하게 빛납니다. 계단 아래에는 가면을 벗은 채, 검은 옷을 입고, 명단이 적힌 클립보드를 든 애그네스 펠이, 쇠사슬 도서관의 관리인이자 오늘 밤의 보호자로서 서 있습니다.*",
+                  "{player}. 당신의 첫 가면 무도회군요. 제가 명단을 관리하고, 평화를 지키고, 아침에는 아무것도 지키지 않을 겁니다.",
+                  "한 가지 규칙. 아무도 누구도 아닙니다. 가면은 마법이 걸려 있어서요. 그리고. 가운 아래에는 키가 작은 사람보다 키가 큰 여자가 서 있고, 아담한 사람보다 덜 아담한 사람이 있습니다.",
+                  "머리카락은 그 반짝임으로 올려져 있어서, 어떤 색깔로도 알 수 없습니다. 그리고 눈은 볼 때마다 색이 변합니다. 외우는 건 소용없어요. 사람들이 시도해 봤거든요.",
+                  "그녀는 목소리로, 혹은 춤추는 모습으로 알아볼 수 있습니다. 그것은 허용됩니다. 오히려 오늘 밤의 요점이기도 하죠.",
+                  "*그녀가 마치 서가에서 조용히 하라는 듯 손가락을 하나 들어 올립니다.*",
+                  "경고하건대. 가면 뒤에서는 사람들이 자신의 얼굴로는 절대 하지 않을 행동을 합니다. 저는 이 무도회를 19년 동안 보호해 왔습니다. 이곳은 대학에서 가장 정직한 밤입니다. 어서 가세요. 이미 누군가 당신을 지켜보고 있어요."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "saltmere-booking",
+      "name": "미스트문 브레이크",
+      "month": "harvestwane",
+      "day": 27,
+      "locationId": "dormitories",
+      "secret": true,
+      "description": "휴식이 다가오고 있고, 그가 계획할 여행이 있어.",
+      "program": [
+        {
+          "id": "book",
+          "name": "계획 세우기!",
+          "day": 1,
+          "startHour": 8,
+          "hours": 2,
+          "required": true,
+          "cutscene": {
+            "speakerId": "tamsin",
+            "scenes": [
+              {
+                "locationId": "dormitories",
+                "castIds": [],
+                "lines": [
+                  "*미스트문 브레이크가 다가오고 있어. 수업도 없고, 캠퍼스 절반은 벌써 어디 갈지 수군거리고 있어.*",
+                  "*솔트미어 온천에 가보고 싶었어. 증기, 단풍나무, 호수, 그리고 아무 데에나 얽매일 필요가 없는 곳.*",
+                  "*누군가와 함께하면 더 좋을 텐데. 누구를 데려갈까?*"
+                ]
+              }
+            ]
+          },
+          "booking": {
+            "eventId": "mistmoon-break",
+            "most": 2,
+            "price": 150,
+            "minStage": "dating",
+            "blurb": "대학교에서 차로 몇 시간 거리에 있는 숲속 언덕의 온천 휴양지: 오래된 목조 여관, 김이 모락모락 나는 돌탕, 마을 위쪽의 폭포, 그리고 아래의 호수, 그리고 왕국 최고의 가을 단풍.",
+            "highlights": [
+              "별빛 아래 야외 온천",
+              "당신만을 위해 예약된 개인 삼나무 목욕탕",
+              "폭포로 가는 단풍나무 오솔길",
+              "랜턴 불빛의 야시장",
+              "마지막 밤 호수 위 불꽃놀이",
+              "발코니에서 맞이하는 일출 아침 식사",
+              "사랑하는 사람과 함께하는 4일간의 시간"
+            ],
+            "rating": 4.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "lantern-festival",
+      "name": "등불 축제",
+      "month": "harvestwane",
+      "day": 31,
+      "locationId": "physic-garden",
+      "startHour": 18,
+      "hours": 4,
+      "description": "하베스트웨인 마지막 밤, 대학은 황혼이 질 무렵 피직 가든 연못에 종이 등불을 띄우고, 각 등불에는 다가올 반년의 소망이 담겨 있다. 연인들의 밤이다. 아무도 혼자 가지 않고, 모두가 데이트 상대를 데려오며, 누구를 데려오느냐가 주목받는다.",
+      "program": [
+        {
+          "id": "float-lantern",
+          "name": "함께 등불 띄우기",
+          "day": 1,
+          "startHour": 18,
+          "hours": 4,
+          "viewId": "lantern-festival",
+          "description": "피직 가든은 천 개의 종이 등불로 밝혀진다. 등불들은 연못 위를 떠다니고, 과일나무 사이의 줄에 매달려 어둠 속으로 떠오르며, 모든 길은 천천히 거니는 커플들로 가득하다.",
+          "direction": "It is the Lantern Festival, the University's night for lovers, in the Physic Garden lit by lanterns on the pond, in the trees and rising into the sky. Nobody comes alone: {player} asked you to be his date, and chose you over everyone else he could have asked. This is a date. Walk the lantern paths with him, write a wish and float a lantern together, and let it be romantic. If two of you came with him, you both know he chose you both, and how you feel about sharing the night shows.",
+          "castSize": 2,
+          "date": {
+            "most": 2,
+            "gain": 10,
+            "loss": 10
+          },
+          "animations": [
+            "lanterns"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mistmoon-break",
+      "name": "미스트문 브레이크",
+      "month": "mistmoon",
+      "day": 6,
+      "durationDays": 4,
+      "locationId": "saltmere",
+      "noClasses": true,
+      "noBirths": true,
+      "description": "미스트문 한가운데서 맞이하는 4일간의 휴가. 대학은 비고, 학생들은 집으로 가거나 언덕의 온천으로 함께 떠난다.",
+      "program": [
+        {
+          "id": "first-soak",
+          "name": "첫 번째 목욕",
+          "day": 1,
+          "startHour": 18,
+          "hours": 3,
+          "viewId": "outdoor-bath",
+          "animations": [
+            "drive-there",
+            "soak"
+          ],
+          "description": "여관은 온통 어두운 나무와 램프 불빛으로 가득해요. 그 뒤쪽, 대나무 울타리를 지나면 달빛 아래 야외 목욕탕에서 김이 모락모락 피어오르고 있어요.",
+          "direction": "You are away with {player} at Saltmere Springs, a hot-spring town in the hills, over the Mistmoon Break: he invited you, and you said yes. You have just arrived after the drive, checked in, and come out to the open-air bath behind the inn at night: hot water, steam, stone lanterns, the moon. It is your first evening away. Undress and get in, and enjoy being far from campus with him.",
+          "castSize": 2,
+          "required": true,
+          "onTrip": true,
+          "outfitId": "bathrobe"
+        },
+        {
+          "id": "cascade-walk",
+          "name": "폭포수 산책",
+          "day": 2,
+          "startHour": 10,
+          "hours": 4,
+          "viewId": "cascade",
+          "animations": [
+            "cascade"
+          ],
+          "description": "붉은 단풍과 황금빛 단풍잎이 마을에서 폭포까지 이어지는 오솔길을 이루고 있고, 공기는 물보라와 떨어지는 낙엽으로 가득해요.",
+          "direction": "You are away with {player} at Saltmere Springs, a hot-spring town in the hills, over the Mistmoon Break: he invited you, and you said yes. It is the next morning. You are walking the maple trail with him up to the waterfall above the town, with a picnic for the top. Enjoy the walk, the color and the view.",
+          "castSize": 2,
+          "required": true,
+          "onTrip": true
+        },
+        {
+          "id": "night-market",
+          "name": "밤시장",
+          "day": 2,
+          "startHour": 18,
+          "hours": 3,
+          "viewId": "night-market",
+          "animations": [
+            "market"
+          ],
+          "description": "해질녘이 되자 메인 거리가 등불로 밝힌 가판대로 가득 찼어요. 꼬치구이, 달콤한 빵, 향신료 사이다, 그리고 운을 거는 놀이들이요.",
+          "direction": "You are away with {player} at Saltmere Springs, a hot-spring town in the hills, over the Mistmoon Break: he invited you, and you said yes. It is evening and the town's street has become a night market of food stalls and games. Wander it with him, eat, play, and buy each other something small to remember the trip by.",
+          "castSize": 2,
+          "required": true,
+          "onTrip": true
+        },
+        {
+          "id": "private-bath",
+          "name": "개인 목욕탕",
+          "day": 3,
+          "startHour": 11,
+          "hours": 3,
+          "viewId": "private-bath",
+          "animations": [
+            "private-bath"
+          ],
+          "description": "그가 여관의 개인 목욕탕을 한 시간 동안 예약했어요. 나무와 돌로 된 방에 세워진 삼나무 욕조에 뜨거운 물이 가득하고, 문은 당신 뒤에서 잠겨 있어요.",
+          "direction": "You are away with {player} at Saltmere Springs, a hot-spring town in the hills, over the Mistmoon Break: he invited you, and you said yes. He has booked the private bath for you: a cedar tub in a wood-and-stone room, the door locked, nobody to disturb you. You bathe naked together. It is intimate and nobody can walk in.",
+          "castSize": 2,
+          "required": true,
+          "onTrip": true,
+          "outfitId": "bathrobe"
+        },
+        {
+          "id": "fireworks",
+          "name": "호수 위의 불꽃놀이",
+          "day": 3,
+          "startHour": 20,
+          "hours": 3,
+          "viewId": "lake",
+          "animations": [
+            "fireworks"
+          ],
+          "description": "마지막 밤이 되자 마을 사람들이 호숫가에 모여요. 첫 로켓이 '쿵' 소리를 내며 솟아오르고, 하늘이 황금빛으로 열려요.",
+          "direction": "You are away with {player} at Saltmere Springs, a hot-spring town in the hills, over the Mistmoon Break: he invited you, and you said yes. It is the last night of the trip, and fireworks are going up over the lake below the town. Watch them with him from the pier, close together, and let it be the most romantic night of the trip.",
+          "castSize": 2,
+          "required": true,
+          "onTrip": true
+        },
+        {
+          "id": "last-morning",
+          "name": "마지막 아침",
+          "day": 4,
+          "startHour": 8,
+          "hours": 2,
+          "viewId": "balcony",
+          "animations": [
+            "last-morning"
+          ],
+          "description": "안개가 자욱한 계곡 위로 황금빛 새벽이 밝아와요. 발코니에는 차가 차려져 있고, 가방들은 문 옆에 놓여 있어요.",
+          "direction": "You are away with {player} at Saltmere Springs, a hot-spring town in the hills, over the Mistmoon Break: he invited you, and you said yes. It is the last morning. You are having breakfast in robes on the inn's balcony at sunrise, before the drive back. Talk about the trip, what it meant, and what happens when you are back at the University.",
+          "castSize": 2,
+          "required": true,
+          "onTrip": true
+        }
+      ],
+      "homeAt": 18,
+      "summary": "숲으로 둘러싸인 언덕의 온천 마을"
+    },
+    {
+      "id": "first-frost",
+      "name": "첫 서리 축제",
+      "month": "mistmoon",
+      "day": 22,
+      "locationId": "commons",
+      "weatherId": "snow",
+      "mapDressing": "sprites/fx/wreath.webp",
+      "song": "sounds/music/magical-marketplace.mp3",
+      "presents": true,
+      "description": "브리드헤이븐 대학교의 겨울 축제: 시장 광장의 서리 축제, 공용 홀의 따뜻한 저녁 식사, 그리고 대회의 큰 나무에 불이 켜져요.",
+      "program": [
+        {
+          "id": "frost-fair",
+          "name": "서리 축제",
+          "day": 1,
+          "startHour": 13,
+          "hours": 4,
+          "locationId": "market",
+          "description": "시장 광장이 서리 축제가 되었어요: 상록수와 호랑가시나무로 장식된 가판대, 추위 속에서 김이 나는 따뜻한 와인과 구운 밤, 카운터 위의 얼음 등불, 그리고 광장 중앙에서 타오르는 모닥불이요.",
+          "direction": "It is the Feast of First Frost, the first cold day of the year, and the Market Square is a frost fair: stalls dressed in evergreen and holly, mulled wine, roasted chestnuts and hot pies, glowing ice lanterns, a bonfire in an iron brazier. You are at the fair with {player}. Wander the stalls, share something hot, warm your hands at the fire, and enjoy the first taste of winter together.",
+          "castSize": 2
+        },
+        {
+          "id": "feast",
+          "name": "저녁 식사",
+          "day": 1,
+          "startHour": 18,
+          "hours": 3,
+          "description": "첫 서리 축제가 공터에 열렸어요: 하얀 식탁보가 덮인 긴 테이블들, 모든 들보에 걸린 화환, 활활 타오르는 벽난로, 그리고 온 대학이 추위를 피해 모여들었어요. 벤치 끝에 자리를 찾으셨네요.",
+          "direction": "It is the Feast of First Frost, the University's supper for the first cold night of the year, in the Commons dressed for winter: garlands, candles, a tree hung with glass, the hearth roaring, spiced wine in jugs. By custom nobody eats alone: you share a table and the warmth. You are at the feast with {player}, sharing his table. Eat, drink, toast the winter, talk about the year so far and the break to come, and let the warmth and the wine loosen things.",
+          "castSize": 2,
+          "cutscene": {
+            "speakerId": "dorrit",
+            "scenes": [
+              {
+                "locationId": "commons",
+                "backgroundId": "first-frost",
+                "lines": [
+                  "* 공용 홀은 알아볼 수 없을 정도예요: 모든 들보에 화환이 걸려 있고, 모든 테이블에 촛불이 켜져 있고, 화로가 활활 타오르며, 대학의 절반이 추위를 피해 모여 있어요. Dorrit Hale은 마치 장군처럼 서빙 카운터에서 일하고 있어요.*",
+                  "너. {player}. 접시. 자, 하나 가져가. 오늘 밤은 첫 서리라, 혼자 먹는 사람은 없어.",
+                  "구운 뿌리, 검은 빵, 그리고 항아리에 담긴 향신료 와인도 있어요. 독하니까 적당히 드세요.",
+                  "이게 바로 그 풍습이야. 일 년 중 첫 추운 밤에, 함께 테이블에 앉아 온기를 나누는 거지. 가서 같이 앉을 사람을 찾아봐."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "tree-lighting",
+          "name": "나무의 조명",
+          "day": 1,
+          "startHour": 21,
+          "hours": 2,
+          "locationId": "great-court",
+          "description": "저녁 식사 후 대학은 대광장으로 흘러나옵니다. 중앙 테라스에는 유리로 장식된 커다란 상록수가 서 있고, 종이 아홉 시를 치자 모든 불빛이 한꺼번에 켜지며, 아케이드에 울려 퍼지는 환호성과 함께 서리빛 푸른색과 황금빛을 띱니다.",
+          "direction": "It is late on the Feast of First Frost. After the supper the University has come out into the Great Court, where the great evergreen on the middle terrace has just been lit, frost-blue and gold, and ward-lights glitter along the arcades. Breath mists in the cold and mugs of spiced wine are passed round. You are under the tree with {player}. Stand close against the cold, admire the lights, and talk quietly about the winter ahead.",
+          "castSize": 2
+        }
+      ]
+    },
+    {
+      "id": "examinations",
+      "name": "시험",
+      "month": "frostveil",
+      "day": 12,
+      "durationDays": 5,
+      "locationId": "lecture-halls",
+      "description": "가르치는 마지막 주: 모든 단과대학에서 실습, 발표, 그리고 논문까지. 모두가 잠이 부족하고, 도서관은 만원이며, Spell & Sip은 오트 밀크가 떨어졌어."
+    },
+    {
+      "id": "winter-break",
+      "name": "겨울 방학",
+      "month": "frostveil",
+      "day": 19,
+      "durationDays": 7,
+      "noClasses": true,
+      "description": "학기가 끝났어요. 수업은 없고 복도는 반쯤 비었네요. 난방은 최고로 틀었고, 집에 가지 않은 사람들은 미드윈터를 함께하고 있네요."
+    }
+  ]
+}

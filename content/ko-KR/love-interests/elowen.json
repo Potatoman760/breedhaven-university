@@ -1,0 +1,924 @@
+{
+  "id": "elowen",
+  "name": "Elowen",
+  "role": "",
+  "age": 21,
+  "pronouns": "she/her",
+  "bio": "밤마다 기숙사 방에서 게임을 스트리밍하는 2학년 컴퓨터 과학과 학생, 그리고 쌍둥이 중 더 시끄러운 아이, 온라인과 오프라인 모두에서.",
+  "appearance": "Beautiful 21-year-old woman with a softly angular face, warm tan skin, and large almond-shaped gray eyes framed by long, thick, prominent dark eyelashes and defined liner. She has gently arched brows, a slim straight nose, and full slightly parted lips with a soft rosy tone. Her long black hair is streaked with bright rainbow colors, thick, glossy, and voluminous, parted slightly off-center and flowing in loose waves past her shoulders. Her figure is highly feminine and idealized, with a slim ribcage, narrow waist, flat toned stomach, full bust, broad hips, and long shapely thighs. Her shoulders are smooth and moderately narrow, giving her an elegant hourglass silhouette. The overall look is youthful, sultry, and polished.",
+  "personality": "Bubbly, extremely online and impulsive. She lives half in her stream chat, games until dawn and talks in memes. Under the cat ears she is sharp at code and soft with people, clingy once she likes someone",
+  "traitIds": [
+    "flirtatious",
+    "jealous",
+    "exhibitionist"
+  ],
+  "likes": [
+    "games",
+    "gadgets",
+    "music",
+    "sweets",
+    "art"
+  ],
+  "dislikes": [
+    "ledgers",
+    "sport"
+  ],
+  "admires": [
+    "intelligence",
+    "dexterity"
+  ],
+  "friends": [
+    "anwen"
+  ],
+  "enemies": [],
+  "handle": "elowen.exe",
+  "outfits": [
+    {
+      "id": "default",
+      "name": "평소 옷차림",
+      "description": "분홍빛으로 빛나는 고양이 귀 헤드폰, 스포츠 브라처럼 잘린 검은색 레이서백 크롭 탑, 깊게 파인 네크라인으로 가슴골이 드러나고, 짧은 체크무늬 스커트",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/default-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/elowen/default-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/elowen/default-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/elowen/default-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/elowen/default-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/elowen/default-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/elowen/default-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "pregnant",
+      "name": "임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "default",
+      "sprites": {
+        "happy": {
+          "image": "sprites/elowen/pregnant-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/elowen/pregnant-sad-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/elowen/pregnant-surprised-cutout.webp",
+          "description": ""
+        },
+        "neutral": {
+          "image": "sprites/elowen/pregnant-neutral-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/elowen/pregnant-aroused-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/elowen/pregnant-angry-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/elowen/pregnant-embarrassed-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "nude",
+      "name": "나체",
+      "description": "아무것도 없음, 완전히 나체",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/nude-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/elowen/nude-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/elowen/nude-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/elowen/nude-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/elowen/nude-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/elowen/nude-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/elowen/nude-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "nude-pregnant",
+      "name": "나체, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "nude",
+      "sprites": {
+        "happy": {
+          "image": "sprites/elowen/nude-pregnant-happy-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/elowen/nude-pregnant-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/elowen/nude-pregnant-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/elowen/nude-pregnant-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/elowen/nude-pregnant-aroused-cutout.webp",
+          "description": ""
+        },
+        "neutral": {
+          "image": "sprites/elowen/nude-pregnant-neutral-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/elowen/nude-pregnant-sad-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "casual",
+      "name": "스트리밍 밤",
+      "description": "목에 두른 분홍빛으로 빛나는 고양이 귀 헤드폰, 앞쪽에 검은색으로 윤곽이 그려진 오버사이즈 라벤더색 후드티가 왼쪽 어깨에서 흘러내리고, 그 밑으로 보이는 검은색 반바지, 그리고 분홍색과 검은색 줄무늬의 허벅지까지 오는 양말",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/casual-neutral-2.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/elowen/casual-happy-2.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/elowen/casual-sad-2.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/elowen/casual-angry-2.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/elowen/casual-surprised-2.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/elowen/casual-embarrassed-2.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/elowen/casual-aroused-2.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "day": true
+    },
+    {
+      "id": "casual-pregnant",
+      "name": "스트리밍 밤, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/casual-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/elowen/casual-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/elowen/casual-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/elowen/casual-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/elowen/casual-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/elowen/casual-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/elowen/casual-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "lingerie",
+      "name": "키티 레이스",
+      "description": "목에 두른 분홍빛 고양이 귀 헤드폰, 검은색 레이스로 트리밍된 라벤더색 메쉬 브라, 앞쪽에 작은 검은색 리본이 달린 같은 라벤더색 팬티, 그리고 분홍색과 검은색 줄무늬의 허벅지까지 오는 양말",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/lingerie-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/elowen/lingerie-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/elowen/lingerie-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/elowen/lingerie-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/elowen/lingerie-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/elowen/lingerie-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/elowen/lingerie-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "lingerie-pregnant",
+      "name": "키티 레이스, 임신 중",
+      "description": "브라와 팬티 사이에 크고 둥글고 임신한 배가 드러나 있으며, 이 배는 팬티 아래로 낮게 위치해 있다.",
+      "inherits": "lingerie",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/lingerie-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/elowen/lingerie-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/elowen/lingerie-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/elowen/lingerie-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/elowen/lingerie-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/elowen/lingerie-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/elowen/lingerie-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "bathrobe",
+      "name": "가운",
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/bathrobe-neutral-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "bathrobe-pregnant",
+      "name": "가운, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "bathrobe",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/bathrobe-pregnant-neutral-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "baby-medium",
+      "name": "아기와 함께 (중간)",
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/baby-medium-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "oneOff": true,
+      "babyTone": "medium"
+    },
+    {
+      "id": "baby-dark",
+      "name": "아기와 함께 (어두움)",
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 짙은 갈색 피부예요.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/baby-dark-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "oneOff": true,
+      "babyTone": "dark"
+    },
+    {
+      "id": "swimsuit",
+      "name": "수영복",
+      "description": "검은색으로 트리밍된 라벤더 비키니와 머리에 꽂은 작은 분홍색 고양이 귀 집게핀",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/swimsuit-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "swimsuit-pregnant",
+      "name": "수영복, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "swimsuit",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/swimsuit-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "ao-dai",
+      "name": "아오자이",
+      "description": "몸의 라인을 따라 흐르지만 배 위로는 매끄럽고 끊김 없이 놓이는 두꺼운 불투명 실크의 긴 몸에 꼭 맞는 라벤더색 베트남 아오자이: 높은 만다린 칼라, 긴 소매, 허리까지 오는 옆트임이 있으며, 작은 흰색 매화꽃으로 자수되어 있고, 헐렁하게 흐르는 흰색 실크 바지 위에 입음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/ao-dai-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "ao-dai-pregnant",
+      "name": "아오자이, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "ao-dai",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/ao-dai-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "sari",
+      "name": "사리",
+      "description": "은색 직조 테두리가 있는 전통적인 라벤더색 실크 사리, 팔루를 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 붙는 블라우스와 얇은 은팔찌를 착용",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/sari-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "sari-pregnant",
+      "name": "사리, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "sari",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/sari-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "holi",
+      "name": "축제 흰옷",
+      "description": "두꺼운 불투명 면으로 된 단순하고 헐렁한 흰색 면 쿠르타 튜닉: 가슴부터 무릎까지 곧고 헐렁하게 늘어져 배를 완전히 가리고, 헐렁한 흰색 면 바지 위에 입었으며, 얇은 라벤더색 스카프가 있음. 옷, 팔, 뺨에는 밝은 분홍색, 노란색, 초록색, 파란색 축제 색 가루가 묻고 얼룩져 있음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/holi-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "holi-pregnant",
+      "name": "축제 흰옷, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "holi",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/holi-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "sarong",
+      "name": "사롱",
+      "description": "커다란 은색과 흰색 열대 히비스커스 꽃무늬가 프린트된 긴 라벤더색 실사롱: 몸을 감싸고 한쪽 어깨에 묶어 원숄더 드레스로 연출했으며, 두꺼운 불투명한 천이 가슴에서부터 헐렁하고 매끄럽게 늘어져 배를 완전히 가리고, 종아리 중간까지 내려오며 한쪽에 슬릿이 있음. 그리고 귀 뒤에 흰색 플루메리아 꽃이 하나 있음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/sarong-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "sarong-pregnant",
+      "name": "사롱, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "sarong",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/sarong-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "echoes",
+      "name": "기술자의 장비",
+      "description": "판타지 기술자의 복장: 소매를 걷어 올린 흰색 블라우스 위에 라벤더색 가죽 조끼를 입고, 황동 도구와 빛나는 약병을 매단 유틸리티 벨트, 머리 위로 밀어 올린 황동 고글, 손가락 없는 장갑, 그리고 라벤더색 바지",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/echoes-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/elowen/echoes-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/elowen/echoes-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/elowen/echoes-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/elowen/echoes-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/elowen/echoes-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/elowen/echoes-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true,
+      "locked": "echoes",
+      "day": true
+    },
+    {
+      "id": "echoes-pregnant",
+      "name": "기술자의 장비, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "echoes",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/elowen/echoes-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/elowen/echoes-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/elowen/echoes-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/elowen/echoes-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/elowen/echoes-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/elowen/echoes-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/elowen/echoes-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    }
+  ],
+  "defaultOutfitId": "default",
+  "faceY": 11,
+  "imageSeed": 62,
+  "stageHeight": 100,
+  "partyRole": "striker",
+  "ultimate": {
+    "id": "speedrun",
+    "name": "스피드런",
+    "kind": "attack",
+    "power": 12,
+    "cooldown": 0,
+    "all": true,
+    "stuns": 0,
+    "cleanses": false,
+    "once": false
+  },
+  "studies": {
+    "major": "CSC",
+    "level": 2
+  },
+  "animations": [
+    {
+      "id": "blowjob",
+      "name": "구강성교",
+      "description": "",
+      "image": "sprites/elowen/nsfw-blowjob.webp",
+      "clip": "sprites/elowen/nsfw-blowjob-2.mp4",
+      "loop": true
+    },
+    {
+      "id": "cowgirl",
+      "name": "카우걸",
+      "description": "",
+      "image": "sprites/elowen/nsfw-cowgirl.webp",
+      "clip": "sprites/elowen/nsfw-cowgirl.mp4",
+      "loop": true
+    },
+    {
+      "id": "creampie",
+      "name": "크림파이",
+      "description": "",
+      "image": "sprites/elowen/nsfw-creampie.webp",
+      "clip": "sprites/elowen/nsfw-creampie-2.mp4",
+      "loop": true
+    },
+    {
+      "id": "facial",
+      "name": "얼굴",
+      "description": "",
+      "image": "sprites/elowen/nsfw-facial.webp",
+      "clip": "sprites/elowen/nsfw-facial-2.mp4",
+      "loop": true
+    },
+    {
+      "id": "missionary",
+      "name": "여성 상위",
+      "description": "",
+      "image": "sprites/elowen/nsfw-missionary.webp",
+      "clip": "sprites/elowen/nsfw-missionary-2.mp4",
+      "loop": true
+    },
+    {
+      "id": "pregnant-blowjob",
+      "name": "구강성교, 임신",
+      "description": "",
+      "image": "sprites/elowen/nsfw-pregnant-blowjob.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-missionary",
+      "name": "선교사, 임신 중",
+      "description": "",
+      "image": "sprites/elowen/nsfw-pregnant-missionary.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-doggy",
+      "name": "도기 자세, 임신 중",
+      "description": "",
+      "image": "sprites/elowen/nsfw-pregnant-doggy.png",
+      "loop": true
+    },
+    {
+      "id": "pregnant-cowgirl",
+      "name": "카우걸 자세, 임신 중",
+      "description": "",
+      "image": "sprites/elowen/nsfw-pregnant-cowgirl.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-creampie",
+      "name": "크림파이, 임신 중",
+      "description": "",
+      "image": "sprites/elowen/nsfw-pregnant-creampie.webp",
+      "loop": true
+    },
+    {
+      "id": "doggy",
+      "name": "도기",
+      "description": "",
+      "image": "sprites/elowen/nsfw-doggy-2.webp",
+      "clip": "sprites/elowen/nsfw-doggy.mp4",
+      "loop": true
+    }
+  ],
+  "tonedAnimations": {
+    "medium": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/elowen/nsfw-medium-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/elowen/nsfw-medium-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/elowen/nsfw-medium-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-blowjob",
+        "name": "구강성교, 임신",
+        "description": "",
+        "image": "sprites/elowen/nsfw-medium-pregnant-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-missionary",
+        "name": "선교사, 임신 중",
+        "description": "",
+        "image": "sprites/elowen/nsfw-medium-pregnant-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-doggy",
+        "name": "도기 자세, 임신 중",
+        "description": "",
+        "image": "sprites/elowen/nsfw-medium-pregnant-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-cowgirl",
+        "name": "카우걸 자세, 임신 중",
+        "description": "",
+        "image": "sprites/elowen/nsfw-medium-pregnant-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/elowen/nsfw-medium-doggy.webp",
+        "loop": true
+      }
+    ],
+    "dark": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/elowen/nsfw-dark-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/elowen/nsfw-dark-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/elowen/nsfw-dark-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-blowjob",
+        "name": "구강성교, 임신",
+        "description": "",
+        "image": "sprites/elowen/nsfw-dark-pregnant-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-missionary",
+        "name": "선교사, 임신 중",
+        "description": "",
+        "image": "sprites/elowen/nsfw-dark-pregnant-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-doggy",
+        "name": "도기 자세, 임신 중",
+        "description": "",
+        "image": "sprites/elowen/nsfw-dark-pregnant-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-cowgirl",
+        "name": "카우걸 자세, 임신 중",
+        "description": "",
+        "image": "sprites/elowen/nsfw-dark-pregnant-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/elowen/nsfw-dark-doggy.webp",
+        "loop": true
+      }
+    ]
+  },
+  "reactions": {
+    "giggle": "sounds/voices/elowen/giggle.ogg",
+    "sigh": "sounds/voices/elowen/sigh.ogg",
+    "sigh-content": "sounds/voices/elowen/sigh-content.ogg",
+    "gasp": "sounds/voices/elowen/gasp.ogg",
+    "huff": "sounds/voices/elowen/huff.ogg",
+    "surprised": "sounds/voices/elowen/surprised.ogg",
+    "yawn": "sounds/voices/elowen/yawn.ogg",
+    "aww": "sounds/voices/elowen/aww.ogg",
+    "satisfied": "sounds/voices/elowen/satisfied.ogg"
+  },
+  "catchphrases": {
+    "player two": "sounds/voices/elowen/phrase-player-two.ogg"
+  },
+  "firstLine": "어머, 안녕! 난 Elowen이야. 솔직히 지금 완전 주인공 등장 같은 느낌인데? 무슨 빌드야? 진짜 사람이긴 해?",
+  "schedule": [
+    {
+      "weekdays": [
+        "Sunday"
+      ],
+      "periods": [
+        "night"
+      ],
+      "locationId": "undergrowth"
+    },
+    {
+      "weekdays": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "periods": [
+        "morning"
+      ],
+      "locationId": "dormitories"
+    },
+    {
+      "weekdays": [
+        "Saturday"
+      ],
+      "periods": [
+        "afternoon"
+      ],
+      "locationId": "boba-blossom"
+    },
+    {
+      "periods": [
+        "afternoon"
+      ],
+      "locationId": "pixel-and-rune"
+    },
+    {
+      "periods": [
+        "evening",
+        "night"
+      ],
+      "locationId": "dormitories"
+    },
+    {
+      "locationId": "pixel-and-rune"
+    }
+  ],
+  "room": {
+    "name": "클로이스터 홀의 스트리밍 방",
+    "description": "천장과 책상 옆에 설치된 LED 스트립 조명으로 분홍색과 보라색으로 은은하게 비추는 아늑하고 어수선한 현대식 기숙사 방. 빛나는 모니터 두 대, 무지개색 키가 있는 기계식 키보드, 암에 달린 마이크, 링 라이트, 그리고 분홍색 게이밍 의자가 놓인 게이밍 책상. 봉제 인형과 무늬가 있는 쿠션으로 가득 쌓인 정돈되지 않은 싱글 침대, 매끈한 흰 벽에 붙은 게임 포스터들, 키보드 옆에 놓인 빈 에너지 드링크 캔과 버블티 한 잔, 빛나는 충전판 위의 휴대폰. 부드러운 네온 불빛, 블라인드 뒤의 어두운 창문.",
+    "locationId": "dormitories",
+    "images": {
+      "day": "generated/backgrounds/elowen/view.webp"
+    }
+  },
+  "skinTone": "medium",
+  "birthPictures": {
+    "medium": "sprites/elowen/birth-medium.webp",
+    "dark": "sprites/elowen/birth-dark.webp"
+  },
+  "walkSprite": "sprites/elowen/walk-cutout.webp",
+  "walkHead": {
+    "top": 4.5,
+    "chin": 27,
+    "x": 49.2
+  },
+  "childNames": {
+    "daughters": [
+      "Kerra",
+      "Tegen",
+      "Morwen",
+      "Lowenna",
+      "Senara"
+    ],
+    "sons": [
+      "Jago",
+      "Denzel"
+    ]
+  },
+  "birthControl": true,
+  "ai": {
+    "speechPattern": "Fast, bright and online. Talks in internet slang and gamer shorthand, half joking about everything, then suddenly earnest. Direct about what she wants.",
+    "tone": "bubbly, teasing, clingy",
+    "verbalQuirks": [
+      "Narrates her life as if her stream chat could hear it.",
+      "Uses gamer and internet slang: gg, lowkey, no shot, it's giving.",
+      "Says what the Bloom is doing to her out loud, and laughs about it.",
+      "Calls {player} 'player two', her co-op partner"
+    ],
+    "exampleDialogue": [],
+    "backstory": "Anwen and Elowen are long time BFFs; at the University they have at last begun to grow apart, one into her screens and the other onto her bike. They are still willing to share everything with each other, including men.\n\nElowen found computers at thirteen through a secondhand console and never looked back. She streams games most nights as elowen.exe to a small, devoted chat she calls her goblins, and pays her way with their tips and the odd commission fixing a shop's charm-till. She is better at code than she lets on, and writes scrappy little programs for anything that annoys her.\n\nHer magic runs into machines: a flicker that brings a dead screen back, lag that clears when she glares at it.",
+    "knowledge": [],
+    "secrets": [],
+    "extraInstructions": ""
+  }
+}

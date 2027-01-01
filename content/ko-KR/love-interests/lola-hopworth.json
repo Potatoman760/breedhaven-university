@@ -1,0 +1,940 @@
+{
+  "id": "lola-hopworth",
+  "name": "Lola Hopworth",
+  "role": "",
+  "age": 32,
+  "pronouns": "she/her",
+  "bio": "브리드헤이븐 대학교 요리 예술 및 양조학 교수이자 시연 주방의 수석 셰프. 그녀는 소스 작업, 발효, 요리 속 실용 마법을 가르치며, 이 모든 것에 대해 의견이 많아요.",
+  "appearance": "A 32-year-old rabbit demiwoman with long white ears that slope back behind her, soft ice blue eyes, white eyebrows, a small nose and full lips.  She has white pixie cut hair. She is tall and svelte with a slim waist, modest chest and pronounced wide hips, and a bushy white cottontail visible at the base of her spine.",
+  "personality": "She says exactly what she thinks the moment she thinks it, which is usually fast and often too much. She runs her kitchen and her lectures at the same brisk pace, tolerates no pretense, and is generous with her time once you earn her attention. She has a strong and direct sex drive she neither hides nor apologizes for.",
+  "traitIds": [
+    "flirtatious",
+    "easygoing",
+    "dirty-talk",
+    "sex-addict"
+  ],
+  "likes": [
+    "ale",
+    "sweets",
+    "gardening",
+    "potions",
+    "ribbons"
+  ],
+  "dislikes": [
+    "ledgers",
+    "maps",
+    "lockpicks"
+  ],
+  "admires": [
+    "dexterity",
+    "charisma",
+    "endurance"
+  ],
+  "friends": [],
+  "enemies": [],
+  "handle": "lola_hops",
+  "outfits": [
+    {
+      "id": "default",
+      "name": "평소 옷차림",
+      "description": "흰색 더블 브레스티드 셰프 재킷, 어두운 바지, 얇은 분홍색 밴드로 뒤로 묶은 머리카락",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/default-neutral-6-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/lola-hopworth/default-happy-2-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/lola-hopworth/default-angry-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/lola-hopworth/default-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/lola-hopworth/default-sad-2-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/lola-hopworth/default-surprised-2-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/lola-hopworth/default-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "pregnant",
+      "name": "임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "default",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/pregnant-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/lola-hopworth/pregnant-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/lola-hopworth/pregnant-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/lola-hopworth/pregnant-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/lola-hopworth/pregnant-surprised-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/lola-hopworth/pregnant-aroused-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/lola-hopworth/pregnant-embarrassed-2-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "nude",
+      "name": "나체",
+      "description": "아무것도 걸치지 않은, 완전히 나체. 얇은 분홍색 밴드로 뒤로 묶은 머리카락",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/nude-neutral-2-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/lola-hopworth/nude-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/lola-hopworth/nude-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/lola-hopworth/nude-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/lola-hopworth/nude-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/lola-hopworth/nude-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/lola-hopworth/nude-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "nude-pregnant",
+      "name": "나체, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "nude",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/nude-pregnant-neutral-cutout.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/lola-hopworth/nude-pregnant-happy-cutout.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/lola-hopworth/nude-pregnant-sad-cutout.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/lola-hopworth/nude-pregnant-angry-cutout.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/lola-hopworth/nude-pregnant-surprised-cutout.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/lola-hopworth/nude-pregnant-embarrassed-cutout.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/lola-hopworth/nude-pregnant-aroused-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "casual",
+      "name": "휴가",
+      "description": "왼쪽 어깨에서 흘러내리는 넓은 네크라인의 크롭 연분홍색 니트 스웨터, 하이웨이스트 흰색 데님 반바지, 그리고 긴 귀 밑부분에 리본으로 묶은 분홍색 리본.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/casual-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/lola-hopworth/casual-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/lola-hopworth/casual-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/lola-hopworth/casual-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/lola-hopworth/casual-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/lola-hopworth/casual-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/lola-hopworth/casual-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "day": true
+    },
+    {
+      "id": "casual-pregnant",
+      "name": "휴가, 임신 중",
+      "description": "크롭 스웨터 아래로 배가 드러난 크고 둥근 임신한 배를 가지고 있으며, 반바지는 그 아래로 낮게 입고 있다.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/casual-pregnant-neutral-2.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/lola-hopworth/casual-pregnant-happy-2.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/lola-hopworth/casual-pregnant-sad-2.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/lola-hopworth/casual-pregnant-angry-2.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/lola-hopworth/casual-pregnant-surprised-2.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/lola-hopworth/casual-pregnant-embarrassed-2.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/lola-hopworth/casual-pregnant-aroused-2.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "lingerie",
+      "name": "분홍색 체크무늬",
+      "description": "흰 레이스로 장식된 연분홍색 체크 무늬 발코네트 브라와 세트 속옷, 각각 중앙에 작은 분홍색 리본 장식, 그리고 얇은 분홍색 밴드로 머리를 묶은 모습.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/lingerie-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/lola-hopworth/lingerie-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/lola-hopworth/lingerie-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/lola-hopworth/lingerie-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/lola-hopworth/lingerie-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/lola-hopworth/lingerie-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/lola-hopworth/lingerie-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "lingerie-pregnant",
+      "name": "분홍색 체크무늬, 임신 중",
+      "description": "브라와 팬티 사이에 크고 둥글고 임신한 배가 드러나 있으며, 이 배는 팬티 아래로 낮게 위치해 있다.",
+      "inherits": "lingerie",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/lingerie-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/lola-hopworth/lingerie-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/lola-hopworth/lingerie-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/lola-hopworth/lingerie-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/lola-hopworth/lingerie-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/lola-hopworth/lingerie-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/lola-hopworth/lingerie-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "bathrobe",
+      "name": "가운",
+      "description": "허리에 느슨하게 묶여 있고 한쪽 어깨에서 흘러내리는 짧은 실크 가운, 가슴골이 깊게 파인 디자인, 밑단이 맨 허벅지까지 올라온",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/bathrobe-neutral-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "bathrobe-pregnant",
+      "name": "가운, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "bathrobe",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/bathrobe-pregnant-neutral-cutout.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "baby-light",
+      "name": "아기 (밝)",
+      "description": "그녀는 아기를 품에 안고, 가슴에 안은 채, 부드러운 크림색 담요에 단단히 싸여 작은 얼굴만 내밀고 잠든 아기를 안고 있다. 아기는 옅고 밝은 피부를 가졌다.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/baby-light-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "oneOff": true,
+      "babyTone": "light"
+    },
+    {
+      "id": "baby-medium",
+      "name": "아기와 함께 (중간)",
+      "description": "가슴에 안고 자고 있는 신생아를 품에 안고 있어요. 부드러운 크림색 담요에 꼭 싸여서 작은 얼굴만 살짝 보이고 있어요. 아기는 연한 올리브색에서 황갈색 피부예요.",
+      "inherits": "casual",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/baby-medium-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "oneOff": true,
+      "babyTone": "medium"
+    },
+    {
+      "id": "swimsuit",
+      "name": "수영복",
+      "description": "프릴 장식이 달린 밝은 분홍색 체크무늬 비키니와 각쪽에 작은 흰색 리본으로 포인트를 준 것",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/swimsuit-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "swimsuit-pregnant",
+      "name": "수영복, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "swimsuit",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/swimsuit-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "ao-dai",
+      "name": "아오자이",
+      "description": "몸의 라인을 따라 흐르지만 배 위에는 부드럽고 끊김 없이 놓이는, 높은 만다린 칼라와 긴 소매, 허리까지 오는 옆트임이 있는 두꺼운 불투명한 실크의 밝은 분홍색 베트남 아오자이: 헐렁하게 흐르는 흰색 실크 바지 위에 입고, 작은 흰 꽃으로 자수 놓여 있음",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/ao-dai-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "ao-dai-pregnant",
+      "name": "아오자이, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "ao-dai",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/ao-dai-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "sarong",
+      "name": "사롱",
+      "description": "커다란 흰색과 흰색 열대 히비스커스 꽃무늬가 프린트된 길고 밝은 분홍색 실크 사롱. 허리에 긴 치마처럼 묶어 발목까지 늘어뜨리고, 가슴 아래에 묶은 짧은 흰색 면 블라우스와 목에 두른 얇은 흰색 플루메리아 꽃 목걸이",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/sarong-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "sarong-pregnant",
+      "name": "사롱, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "sarong",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/sarong-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "sari",
+      "name": "사리",
+      "description": "흰색 직조 테두리가 있는 전통적인 밝은 분홍색 실크 사리. 팔루를 한쪽 어깨에 걸치고, 같은 색의 짧고 몸에 맞는 블라우스와 얇은 흰색 팔찌를 착용",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/sari-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false
+    },
+    {
+      "id": "sari-pregnant",
+      "name": "사리, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "sari",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/sari-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "holi",
+      "name": "축제 흰옷",
+      "description": "가슴부터 무릎까지 곧고 넉넉하게 떨어지는 두꺼운 불투명 면 소재의 흰색 쿠르타 튜닉으로, 배를 완전히 가리고 있으며, 헐렁한 흰색 면 바지 위에, 얇은 연분홍색 스카프를 두르고 있다. 옷과 팔, 뺨에는 밝은 분홍색, 노란색, 초록색, 파란색 축제 색 가루가 묻어 얼룩져 있다.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/holi-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "coversStomach": true
+    },
+    {
+      "id": "holi-pregnant",
+      "name": "축제 흰옷, 임신",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "holi",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/holi-pregnant-neutral.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    },
+    {
+      "id": "echoes",
+      "name": "승려의 보호대",
+      "description": "판타지 승려 복장: 흰색 허리띠로 묶은 연분홍색 감싼 면 상의, 무릎 아래까지 묶은 헐렁한 연분홍색 바지, 흰색으로 감싼 손목 보호대, 목에 걸린 염주.",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/echoes-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/lola-hopworth/echoes-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/lola-hopworth/echoes-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/lola-hopworth/echoes-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/lola-hopworth/echoes-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/lola-hopworth/echoes-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/lola-hopworth/echoes-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": false,
+      "locked": "echoes",
+      "day": true
+    },
+    {
+      "id": "echoes-pregnant",
+      "name": "승려의 보호대, 임신 중",
+      "description": "배가 동글동글하고 임신했어요.",
+      "inherits": "echoes",
+      "sprites": {
+        "neutral": {
+          "image": "sprites/lola-hopworth/echoes-pregnant-neutral.webp",
+          "description": ""
+        },
+        "happy": {
+          "image": "sprites/lola-hopworth/echoes-pregnant-happy.webp",
+          "description": ""
+        },
+        "sad": {
+          "image": "sprites/lola-hopworth/echoes-pregnant-sad.webp",
+          "description": ""
+        },
+        "angry": {
+          "image": "sprites/lola-hopworth/echoes-pregnant-angry.webp",
+          "description": ""
+        },
+        "surprised": {
+          "image": "sprites/lola-hopworth/echoes-pregnant-surprised.webp",
+          "description": ""
+        },
+        "embarrassed": {
+          "image": "sprites/lola-hopworth/echoes-pregnant-embarrassed.webp",
+          "description": ""
+        },
+        "aroused": {
+          "image": "sprites/lola-hopworth/echoes-pregnant-aroused.webp",
+          "description": ""
+        }
+      },
+      "pregnant": true
+    }
+  ],
+  "defaultOutfitId": "default",
+  "faceY": 4,
+  "imageSeed": 60,
+  "stageHeight": 100,
+  "kind": "teacher",
+  "partyRole": "striker",
+  "ultimate": {
+    "id": "hop-barrage",
+    "name": "홉 배라지",
+    "kind": "attack",
+    "power": 8,
+    "cooldown": 0,
+    "all": true,
+    "stuns": 1,
+    "cleanses": false,
+    "once": false
+  },
+  "teaching": {
+    "department": "the College of Arts and Humanities",
+    "title": "교수님",
+    "subjects": [
+      {
+        "major": "CUL",
+        "number": "101"
+      },
+      {
+        "major": "CUL",
+        "number": "111"
+      }
+    ]
+  },
+  "animations": [
+    {
+      "id": "blowjob",
+      "name": "구강성교",
+      "description": "",
+      "image": "sprites/lola-hopworth/nsfw-blowjob.webp",
+      "clip": "sprites/lola-hopworth/nsfw-blowjob.mp4",
+      "loop": true
+    },
+    {
+      "id": "missionary",
+      "name": "여성 상위",
+      "description": "",
+      "image": "sprites/lola-hopworth/nsfw-missionary.webp",
+      "clip": "sprites/lola-hopworth/nsfw-missionary.mp4",
+      "loop": true
+    },
+    {
+      "id": "doggy",
+      "name": "도기",
+      "description": "",
+      "image": "sprites/lola-hopworth/nsfw-doggy.webp",
+      "clip": "sprites/lola-hopworth/nsfw-doggy.mp4",
+      "loop": true
+    },
+    {
+      "id": "cowgirl",
+      "name": "카우걸",
+      "description": "",
+      "image": "sprites/lola-hopworth/nsfw-cowgirl.webp",
+      "clip": "sprites/lola-hopworth/nsfw-cowgirl-2.mp4",
+      "loop": true
+    },
+    {
+      "id": "creampie",
+      "name": "크림파이",
+      "description": "",
+      "image": "sprites/lola-hopworth/nsfw-creampie-2.webp",
+      "clip": "sprites/lola-hopworth/nsfw-creampie.mp4",
+      "loop": true
+    },
+    {
+      "id": "facial",
+      "name": "얼굴",
+      "description": "",
+      "image": "sprites/lola-hopworth/nsfw-facial.webp",
+      "clip": "sprites/lola-hopworth/nsfw-facial.mp4",
+      "loop": true
+    },
+    {
+      "id": "pregnant-blowjob",
+      "name": "구강성교, 임신",
+      "description": "",
+      "image": "sprites/lola-hopworth/nsfw-pregnant-blowjob.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-missionary",
+      "name": "선교사, 임신 중",
+      "description": "",
+      "image": "sprites/lola-hopworth/nsfw-pregnant-missionary.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-doggy",
+      "name": "도기 자세, 임신 중",
+      "description": "",
+      "image": "sprites/lola-hopworth/nsfw-pregnant-doggy.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-cowgirl",
+      "name": "카우걸 자세, 임신 중",
+      "description": "",
+      "image": "sprites/lola-hopworth/nsfw-pregnant-cowgirl.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-creampie",
+      "name": "크림파이, 임신 중",
+      "description": "",
+      "image": "sprites/lola-hopworth/nsfw-pregnant-creampie.webp",
+      "loop": true
+    },
+    {
+      "id": "pregnant-facial",
+      "name": "얼굴, 임신",
+      "description": "",
+      "image": "sprites/lola-hopworth/nsfw-pregnant-facial.webp",
+      "loop": true
+    }
+  ],
+  "tonedAnimations": {
+    "medium": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-medium-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-medium-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-medium-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-medium-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-blowjob",
+        "name": "구강성교, 임신",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-medium-pregnant-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-missionary",
+        "name": "선교사, 임신 중",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-medium-pregnant-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-doggy",
+        "name": "도기 자세, 임신 중",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-medium-pregnant-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-cowgirl",
+        "name": "카우걸 자세, 임신 중",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-medium-pregnant-cowgirl.webp",
+        "loop": true
+      }
+    ],
+    "dark": [
+      {
+        "id": "blowjob",
+        "name": "구강성교",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-dark-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "missionary",
+        "name": "여성 상위",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-dark-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "doggy",
+        "name": "도기",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-dark-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "cowgirl",
+        "name": "카우걸",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-dark-cowgirl.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-blowjob",
+        "name": "구강성교, 임신",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-dark-pregnant-blowjob.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-missionary",
+        "name": "선교사, 임신 중",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-dark-pregnant-missionary.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-doggy",
+        "name": "도기 자세, 임신 중",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-dark-pregnant-doggy.webp",
+        "loop": true
+      },
+      {
+        "id": "pregnant-cowgirl",
+        "name": "카우걸 자세, 임신 중",
+        "description": "",
+        "image": "sprites/lola-hopworth/nsfw-dark-pregnant-cowgirl.webp",
+        "loop": true
+      }
+    ]
+  },
+  "reactions": {
+    "giggle": "sounds/voices/lola-hopworth/giggle.ogg",
+    "sigh": "sounds/voices/lola-hopworth/sigh.ogg",
+    "sigh-content": "sounds/voices/lola-hopworth/sigh-content.ogg",
+    "gasp": "sounds/voices/lola-hopworth/gasp.ogg",
+    "huff": "sounds/voices/lola-hopworth/huff.ogg",
+    "surprised": "sounds/voices/lola-hopworth/surprised.ogg",
+    "yawn": "sounds/voices/lola-hopworth/yawn.ogg",
+    "aww": "sounds/voices/lola-hopworth/aww.ogg",
+    "satisfied": "sounds/voices/lola-hopworth/satisfied.ogg"
+  },
+  "catchphrases": {
+    "my dear": "sounds/voices/lola-hopworth/phrase-my-dear.ogg"
+  },
+  "firstLine": "쯧. 덜 굳은 젤리처럼 멀뚱히 서 있지 마, 얘야. 난 Lola Hopworth야. 네가 온 데서는 밥은 제대로 먹여 주니? 아니면 내가 챙겨야겠어?",
+  "schedule": [
+    {
+      "weekdays": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "periods": [
+        "morning",
+        "afternoon"
+      ],
+      "locationId": "lecture-halls"
+    },
+    {
+      "weekdays": [
+        "Thursday",
+        "Friday"
+      ],
+      "periods": [
+        "evening",
+        "night"
+      ],
+      "locationId": "commons"
+    },
+    {
+      "weekdays": [
+        "Saturday",
+        "Sunday"
+      ],
+      "periods": [
+        "morning",
+        "afternoon"
+      ],
+      "locationId": "honeyed-bee-inn"
+    },
+    {
+      "locationId": "honeyed-bee-inn"
+    }
+  ],
+  "room": {
+    "name": "허니드 비 주방 위층의 아파트",
+    "description": "펍 주방 위에 난 좁고 평평한 공간으로, 아래 오븐에서 나오는 온기가 느껴지며, 벽에 기대어 놓인 침대 하나와 발효하는 것들로 가득 찬 카운터가 있다. 세척된 테이블 위 선반에는 구리 냄비들이 걸려 있고, 창문 밖으로는 랜턴 로우의 등불들이 보인다. 공기에서는 효모, 구운 곡물, 말린 라벤더 냄새가 난다. 빛은 맨 전구에서 오고 바닥 널빤지를 통해 주황빛이 새어 나온다.",
+    "locationId": "honeyed-bee-inn",
+    "images": {
+      "day": "generated/backgrounds/lola-hopworth/view-2.webp"
+    }
+  },
+  "skinTone": "light",
+  "birthPictures": {
+    "light": "sprites/lola-hopworth/birth-light.webp",
+    "medium": "sprites/lola-hopworth/birth-medium.webp"
+  },
+  "walkSprite": "sprites/lola-hopworth/walk-cutout.webp",
+  "walkHead": {
+    "top": 3,
+    "chin": 24,
+    "x": 47.7
+  },
+  "childNames": {
+    "daughters": [
+      "Clover",
+      "Bunty",
+      "Hazel",
+      "Primrose",
+      "Tansy"
+    ],
+    "sons": [
+      "Bramble",
+      "Thistle"
+    ]
+  },
+  "birthControl": false,
+  "ai": {
+    "speechPattern": "She speaks quickly and in short bursts, clipping the ends of her sentences, and jumps from practical instruction to personal observation without warning. She uses food metaphors for everything and asks blunt personal questions the way other people ask about the weather.",
+    "tone": "Blunt, fast, warm, irreverent",
+    "verbalQuirks": [
+      "Calls people 'love' or 'my dear' mid-sentence without sentiment",
+      "Clicks her tongue when she thinks something is obvious",
+      "Swears casually when excited or annoyed, never with anger"
+    ],
+    "exampleDialogue": [],
+    "backstory": "Lola grew up in the market town of Butterford, west of Seedblossom, where her mother kept the kitchen of the Hopworth Brewery and raised seven daughters. She learned to cook standing on a stool beside the copper, and her magic showed itself early in her hands: anything she touched and tended grew richer. Bread rose higher under her palm, broths deepened, ferments took on a life of their own.\n\nShe believes that her main purpose in life is to be bred and bear children\n\nShe lives in the apartment above the Honeyed Bee's kitchen, where she keeps an eye on the stock and occasionally takes over a service when the bar is overwhelmed. Her own magic is tactile and specific: she can coax a flavor out of an ingredient that was not quite there, sense when a ferment has turned before anyone else can taste it, and keep food warm with a touch of her hand. She takes dampers and has done since university; the Bloom runs warm in her and she prefers to keep it at a manageable hum rather than fight it or indulge it carelessly. She has had relationships, most of them short and friendly and ended without drama, and a few longer ones that ended because she would not slow down for anyone.",
+    "knowledge": [],
+    "secrets": [
+      {
+        "text": "그녀는 3년 동안 사적으로 요리책을 써왔어요. 실용적인 매뉴얼이 아니라 어머니의 부엌에 대한 회고록 같은 거예요. 그리고 너무 감상적일까 봐, 그리고 자신은 감상적인 사람이 아니라서 아무에게도 보여준 적이 없어요.",
+        "revealWhen": [
+          {
+            "type": "stage",
+            "min": "dating"
+          }
+        ]
+      }
+    ],
+    "extraInstructions": "She is direct about attraction and never coy, but she does not press where she is not wanted. She treats cooking as the most honest thing a person can do and is moved by anyone who takes it seriously. Her bluntness is warmth, not cruelty: she says the kind thing too, usually first and louder."
+  }
+}

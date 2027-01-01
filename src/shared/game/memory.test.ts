@@ -266,6 +266,19 @@ describe('what a scene does to how she feels', () => {
     expect(parseSummary(content, 'Pat and Ana had tea.')).toEqual({ memory: 'Pat and Ana had tea.' })
   })
 
+  it('recovers trailing commas in scene summaries without changing quoted text', () => {
+    const memory = 'Ana read "a,} and b,]" aloud.'
+    const reply = '{"memory":' + JSON.stringify(memory) + ', "affection":"more", "learned":["studies", ], }'
+    expect(parseSummary(content, reply)).toMatchObject({ memory, feelings: { affection: 4 } })
+  })
+
+  it('leaves broken structured replies to the activity fallback and keeps plain memories', () => {
+    for (const reply of ['{"memory":"unfinished', '```json\n{"memory":bad}\n```', '{"memory":"tea",,}']) {
+      expect(parseSummary(content, reply)).toEqual({ memory: '' })
+    }
+    expect(parseSummary(content, 'Ana wrote {x} on the board.')).toEqual({ memory: 'Ana wrote {x} on the board.' })
+  })
+
   it('moves what she feels, up or down, and never off the scale', () => {
     const warmer = applyFeelings(content, state, 'ana', { affection: 3, trust: 2, desire: 0, reason: '' })
     expect(warmer.relationships['ana']).toEqual({ affection: 31, trust: 12, desire: 5 })
