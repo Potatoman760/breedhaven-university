@@ -26,6 +26,17 @@ describe('SettingsStore', () => {
     expect(new SettingsStore(tempFile()).get().main.timeoutSeconds).toBe(120)
   })
 
+  it('only reuses credentials for the saved endpoint', () => {
+    const store = new SettingsStore(tempFile(), cipher)
+    store.update({ main: { ...profile, apiKey: 'first' }, nsfw: profile })
+    const changed = { ...profile, baseUrl: 'https://new.example/v1' }
+    expect(store.savedKeyFor('main', profile.baseUrl + '/')).toBe('first')
+    expect(store.savedKeyFor('main', changed.baseUrl)).toBe('')
+    expect(() => store.update({ main: changed, nsfw: profile })).toThrow()
+    expect(store.get().main.apiKey).toBe('first')
+    expect(store.update({ main: { ...changed, apiKey: 'second' }, nsfw: profile }).main.apiKey).toBe('second')
+  })
+
   it('persists updates and encrypts the key on disk', () => {
     const path = tempFile()
     new SettingsStore(path, cipher).update({ main: { ...profile, apiKey: 'sk-1' }, nsfw: profile })

@@ -43,6 +43,7 @@ Then, in the app:
 Optional, for making content rather than playing it:
 
 - **ComfyUI** for drawing art from the editor: set the server address in Settings, or in the editor's ComfyUI tab.
+  Enable **Low VRAM workflows** there to keep the same models and LoRAs while reducing render sizes. Krea 2 caps pictures at 960 pixels on the long side and about 0.52 megapixels, and runs text encoding on the CPU. MiniMax H3 renders 512 × 288 clips without RTX or AMD upscaling. Both use tiled decoding. Try a short clip first and increase the timeouts if needed. Large models may still exceed available memory. Turning the switch off restores your original workflow settings for future jobs.
 - **ElevenLabs** for recording voices and sound: put `ELEVENLABS_API_KEY=...` in a `.env` file at the project root.
   Only the scripts below use it; the game plays what is already recorded.
 

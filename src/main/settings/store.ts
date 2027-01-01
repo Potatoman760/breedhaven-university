@@ -1,9 +1,11 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname } from 'node:path'
+import { t } from '../../shared/i18n'
 import {
   LLM_PROFILE_IDS,
   SettingsSchema,
   type LlmProfile,
+  type LlmProfileId,
   type Settings,
   type SettingsUpdate
 } from '../../shared/settings'
@@ -31,11 +33,19 @@ export class SettingsStore {
     return this.settings
   }
 
+  savedKeyFor(id: LlmProfileId, baseUrl: string): string {
+    const profile = this.settings[id]
+    const endpoint = (url: string) => url.trim().replace(/\/+$/, '')
+    return endpoint(profile.baseUrl) === endpoint(baseUrl) ? profile.apiKey : ''
+  }
+
   update(update: SettingsUpdate): Settings {
     const next = { language: this.settings.language, memoryRecall: update.memoryRecall ?? this.settings.memoryRecall, maleCharacters: update.maleCharacters ?? this.settings.maleCharacters, newsWebSearch: update.newsWebSearch ?? this.settings.newsWebSearch } as Settings
     for (const id of LLM_PROFILE_IDS) {
       const { apiKey, ...rest } = update[id]
-      next[id] = { ...rest, apiKey: apiKey ?? this.settings[id].apiKey }
+      const saved = this.savedKeyFor(id, rest.baseUrl)
+      if (apiKey === undefined && this.settings[id].apiKey && !saved) throw new Error(t('shell.settings.changedEndpoint'))
+      next[id] = { ...rest, apiKey: apiKey ?? saved }
     }
     this.settings = SettingsSchema.parse(next)
     this.write()

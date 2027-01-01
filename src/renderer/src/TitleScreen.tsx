@@ -9,6 +9,7 @@ import { useVolumes } from './sound'
 import { Overlay } from './ui/Dialog'
 import { describeSave, SavesPanel } from './SavesPanel'
 import { SettingsPanel } from './SettingsPanel'
+import { LlmGuide } from './LlmGuide'
 import { SkinTonePicker } from './ui/SkinTonePicker'
 import { t } from '../../shared/i18n'
 
@@ -24,7 +25,8 @@ interface Props {
 
 export function TitleScreen({ content, onStart, onEdit }: Props) {
   const [saves, setSaves] = useState<SaveSummary[]>([])
-  const [panel, setPanel] = useState<'new' | 'load' | 'settings' | null>(null)
+  const [panel, setPanel] = useState<'new' | 'load' | 'settings' | 'help' | null>(null)
+  const [guideUrl, setGuideUrl] = useState<string>()
   const [name, setName] = useState(content.newGame.player.name)
   // Who he is, as the characters are told it: the content's own, which is fixed, and whatever the player adds to it.
   const [about, setAbout] = useState('')
@@ -87,6 +89,10 @@ export function TitleScreen({ content, onStart, onEdit }: Props) {
       <button type="button" className="quiet title-music" aria-pressed={!muted} onClick={toggleMusic}>
         {t('shell.title.music', { on: !muted })}
       </button>
+      <button type="button" className="title-help" title={t('shell.guide.title')} aria-label={t('shell.guide.title')} onClick={() => setPanel('help')}>?</button>
+      <a className="title-patreon" href="https://www.patreon.com/c/Potatoman760" target="_blank" rel="noopener noreferrer">
+        Patreon <span aria-hidden="true">↗</span>
+      </a>
       <div className="title-frame">
         {/* The game's name, as its own picture, at the head of the menu. */}
         <img className="title-logo" src={titleArt} alt={t('shell.common.gameTitle')} />
@@ -208,7 +214,14 @@ export function TitleScreen({ content, onStart, onEdit }: Props) {
           }}
         />
       )}
-      {panel === 'settings' && <SettingsPanel onClose={() => setPanel(null)} />}
+      {panel === 'help' && <LlmGuide onClose={() => setPanel(null)} onSetup={(url) => {
+        setGuideUrl(url)
+        setPanel('settings')
+      }} />}
+      {panel === 'settings' && <SettingsPanel guideUrl={guideUrl} onClose={() => {
+        setGuideUrl(undefined)
+        setPanel(null)
+      }} />}
     </main>
   )
 }

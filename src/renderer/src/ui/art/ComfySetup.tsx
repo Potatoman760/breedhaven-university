@@ -137,6 +137,13 @@ export function ComfySetup({ settings, list, onSave, connectionOnly, acts = [] }
               <input type="number" min={COMFY_MIN_TIMEOUT_SECONDS} max={COMFY_MAX_VIDEO_TIMEOUT_SECONDS} value={videoTimeout} onChange={(e) => setVideoTimeout(e.target.value)} onBlur={commitVideoTimeout} />
             </label>
           </div>
+          <div className="row checks">
+            <label>
+              <input type="checkbox" checked={settings.lowVram} onChange={(e) => patch({ lowVram: e.target.checked })} />
+              {t('comfy.setup.lowVram')}
+            </label>
+          </div>
+          {settings.lowVram && <p className="hint">{t('comfy.setup.lowVramHint')}</p>}
           {/* The game has a clip workflow for each kind of graphics card: this computer's is the one clips are made with. */}
           {videoWorkflows.length > 1 && (
             <label>
@@ -163,7 +170,7 @@ export function ComfySetup({ settings, list, onSave, connectionOnly, acts = [] }
         )}
 
         {/* Read again for another clip workflow, since what is needed is that workflow's. */}
-        <ComfyBundlePanel key={videoWorkflow?.file} />
+        <ComfyBundlePanel key={String(videoWorkflow?.file) + settings.lowVram} />
 
         {!connectionOnly && (
         <>

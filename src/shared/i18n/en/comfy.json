@@ -1,4 +1,6 @@
 {
+  "setup.lowVram": "Low VRAM workflows",
+  "setup.lowVramHint": "Same models, tiled decoding. Krea 2 uses CPU text encoding and up to 0.52 MP. MiniMax H3 renders at 512 x 288 without upscaling. Allow more time and system RAM. Shorter clips use less memory.",
   "artKind.sprite": "Sprite",
   "artKind.background": "Background",
   "artKind.photo": "Photo",

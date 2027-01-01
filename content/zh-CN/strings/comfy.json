@@ -1,4 +1,6 @@
 {
+  "setup.lowVram": "低显存工作流",
+  "setup.lowVramHint": "模型不变，分块解码。Krea 2 用 CPU 编码文本，最高 52 万像素。MiniMax H3 输出 512 x 288，不放大。缩短视频可减少显存占用。",
   "artKind.sprite": "立绘",
   "artKind.background": "背景",
   "artKind.photo": "照片",

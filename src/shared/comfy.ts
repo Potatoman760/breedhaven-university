@@ -123,6 +123,7 @@ export const DEFAULT_VIDEO_PROMPT =
   'static camera\n\nShe moves slowly and steadily in the pose she is in, breathing, her hair shifting a little. The motion is smooth and ends as it began.\n\nAudio: soft ambient room noise'
 
 export const ComfySettingsSchema = z.object({
+  lowVram: z.boolean().default(false),
   /** Where ComfyUI answers. */
   baseUrl: z.string().default(COMFY_DEFAULT_BASE_URL),
   /** The folder ComfyUI keeps its models in, where downloaded ones are put. Null until it is found or chosen. */

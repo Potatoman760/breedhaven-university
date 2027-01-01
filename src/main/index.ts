@@ -601,7 +601,7 @@ function registerIpc(
   // Only the video workflow clips are made with: the others are for another kind of graphics card.
   const bundleInUse = (): ComfyBundle => {
     const unused = unusedVideoWorkflows(bundleDir(packDir), comfy.get())
-    return { workflows: readBundle(packDir).workflows.filter((one) => !unused.includes(one.file)) }
+    return { workflows: readBundle(packDir, comfy.get().lowVram).workflows.filter((one) => !unused.includes(one.file)) }
   }
   ipcMain.handle(IPC.comfyBundle, (): ComfyBundle => bundleInUse())
   ipcMain.handle(IPC.comfyBundleCheck, (): Promise<ComfyBundleCheck> => checkBundle(comfy.get().baseUrl, bundleInUse()))
@@ -699,7 +699,7 @@ function registerIpc(
     const { profileId, baseUrl, apiKey } = ListModelsRequestSchema.parse(raw)
     try {
       // A key the user hasn't retyped stays in the main process; fall back to the saved one.
-      const key = apiKey ?? settings.get()[profileId].apiKey
+      const key = apiKey ?? settings.savedKeyFor(profileId, baseUrl)
       return { models: await listModels({ baseUrl, apiKey: key }) }
     } catch (error) {
       return { models: [], error: (error as Error).message }

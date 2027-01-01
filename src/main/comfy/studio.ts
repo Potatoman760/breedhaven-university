@@ -16,6 +16,7 @@ import { ADDON_PREFIX, isSafeId, slugify } from '../../shared/editor'
 import { t, type MessageKey } from '../../shared/i18n'
 import { bundleDir, readBundleSettings, writeBundleSettings } from './bundle'
 import { generateImage, uploadImage } from './client'
+import { applyLowVram } from './lowVram'
 import { applyBindings, unplugLastFrame } from './graph'
 import { withoutLeftCard } from './png'
 import { loadWorkflows, resolveWorkflow } from './workflows'
@@ -144,6 +145,7 @@ export async function generateArt(settings: ComfySettings, packDir: string, addo
     seed
   })
 
+  if (settings.lowVram) applyLowVram(workflow.file, prompt)
   const made = await generateImage({
     baseUrl: url,
     prompt,
@@ -232,6 +234,7 @@ export async function generateClip(
   // Not asked to end anywhere, the clip must not end on whatever picture the workflow was saved with either.
   if (last === null) unplugLastFrame(prompt)
 
+  if (settings.lowVram) applyLowVram(workflow.file, prompt)
   const made = await generateImage({
     baseUrl: url,
     prompt,

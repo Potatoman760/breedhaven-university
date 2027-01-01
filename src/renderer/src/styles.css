@@ -536,12 +536,66 @@ pre {
 .title-music {
   position: fixed;
   right: 20px;
-  bottom: 16px;
+  top: 16px;
   padding: 6px 12px;
   border-radius: 8px;
   background: color-mix(in srgb, var(--paper) 88%, transparent);
   color: var(--ink-soft);
 }
+
+.title-help,
+.title-patreon {
+  position: fixed;
+  bottom: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-sizing: border-box;
+  height: 44px;
+  border-radius: 24px;
+  border: 1px solid var(--gold);
+  color: var(--paper);
+  background: var(--wood);
+  box-shadow: 0 3px 12px #0006;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.title-help {
+  left: 20px;
+  width: 44px;
+  padding: 0;
+  font: bold 28px var(--display);
+}
+
+.title-patreon {
+  right: 20px;
+  padding: 0 18px;
+}
+
+.title-patreon:hover,
+.title-help:hover {
+  background: var(--moss-deep);
+  color: white;
+}
+
+@media (max-width: 890px) {
+  .title { padding-block: 60px 68px; }
+}
+
+.dialog.llm-guide {
+  width: min(700px, 100%);
+  line-height: 1.4;
+}
+
+.llm-guide > * { flex: none; }
+.llm-guide p { margin: 0; }
+.llm-guide h2 { margin: 6px 0 0; color: var(--moss-deep); }
+.llm-guide a { width: fit-content; color: var(--moss-deep); font-weight: 700; }
+.llm-guide summary { cursor: pointer; font-weight: 700; }
+.guide-url { padding: 10px 14px; background: var(--moss-tint); border-radius: var(--radius); }
+.guide-url code { margin-left: 8px; user-select: all; overflow-wrap: anywhere; }
 
 .title-frame {
   position: relative;

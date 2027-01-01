@@ -173,7 +173,7 @@ function AdvancedFields({ profile, onChange }: { profile: LlmProfileView; onChan
   )
 }
 
-export function SettingsPanel({ onClose }: { onClose: () => void }) {
+export function SettingsPanel({ onClose, guideUrl }: { onClose: () => void; guideUrl?: string }) {
   const [form, setForm] = useState<Form | null>(null)
   const [status, setStatus] = useState<Partial<Record<LlmProfileId, string>>>({})
   const [busy, setBusy] = useState(false)
@@ -182,8 +182,12 @@ export function SettingsPanel({ onClose }: { onClose: () => void }) {
   const languages = useLanguageView()
 
   useEffect(() => {
-    window.api.getSettings().then((view) => setForm(toForm(view)))
-  }, [])
+    window.api.getSettings().then((view) => {
+      const draft = toForm(view)
+      if (guideUrl && !draft.main.baseUrl && !draft.main.hasApiKey && !draft.main.model) draft.main.baseUrl = guideUrl
+      setForm(draft)
+    })
+  }, [guideUrl])
 
   if (!form) return null
 
@@ -305,6 +309,7 @@ export function SettingsPanel({ onClose }: { onClose: () => void }) {
         )}
         {tab === 'llms' && (
       <form className="settings-form" onSubmit={onSave}>
+        {guideUrl && <p className="notice">{t('shell.guide.reminder', { url: guideUrl })}</p>}
         <p className="hint">{t('shell.settings.endpointHint', { path: '/chat/completions', example: 'https://api.openai.com/v1' })}</p>
         <div className="profiles">
           {LLM_PROFILE_IDS.map((id) => {
@@ -317,7 +322,7 @@ export function SettingsPanel({ onClose }: { onClose: () => void }) {
                   {t('shell.settings.baseUrl')}
                   <input
                     value={p.baseUrl}
-                    onChange={(e) => set(id, { baseUrl: e.target.value })}
+                    onChange={(e) => set(id, { baseUrl: e.target.value, apiKeyInput: '' })}
                     placeholder="https://api.openai.com/v1"
                   />
                 </label>

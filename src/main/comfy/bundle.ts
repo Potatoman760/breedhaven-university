@@ -1,3 +1,4 @@
+import { applyLowVram } from './lowVram'
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { ComfyBundleSettingsSchema, type ComfyBundle, type ComfyBundleCheck, type ComfyBundleSettings } from '../../shared/comfy'
@@ -24,7 +25,7 @@ export const bundleDir = (packDir: string): string => join(packDir, FOLDER)
 export const isWorkflow = (name: string): boolean => name.toLowerCase().endsWith('.json') && !NOT_WORKFLOWS.includes(name.toLowerCase())
 
 /** The model files and the kinds of node a workflow calls for, read from the file itself. */
-export function workflowNeeds(json: string): { models: string[]; nodes: string[] } {
+export function workflowNeeds(json: string, lowVramFile?: string): { models: string[]; nodes: string[] } {
   let parsed: unknown
   try {
     parsed = JSON.parse(json.replace(/^﻿/, ''))
@@ -44,6 +45,7 @@ export function workflowNeeds(json: string): { models: string[]; nodes: string[]
     }
   }
   if (typeof parsed === 'object' && parsed !== null) {
+    if (lowVramFile) applyLowVram(lowVramFile, parsed as Record<string, unknown>)
     for (const node of Object.values(parsed as Record<string, unknown>)) {
       const { class_type: type, inputs } = (node ?? {}) as { class_type?: unknown; inputs?: unknown }
       if (typeof type !== 'string') continue
@@ -70,11 +72,11 @@ export function writeBundleSettings(packDir: string, settings: ComfyBundleSettin
 }
 
 /** The game's workflows, and what each calls for. None when the pack has no such folder. */
-export function readBundle(packDir: string): ComfyBundle {
+export function readBundle(packDir: string, lowVram = false): ComfyBundle {
   const dir = bundleDir(packDir)
   const files = existsSync(dir) ? readdirSync(dir).filter(isWorkflow).sort((a, b) => a.localeCompare(b)) : []
   return {
-    workflows: files.map((file) => ({ file, name: file.replace(/\.json$/i, ''), ...workflowNeeds(readFileSync(join(dir, file), 'utf8')) }))
+    workflows: files.map((file) => ({ file, name: file.replace(/\.json$/i, ''), ...workflowNeeds(readFileSync(join(dir, file), 'utf8'), lowVram ? file : undefined) }))
   }
 }
 
